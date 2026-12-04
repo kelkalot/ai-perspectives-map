@@ -373,7 +373,7 @@ charts are rebuilt.
 
 If you use the data, cite the dataset:
 
-> Riegler, M. A. (2026). AI Perspectives Map: A Database of Who Argues What About the Development of AI. Snapshot of 2026-12-04. Hugging Face. https://huggingface.co/datasets/kelkalot/ai-perspectives-map
+> Riegler, M. A. (2026). AI Perspectives Map: A Database of Who Argues What About the Development of AI. Snapshot of 2026-12-04. Hugging Face. https://doi.org/10.57967/hf/12146
 
 ```bibtex
 @misc{riegler2026aiperspectivesmap,
@@ -382,13 +382,15 @@ If you use the data, cite the dataset:
   year      = {2026},
   publisher = {Hugging Face},
   url       = {https://huggingface.co/datasets/kelkalot/ai-perspectives-map},
+  doi       = {10.57967/hf/12146},
   note      = {Snapshot of 2026-12-04}
 }
 ```
 
-The dataset on Hugging Face holds the tables. The scripts, the charts and the account of the method are in
-this repository. `CITATION.cff` holds the same entry, and GitHub offers it under "Cite this repository". To
-point at one cell, give the claim and camp IDs, for example K08 and C7: the IDs are stable.
+The DOI belongs to the dataset on Hugging Face, which holds the tables. The scripts, the charts and the account
+of the method are in this repository. `CITATION.cff` holds the same entry, and GitHub offers it under "Cite
+this repository". To point at one cell, give the claim and camp IDs, for example K08 and C7: the IDs are
+stable.
 
 ## Licence
 
