@@ -19,7 +19,8 @@ Usage:
     python scripts/build_explorer.py
 """
 import csv, json, os, re
-from camp_style import (camp_style, tint, INK, INK_SOFT, SURFACE, STANCE_COLOR, STATUS_ORDER, STATUS_GLOSS, SCOPE_MARK)
+from camp_style import (camp_style, tint, INK, INK_SOFT, SURFACE, STANCE_COLOR, STATUS_ORDER, STATUS_GLOSS, SCOPE_MARK,
+                        KEEP_QUERY)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data"); OUT = os.path.join(ROOT, "graph")
@@ -36,10 +37,15 @@ VERDICT_GLOSS = {"stated": "the document states the stance", "partly": "the docu
 def cite():
     """The citation as one line, from CITATION.cff in the repository root."""
     text = open(os.path.join(ROOT, "CITATION.cff"), encoding="utf-8").read()
-    one = lambda key: re.search(rf'^\s*(?:- )?{key}:\s*"?([^"\n]+)"?\s*$', text, re.M).group(1)
+
+    def one(key, default=""):
+        m = re.search(rf'^\s*(?:- )?{key}:\s*"?([^"\n]+?)"?\s*$', text, re.M)
+        return m.group(1) if m else default
     initials = " ".join(w[0] + "." for w in one("given-names").split())
-    date = one("date-released")
-    return f"{one('family-names')}, {initials} ({date[:4]}). {one('title')}. Snapshot of {date}. {one('url')}"
+    date, url, doi = one("date-released"), one("url"), one("doi")
+    publisher = "Hugging Face. " if "huggingface.co" in url else ""
+    link = "https://doi.org/" + doi if doi else url
+    return f"{one('family-names')}, {initials} ({date[:4]}). {one('title')}. Snapshot of {date}. {publisher}{link}"
 
 
 def load(name):
@@ -98,7 +104,7 @@ def build():
                            "note": notes.get(p["id"], ""), "f": by_doc.get(p["id"], [])} for p in papers},
     }
     page = PAGE.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
-    page = page.replace("__INK__", INK).replace("__SOFT__", INK_SOFT).replace("__SURFACE__", SURFACE)
+    page = page.replace("__INK__", INK).replace("__SOFT__", INK_SOFT).replace("__SURFACE__", SURFACE).replace("__KEEP_QUERY__", KEEP_QUERY)
     out = os.path.join(OUT, "index.html")
     with open(out, "w", encoding="utf-8") as f:
         f.write(page)
@@ -369,11 +375,11 @@ function viewAbout() {
     h("p", {}, "Each row is a claim about AI. Each column is a camp: organizations and people who argue from similar premises. A coloured cell says that documents published by the camp's members support, qualify or dispute the claim. An empty cell means no document states a position. It does not mean the camp has no view."),
     h("p", {}, "Click a cell for the note, the quote and its source. Click a claim or a camp for its overview."),
     h("h3", {}, "How it was made"),
-    h("p", {}, `AI agents (Claude Code with Claude Opus subagents) assembled the map under a person's direction. They read ${m.n_docs_read} archived documents and chose the quotes. A script checks that every quote is in the archived text of its source.`),
+    h("p", {}, `The map started from a seed written by a person. AI agents (Claude Code with Claude Opus subagents) extended it under that person's direction. They read ${m.n_docs_read} archived documents and chose the quotes. A script checks that every quote is in the archived text of its source.`),
     h("p", {}, "The script cannot check meaning. Whether a quote amounts to “supports” or “disputes”, and which camp an organization belongs to, is an agent's reading. A person reviewed the data and did not audit it row by row."),
     h("h3", {}, "Limits"),
     h("ul", {},
-      h("li", {}, "The camps, claims and documents were first listed from a language model's knowledge and then extended by searches. There is no sampling frame."),
+      h("li", {}, "The map started from one person's seed. Agents extended it by searching for missing camps and groups, and with what the language model knows. There is no sampling frame."),
       h("li", {}, "The matrix counts camps. It does not measure how many people hold a view."),
       h("li", {}, `${m.n_single} of ${D.positions.length} positions rest on one organization or author team and are marked “one source”.`),
       h("li", {}, "Anthropic builds the model that did the work, and it is one of the organizations in camp C7."),
@@ -427,6 +433,7 @@ addEventListener("keydown", e => { if (e.key === "Escape" && location.hash.lengt
 document.querySelector(".wrap").addEventListener("scroll", untip);
 drawMatrix(); route();
 </script>
+__KEEP_QUERY__
 </body>
 </html>
 """

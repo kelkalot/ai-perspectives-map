@@ -103,3 +103,6 @@ claims. Read `README.md` first. The rules below keep the data consistent.
 - `graph/index.html` (the explorer, written by `build_explorer.py`) is one file with its data, styles and script inside. It loads nothing from the network,
   and text from the tables goes into the page as text, never as markup. It lists organizations and documents;
   people are counted there, not listed. It carries the contact address for corrections, as the README does.
+- The pages pass their query string on to each other and to the vendored script (`KEEP_QUERY`, `VIS_RETRY` in
+  `camp_style.py`). A private Hugging Face Space serves a file only with its signature in the address, and
+  without this the links between the pages fail there. Keep it when editing a page template.

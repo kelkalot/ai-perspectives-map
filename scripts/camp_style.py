@@ -81,3 +81,13 @@ STATUS_GLOSS = {"agreed": "every camp with a position supports (four camps or mo
                 "narrow": "two or three camps have a stated position and none opposes another: too few to call agreement",
                 "single-camp": "fewer than two camps have a stated position"}
 SCOPE_MARK = {"split": "camp split", "dissent": "with dissent", "single": "one source"}      # printed under the stance in the matrix
+
+
+# ---------------------------------------------------------------- shared by the HTML pages
+# A private Hugging Face Space serves a file only when the address carries the Space's signature as a query
+# string. These two pieces pass that query string on: to the other pages when a link is clicked, and to the
+# vendored script when the plain request for it was refused. Opened from disk or from a public site there is
+# no query string and they do nothing.
+KEEP_QUERY = ("<script>document.addEventListener('click',e=>{const a=e.target.closest?e.target.closest('a[href]'):null;"
+              "if(a&&location.search&&!a.search&&!/^([a-z]+:|#)/i.test(a.getAttribute('href')))a.search=location.search;});</script>")
+VIS_RETRY = ("<script>if(!window.vis&&location.search)document.write(\"<script src='vendor/vis-network.min.js\"+location.search+\"'><\\/script>\")</script>")

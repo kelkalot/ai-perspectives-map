@@ -7,8 +7,9 @@ authors:
     given-names: "Michael A."
 date-released: 2026-12-04
 version: "2026-12-04"
-url: "https://github.com/kelkalot/ai-perspectives-map"
+url: "https://huggingface.co/datasets/kelkalot/ai-perspectives-map"
 repository-code: "https://github.com/kelkalot/ai-perspectives-map"
+# doi: add it here once Hugging Face has assigned one to the dataset, as a line `doi: "10...."`
 license:
   - CC-BY-4.0
   - MIT
@@ -21,6 +22,6 @@ keywords:
 abstract: >-
   A database of who argues what about the development of AI: camps, the organizations and people in them,
   the documents they have published, and the claims the debate turns on. For each camp and claim it records
-  whether the camp's own documents support, qualify or dispute the claim, with a verbatim quote. AI agents
-  collected and structured the data, scripts check every quote against an archived copy of its document,
-  and a human reviewed the result without auditing it row by row.
+  whether the camp's own documents support, qualify or dispute the claim, with a verbatim quote. The map
+  started from a seed written by a person. AI agents extended and structured it, scripts check every quote
+  against an archived copy of its document, and a human reviewed the result without auditing it row by row.

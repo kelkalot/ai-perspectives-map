@@ -17,7 +17,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.lines import Line2D
-from camp_style import (camp_style, face_edge, vis_color, INK, INK_SOFT, SURFACE, STANCE_COLOR, STANCE_CELL, STANCE_TEXT,
+from camp_style import (camp_style, face_edge, vis_color, INK, INK_SOFT, SURFACE, KEEP_QUERY, VIS_RETRY, STANCE_COLOR, STANCE_CELL, STANCE_TEXT,
                         STATUS_ORDER, STATUS_COLOR, STATUS_TEXT, STATUS_GLOSS, SCOPE_MARK)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -146,7 +146,7 @@ for p in positions:
     links.append({"from": p["camp_id"], "to": p["claim_id"], "color": {"color": STANCE_COLOR[p["stance"]], "opacity": 0.8}, "width": 3 if p["stance"] != "qualifies" else 1.5,
                   "dashes": p["stance"] == "qualifies", "title": f"{p['camp_id']} {p['stance']}: {esc(p['note'])} ({p.get('confidence', '')}){quote}"})
 html = f"""<!doctype html><html><head><meta charset='utf-8'><title>Claims and stances</title>
-<script src='vendor/vis-network.min.js'></script>
+<script src='vendor/vis-network.min.js'></script>{VIS_RETRY}{KEEP_QUERY}
 <style>body{{font-family:system-ui,sans-serif;margin:0;color:{INK}}}#net{{width:100vw;height:90vh}}#bar{{padding:8px 12px;font-size:13px}}</style></head>
 <body><div id='bar'><a href='index.html'>Claims × camps table</a> · <b>Claims and stances.</b> Circles = camps (colour and solid / outlined / tinted fill; hover for the camp's core claim); boxes = claims, shaded light (settled) to dark (polarized); white = only one camp has a position.
 Edge: blue supports · grey dashed qualifies · red disputes. Hover a claim for its evidence documents, an edge for the note and the quoted passage.</div><div id='net'></div>
