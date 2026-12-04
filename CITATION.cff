@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "AI Perspectives Map: A Database of Who Argues What About the Development of AI"
+authors:
+  - family-names: "Riegler"
+    given-names: "Michael A."
+date-released: 2026-12-04
+version: "2026-12-04"
+url: "https://github.com/kelkalot/ai-perspectives-map"
+repository-code: "https://github.com/kelkalot/ai-perspectives-map"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - AI policy
+  - AI governance
+  - AI safety
+  - argument mapping
+  - knowledge graph
+abstract: >-
+  A database of who argues what about the development of AI: camps, the organizations and people in them,
+  the documents they have published, and the claims the debate turns on. For each camp and claim it records
+  whether the camp's own documents support, qualify or dispute the claim, with a verbatim quote. AI agents
+  collected and structured the data, scripts check every quote against an archived copy of its document,
+  and a human reviewed the result without auditing it row by row.

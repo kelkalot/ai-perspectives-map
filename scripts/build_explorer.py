@@ -18,7 +18,7 @@ People are not listed on this page; the network views (connections.html) show th
 Usage:
     python scripts/build_explorer.py
 """
-import csv, json, os
+import csv, json, os, re
 from camp_style import (camp_style, tint, INK, INK_SOFT, SURFACE, STANCE_COLOR, STATUS_ORDER, STATUS_GLOSS, SCOPE_MARK)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -31,6 +31,15 @@ SCOPE_GLOSS = {"camp": "documents from several members state it",
                "dissent": "the camp's main line, with a named member who dissents"}
 VERDICT_GLOSS = {"stated": "the document states the stance", "partly": "the document states part of it",
                  "not_stated": "the document does not state it", "contradicted": "the document says the opposite"}
+
+
+def cite():
+    """The citation as one line, from CITATION.cff in the repository root."""
+    text = open(os.path.join(ROOT, "CITATION.cff"), encoding="utf-8").read()
+    one = lambda key: re.search(rf'^\s*(?:- )?{key}:\s*"?([^"\n]+)"?\s*$', text, re.M).group(1)
+    initials = " ".join(w[0] + "." for w in one("given-names").split())
+    date = one("date-released")
+    return f"{one('family-names')}, {initials} ({date[:4]}). {one('title')}. Snapshot of {date}. {one('url')}"
 
 
 def load(name):
@@ -68,7 +77,7 @@ def build():
         return {"hue": hue, "fill": fill, "bg": {"solid": hue, "outlined": SURFACE, "tinted": tint(hue)}[fill]}
 
     data = {
-        "meta": {"date": max(r["added"] for r in core), "repo": REPO_URL, "contact": CONTACT,
+        "meta": {"date": max(r["added"] for r in core), "repo": REPO_URL, "contact": CONTACT, "cite": cite(),
                  "n_docs_read": len(by_doc), "n_single": sum(p["scope"] == "single" for p in positions),
                  "n_people": len(people), "n_orgs": len(orgs)},
         "stance": {k: {"edge": v, "bg": tint(v, 0.26) if k != "qualifies" else "#ececec"} for k, v in STANCE_COLOR.items()},
@@ -372,6 +381,8 @@ function viewAbout() {
     h("h3", {}, "People and corrections"),
     h("p", {}, "A camp is this map's classification from the cited documents. It is not a self-description, and the people and organizations in it may not agree with it."),
     h("p", {}, "If a row about you or your organization is wrong, or you want it removed, write to ", h("a", { href: "mailto:" + m.contact }, m.contact), " or open an issue in the ", h("a", { href: m.repo, target: "_blank", rel: "noopener noreferrer" }, "repository"), "."),
+    h("h3", {}, "How to cite"),
+    h("p", {}, m.cite),
     h("h3", {}, "Licence"),
     h("p", {}, "Data and charts: CC BY 4.0. Quotations remain the work of their authors and are reproduced as short excerpts with their source. The tables, the scripts and the full method are in the ", h("a", { href: m.repo, target: "_blank", rel: "noopener noreferrer" }, "repository"), ".")];
 }

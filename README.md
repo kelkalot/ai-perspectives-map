@@ -25,11 +25,13 @@ verified: orgs 219/228, people 265/271, careers 405/418, edges 2508/2542, positi
 | you want | open |
 |---|---|
 | the picture above as a page you can click through: the quote behind a cell, the documents cited for it and what each one says | `graph/index.html` (download the repository and open the file; it works offline) |
+| that page without downloading anything | the Space at https://huggingface.co/spaces/kelkalot/ai-perspectives-map |
 | the same as one long table | [graph/findings_summary.md](graph/findings_summary.md) |
 | the stance of one camp on one claim | [data/positions.csv](data/positions.csv) |
 | who works where, who funds whom, who wrote what | `graph/connections.html` |
 | camps and claims as a network | `graph/claims_graph.html` |
 | what a document says, in its own words | `data/extracts/<ID>.json`, or all of them in [data/key_findings.csv](data/key_findings.csv) |
+| the tables in Python, with `load_dataset` | the dataset at https://huggingface.co/datasets/kelkalot/ai-perspectives-map |
 | the same data in Gephi or Cytoscape | `graph/*.graphml` |
 
 ## The camps
@@ -252,6 +254,7 @@ scripts/
   build_graph.py, build_claims_graph.py, camp_style.py   the charts
   build_explorer.py     writes graph/index.html
 CLAUDE.md               the conventions the agents work under
+CITATION.cff            how to cite the map
 ```
 
 IDs are stable and their prefix gives the type: `C1` camps, `O_` organizations, `P_` people, `D_` documents,
@@ -362,6 +365,26 @@ and the person may not agree with it.
 If a row about you or your organization is wrong, or you want it removed, write to michael@simula.no or open
 an issue in this repository. Corrections with a source are applied to the seed lists, and the tables and
 charts are rebuilt.
+
+## How to cite
+
+If you use the data, the charts or the explorer, cite the repository and the snapshot date:
+
+> Riegler, M. A. (2026). *AI Perspectives Map: A Database of Who Argues What About the Development of AI.* Snapshot of 2026-12-04. https://github.com/kelkalot/ai-perspectives-map
+
+```bibtex
+@misc{riegler2026aiperspectivesmap,
+  author       = {Riegler, Michael A.},
+  title        = {{AI Perspectives Map}: A Database of Who Argues What About the Development of {AI}},
+  year         = {2026},
+  note         = {Snapshot of 2026-12-04},
+  howpublished = {\url{https://github.com/kelkalot/ai-perspectives-map}}
+}
+```
+
+`CITATION.cff` holds the same entry, and GitHub offers it under "Cite this repository". The tables are also
+on Hugging Face, at https://huggingface.co/datasets/kelkalot/ai-perspectives-map. To point at one cell, give
+the claim and camp IDs, for example K08 and C7: the IDs are stable.
 
 ## Licence
 
