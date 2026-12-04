@@ -1655,7 +1655,7 @@
 </edge>
 <edge source="C9" target="K44">
   <data key="d4">disputes</data>
-  <data key="d5">Khosla only: 'multiple vectors are driving down the environmental cost of compute', so AI can 'expand sustainably'. Andreessen's Techno-Optimist Manifesto speaks of technology and energy in general ('no inherent conflict between the techno-capital machine and the natural environment'), not of AI's demand, so it is no longer cited.</data>
+  <data key="d5">Khosla only: 'multiple vectors are driving down the environmental cost of compute', so AI can 'expand sustainably'. Andreessen's Techno-Optimist Manifesto speaks of technology and energy in general ('no inherent conflict between the techno-capital machine and the natural environment'), not of AI's demand.</data>
   <data key="d6">D_KHOSLA_AI</data>
   <data key="d7">verified</data>
 </edge>

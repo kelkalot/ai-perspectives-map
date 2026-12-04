@@ -140,27 +140,27 @@ h1 { font-size: 17px; margin: 0 0 2px; }
 .chip.none { border: 1px solid #e0e0e0; background: #fafafa; }
 main { flex: 1; min-height: 0; display: flex; }
 .wrap { flex: 1; min-width: 0; overflow: auto; }
-table { border-collapse: separate; border-spacing: 0; font-size: 12px; }
+table { border-collapse: separate; border-spacing: 0; font-size: 12px; table-layout: fixed; width: 100%; min-width: 730px; }
 thead th { position: sticky; top: 0; z-index: 3; background: var(--surface); border-bottom: 1px solid #bbb; vertical-align: bottom; padding: 0; }
-thead th.corner { left: 0; z-index: 5; text-align: left; padding: 6px 10px; font-weight: 400; color: var(--soft); min-width: 360px; }
-th.camp button { all: unset; cursor: pointer; display: block; width: 72px; padding: 6px 1px 5px; text-align: center; font-size: 10.5px; line-height: 1.2; color: var(--ink); font-weight: 400; overflow-wrap: break-word; hyphens: auto; }
+thead th.corner { left: 0; z-index: 5; text-align: left; padding: 6px 10px; font-weight: 400; color: var(--soft); }
+th.camp button { all: unset; cursor: pointer; display: block; box-sizing: border-box; width: 100%; padding: 6px 1px 5px; text-align: center; font-size: 10px; line-height: 1.2; color: var(--ink); font-weight: 400; overflow-wrap: break-word; hyphens: manual; }
 th.camp button b { display: block; font-size: 12px; }
 th.camp button:hover, th.camp button:focus-visible, th.claim button:hover, th.claim button:focus-visible { background: var(--wash); }
 .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 3px; vertical-align: -1px; }
 tbody th.claim { position: sticky; left: 0; z-index: 2; background: var(--surface); text-align: left; font-weight: 400; padding: 0; border-bottom: 1px solid var(--line); border-right: 1px solid #bbb; }
-th.claim button { all: unset; cursor: pointer; display: block; padding: 5px 10px; width: 360px; }
+th.claim button { all: unset; cursor: pointer; display: block; padding: 5px 10px; }
 th.claim .id { font-weight: 700; margin-right: 6px; }
 th.claim .meta { display: block; color: var(--soft); font-size: 11px; margin-top: 1px; }
 tr.group th { text-align: left; background: var(--wash); padding: 5px 0; font-size: 12px; font-weight: 400; color: var(--soft); border-bottom: 1px solid var(--line); }
 tr.group th div { position: sticky; left: 0; display: inline-block; padding: 0 10px; max-width: 92vw; }
 tr.group th b { color: var(--ink); }
-td { padding: 2px; border-bottom: 1px solid var(--line); height: 1px; }
-td .cell { display: flex; flex-direction: column; justify-content: center; width: 100%; min-width: 60px; height: 100%; min-height: 38px; padding: 2px 2px 2px 4px;
+td { padding: 2px 1px; border-bottom: 1px solid var(--line); height: 1px; }
+td .cell { display: flex; flex-direction: column; justify-content: center; box-sizing: border-box; width: 100%; min-width: 0; overflow: hidden; height: 100%; min-height: 38px; padding: 2px 1px 2px 3px;
            border: 0; border-left: 4px solid; border-radius: 3px; cursor: pointer; font-size: 10.5px; line-height: 1.15; text-align: left; color: var(--ink); }
-td .cell i { font-size: 9.5px; color: #444; }
+td .cell i { font-size: 9px; color: #444; }
 td .cell:hover, td .cell:focus-visible { outline: 2px solid var(--ink); outline-offset: -1px; }
 td .cell.sel { outline: 3px solid var(--ink); outline-offset: -1px; }
-td.none > div { width: 100%; min-width: 60px; min-height: 38px; height: 100%; background: #fafafa; border: 1px solid #efefef; border-radius: 3px; }
+td.none > div { box-sizing: border-box; width: 100%; min-height: 38px; height: 100%; background: #fafafa; border: 1px solid #efefef; border-radius: 3px; }
 tr.selrow th.claim, th.selcol { background: #fff8e1 !important; }
 aside { width: 440px; flex: none; overflow: auto; border-left: 1px solid #bbb; padding: 12px 16px 28px; background: var(--surface); }
 aside h2 { font-size: 15px; margin: 0 0 6px; padding-right: 60px; }
@@ -182,7 +182,16 @@ blockquote footer { color: var(--soft); font-size: 12px; margin-top: 4px; }
 #tip span { color: #d6d6d6; }
 aside[hidden] { display: none; }
 @media (max-width: 900px) { aside { position: fixed; inset: 0; width: auto; z-index: 30; } }
-@media (max-width: 700px) { thead th.corner { min-width: 0; width: 170px; font-size: 11px; } th.claim button { width: 170px; padding: 5px 6px; font-size: 12px; } }
+@media (max-width: 700px) { thead th.corner { font-size: 11px; padding: 6px; } th.claim button { padding: 5px 6px; font-size: 12px; } }
+/* Compact form, when a camp's column is too narrow for words: S / Q / D with the marks of the static matrix, and the camp's ID alone. */
+.l { display: none; }
+body.compact .w { display: none; }
+body.compact .l { display: inline; }
+body.compact th.camp button b { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+body.compact th.camp .sw { margin: 0; }
+body.compact td .cell { flex-direction: row; align-items: center; justify-content: center; min-height: 30px; padding: 2px 0; font-size: 12.5px; font-weight: 600; }
+body.compact td .cell .mk { font-size: 12.5px; font-weight: 400; margin-left: 1px; }
+body.compact td.none > div { min-height: 30px; }
 </style>
 </head>
 <body>
@@ -213,8 +222,16 @@ const D = __DATA__;
 const camp = Object.fromEntries(D.camps.map(c => [c.id, c]));
 const claim = Object.fromEntries(D.claims.map(c => [c.id, c]));
 const pos = {}; for (const p of D.positions) pos[p.k + "/" + p.c] = p;
+const LETTER = { supports: "S", qualifies: "Q", disputes: "D" }, SYMBOL = { split: "÷", dissent: "†", single: "¹" };   // as in agreement_matrix.png
+// Where a long word in a camp's name may break in a narrow column header. A word that is not listed breaks wherever it has to.
+const BREAKS = ["Measure-ment", "eco-sys-tem", "tech-nol-ogy", "Econ-o-mists", "econ-o-mists", "Tech-ni-cal", "dis-senters", "para-digm",
+  "socio-tech-ni-cal", "Prac-ti-tion-ers", "inde-pen-dent", "ob-servers", "Fron-tier", "build-ers", "Exis-ten-tial", "advo-cates",
+  "Accel-er-a-tion-ists", "opti-mists", "Na-tional", "secu-rity", "geo-po-lit-i-cal", "strate-gists", "Gover-nance", "regu-la-tors",
+  "stan-dards", "Trans-for-ma-tive", "wel-fare", "Cre-ators", "hold-ers", "orga-nized", "major-ity", "devel-op-ment", "human-ist", "insti-tu-tions"];
+const SOFT = Object.fromEntries(BREAKS.map(b => [b.replaceAll("-", ""), b.replaceAll("-", "\u00ad")]));
+const soft = name => name.replace(/[A-Za-z]+/g, w => SOFT[w] || w);
 const checks = {}; for (const x of D.checks) (checks[x.k + "/" + x.c] = checks[x.k + "/" + x.c] || []).push(x);
-const state = { topic: "", status: "", q: "", group: "status", hide: matchMedia("(max-width: 900px)").matches };
+const state = { topic: "", status: "", q: "", group: "status", hide: true };   // "How to read this" opens the help
 const $ = id => document.getElementById(id);
 
 function h(tag, attrs, ...kids) {
@@ -262,9 +279,10 @@ function rows() {
 function drawMatrix() {
   untip();
   const t = $("m"); t.replaceChildren();
+  t.append(h("colgroup", {}, h("col", { id: "col-claim" }), D.camps.map(() => h("col"))));
   const head = h("tr", {}, h("th", { class: "corner", scope: "col" }, "Claim. Click a cell for the quote, a claim or a camp for its overview."));
   for (const c of D.camps) head.append(h("th", { class: "camp", scope: "col", "data-camp": c.id },
-    h("button", { onclick: () => go(c.id), title: c.core }, h("b", {}, swatch(c), c.id), c.name)));
+    h("button", { onclick: () => go(c.id), title: `${c.id} ${c.name}. ${c.core}`, "aria-label": `${c.id} ${c.name}` }, h("b", {}, swatch(c), c.id), h("span", { class: "w" }, soft(c.name)))));
   t.append(h("thead", {}, head));
   const body = h("tbody"); let prev = null; const list = rows();
   for (const c of list) {
@@ -283,7 +301,8 @@ function drawMatrix() {
       if (!p) { tr.append(h("td", { class: "none" }, h("div", { role: "img", "aria-label": cp.id + ": no stated position" }))); continue; }
       const b = h("button", { class: "cell", "data-key": c.id + "/" + cp.id, style: `border-color:${D.stance[p.s].edge};background:${D.stance[p.s].bg}`,
         "aria-label": `${c.id}, ${cp.id} ${cp.name}: ${p.s}${p.scope === "camp" ? "" : ", " + D.scope_mark[p.scope]}`,
-        onclick: () => go(c.id + "/" + cp.id) }, p.s, p.scope === "camp" ? null : h("i", {}, D.scope_mark[p.scope]));
+        onclick: () => go(c.id + "/" + cp.id) }, h("span", { class: "w" }, p.s), p.scope === "camp" ? null : h("i", { class: "w" }, D.scope_mark[p.scope]),
+        h("span", { class: "l", "aria-hidden": "true" }, LETTER[p.s], p.scope === "camp" ? null : h("span", { class: "mk" }, SYMBOL[p.scope])));
       b.addEventListener("mouseenter", () => tip(b, cp, p)); b.addEventListener("focus", () => tip(b, cp, p));
       b.addEventListener("mouseleave", untip); b.addEventListener("blur", untip);
       tr.append(h("td", {}, b));
@@ -293,7 +312,15 @@ function drawMatrix() {
   if (!list.length) body.append(h("tr", {}, h("th", { class: "claim", colspan: D.camps.length + 1 }, h("button", {}, "No claim matches these filters."))));
   t.append(body);
   $("count").textContent = `${list.length} of ${D.claims.length} claims`;
-  mark();
+  fit(); mark();
+}
+/* Every camp stays on screen: the claim column takes about a quarter of the width and the camps share the rest.
+   When a camp's column gets too narrow for words, the page switches to the compact form. */
+function fit() {
+  const w = document.querySelector(".wrap").clientWidth, col = $("col-claim"); if (!col || !w) return;
+  const claimW = Math.round(Math.max(170, Math.min(360, w * 0.24)));
+  col.style.width = claimW + "px";
+  document.body.classList.toggle("compact", (Math.max(w, 730) - claimW) / D.camps.length < 60);
 }
 function tip(el, cp, p) {
   const t = $("tip"); const full = richText(p.note); const note = full.length > 230 ? full.slice(0, 228) + "…" : full;
@@ -428,14 +455,15 @@ function mark() {
 }
 
 /* ---------- start ---------- */
-$("sub").textContent = `${D.claims.length} claims, ${D.camps.length} camps, ${D.positions.length} positions, each with a quote found in its source. Snapshot of ${D.meta.date}.`;
-$("repo").href = D.meta.repo;
+$("sub").textContent = `${D.claims.length} claims, ${D.camps.length} camps, ${D.positions.length} positions, each with a quote found in its source. Snapshot of ${D.meta.date}. AI agents built the map from a person's seed; a person reviewed it and did not audit every row.`;
+$("repo").href = D.meta.repo + "#how-the-map-was-made";
 for (const t of [...new Set(D.claims.map(c => c.topic))].sort()) $("f-topic").append(h("option", { value: t }, t));
 for (const s of D.status_order) $("f-status").append(h("option", { value: s }, s));
 $("legend").append(
-  ...["supports", "qualifies", "disputes"].map(s => h("span", { class: "key" }, h("span", { class: "chip", style: `border-color:${D.stance[s].edge};background:${D.stance[s].bg}` }), s)),
+  ...["supports", "qualifies", "disputes"].map(s => h("span", { class: "key" }, h("span", { class: "chip", style: `border-color:${D.stance[s].edge};background:${D.stance[s].bg}` }), h("b", { class: "l" }, LETTER[s]), s)),
   h("span", { class: "key" }, h("span", { class: "chip none" }), "no stated position"),
-  h("span", {}, "“camp split”: members disagree · “with dissent”: a named member dissents · “one source”: one organization or author team"),
+  h("span", { class: "w" }, "“camp split”: members disagree · “with dissent”: a named member dissents · “one source”: one organization or author team"),
+  h("span", { class: "l" }, "÷ camp split: members disagree · † with dissent: a named member dissents · ¹ one source: one organization or author team · a camp's ID shows its name on hover"),
   h("span", {}, "The square beside a camp's ID is its mark in the network views."));
 $("f-topic").onchange = e => { state.topic = e.target.value; drawMatrix(); };
 $("f-status").onchange = e => { state.status = e.target.value; drawMatrix(); };
@@ -445,6 +473,7 @@ $("about").onclick = () => { state.hide = false; if (location.hash.length > 1) g
 addEventListener("hashchange", route);
 addEventListener("keydown", e => { if (e.key === "Escape" && location.hash.length > 1) go(""); });
 document.querySelector(".wrap").addEventListener("scroll", untip);
+new ResizeObserver(fit).observe(document.querySelector(".wrap"));
 drawMatrix(); route();
 </script>
 __KEEP_QUERY__

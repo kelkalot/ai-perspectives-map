@@ -10,9 +10,14 @@ quote against an archived copy of its document. A human reviewed the result, and
 [How the map was made](#how-the-map-was-made) says what was checked by whom, and
 [Limitations](#limitations) says what that leaves open.
 
-![Claims by camp: supports, qualifies, disputes](graph/agreement_matrix.png)
+[![Claims by camp: supports, qualifies, disputes](graph/agreement_matrix.png)](https://huggingface.co/spaces/kelkalot/ai-perspectives-map)
 
-The snapshot is from 2026-12-04. `python scripts/validate.py` prints the counts:
+The picture links to the [explorer](https://huggingface.co/spaces/kelkalot/ai-perspectives-map), where the labels
+can be read and every cell opens its quote.
+
+The snapshot is from 2026-12-04. It is tagged `snapshot-2026-12-04` in this repository and in the dataset on
+Hugging Face, so that this version stays retrievable when the tables change. `python scripts/validate.py`
+prints the counts:
 
 ```
 905 entities: 17 camps, 228 orgs, 271 people, 339 documents, 50 claims; 2541 edges, 418 career stints, 354 positions
@@ -33,6 +38,7 @@ verified: orgs 219/228, people 265/271, careers 405/418, edges 2507/2541, positi
 | what a document says, in its own words | `data/extracts/<ID>.json`, or all of them in [data/key_findings.csv](data/key_findings.csv) |
 | the tables in Python, with `load_dataset` | the dataset at https://huggingface.co/datasets/kelkalot/ai-perspectives-map |
 | the same data in Gephi or Cytoscape | `graph/*.graphml` |
+| to report a wrong row or a miscoded stance, or to ask for a removal | [Corrections](#corrections) |
 
 ## The camps
 
@@ -204,9 +210,9 @@ The review was a reading of the data. It was not an audit: no person has compare
 - **Coverage is uneven.** C1 has 51 people and C14 has 8. C3, C14 and C15 have eight positions each.
   Most sources are from the US and the UK. Four Chinese-language documents are quoted in Chinese, and a
   note that gives such a passage in English says that it is a translation.
-- **A third of the positions have one source.** 100 of 354 positions rest on one organization or author team
-  and are marked *one source*. For C2 it is 16 of 31, because Narayanan and Kapoor write most of that camp's
-  documents.
+- **More than a quarter of the positions have one source.** 100 of 354 positions (28%) rest on one
+  organization or author team and are marked *one source*. For C2 it is 16 of 31, because Narayanan and
+  Kapoor write most of that camp's documents.
 - **The matrix counts camps.** It does not measure how many people hold a view, and a camp with four
   organizations counts as much as a camp with nineteen.
 - **Some rows are unverified.** 9 organizations, 6 people, 13 career stints and 34 edges are `memory`:
@@ -258,6 +264,7 @@ scripts/
   build_explorer.py     writes graph/index.html
 CLAUDE.md               the conventions the agents work under
 CITATION.cff            how to cite the map
+.github/                the issue form for corrections
 ```
 
 IDs are stable and their prefix gives the type: `C1` camps, `O_` organizations, `P_` people, `D_` documents,
@@ -363,11 +370,18 @@ job ended, and a job known only from a report about a dismissal is left out. One
 the founding of DAIR, and its note gives both public accounts of how an author's time at Google ended.
 
 The camp next to a name is this map's classification from the cited documents. It is not a self-description,
-and the person may not agree with it.
+and the person may not agree with it. [Corrections](#corrections) says how to have a row changed or removed.
 
-If a row about you or your organization is wrong, or you want it removed, write to michael@simula.no or open
-an issue in this repository. Corrections with a source are applied to the seed lists, and the tables and
-charts are rebuilt.
+## Corrections
+
+If a stance is miscoded, a quote does not say what its row claims, a camp is wrong, or a row about you or your
+organization should be changed or removed:
+
+- open an issue in this repository (there is a form for it: *Correction or removal*), or
+- write to michael@simula.no if you would rather not write in public.
+
+Name the row by its ID, or by claim and camp for a position (for example K08 and C7), and give a source where
+there is one. Corrections with a source are applied to the seed lists, and the tables and charts are rebuilt.
 
 ## How to cite
 

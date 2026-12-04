@@ -1,0 +1,36 @@
+name: Correction or removal
+description: A stance is miscoded, a quote does not say what its row claims, a camp or a fact is wrong, or a row should be removed
+title: "Correction: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. If you would rather not write in public, use the e-mail address under "Corrections" in the README.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you asking for
+      options:
+        - A correction
+        - Removal of a row
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: row
+    attributes:
+      label: Which row
+      description: "An ID, or claim and camp for a position. Examples: K08 and C7 (a position), P_... (a person), O_... (an organization), D_... (a document)."
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what would be right
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A page or document that states it, if there is one.
