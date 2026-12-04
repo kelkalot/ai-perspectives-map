@@ -20,8 +20,8 @@ claims. Read `README.md` first. The rules below keep the data consistent.
   (`papers.csv` fetch columns `local_path/fetch_status/fetched_at` are carried over when `seed_data.py` re-runs,
   so re-seeding does not force a re-download.)
 - All organizations and people live in `seed_data.py`, including ones that only matter as a former employer.
-- After any data change run `scripts/validate.py`, `scripts/check_note_quotes.py`, `scripts/build_graph.py` and
-  `scripts/build_claims_graph.py`.
+- After any data change run `scripts/validate.py`, `scripts/check_note_quotes.py`, `scripts/build_graph.py`,
+  `scripts/build_claims_graph.py` and `scripts/build_explorer.py`.
 
 ## Evidence and confidence
 - `confidence = verified` only when you opened the page in `evidence_url` and it states the fact.
@@ -99,3 +99,7 @@ claims. Read `README.md` first. The rules below keep the data consistent.
 - Static PNGs use a camp-clustered layout on purpose; keep it when editing `build_graph.py`.
 - Camp colours and marks come from `scripts/camp_style.py` (eight hues; solid for C1–C8, outlined for C9–C16, tinted for C17–C24)
   and follow the camp ID. Do not add a ninth hue; every chart also names the camp in text.
+  The stance and status colours are in the same file; a stance is always printed as a word next to its colour.
+- `graph/index.html` (the explorer, written by `build_explorer.py`) is one file with its data, styles and script inside. It loads nothing from the network,
+  and text from the tables goes into the page as text, never as markup. It lists organizations and documents;
+  people are counted there, not listed. It carries the contact address for corrections, as the README does.

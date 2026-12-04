@@ -1,5 +1,6 @@
 """
-camp_style.py — one place for how a camp is drawn, shared by build_graph.py and build_claims_graph.py.
+camp_style.py — one place for how a camp, a stance and a claim status are drawn, shared by build_graph.py,
+build_claims_graph.py and build_explorer.py.
 
 Colour cannot tell seventeen groups apart on its own, so a camp's mark is a combination of two things:
   hue    one of eight fixed hues, in a fixed order that keeps neighbours distinguishable for colour-blind readers
@@ -56,3 +57,27 @@ def swatch_html(camp_id, label):
            "tinted": f"background:{tint(hue)};border:3px dotted {hue};width:8px;height:8px"}[fill]
     return (f"<span style='display:inline-block;margin:0 10px 2px 0;white-space:nowrap'>"
             f"<span style='display:inline-block;{box};border-radius:3px;margin-right:4px;vertical-align:-1px'></span>{label}</span>")
+
+
+# ---- stances and claim status: shared by the matrix, the claims graph and the explorer
+# stance is a polarity: two opposed hues with a neutral grey midpoint; the word is always printed too
+STANCE_COLOR = {"supports": "#257de0", "qualifies": "#9c9c9c", "disputes": "#ec4647"}
+STANCE_CELL = {"supports": "#257de0", "qualifies": "#e4e4e4", "disputes": "#ec4647"}
+STANCE_TEXT = {"supports": "white", "qualifies": INK, "disputes": "white"}
+# status: one neutral ramp for how much the camps disagree (light = settled, dark = polarized). Whether a settled
+# claim is accepted or rejected is carried by the word, which is always printed, and by the stance colours.
+STATUS_ORDER = ["agreed", "mostly-agreed", "qualified", "mostly-rejected", "rejected", "leans-for", "leans-against", "contested", "polarized", "narrow", "single-camp"]
+STATUS_COLOR = {"agreed": "#efefef", "rejected": "#efefef", "mostly-agreed": "#d2d2d2", "mostly-rejected": "#d2d2d2", "qualified": "#a8a8a8",
+                "leans-for": "#7a7a7a", "leans-against": "#7a7a7a", "contested": "#555555", "polarized": "#191919", "narrow": SURFACE, "single-camp": SURFACE}
+STATUS_TEXT = {"agreed": INK, "rejected": INK, "mostly-agreed": INK, "mostly-rejected": INK, "qualified": INK, "leans-for": "white", "leans-against": "white",
+               "contested": "white", "polarized": "white", "narrow": INK_SOFT, "single-camp": INK_SOFT}
+STATUS_GLOSS = {"agreed": "every camp with a position supports (four camps or more)", "mostly-agreed": "nobody disputes; supporters at least as many as qualifiers",
+                "qualified": "most camps accept only part: qualifiers are the largest group with nobody opposite, or more than half of the camps even though both poles exist",
+                "mostly-rejected": "nobody supports; disputers at least as many as qualifiers", "rejected": "every camp with a position disputes",
+                "leans-for": "supports and disputes both occur; disputers are one camp or under half the supporters",
+                "leans-against": "supports and disputes both occur; supporters are one camp or under half the disputers",
+                "contested": "one camp supports and one disputes",
+                "polarized": "supports and disputes both occur, two or more camps each, neither side more than double the other",
+                "narrow": "two or three camps have a stated position and none opposes another: too few to call agreement",
+                "single-camp": "fewer than two camps have a stated position"}
+SCOPE_MARK = {"split": "camp split", "dissent": "with dissent", "single": "one source"}      # printed under the stance in the matrix

@@ -96,7 +96,7 @@ def render(stem, include_papers, rel_filter, core, edges, camps, path_of):
     html = f"""<!doctype html><html><head><meta charset='utf-8'><title>AI perspectives: connection graph</title>
 <script src='vendor/vis-network.min.js'></script>
 <style>body{{font-family:system-ui,sans-serif;margin:0;color:{INK}}}#net{{width:100vw;height:82vh;border-top:1px solid #ddd}}#bar{{padding:8px 12px;font-size:13px;line-height:1.7}}#q{{width:220px}}#legend{{font-size:12px;color:{INK}}}.hint{{color:{INK_SOFT}}}</style></head>
-<body><div id='bar'><b>Connections</b> — {G.number_of_nodes()} nodes, {G.number_of_edges()} edges. Solid edge = verified source; dashed = from memory, verify. Shapes: box org · dot person · diamond document. Colour and fill (solid / outlined / tinted) = camp; hover a node for its camp by name.
+<body><div id='bar'><a href='index.html'>Claims × camps table</a> · <b>Connections</b> — {G.number_of_nodes()} nodes, {G.number_of_edges()} edges. Solid edge = verified source; dashed = from memory, verify. Shapes: box org · dot person · diamond document. Colour and fill (solid / outlined / tinted) = camp; hover a node for its camp by name.
 <br><span id='legend'>{legend}</span>
 <br><input id='q' placeholder='find node…'> <label style='margin-left:8px'>camp <select id='camp'>{options}</select></label>
 <label style='margin-left:12px'><input type='checkbox' id='tFormer' checked> show "formerly at" (orange dashed)</label>

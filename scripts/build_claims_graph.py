@@ -17,7 +17,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.lines import Line2D
-from camp_style import camp_style, face_edge, vis_color, INK, INK_SOFT, SURFACE
+from camp_style import (camp_style, face_edge, vis_color, INK, INK_SOFT, SURFACE, STANCE_COLOR, STANCE_CELL, STANCE_TEXT,
+                        STATUS_ORDER, STATUS_COLOR, STATUS_TEXT, STATUS_GLOSS, SCOPE_MARK)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data"); OUT = os.path.join(ROOT, "graph"); os.makedirs(OUT, exist_ok=True)
@@ -31,27 +32,6 @@ def load(n):
 claims = load("claims.csv"); positions = load("positions.csv"); camps = load("camps.csv"); papers = {p["id"]: p for p in load("papers.csv")}
 camp_ids = [c["id"] for c in camps]; camp_names = {c["id"]: c["name"] for c in camps}
 SCORE = {"supports": 1.0, "qualifies": 0.0, "disputes": -1.0}
-# stance is a polarity: two opposed hues with a neutral grey midpoint; the word is always printed too
-STANCE_COLOR = {"supports": "#257de0", "qualifies": "#9c9c9c", "disputes": "#ec4647"}
-STANCE_CELL = {"supports": "#257de0", "qualifies": "#e4e4e4", "disputes": "#ec4647"}
-STANCE_TEXT = {"supports": "white", "qualifies": INK, "disputes": "white"}
-# status: one neutral ramp for how much the camps disagree (light = settled, dark = polarized). Whether a settled
-# claim is accepted or rejected is carried by the word, which is always printed, and by the stance colours.
-STATUS_ORDER = ["agreed", "mostly-agreed", "qualified", "mostly-rejected", "rejected", "leans-for", "leans-against", "contested", "polarized", "narrow", "single-camp"]
-STATUS_COLOR = {"agreed": "#efefef", "rejected": "#efefef", "mostly-agreed": "#d2d2d2", "mostly-rejected": "#d2d2d2", "qualified": "#a8a8a8",
-                "leans-for": "#7a7a7a", "leans-against": "#7a7a7a", "contested": "#555555", "polarized": "#191919", "narrow": SURFACE, "single-camp": SURFACE}
-STATUS_TEXT = {"agreed": INK, "rejected": INK, "mostly-agreed": INK, "mostly-rejected": INK, "qualified": INK, "leans-for": "white", "leans-against": "white",
-               "contested": "white", "polarized": "white", "narrow": INK_SOFT, "single-camp": INK_SOFT}
-STATUS_GLOSS = {"agreed": "every camp with a position supports (four camps or more)", "mostly-agreed": "nobody disputes; supporters at least as many as qualifiers",
-                "qualified": "most camps accept only part: qualifiers are the largest group with nobody opposite, or more than half of the camps even though both poles exist",
-                "mostly-rejected": "nobody supports; disputers at least as many as qualifiers", "rejected": "every camp with a position disputes",
-                "leans-for": "supports and disputes both occur; disputers are one camp or under half the supporters",
-                "leans-against": "supports and disputes both occur; supporters are one camp or under half the disputers",
-                "contested": "one camp supports and one disputes",
-                "polarized": "supports and disputes both occur, two or more camps each, neither side more than double the other",
-                "narrow": "two or three camps have a stated position and none opposes another: too few to call agreement",
-                "single-camp": "fewer than two camps have a stated position"}
-SCOPE_MARK = {"split": "camp split", "dissent": "with dissent", "single": "one source"}      # printed under the stance in the matrix
 SCOPE_MD = {"split": "÷", "dissent": "†", "single": "¹"}                                      # suffix in the markdown table
 
 pos = {(p["claim_id"], p["camp_id"]): p for p in positions}
@@ -168,7 +148,7 @@ for p in positions:
 html = f"""<!doctype html><html><head><meta charset='utf-8'><title>Claims and stances</title>
 <script src='vendor/vis-network.min.js'></script>
 <style>body{{font-family:system-ui,sans-serif;margin:0;color:{INK}}}#net{{width:100vw;height:90vh}}#bar{{padding:8px 12px;font-size:13px}}</style></head>
-<body><div id='bar'><b>Claims and stances.</b> Circles = camps (colour and solid / outlined / tinted fill; hover for the camp's core claim); boxes = claims, shaded light (settled) to dark (polarized); white = only one camp has a position.
+<body><div id='bar'><a href='index.html'>Claims × camps table</a> · <b>Claims and stances.</b> Circles = camps (colour and solid / outlined / tinted fill; hover for the camp's core claim); boxes = claims, shaded light (settled) to dark (polarized); white = only one camp has a position.
 Edge: blue supports · grey dashed qualifies · red disputes. Hover a claim for its evidence documents, an edge for the note and the quoted passage.</div><div id='net'></div>
 <script>const nodes=new vis.DataSet({json.dumps(nodes)});const edges=new vis.DataSet({json.dumps(links)});
 new vis.Network(document.getElementById('net'),{{nodes,edges}},{{physics:{{solver:'forceAtlas2Based',forceAtlas2Based:{{gravitationalConstant:-80,springLength:160}},stabilization:{{iterations:400}}}},interaction:{{hover:true}}}});</script></body></html>"""

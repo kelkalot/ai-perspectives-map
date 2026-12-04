@@ -24,9 +24,10 @@ verified: orgs 219/228, people 265/271, careers 405/418, edges 2508/2542, positi
 
 | you want | open |
 |---|---|
-| the picture above as a table, with the quote behind every cell | [graph/findings_summary.md](graph/findings_summary.md) |
+| the picture above as a page you can click through: the quote behind a cell, the documents cited for it and what each one says | `graph/index.html` (download the repository and open the file; it works offline) |
+| the same as one long table | [graph/findings_summary.md](graph/findings_summary.md) |
 | the stance of one camp on one claim | [data/positions.csv](data/positions.csv) |
-| who works where, who funds whom, who wrote what | `graph/connections.html` (download the repository and open the file; it works offline) |
+| who works where, who funds whom, who wrote what | `graph/connections.html` |
 | camps and claims as a network | `graph/claims_graph.html` |
 | what a document says, in its own words | `data/extracts/<ID>.json`, or all of them in [data/key_findings.csv](data/key_findings.csv) |
 | the same data in Gephi or Cytoscape | `graph/*.graphml` |
@@ -231,6 +232,7 @@ data/
   library_manifest.csv  each archived document: URL, fetch date, SHA-256 of the file and of its text
   fetch_log.csv         log of fetch_papers.py
 graph/
+  index.html            the explorer: claims × camps as one page; click a cell for its quote, its sources and their checks
   agreement_matrix.png  claims × camps, rows grouped by status
   findings_summary.md   the same as a table, then every claim with the quotes behind it
   claims_graph.html     camps and claims as a network; edge colour is the stance, the quote shows on hover
@@ -248,6 +250,7 @@ scripts/
   validate.py           checks IDs, references, relations, careers, evidence and quotes
   check_note_quotes.py  checks the quotations inside position notes
   build_graph.py, build_claims_graph.py, camp_style.py   the charts
+  build_explorer.py     writes graph/index.html
 CLAUDE.md               the conventions the agents work under
 ```
 
@@ -290,6 +293,7 @@ pip install networkx matplotlib numpy
 python scripts/validate.py              # 0 errors expected
 python scripts/build_graph.py           # graph/connections.*
 python scripts/build_claims_graph.py    # graph/agreement_matrix.png, claims_graph.*, findings_summary.md
+python scripts/build_explorer.py        # graph/index.html (needs no packages)
 ```
 
 ### Changing the data
@@ -300,7 +304,7 @@ To change a fact, edit the list and re-run, in this order:
 ```bash
 python scripts/seed_data.py && python scripts/seed_claims.py && python scripts/seed_careers.py
 python scripts/validate.py && python scripts/check_note_quotes.py
-python scripts/build_graph.py && python scripts/build_claims_graph.py
+python scripts/build_graph.py && python scripts/build_claims_graph.py && python scripts/build_explorer.py
 ```
 
 - **A person**: a tuple in `people` in `seed_data.py` and their stints in `careers` in `seed_careers.py`,
