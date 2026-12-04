@@ -5,7 +5,8 @@ people who argue from a shared position), the organizations and people in them, 
 published, and 50 claims that the debate turns on. For each camp and claim it records whether the camp's own
 documents support, qualify or dispute the claim, with a verbatim quote from the document that says so.
 
-The map started from a seed written by a person. AI agents extended and structured it. Scripts check every
+The map started from a seed written by a person: a list of camps with their definitions, rules for the agents and
+examples of how to extract information from a document. AI agents extended and structured it. Scripts check every
 quote against an archived copy of its document. A human reviewed the result, and nobody has audited it row by row.
 [How the map was made](#how-the-map-was-made) says what was checked by whom, and
 [Limitations](#limitations) says what that leaves open.
@@ -132,9 +133,13 @@ earlier wording and not the other, the claim was split in two (K36 and K49, K44 
 
 ## How the map was made
 
-The map started from a seed written by a person. It was built out from there with
-[Claude Code](https://claude.com/claude-code), Anthropic's coding agent, working in this repository under that
-person's direction. A lead agent wrote the scripts, planned the work and merged
+The map started from a seed written by a person. The seed had three parts: a list of camps with their definitions, the
+rules the agents work by (they are in [`CLAUDE.md`](CLAUDE.md), which has been extended since), and examples of
+how to extract information from a document. The map has 17 camps now. The agents added the camps the seed did
+not have, and the organizations, people, documents, claims and positions.
+
+The work was done with [Claude Code](https://claude.com/claude-code), Anthropic's coding agent, working in this
+repository under that person's direction. A lead agent wrote the scripts, planned the work and merged
 the results. It handed reading and research to subagents (Claude Opus), each with a written brief and one
 slice of the work: a set of documents to read, a camp to research, a set of rows to verify. A subagent
 returned one result file and wrote nothing to the tables. The lead agent merged the result files with a
@@ -142,8 +147,8 @@ script that applies the rules below, and decided the cases the rules do not sett
 
 | step | done by | checked by |
 |---|---|---|
-| The seed the map started from | a person | the later steps |
-| Extending the seed: further camps and groups, organizations, people, documents and claims | lead agent and subagents, from searches and from the model's own knowledge; a row with no opened source behind it is `memory` | the later steps |
+| The seed: a list of camps with their definitions, the rules for the agents, examples of extracting information from a document | a person | the later steps |
+| Extending the seed: further camps, and the organizations, people, documents and claims | lead agent and subagents, from searches and from the model's own knowledge; a row with no opened source behind it is `memory` | the later steps |
 | Download of each document into `library/` | script (`fetch_papers.py`); a person downloaded the 11 documents whose sites refuse automated clients | file hashes in `data/library_manifest.csv` |
 | Reading each document, recording its key findings with verbatim quotes | subagents, one extract per document (`data/extracts/`) | script: every quote must be in the archived text |
 | Coding a camp's stance on a claim, choosing the quote | subagents propose, lead agent decides | script: the quote must be in the archived text, otherwise the row is not `verified` |
@@ -200,9 +205,10 @@ The review was a reading of the data. It was not an audit: no person has compare
 - **No row-by-row human check.** The quotes are in the documents; whether each quote carries the stance, and
   whether each person and organization is in the right camp, rests on agents' readings and one person's review.
   Read the quote before relying on a cell.
-- **There is no sampling frame.** The map started from one person's seed. Agents extended it by searching
-  for camps and groups the seed did not have, and with rows from the language model's own knowledge. What
-  is in the map depends on that seed, on those searches and on what the model knows. Groups that publish
+- **There is no sampling frame.** The map started from one person's list of camps. Agents searched for
+  camps the seed did not have, and they took the organizations, people, documents and claims from searches
+  and from the language model's own knowledge. What is in the map depends on that seed, on those searches
+  and on what the model knows. Groups that publish
   little in English, or little at all, are thin or absent.
 - **The agent's maker is in the map.** Claude is built by Anthropic, which is one of the organizations in
   camp C7. The classification rules are the same for every organization, and nobody outside the project has
