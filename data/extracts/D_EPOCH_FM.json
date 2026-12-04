@@ -1,0 +1,99 @@
+{
+  "doc_id": "D_EPOCH_FM",
+  "bibliographic": {
+    "title": "FrontierMath: A Benchmark for Evaluating Advanced Mathematical Reasoning in AI",
+    "authors": "Elliot Glazer, Ege Erdil, Tamay Besiroglu, Diego Chicharro, Evan Chen, Alex Gunning, Caroline Falkman Olsson, Jean-Stanislas Denain, Anson Ho, Emily de Oliveira Santos, Olli Järviniemi, Matthew Barnett, et al.",
+    "date": "arXiv v7, 23 Dec 2025 (archived version); first version Nov 2024 per the arXiv ID",
+    "venue": "arXiv:2411.04872 [cs.AI]",
+    "notes": "The archived file is version 7 (23 Dec 2025) with 41 listed authors; version 1 is from 2024. The acknowledgement states 'We gratefully acknowledge OpenAI for their support in creating the benchmark'. The evaluation section, even in version 7, reports only the original six late-2024 models (o1-preview, o1-mini, GPT-4o, Claude 3.5 Sonnet, Grok 2 Beta, Gemini 1.5 Pro 002), all below 2%; later model scores are not in the paper. Section 4.2.1 says results are 'Based on a single evaluation of the full benchmark' while the Figure 6 caption says 'mean accuracy across 8 runs'."
+  },
+  "abstract": "We introduce FrontierMath, a benchmark of hundreds of original, exceptionally challenging mathematics problems crafted and vetted by expert mathematicians. The questions cover most major branches of modern mathematics—from computationally intensive problems in number theory and real analysis to abstract questions in algebraic geometry and category theory. Solving a typical problem requires multiple hours of effort from a researcher in the relevant branch of mathematics, and for the upper end questions, multiple days. FrontierMath uses new, unpublished problems and automated verification to reliably evaluate models while minimizing risk of data contamination. Current state-of-the-art AI models solve under 2% of problems, revealing a vast gap between AI capabilities and the prowess of the mathematical community. As AI systems advance toward expert-level mathematical abilities, FrontierMath offers a rigorous testbed that quantifies their progress.",
+  "key_findings": [
+    {
+      "finding": "State-of-the-art models (late 2024) solved under 2% of FrontierMath problems.",
+      "quote": "Current state-of-the-art AI models solve under 2% of problems, revealing a vast gap between AI capabilities and the prowess of the mathematical community.",
+      "locator": "Abstract"
+    },
+    {
+      "finding": "Whereas GSM8K, MATH, AIME 2024 and Omni-MATH are near saturation, FrontierMath remains more than 98% unsolved.",
+      "quote": "While existing benchmarks are approaching saturation (see Appendix B.3), FrontierMath maintains a >98% unsolved rate.",
+      "locator": "Figure 2 caption"
+    },
+    {
+      "finding": "None of the six evaluated models (o1-preview, o1-mini, GPT-4o, Claude 3.5 Sonnet, Grok 2 Beta, Gemini 1.5 Pro 002) reached a 2% success rate.",
+      "quote": "All models had a very low performance on FrontierMath problems, with no model achieving even a 2% success rate on the full benchmark",
+      "locator": "4.2.1 Accuracy on FrontierMath"
+    },
+    {
+      "finding": "Only four problems were solved by any model at least once; repeated runs showed high variability.",
+      "quote": "we identified all problems that any model solved at least once—a total of four problems—and conducted repeated trials with five runs per model per problem",
+      "locator": "4.2.1 Accuracy on FrontierMath"
+    },
+    {
+      "finding": "A correct answer does not prove correct reasoning; at least one problem could be guessed by simple simulation.",
+      "quote": "even when a model obtained the correct answer, this does not mean that its reasoning was correct.",
+      "locator": "4.2.1 Accuracy on FrontierMath"
+    },
+    {
+      "finding": "The problems were written with over 60 mathematicians and are new and unpublished to avoid contamination.",
+      "quote": "created in collaboration with over 60 mathematicians from leading institutions",
+      "locator": "1 Introduction"
+    },
+    {
+      "finding": "The benchmark covers 70% of the top-level MSC2020 subject classes.",
+      "quote": "FrontierMath contains problems across 70% of the top-level subjects in the MSC2020 classification",
+      "locator": "1 Introduction"
+    },
+    {
+      "finding": "Second blind review found wrong answers in 2 of 35 problems; the authors estimate a critical error rate of about 10%.",
+      "quote": "Two out of 35 questions had an incorrect answer provided by the author, undetected in the first review.",
+      "locator": "2.3 Validation and quality assurance"
+    },
+    {
+      "finding": "Estimated critical error rate of the benchmark: approximately 10% (Jeffreys posterior 6.9%, adjusted upward).",
+      "quote": "Therefore, estimating a critical error rate of approximately 10% is reasonable.",
+      "locator": "2.3 Validation and quality assurance"
+    },
+    {
+      "finding": "Terence Tao expected the benchmark to resist AI for several years at least.",
+      "quote": "Tao anticipated that the benchmark would “resist AIs for several years at least,” noting that the problems require substantial domain expertise",
+      "locator": "6 Interviews with mathematicians"
+    },
+    {
+      "finding": "Chen and Tao expected human-AI teams to tackle FrontierMath problems within about three years, sooner than fully autonomous AI.",
+      "quote": "Chen and Tao both suggested that human experts working with AI systems could potentially tackle FrontierMath problems within around three years, much sooner than fully autonomous AI solutions.",
+      "locator": "6 Interviews with mathematicians"
+    },
+    {
+      "finding": "Limitation: numerical, auto-verifiable answers exclude proof-writing and open-ended exploration, and hours-long problems fall short of real research timescales.",
+      "quote": "First, the practical focus on automatically verifiable and numerical answers excludes proof-writing and open-ended exploration, which are significant parts of modern math research.",
+      "locator": "7 Discussion"
+    }
+  ],
+  "positions_check": [],
+  "additional_stances": [
+    {
+      "claim_id": "K05",
+      "camp_id": "C1",
+      "stance": "qualifies",
+      "quote": "This issue leads to artificially inflated performance metrics that mask models’ true reasoning capabilities",
+      "locator": "1 Introduction (Benchmark contamination in training data)",
+      "comment": "The paper argues that existing math benchmarks are saturated and contamination inflates their scores, while presenting uncontaminated, research-level problems as a meaningful measure ('an important proxy for broader scientific thinking', section 7) - benchmarks can be meaningful only if designed against these failure modes."
+    }
+  ],
+  "funding_ack": "We gratefully acknowledge OpenAI for their support in creating the benchmark.",
+  "author_affiliations": [
+    {"name": "Elliot Glazer", "affiliation": "Epoch AI"},
+    {"name": "Ege Erdil", "affiliation": "Epoch AI"},
+    {"name": "Tamay Besiroglu", "affiliation": "Epoch AI"},
+    {"name": "Diego Chicharro", "affiliation": "King’s College London"},
+    {"name": "Evan Chen", "affiliation": "MIT"},
+    {"name": "Alex Gunning", "affiliation": "University of Siegen"},
+    {"name": "Caroline Falkman Olsson", "affiliation": "Epoch AI"},
+    {"name": "Jean-Stanislas Denain", "affiliation": "Epoch AI"},
+    {"name": "Anson Ho", "affiliation": "Epoch AI"},
+    {"name": "Emily de Oliveira Santos", "affiliation": "ICMC, USP"},
+    {"name": "Olli Järviniemi", "affiliation": "no affiliation number printed (marked core contributor)"},
+    {"name": "Matthew Barnett", "affiliation": "Epoch AI"}
+  ]
+}

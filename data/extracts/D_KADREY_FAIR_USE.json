@@ -1,0 +1,46 @@
+{
+ "doc_id": "D_KADREY_FAIR_USE",
+ "bibliographic": {
+  "title": "Order Denying the Plaintiffs' Motion for Partial Summary Judgment and Granting Meta's Cross-Motion for Partial Summary Judgment, Kadrey v. Meta Platforms, Inc., No. 23-cv-03417-VC (N.D. Cal.)",
+  "authors": "Judge Vince Chhabria",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Meta won on this record (25 June 2025), but the court says unlicensed training is likely illegal 'in most cases' because of market dilution, and that the plaintiffs 'made the wrong arguments'",
+ "key_findings": [
+  {
+   "finding": "General view: usually illegal",
+   "quote": "This case presents the question whether such conduct is illegal. Although the devil is in the details, in most cases the answer will likely be yes.",
+   "locator": "p. 1"
+  },
+  {
+   "finding": "Narrow ruling: wrong arguments, no record",
+   "quote": "this ruling does not stand for the proposition that Meta’s use of copyrighted materials to train its language models is lawful. It stands only for the proposition that these plaintiffs made the wrong arguments and failed to develop a record in support of the right one.",
+   "locator": "p. 5"
+  },
+  {
+   "finding": "Regurgitation and lost-licensing theories rejected; dilution is the potentially winning argument",
+   "quote": "As for the potentially winning argument—that Meta has copied their works to create a product that will likely flood the market with similar works, causing market dilution—the plaintiffs barely give this issue lip service, and they present no evidence about how the current or expected outputs from Meta’s models would dilute the market for their own works.",
+   "locator": "pp. 4-5"
+  },
+  {
+   "finding": "Plaintiffs will often win with a better record",
+   "quote": "No matter how transformative LLM training may be, it’s hard to imagine that it can be fair use to use copyrighted books to develop a tool to make billions or trillions of dollars while enabling the creation of a potentially endless stream of competing works that could significantly harm the market for those books.",
+   "locator": "p. 39"
+  },
+  {
+   "finding": "Holding on this record",
+   "quote": "But the plaintiffs presented no meaningful evidence on market dilution at all. Absent such evidence and in light of Meta’s evidence, the fourth factor can only favor Meta.",
+   "locator": "p. 40"
+  },
+  {
+   "finding": "Explicit disagreement with Bartz",
+   "quote": "Such harm would be no different, he reasoned, than the harm caused by using the works for “training schoolchildren to write well,” which could “result in an explosion of competing works.”",
+   "locator": "p. 3"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-creators"
+}

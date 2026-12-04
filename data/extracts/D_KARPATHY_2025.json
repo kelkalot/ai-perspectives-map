@@ -1,0 +1,62 @@
+{
+ "doc_id": "D_KARPATHY_2025",
+ "bibliographic": {
+  "title": "2025 LLM Year in Review",
+  "authors": "Karpathy",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "RLVR drove 2025 progress on similar-sized models; 'jagged' ghost-like intelligence; lost trust in benchmarks; Claude Code first convincing agent; vibe coding",
+ "key_findings": [
+  {
+   "finding": "RLVR absorbed pretraining compute",
+   "quote": "Running RLVR turned out to offer high capability/$, which gobbled up the compute that was originally intended for pretraining.",
+   "locator": "1. RLVR"
+  },
+  {
+   "finding": "Similar-sized models, longer RL",
+   "quote": "Therefore, most of the capability progress of 2025 was defined by the LLM labs chewing through the overhang of this new stage and overall we saw ~similar sized LLMs but a lot longer RL runs.",
+   "locator": "1. RLVR"
+  },
+  {
+   "finding": "Loss of trust in benchmarks",
+   "quote": "Related to all this is my general apathy and loss of trust in benchmarks in 2025.",
+   "locator": "2. Ghosts vs. Animals / Jagged Intelligence"
+  },
+  {
+   "finding": "Training on the test set",
+   "quote": "Training on the test set is a new art form.",
+   "locator": "2."
+  },
+  {
+   "finding": "Slow-enough takeoff",
+   "quote": "we live in an intermediate and slow enough takeoff world of jagged capabilities that it makes more sense to run the agents directly on the developer's computer.",
+   "locator": "4. Claude Code"
+  },
+  {
+   "finding": "Under 10% of potential realized",
+   "quote": "In any case they are extremely useful and I don't think the industry has realized anywhere near 10% of their potential even at present capability.",
+   "locator": "TLDR"
+  },
+  {
+   "finding": "Vibe coding",
+   "quote": "Vibe coding will terraform software and alter job descriptions.",
+   "locator": "5. Vibe coding"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K04",
+   "camp_id": "C6",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "As verifiable domains allow for RLVR, LLMs \"spike\" in capability in the vicinity of these domains and overall display amusingly jagged performance characteristics",
+   "locator": "2. Ghosts vs. Animals / Jagged Intelligence",
+   "comment": "Gains concentrate near verifiable domains, as the note says.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

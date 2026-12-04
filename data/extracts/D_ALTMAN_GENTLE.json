@@ -1,0 +1,87 @@
+{
+ "doc_id": "D_ALTMAN_GENTLE",
+ "bibliographic": {
+  "title": "The Gentle Singularity",
+  "authors": "Sam Altman",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Jun 2025: 'we are past the event horizon'; novel-insight systems expected 2026, robots 2027; 'larval' recursive self-improvement",
+ "key_findings": [
+  {
+   "finding": "Takeoff claim.",
+   "quote": "We are past the event horizon; the takeoff has started. Humanity is close to building digital superintelligence, and at least so far it’s much less weird than it seems like it should be.",
+   "locator": "Opening"
+  },
+  {
+   "finding": "Dated forecasts for 2025-2027.",
+   "quote": "2025 has seen the arrival of agents that can do real cognitive work; writing computer code will never be the same. 2026 will likely see the arrival of systems that can figure out novel insights. 2027 may see the arrival of robots that can do tasks in the real world.",
+   "locator": ""
+  },
+  {
+   "finding": "AI-assisted AI research as early recursive self-improvement.",
+   "quote": "Of course this isn’t the same thing as an AI system completely autonomously updating its own code, but nevertheless this is a larval version of recursive self-improvement.",
+   "locator": ""
+  },
+  {
+   "finding": "Energy per ChatGPT query.",
+   "quote": "the average query uses about 0.34 watt-hours",
+   "locator": ""
+  },
+  {
+   "finding": "Acknowledges job losses.",
+   "quote": "There will be very hard parts like whole classes of jobs going away",
+   "locator": ""
+  },
+  {
+   "finding": "Alignment first, then wide distribution.",
+   "quote": "Solve the alignment problem, meaning that we can robustly guarantee that we get AI systems to learn and act towards what we collectively really want over the long-term",
+   "locator": ""
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K08",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "We are past the event horizon; the takeoff has started. Humanity is close to building digital superintelligence",
+   "locator": "opening",
+   "comment": "No year given, but says superintelligence is close; 2026-2027 milestones listed later.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K30",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "From here on, the tools we have already built will help us find further scientific insights and aid us in creating better AI systems. Of course this isn't the same thing as an AI system completely autonomously updating its own code, but nevertheless this is a larval version of recursive self-improvement.",
+   "locator": "middle",
+   "comment": "Asserts a 'larval' self-improvement loop, mostly in future tense; no measurement of R&D acceleration.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K45",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "We do need to solve the safety issues, technically and societally, but then it's critically important to widely distribute access to superintelligence given the economic implications.",
+   "locator": "end, 'best path forward'",
+   "comment": "Safety first, then broad access; the next item adds 'not too concentrated with any person, company, or country' as in the row note.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K44",
+   "camp_id": "C7",
+   "current_stance": "disputes",
+   "verdict": "partly",
+   "quote": "(People are often curious about how much energy a ChatGPT query uses; the average query uses about 0.34 watt-hours, about what an oven would use in a little over one second, or a high-efficiency lightbulb would use in a couple of minutes. It also uses about 0.000085 gallons of water; roughly one fifteenth of a teaspoon.)",
+   "locator": "blog post, parenthetical near the middle",
+   "comment": "Numbers match the note; the per-query figures are framed as small, but the post says nothing about aggregate demand or environmental cost, so it only implies a dispute.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-labs"
+}

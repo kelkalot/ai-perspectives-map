@@ -1,0 +1,78 @@
+{
+ "doc_id": "D_DAVIDSON_EXPLOSIVE",
+ "bibliographic": {
+  "title": "Could Advanced AI Drive Explosive Economic Growth?",
+  "authors": "Tom Davidson",
+  "date": "June 25, 2021",
+  "venue": "Open Philanthropy report",
+  "notes": "The archived copy is a 95-page print of the report page on archive.openphilanthropy.org, made 6/8/22. openphilanthropy.org refuses automated clients."
+ },
+ "abstract": "SUMMARY: Davidson asks whether gross world product could grow by more than 30% a year before 2100. Long-run growth theory says that if AI lets capital substitute for labour, increasing returns to accumulable inputs return and growth accelerates; the standard view extrapolates a century of steady frontier growth. He weighs objections (expert opinion, bottleneck tasks, diminishing returns to R&D, no precedent) and concludes that explosive growth is plausible but far from certain: more than 10% likely this century as a lower bound, about 30% as his own estimate, which he says is not robust.",
+ "key_findings": [
+  {
+   "finding": "Defines explosive growth as more than 30% annual growth of gross world product by 2100",
+   "quote": "This report evaluates the likelihood of ‘explosive growth’, meaning > 30% annual growth of gross world product (GWP), occurring by 2100.",
+   "locator": "pdf p. 1"
+  },
+  {
+   "finding": "Bottom line: plausible but far from certain",
+   "quote": "Ultimately, I find that explosive growth by 2100 is plausible but far from certain.",
+   "locator": "pdf p. 1"
+  },
+  {
+   "finding": "Expert survey: all experts gave explosive growth a low probability",
+   "quote": "all the experts assigned low probabilities to explosive growth.",
+   "locator": "pdf p. 5"
+  },
+  {
+   "finding": "Objection taken seriously: one essential task that cannot be automated would prevent explosive growth",
+   "quote": "If we’re unable to automate just one essential task, this would prevent explosive growth.",
+   "locator": "pdf p. 14"
+  },
+  {
+   "finding": "Lower bound: more than 10% this century",
+   "quote": "Overall, I assign > 10% probability to explosive growth occurring this century.",
+   "locator": "pdf p. 15"
+  },
+  {
+   "finding": "How the lower bound is built: more than 30% for the AI, more than 1/3 for growth given the AI",
+   "quote": "This is based on > 30% that we develop sufficiently advanced AI in time, and > 1/3 that explosive growth actually occurs conditional on this level of AI being developed.",
+   "locator": "pdf p. 15"
+  },
+  {
+   "finding": "Point estimate: about 30% by 2100",
+   "quote": "Currently I put ~30% on explosive growth occurring by 2100.",
+   "locator": "pdf p. 16"
+  },
+  {
+   "finding": "The estimate is not robust: 15% to 60% on a different day",
+   "quote": "On a different day my probability of explosive growth by 2100 might be as low as 15% or as high as 60%.",
+   "locator": "pdf p. 47"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K46",
+   "camp_id": "C13",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Ultimately, I find that explosive growth by 2100 is plausible but far from certain.",
+   "locator": "summary",
+   "comment": "'Explosive' defined as >30% annual GWP growth; also finds stagnation 'highly plausible'.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K46",
+   "camp_id": "C13",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Ultimately, I find that explosive growth by 2100 is plausible but far from certain.",
+   "locator": "p. 1 (summary)",
+   "comment": "'Explosive growth' is defined in the same summary as '> 30% annual growth of gross world product', driven by sufficiently rapid automation 'e.g. due to progress in AI', so it clears the claim's 10% bar.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "funding_ack": "",
+ "author_affiliations": "Tom Davidson: Open Philanthropy (publisher of the report)"
+}

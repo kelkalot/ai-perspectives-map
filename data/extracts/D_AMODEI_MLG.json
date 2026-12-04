@@ -1,0 +1,62 @@
+{
+ "doc_id": "D_AMODEI_MLG",
+ "bibliographic": {
+  "title": "Machines of Loving Grace: How AI Could Transform the World for the Better",
+  "authors": "Dario Amodei",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Oct 2024: 'country of geniuses in a datacenter' could come as early as 2026; 50-100 years of biology compressed into 5-10",
+ "key_findings": [
+  {
+   "finding": "Timeline for 'powerful AI'.",
+   "quote": "I think it could come as early as 2026, though there are also ways it could take much longer.",
+   "locator": "Basic assumptions and framework"
+  },
+  {
+   "finding": "The defining image of powerful AI.",
+   "quote": "We could summarize this as a “country of geniuses in a datacenter”.",
+   "locator": "Basic assumptions and framework"
+  },
+  {
+   "finding": "Compressed 21st century in biology.",
+   "quote": "my basic prediction is that AI-enabled biology and medicine will allow us to compress the progress that human biologists would have achieved over the next 50-100 years into 5-10 years.",
+   "locator": "1. Biology and health"
+  },
+  {
+   "finding": "Upside and risk both underestimated.",
+   "quote": "I think that most people are underestimating just how radical the upside of AI could be, just as I think most people are underestimating how bad the risks could be.",
+   "locator": "Introduction"
+  },
+  {
+   "finding": "Development 'dream scenario'.",
+   "quote": "a dream scenario—perhaps a goal to aim for—would be 20% annual GDP growth rate in the developing world",
+   "locator": "3. Economic development and poverty"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K46",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Overall, a dream scenario-perhaps a goal to aim for-would be 20% annual GDP growth rate in the developing world, with 10% each coming from AI-enabled economic decisions and the natural spread of AI-accelerated technologies",
+   "locator": "section 3, economic development",
+   "comment": "20% is a developing-world catch-up aspiration, 'not what happens by default'; MLG gives no general '10-20% may be possible' figure (that wording is ADOL's summary of MLG).",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K33",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "If we can do all this, we will have a world in which democracies lead on the world stage and have the economic and military strength to avoid being undermined, conquered, or sabotaged by autocracies, and may be able to parlay their AI superiority into a durable advantage.",
+   "locator": "section 4 'Peace and governance' ('entente strategy')",
+   "comment": "Amodei is the frontier-advantage member of the split, as the note says; the essay never weighs this against economy-wide diffusion explicitly.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-labs"
+}

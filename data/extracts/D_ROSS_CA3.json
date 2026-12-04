@@ -1,0 +1,46 @@
+{
+ "doc_id": "D_ROSS_CA3",
+ "bibliographic": {
+  "title": "Opinion of the Court, Thomson Reuters Enterprise Centre GmbH v. ROSS Intelligence Inc., No. 25-2153 (3d Cir.)",
+  "authors": "Judges Restrepo, Montgomery-Reeves (opinion), Bove",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "First appellate ruling on AI training and fair use (29 Sept 2026): copying 2,243 Westlaw headnotes to train a non-generative legal-search AI was not fair use; generative AI expressly distinguished",
+ "key_findings": [
+  {
+   "finding": "Holding",
+   "quote": "We therefore hold that Thomson Reuters’s materials are copyrightable and that ROSS’s use was not fair. Thus, we will affirm the District Court’s order granting Thomson Reuters partial summary judgment.",
+   "locator": "p. 2"
+  },
+  {
+   "finding": "Non-generative system",
+   "quote": "ROSS’s AI was not a generative AI, meaning it would not create any new expression; it would only return text passages from preexisting judicial opinions.",
+   "locator": "p. 5"
+  },
+  {
+   "finding": "Factor one: same purpose",
+   "quote": "Thus, ROSS’s use of the headnotes shares the same ultimate purpose as Thomson Reuters’s use, making ROSS’s use minimally transformative, at best.",
+   "locator": "p. 17"
+  },
+  {
+   "finding": "Generative AI distinguished; notes DOJ's contrary filing in the OpenAI MDL",
+   "quote": "Unlike the AI models in Bartz and In re: OpenAI, ROSS’s AI platform cannot generate original expression, and the evidence here supports the opposite conclusion about transformativeness.",
+   "locator": "p. 17 n.7"
+  },
+  {
+   "finding": "Factor four: harm to an AI-training-data licensing market",
+   "quote": "By copying the headnotes for use as training data without Thomson Reuters’s authorization, ROSS usurped Thomson Reuters’s opportunity to enter that derivative market and license its headnotes for that purpose.",
+   "locator": "p. 26"
+  },
+  {
+   "finding": "Disposition",
+   "quote": "Because Thomson Reuters’s 2,243 headnotes are original enough for copyright protection and ROSS’s use of the headnotes was not fair, we will AFFIRM.",
+   "locator": "p. 28"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-creators"
+}

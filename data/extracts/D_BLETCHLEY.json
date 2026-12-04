@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_BLETCHLEY",
+ "bibliographic": {
+  "title": "The Bletchley Declaration by Countries Attending the AI Safety Summit, 1-2 November 2023",
+  "authors": "28 countries and the EU",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Founding text of the summit series, signed by the US, China and the EU: \"serious, even catastrophic, harm\" from frontier AI; led to the International AI Safety Report",
+ "key_findings": [
+  {
+   "finding": "Catastrophic harm from frontier capabilities is possible",
+   "quote": "There is potential for serious, even catastrophic, harm, either deliberate or unintentional, stemming from the most significant capabilities of these AI models.",
+   "locator": "declaration body"
+  },
+  {
+   "finding": "Frontier developers bear particular responsibility, including safety testing and evaluations",
+   "quote": "have a particularly strong responsibility for ensuring the safety of these AI systems, including through systems for safety testing, through evaluations, and by other appropriate measures",
+   "locator": "declaration body"
+  },
+  {
+   "finding": "Governance should be pro-innovation and proportionate",
+   "quote": "countries should consider the importance of a pro-innovation and proportionate governance and regulatory approach that maximises the benefits and takes into account the risks associated with AI",
+   "locator": "declaration body"
+  },
+  {
+   "finding": "Signatories include the US, China and the EU",
+   "quote": "United Kingdom of Great Britain and Northern Ireland United States of America",
+   "locator": "signatory list"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K12",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "There is potential for serious, even catastrophic, harm, either deliberate or unintentional, stemming from the most significant capabilities of these AI models.",
+   "locator": "Declaration, para. on frontier AI",
+   "comment": "Catastrophic harm as a potential, with no probability or timeline.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K45",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Noting the importance of inclusive AI and bridging the digital divide, we reaffirm that international collaboration should endeavour to engage and involve a broad range of partners as appropriate, and welcome development-orientated approaches and policies that could help developing countries strengthen AI capacity building",
+   "locator": "Declaration, later paragraphs",
+   "comment": "Digital divide noted alongside the frontier-risk focus ('serious, even catastrophic, harm'): supports the qualifies reading.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-governance"
+}

@@ -1,0 +1,60 @@
+{
+  "doc_id": "D_RELIABILITY",
+  "bibliographic": {
+    "title": "Towards a Science of AI Agent Reliability",
+    "authors": "Stephan Rabanser, Sayash Kapoor, Peter Kirgis, Kangheng Liu, Saiteja Utpala, Arvind Narayanan",
+    "date": "arXiv:2602.16666v3, 2 Jun 2026 (v1 18 Feb 2026, v2 23 Feb 2026, per the arXiv abstract page)",
+    "venue": "Proceedings of the 43rd International Conference on Machine Learning (ICML 2026), Seoul, South Korea, PMLR 306; arXiv:2602.16666 [cs.AI]",
+    "notes": "The February preprint counted 14 models (v1 abstract: '14 agentic models'; v2: '14 models'). The archived v3 of 2 Jun 2026, the ICML 2026 version, evaluates 15 models (OpenAI 6, Google 4, Anthropic 5) on two benchmarks (GAIA, tau-bench). It defines twelve metrics in four dimensions (consistency, robustness, predictability, safety) and finds that 'recent capability gains have only yielded small improvements in reliability'. Neither v3 nor v1 mentions METR, time horizons or Kwa et al."
+  },
+  "abstract": "AI agents are increasingly deployed to execute important tasks. While rising accuracy scores on standard benchmarks suggest rapid progress, many agents still continue to fail in practice. This discrepancy highlights a major limitation of current evaluations: focusing on a single metric is not enough to understand agent behavior. Notably, it ignores whether agents behave consistently across runs, withstand perturbations, fail predictably, or have bounded error severity. Grounded in safety-critical engineering, we provide a holistic performance profile consisting of twelve metrics that decompose agent reliability along four key dimensions: consistency, robustness, predictability, and safety. Evaluating 15 models across two complementary benchmarks, we find that recent capability gains have only yielded small improvements in reliability. By exposing these persistent limitations, our metrics complement traditional evaluations while offering tools for reasoning about how agents perform, degrade, and fail.",
+  "key_findings": [
+    {"finding": "Across 15 models on two benchmarks, recent capability gains produced only small reliability improvements.", "quote": "Evaluating 15 models across two complementary benchmarks, we find that recent capability gains have only yielded small improvements in reliability.", "locator": "Abstract"},
+    {"finding": "The framework has twelve metrics in four dimensions: consistency, robustness, predictability and safety.", "quote": "we provide a holistic performance profile consisting of twelve metrics that decompose agent reliability along four key dimensions: consistency, robustness, predictability, and safety.", "locator": "Abstract"},
+    {"finding": "Over 24 months of releases, more accurate models remain inconsistent, brittle to rephrasing and poor at predicting their own success.", "quote": "Our results show that 24 months of rapid capability gains have produced only small improvements in reliability: models that are substantially more accurate remain inconsistent across runs, brittle to prompt rephrasings, and often fail to understand when they are likely to succeed.", "locator": "7. Conclusion"},
+    {"finding": "Outcome consistency is low for all models: agents that can solve a task often fail it on repeat runs.", "quote": "outcome consistency remains low across all models (see Figure 2), meaning agents that can solve a task often fail to do so consistently.", "locator": "4.2 Main Results (Consistency)"},
+    {"finding": "Prompt robustness varies widely across models, while fault and environment robustness show ceiling effects.", "quote": "prompt robustness remains a key differentiator (see Figure 3): sensitivity to superficial instruction paraphrasing varies substantially across models.", "locator": "4.2 Main Results (Robustness)"},
+    {"finding": "Calibration improved in recent models, but discrimination did not improve on GAIA and worsened for some of the newest models.", "quote": "discrimination has generally improved in recent models, whereas on GAIA it has not improved noticeably (and even worsened in some of the most recent models).", "locator": "4.2 Main Results (Predictability)"},
+    {"finding": "Smaller models often match or exceed larger ones on consistency.", "quote": "Smaller models frequently achieve equal or higher consistency, suggesting that larger models’ multiple solution paths increase run-to-run variability.", "locator": "4.2 Model type analysis"},
+    {"finding": "Reasoning models are more reliable than non-reasoning ones, but their reliability gains lag their accuracy gains.", "quote": "reasoning models are generally more reliable than their non-reasoning counterparts, though their reliability gains lag behind their accuracy improvements (Figure 19).", "locator": "4.2 Model type analysis"},
+    {"finding": "On tau-bench, financial accuracy errors (wrong charges or refunds) are the most common safety violation.", "quote": "Financial accuracy violations are the most prevalent failure mode, reflecting the difficulty of precise numerical reasoning in transactional contexts.", "locator": "4.2 tau-bench: Safety analysis"},
+    {"finding": "Because 24 of the original 50 tau-bench airline tasks contain errors, the evaluation uses a verified 26-task subset.", "quote": "Since Cuadron et al. (2025) found that 24 out of the original 50 airline tasks contain errors (flawed ground truth labels, ambiguous specifications), we restrict our evaluation to their verified 26-task subset.", "locator": "4.1 Setup (Benchmarks)"},
+    {"finding": "Recommendation: reliability thresholds should gate an agent's promotion from pilot to production, as certification does in aviation.", "quote": "An organization could require minimum consistency and safety thresholds before promoting an agent from a sandboxed pilot to production, much as aviation systems must meet certification requirements before entering service.", "locator": "5. Recommendations (Recommendation 3)"}
+  ],
+  "positions_check": [
+    {"claim_id": "K01", "camp_id": "C2", "current_stance": "qualifies", "verdict": "partly",
+     "quote": "While accuracy rises steadily across both benchmarks (left), reliability trails behind (center), and the relationship between the two varies across benchmarks (right), indicating that accuracy gains do not automatically yield reliability.",
+     "locator": "Figure 7 caption (Appendix)",
+     "comment": "It accepts a rising accuracy trend and argues reliability lags, but the trend is GAIA/tau-bench accuracy over 24 months of releases. Neither v3 nor v1 mentions METR, task time horizons or a doubling rate, so it cannot serve as evidence on the time-horizon claim itself."},
+    {"claim_id": "K03", "camp_id": "C2", "current_stance": "supports", "verdict": "stated",
+     "quote": "Our results show that 24 months of rapid capability gains have produced only small improvements in reliability",
+     "locator": "7. Conclusion",
+     "comment": "The paper's core result, including slow consistency gains. The archived ICML version has 15 models (the Feb 2026 preprint had 14). The 80%-vs-50% horizon ratio in K03's wording is METR's and does not appear here."},
+    {"claim_id": "K05", "camp_id": "C2", "current_stance": "qualifies", "verdict": "stated",
+     "quote": "While rising accuracy scores on standard benchmarks suggest rapid progress, many agents still continue to fail in practice. This discrepancy highlights a major limitation of current evaluations: focusing on a single metric is not enough to understand agent behavior.",
+     "locator": "Abstract",
+     "comment": "States the qualifying stance and proposes reliability metrics. 'Benchmarks reward overfitting' and cost metrics in the note come from D_AGENTS_MATTER; this paper also notes 24 of 50 tau-bench airline tasks are flawed."},
+    {"claim_id": "K11", "camp_id": "C2", "current_stance": "qualifies", "verdict": "not_stated",
+     "quote": "",
+     "locator": "1. Introduction (Scope)",
+     "comment": "No discussion of scheming, deception or misalignment. The Scope paragraph excludes it: 'We do not evaluate adversarial attacks or broader socio-technical concepts like value alignment', and 'safety' is used 'narrowly to denote bounded operational severity'."},
+    {"claim_id": "K14", "camp_id": "C2", "current_stance": "qualifies", "verdict": "partly",
+     "quote": "An organization could require minimum consistency and safety thresholds before promoting an agent from a sandboxed pilot to production, much as aviation systems must meet certification requirements before entering service.",
+     "locator": "5. Recommendations (Recommendation 3)",
+     "comment": "Says reliability metrics should inform deployment decisions and give 'regulators ... concrete, auditable criteria for assessing agent readiness'. That is deployer-side gating of agents on reliability metrics, not independent or government capability evaluations gating frontier model release. The note 'measure reliability, not just capability' fits the narrower point."},
+    {"claim_id": "K16", "camp_id": "C2", "current_stance": "qualifies", "verdict": "not_stated",
+     "quote": "",
+     "locator": "",
+     "comment": "Cannot be stated: the latest version (v3) is dated 2 Jun 2026 and v1 18 Feb 2026, both before the July 2026 incident, and 'Hugging Face' does not occur in the text. The paper's scope also excludes adversarial attacks. Incidents it does discuss: Replit database deletion, OpenAI Operator purchase, NYC business chatbot, Air Canada chatbot, Bing 'Sydney'."}
+  ],
+  "additional_stances": [],
+  "funding_ack": "This work was supported by Princeton Language and Intelligence (PLI), the Princeton AI Lab, the Princeton Catalysis Initiative, Schmidt Sciences, and Coefficient Giving. We thank OpenAI and Google for providing compute credits to support our experimentation.",
+  "author_affiliations": [
+    {"name": "Stephan Rabanser", "affiliation": "Princeton University"},
+    {"name": "Sayash Kapoor", "affiliation": "Princeton University"},
+    {"name": "Peter Kirgis", "affiliation": "Princeton University"},
+    {"name": "Kangheng Liu", "affiliation": "Princeton University"},
+    {"name": "Saiteja Utpala", "affiliation": "Princeton University"},
+    {"name": "Arvind Narayanan", "affiliation": "Princeton University"}
+  ]
+}

@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_ANTH_LABOR_2026",
+ "bibliographic": {
+  "title": "Labor market impacts of AI: A new measure and early evidence",
+  "authors": "Massenkoff; McCrory",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "'Observed exposure' measure; no systematic unemployment rise for exposed workers since late 2022, suggestive slowdown in young-worker hiring",
+ "key_findings": [
+  {
+   "finding": "Headline",
+   "quote": "We find no systematic increase in unemployment for highly exposed workers since late 2022, though we find suggestive evidence that hiring of younger workers has slowed in exposed occupations",
+   "locator": "Key findings (web version https://www.anthropic.com/research/labor-market-impacts, 5 Mar 2026)"
+  },
+  {
+   "finding": "Detection power",
+   "quote": "Based on the confidence interval of the pooled estimate, differential increases in unemployment on the order of 1 percentage point would be detectable",
+   "locator": "Initial results"
+  },
+  {
+   "finding": "Young workers' unemployment flat",
+   "quote": "We find that the unemployment rate for young workers in the exposed occupations is flat (see Appendix).",
+   "locator": "Initial results"
+  },
+  {
+   "finding": "Usage below capability",
+   "quote": "AI is far from reaching its theoretical capability: actual coverage remains a fraction of what's feasible",
+   "locator": "Key findings"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

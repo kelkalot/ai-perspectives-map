@@ -1,0 +1,52 @@
+{
+ "doc_id": "D_DOJ_SOI_OPENAI",
+ "bibliographic": {
+  "title": "Statement of Interest of the United States, In re OpenAI, Inc. Copyright Infringement Litigation (S.D.N.Y. 25-md-3143; filed in 1:25-cv-03483 as Dkt. 316)",
+  "authors": "U.S. Department of Justice",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "The US executive branch sides with the labs (1 Sept 2026). It asks the court to reject 'any argument that training LLMs on copyrighted texts violates copyright law' and contradicts the Copyright Office's market-dilution view",
+ "key_findings": [
+  {
+   "finding": "Government position on training",
+   "quote": "For all these reasons, the United States has a strong interest in this Court rejecting any argument that training LLMs on copyrighted texts violates copyright law.",
+   "locator": "Section I, ECF p. 5"
+  },
+  {
+   "finding": "Licensing framed as an entry barrier that subsidises incumbent media",
+   "quote": "It is not in the public’s interest for the largest technology companies to have an oligopoly on LLM training due to licensing entry barriers that function primarily as large subsidies for old mainstream media companies.",
+   "locator": "Section I, ECF p. 5"
+  },
+  {
+   "finding": "Scope limited to the training stage",
+   "quote": "The United States focuses on the question whether the use of copyrighted works at the training stage—by copying works in order to feed data into the model as learning material—constitutes fair use.",
+   "locator": "Section II.A, ECF p. 6"
+  },
+  {
+   "finding": "Attacks Kadrey's market-dilution reasoning",
+   "quote": "Even putting aside the fact that human beings use LLMs to create, the Kadrey court’s application of the fourth fair-use factor is deeply flawed.",
+   "locator": "ECF p. 16"
+  },
+  {
+   "finding": "Dismisses the Copyright Office report",
+   "quote": "But the Register of Copyrights, who is currently challenging her removal, appeared to endorse a similar theory in a report.",
+   "locator": "ECF p. 17"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K25",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "supports the conclusion that OpenAI's model training using New York Times articles is fair use.",
+   "locator": "Sec. D, p. 12 (pdf p. 14)",
+   "comment": "The US DOJ Statement of Interest (Sept 2026) argues that training is 'highly transformative' fair use. This is a different stance from the row's qualifies, so the camp is split across the US agencies; if the row stays qualifies, the note could say 'Split: ...'.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-creators"
+}

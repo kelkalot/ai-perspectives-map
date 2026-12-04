@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_NYT_COMPLAINT",
+ "bibliographic": {
+  "title": "Complaint, The New York Times Company v. Microsoft Corporation, OpenAI, Inc., et al. (S.D.N.Y. 1:23-cv-11195)",
+  "authors": "Susman Godfrey LLP; Rothwell, Figg, Ernst & Manbeck, P.C. (counsel for The New York Times Company)",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Founding complaint of the largest US news case: training on 'millions' of Times articles called substitutive, not transformative; seeks 'billions of dollars' and the destruction of models",
+ "key_findings": [
+  {
+   "finding": "Models were built by copying millions of Times articles",
+   "quote": "Defendants’ generative artificial intelligence (“GenAI”) tools rely on large-language models (“LLMs”) that were built by copying and using millions of The Times’s copyrighted news articles, in-depth investigations, opinion pieces, reviews, how-to guides, and more.",
+   "locator": "¶2, p. 2"
+  },
+  {
+   "finding": "Frames the products as substitutes built without payment",
+   "quote": "Defendants seek to free-ride on The Times’s massive investment in its journalism by using it to build substitutive products without permission or payment.",
+   "locator": "¶2, p. 2"
+  },
+  {
+   "finding": "Rejects the transformativeness defence",
+   "quote": "But there is nothing “transformative” about using The Times’s content without payment to create products that substitute for The Times and steal audiences away from it.",
+   "locator": "¶8, p. 4"
+  },
+  {
+   "finding": "Damages sought",
+   "quote": "This action seeks to hold them responsible for the billions of dollars in statutory and actual damages that they owe for the unlawful copying and use of The Times’s uniquely valuable works.",
+   "locator": "¶9, p. 4"
+  },
+  {
+   "finding": "Asks the court to destroy the models",
+   "quote": "Ordering destruction under 17 U.S.C. § 503(b) of all GPT or other LLM models and training sets that incorporate Times Works;",
+   "locator": "Prayer for relief, p. 68"
+  },
+  {
+   "finding": "An existing licensing market is the basis for market harm",
+   "quote": "Unauthorized copying of Times Works without payment to train LLMs is a substitutive use that is not justified by any transformative purpose.",
+   "locator": "¶155, p. 59"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K25",
+   "camp_id": "C15",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Because the outputs of Defendants' GenAI models compete with and closely mimic the inputs used to train them, copying Times works for that purpose is not fair use.",
+   "locator": "Complaint para. 8, p. 4",
+   "comment": "",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-creators"
+}

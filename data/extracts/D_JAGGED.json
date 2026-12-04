@@ -1,0 +1,41 @@
+{
+  "doc_id": "D_JAGGED",
+  "bibliographic": {
+    "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality",
+    "authors": "Fabrizio Dell'Acqua, Edward McFowland III, Ethan Mollick, Hila Lifshitz-Assaf, Katherine C. Kellogg, Saran Rajendran, Lisa Krayer, François Candelon, Karim R. Lakhani",
+    "date": "September 22, 2023 (Harvard Business School Working Paper 24-013; SSRN copy hosted by MIT Sloan)",
+    "venue": "Harvard Business School Working Paper 24-013; SSRN abstract 4573321",
+    "notes": "The full title is Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality. The archived version is HBS Working Paper 24-013 / SSRN 4573321, dated September 22, 2023, in a copy served from mitsloan.mit.edu. It is an HBS working paper: the first author and three others are at HBS (Digital Data Design Institute), and HBS funded it in part. Mollick is at Wharton; BCG, Warwick and MIT Sloan are also represented."
+  },
+  "abstract": "The public release of Large Language Models (LLMs) has sparked tremendous interest in how humans will use Artificial Intelligence (AI) to accomplish a variety of tasks. In our study conducted with Boston Consulting Group, a global management consulting firm, we examine the performance implications of AI on realistic, complex, and knowledge-intensive tasks. The pre-registered experiment involved 758 consultants comprising about 7% of the individual contributor-level consultants at the company. After establishing a performance baseline on a similar task, subjects were randomly assigned to one of three conditions: no AI access, GPT-4 AI access, or GPT-4 AI access with a prompt engineering overview. We suggest that the capabilities of AI create a \"jagged technological frontier\" where some tasks are easily done by AI, while others, though seemingly similar in difficulty level, are outside the current capability of AI. For each one of a set of 18 realistic consulting tasks within the frontier of AI capabilities, consultants using AI were significantly more productive (they completed 12.2% more tasks on average, and completed tasks 25.1% more quickly), and produced significantly higher quality results (more than 40% higher quality compared to a control group). Consultants across the skills distribution benefited significantly from having AI augmentation, with those below the average performance threshold increasing by 43% and those above increasing by 17% compared to their own scores. For a task selected to be outside the frontier, however, consultants using AI were 19 percentage points less likely to produce correct solutions compared to those without AI. [...]",
+  "key_findings": [
+    {"finding": "The pre-registered experiment involved 758 BCG consultants, about 7% of the firm's individual-contributor consultants.", "quote": "The pre-registered experiment involved 758 consultants comprising about 7% of the individual contributor-level consultants at the company.", "locator": "Abstract"},
+    {"finding": "On 18 tasks inside the frontier, consultants with GPT-4 completed 12.2% more tasks, 25.1% faster, with over 40% higher quality.", "quote": "consultants using AI were significantly more productive (they completed 12.2% more tasks on average, and completed tasks 25.1% more quickly), and produced significantly higher quality results (more than 40% higher quality compared to a control group)", "locator": "Abstract"},
+    {"finding": "Below-average performers gained 43% and above-average performers 17%.", "quote": "with those below the average performance threshold increasing by 43% and those above increasing by 17% compared to their own scores", "locator": "Abstract"},
+    {"finding": "On a task outside the frontier, AI users were 19 percentage points less likely to be correct.", "quote": "For a task selected to be outside the frontier, however, consultants using AI were 19 percentage points less likely to produce correct solutions compared to those without AI.", "locator": "Abstract"},
+    {"finding": "Outside-frontier correctness was about 84.5% for the control group versus 60% and 70% in the AI conditions.", "quote": "Subjects in the control group were correct about this exercise about 84.5% of the time, while the AI conditions scored at 60% and 70% (for an average decrease of 19 percentage points", "locator": "Outside the frontier results"},
+    {"finding": "Quality gains were 42.5% with GPT-4 plus a prompt-engineering overview and 38% with GPT-4 alone.", "quote": "leads to a 1.75 increase in scores over the control mean of 4.1, which is a 42.5% increase; GPT Only led to a 1.56, or 38% increase.", "locator": "Inside the frontier results"},
+    {"finding": "The jagged frontier: tasks of seemingly similar difficulty fall inside or outside AI's capability.", "quote": "where some tasks are easily done by AI, while others, though seemingly similar in difficulty level, are outside the current capability of AI", "locator": "Abstract"},
+    {"finding": "AI-assisted ideas were higher quality but less varied (homogenization).", "quote": "This suggests that while GPT-4 aids in generating superior content, it might lead to more homogenized outputs.", "locator": "Inside the frontier results"},
+    {"finding": "The results section reports a 12.5% increase in subtasks completed, slightly different from the 12.2% in the abstract.", "quote": "Not only did the use of AI lead to an increase in the number of subtasks completed by an average of 12.5%, but it also enhanced the quality of the responses by an average of more than 40%.", "locator": "Inside the frontier results"},
+    {"finding": "Two successful usage patterns emerged: 'Centaurs' who divide work with AI and 'Cyborgs' who fully integrate it.", "quote": "Cyborgs integrate AI and human capabilities at a granular, sub-task level, while centaurs strategically delegate between human and AI sub-tasks.", "locator": "Discussion"}
+  ],
+  "positions_check": [
+    {"claim_id": "K03", "camp_id": "C3", "current_stance": "supports", "verdict": "partly",
+     "quote": "Within this growing frontier, AI can complement or even displace human work; outside of the frontier, AI output is inaccurate, less useful, and degrades human performance.", "locator": "1 Introduction",
+     "comment": "Shows uneven, hard-to-predict reliability of GPT-4 assistance across tasks (19-point correctness drop outside the frontier), but says nothing about agents, 50% vs 80% time horizons or consistency over time; supports only the general idea that reliability lags apparent capability."}
+  ],
+  "additional_stances": [],
+  "funding_ack": "Funding for this research was provided in part by Harvard Business School.",
+  "author_affiliations": [
+    {"name": "Fabrizio Dell'Acqua", "affiliation": "Digital Data Design Institute, Harvard Business School"},
+    {"name": "Edward McFowland III", "affiliation": "Digital Data Design Institute, Harvard Business School"},
+    {"name": "Ethan Mollick", "affiliation": "The Wharton School, University of Pennsylvania"},
+    {"name": "Hila Lifshitz-Assaf", "affiliation": "Digital Data Design Institute, Harvard Business School; Warwick Business School, Artificial Intelligence Innovation Network"},
+    {"name": "Katherine C. Kellogg", "affiliation": "MIT Sloan School of Management"},
+    {"name": "Saran Rajendran", "affiliation": "Boston Consulting Group, Henderson Institute"},
+    {"name": "Lisa Krayer", "affiliation": "Boston Consulting Group, Henderson Institute"},
+    {"name": "François Candelon", "affiliation": "Boston Consulting Group, Henderson Institute"},
+    {"name": "Karim R. Lakhani", "affiliation": "Digital Data Design Institute, Harvard Business School"}
+  ]
+}

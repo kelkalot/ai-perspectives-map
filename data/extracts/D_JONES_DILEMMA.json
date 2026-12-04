@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_JONES_DILEMMA",
+ "bibliographic": {
+  "title": "The A.I. Dilemma: Growth versus Existential Risk",
+  "authors": "C. Jones",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "With log utility, running AI at 10% growth for 40 years can justify a one-in-three extinction risk; more risk-averse utility says stop",
+ "key_findings": [
+  {
+   "finding": "Ideas-producing machines remove the researcher bottleneck",
+   "quote": "Once machines can produce ideas, the limits to growth set by the quantity and quality of researchers may no longer hold, and growth rates could speed up, potentially even leading to a so-called “singularity” with infinite consumption.",
+   "locator": "p. 575"
+  },
+  {
+   "finding": "Benchmark growth rate in the model",
+   "quote": "Suppose that advances in AI allow computers to augment and even substitute for humans in innovation, leading to an acceleration of economic growth to some rate g, perhaps 10 percent per year.",
+   "locator": "p. 577"
+  },
+  {
+   "finding": "Risk numbers are illustrative",
+   "quote": "These values are completely made up, but they are illustrative and the trade-offs they imply will be clear.",
+   "locator": "p. 580"
+  },
+  {
+   "finding": "Log-utility result",
+   "quote": "Recall that we would face a flow probability of existential risk of 1 percent per year for 40 years, so the probability that we survive this AI explosion is exp(−.01 × 40) ≈ 0.67.",
+   "locator": "p. 580"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

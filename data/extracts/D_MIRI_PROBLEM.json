@@ -1,0 +1,82 @@
+{
+ "doc_id": "D_MIRI_PROBLEM",
+ "bibliographic": {
+  "title": "The Problem",
+  "authors": "Machine Intelligence Research Institute",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "MIRI's full position statement: extinction is the default outcome (>90% without aggressive policy) and only a worldwide ban plus an 'off switch' can avert it",
+ "key_findings": [
+  {
+   "finding": "Timelines: cannot rule out 1-2 years",
+   "quote": "At this point, we would be uncomfortable ruling out the possibility that AI more capable than any human is achieved in the next year or two, and we would be moderately surprised if this outcome were still two decades away.",
+   "locator": "intro, para 1"
+  },
+  {
+   "finding": "Core thesis",
+   "quote": "We believe that if researchers build superintelligent AI with anything like the field’s current technical understanding or methods, the expected outcome is human extinction.",
+   "locator": "intro"
+  },
+  {
+   "finding": "Probability estimate",
+   "quote": "If we were to put a number on how likely extinction is in the absence of an aggressive near-term policy response, MIRI’s research leadership would give one upward of 90%.",
+   "locator": "section 'ASI is very likely to pursue the wrong goals'"
+  },
+  {
+   "finding": "Why behavioural testing cannot certify safety",
+   "quote": "no amount of behavioral testing in toy environments will tell us whether we’ve made an ASI genuinely friendly",
+   "locator": "section 3, 'first critical try'"
+  },
+  {
+   "finding": "Detection does not solve the problem",
+   "quote": "Recognizing that a particular AI is a threat, however, is not sufficient to solve the problem. At the project level, identifying that a system is dangerous doesn’t put us in a position to make that system safe.",
+   "locator": "section 4"
+  },
+  {
+   "finding": "Policy ask: worldwide ban",
+   "quote": "Progress toward ASI needs to be halted until ASI can be made alignable. Halting ASI progress would require an effective worldwide ban on its development, and tight control over the factors of its production.",
+   "locator": "section 5"
+  },
+  {
+   "finding": "Immediate priority: off switch",
+   "quote": "On our view, the international community’s top immediate priority should be creating an “off switch” for frontier AI development.",
+   "locator": "section 5"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K14",
+   "camp_id": "C8",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "Recognizing that a particular AI is a threat, however, is not sufficient to solve the problem. At the project level, identifying that a system is dangerous doesn't put us in a position to make that system safe.",
+   "locator": "section 4",
+   "comment": "Detection is insufficient and a halt or off-switch is needed; MIRI does not discuss evaluations gating deployment, and the bill on precursor capabilities in the note is not in this document.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K24",
+   "camp_id": "C8",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "If anyone builds ASI, everyone dies. This is true whether it's built by a private company or by a military, by a liberal democracy or by a dictatorship.",
+   "locator": "section 5",
+   "comment": "Rejects race logic ('not a case where we just need the \"right\" people to build it before the \"wrong\" people do'); China is not named and ceding the US lead is not discussed in this document.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K36",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Developers are unlikely to be able to imbue ASI with a deep, persistent care for worthwhile objectives. Having spent two decades studying the technical aspects of this problem, our view is that the field is nowhere near to being able to do this in practice.",
+   "locator": "section 3, 'ASI is very likely to pursue the wrong goals'",
+   "comment": "Matches the note's 'nowhere near'; the 'not on track ... before the development of ASI' wording is not in this document (it comes from D_MIRI_TREATY).",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-xrisk"
+}

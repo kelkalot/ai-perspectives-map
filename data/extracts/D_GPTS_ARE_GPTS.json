@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_GPTS_ARE_GPTS",
+ "bibliographic": {
+  "title": "GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models",
+  "authors": "Eloundou; Manning; Mishkin; Rock",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Exposure measure used by Canaries and most later studies: ~80% of US workers have >=10% of tasks exposed, ~19% have >=50%",
+ "key_findings": [
+  {
+   "finding": "Exposure shares",
+   "quote": "Our findings reveal that around 80% of the U.S. workforce could have at least 10% of their work tasks affected by the introduction of LLMs, while approximately 19% of workers may see at least 50% of their tasks impacted.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "No timeline",
+   "quote": "We do not make predictions about the development or adoption timeline of such LLMs.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Task speed-ups",
+   "quote": "Our analysis suggests that, with access to an LLM, about 15% of all worker tasks in the US could be completed significantly faster at the same level of quality. When incorporating software and tooling built on top of LLMs, this share increases to between 47 and 56% of all tasks.",
+   "locator": "Abstract"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

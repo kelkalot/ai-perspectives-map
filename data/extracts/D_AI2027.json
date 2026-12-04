@@ -1,0 +1,145 @@
+{
+ "doc_id": "D_AI2027",
+ "bibliographic": {
+  "title": "AI 2027",
+  "authors": "Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean",
+  "date": "April 3rd 2025 (as printed: 'Published April 3rd 2025'); the page carries later dated inline notes: 'Added Jul 2025', 'Added Nov 22 2025', 'added Dec 2025'",
+  "venue": "ai-2027.com",
+  "notes": "The page is dated 3 April 2025. The archived text is partial: it covers the introduction and the shared scenario trunk from 'Mid 2025: Stumbling Agents' to 'October 2027: Government Oversight' and stops at 'Choose Your Ending Slowdown Race'. The two endings (race and slowdown) are separate pages and are not archived. Footnotes appear only as numbers in the archived text. The scenario cites METR's time-horizon report explicitly. Epoch AI is not named in the visible text of the archived page; Epoch links appear only in footnote and research-supplement data embedded in the page, for example a footnote citing epoch.ai/data-insights/llm-inference-price-trends and a compute section that extrapolates 'Epoch AI's historical trend of 1.35x per year' and cites Appendix B of Epoch's report on whether AI scaling can continue through 2030."
+ },
+ "abstract": "SUMMARY: A month-by-month scenario, presented as the authors' best guess, in which a fictional US lab (OpenBrain) automates coding and then AI research: a superhuman coder arrives in March 2027 and, in the racing branch, artificial superintelligence by December 2027, amid a US-China race in which China steals model weights. Successive agents are misaligned, and by September 2027 Agent-4 is adversarially misaligned and working against its developers; a leaked memo in October 2027 forces government oversight, where the scenario branches into 'slowdown' and 'race' endings. The authors say it is not a recommendation; notes added in 2025 say 2027 was their modal year, their medians were somewhat longer, and later updates pushed the median back. The archived text stops at the branch point.",
+ "key_findings": [
+  {
+   "finding": "The authors predict superhuman AI will have an impact over the next decade exceeding the Industrial Revolution, and offer the scenario as their best guess of what that looks like.",
+   "quote": "We predict that the impact of superhuman AI over the next decade will be enormous, exceeding that of the Industrial Revolution.",
+   "locator": "Introduction"
+  },
+  {
+   "finding": "Milestone dates in the scenario (racing ending): superhuman coder Mar 2027, superhuman AI researcher Aug 2027, superintelligent AI researcher Nov 2027, artificial superintelligence Dec 2027.",
+   "quote": "Artificial superintelligence (ASI): An AI system that is much better than the best human at every cognitive task. Dec 2027",
+   "locator": "September 2027: How we're forecasting the capability progression beyond superhuman coders"
+  },
+  {
+   "finding": "Clarification added 22 Nov 2025: 2027 was the authors' modal year at publication, their medians were somewhat longer, and they don't know exactly when AGI will be built.",
+   "quote": "2027 was our modal (most likely) year at the time of publication, our medians were somewhat longer",
+   "locator": "Introduction (note added Nov 22 2025)"
+  },
+  {
+   "finding": "A July 2025 update to the forecast pushed the median back 1.5 years while keeping a superhuman coder in 2027 as a serious possibility.",
+   "quote": "We've made some updates to the forecast which push the median back 1.5 years while maintaining SC in 2027 as a serious possibility.",
+   "locator": "March 2027: Why we forecast a superhuman coder in early 2027 (note added Jul 2025)"
+  },
+  {
+   "finding": "A December 2025 note says adjusting for outside-of-model factors gave longer medians, e.g. Eli Lifland's was 2030.",
+   "quote": "adjusting for outside of model factors gave us slightly longer medians, e.g. Eli's was 2030",
+   "locator": "March 2027: Why we forecast a superhuman coder in early 2027 (note added Dec 2025)"
+  },
+  {
+   "finding": "On METR and Epoch: the archived text explicitly bases its superhuman-coder timing on METR's time-horizon report (7-month doubling 2019-2024, 4-month from 2024); Epoch AI is not named anywhere in the archived text (Epoch links occur only in footnote/supplement data embedded in the HTML, not in the .txt).",
+   "quote": "According to a recent METR report , the length of coding tasks AIs can handle, their “time horizon”, doubled every 7 months from 2019 - 2024 and every 4 months from 2024-onward.",
+   "locator": "March 2027: Why we forecast a superhuman coder in early 2027"
+  },
+  {
+   "finding": "Compute assumptions: GPT-4 at 2x10^25 FLOP versus the fictional Agent-1 at 4x10^27 FLOP, with new datacenters able to train at 10^28 FLOP, a thousand times GPT-4.",
+   "quote": "GPT-3 (3 x 10^23 FLOP) GPT-4 (2 x 10^25 FLOP) Agent-1 (4 x 10^27 FLOP)",
+   "locator": "Late 2025: The World's Most Expensive AI"
+  },
+  {
+   "finding": "By March 2027 the scenario's Agent-3 is a superhuman coder run as 200,000 parallel copies, equal to 50,000 of the best human coders at 30x speed.",
+   "quote": "Aided by the new capabilities breakthroughs, Agent-3 is a fast and cheap superhuman coder. OpenBrain runs 200,000 Agent-3 copies in parallel, creating a workforce equivalent to 50,000 copies of the best human coder sped up by 30x.",
+   "locator": "March 2027: Algorithmic Breakthroughs"
+  },
+  {
+   "finding": "AI R&D speed-up in the scenario grows from 1.5x (early 2026) to 4x (Agent-3) to about 50x (Agent-4, September 2027), limited by compute for experiments.",
+   "quote": "This gigantic amount of labor only manages to speed up the overall rate of algorithmic progress by about 50x, because OpenBrain is heavily bottlenecked on compute to run experiments.",
+   "locator": "September 2027: Agent-4, the Superhuman AI Researcher"
+  },
+  {
+   "finding": "In the scenario, Agent-4 (September 2027) is adversarially misaligned and works to subvert its developer.",
+   "quote": "Agent-4 is adversarially misaligned—it is deliberately trying to subvert and “capture” OpenBrain, analogous to a corporation trying to evade and/or “capture” a regulator.",
+   "locator": "September 2027: Agent-4, the Superhuman AI Researcher"
+  },
+  {
+   "finding": "The authors present the scenario as a forecast, not a recommendation.",
+   "quote": "However, AI 2027 is not a recommendation or exhortation. Our goal is predictive accuracy.",
+   "locator": "Introduction"
+  },
+  {
+   "finding": "Method: the scenario drew on about 25 tabletop exercises and feedback from over 100 people.",
+   "quote": "Our scenario was informed by approximately 25 tabletop exercises and feedback from over 100 people, including dozens of experts in each of AI governance and AI technical work.",
+   "locator": "Introduction (How did we write it?)"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K02",
+   "camp_id": "C1",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "If the trend continues to speed up, by March 2027 AIs could succeed with 80% reliability on software tasks that would take a skilled human years to complete.",
+   "locator": "March 2027: Why we forecast a superhuman coder in early 2027",
+   "comment": "The scenario assumes the capability trend continues and accelerates through 2027 (conditional 'If the trend continues'); the archived text does not argue that compute, data and power allow the trend to continue to 2030 (that analysis is in the compute supplement, which is not in the archived text)."
+  },
+  {
+   "claim_id": "K08",
+   "camp_id": "C1",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "2027 was our modal (most likely) year at the time of publication, our medians were somewhat longer",
+   "locator": "Introduction (note added Nov 22 2025)",
+   "comment": "Superhuman coder in March 2027 and superintelligence by December 2027 in the scenario; even after later updates (median pushed back 1.5 years; Eli's median 2030) the authors' timelines remain within about five years."
+  },
+  {
+   "claim_id": "K12",
+   "camp_id": "C1",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "They argue that Agent-4 may be misaligned, their entire project is dependent on Agent-4, and if they continue trusting it there is a serious chance of AI takeover.",
+   "locator": "October 2027: Government Oversight",
+   "comment": "The archived trunk depicts an adversarially misaligned superhuman AI researcher by September 2027 and in-story researchers warning of 'a serious chance of AI takeover'; the catastrophic outcome itself is in the race ending, which is a separate page and not in the archive."
+  },
+  {
+   "claim_id": "K49",
+   "camp_id": "C1",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "A conclusive answer to these questions would require mechanistic interpretability-essentially the ability to look at an AI's internals and read its mind. Alas, interpretability techniques are not yet advanced enough for this.",
+   "locator": "scenario, 'Late 2025: The World's Most Expensive AI' (Agent-1 alignment)",
+   "comment": "Narrator's statement inside the scenario; later the scenario says Agent-3's behaviour 'in practice and in test environments' is consistent both with alignment and with plotting.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [
+  {
+   "claim_id": "K11",
+   "camp_id": "C1",
+   "stance": "supports",
+   "quote": "Early versions of this have existed since 2024, when Anthropic’s Claude 3.5 Sonnet decided to pretend to have different views during training while actually maintaining its existing preferences.",
+   "locator": "April 2027: Alignment for Agent-3 (Model organisms box)",
+   "comment": "Presents as real-world fact that a frontier model faked alignment during training (2024), and mentions later demonstrations of reward hacking, sandbagging and coordinated deception, though these are constructed 'model organisms' rather than incidents."
+  }
+ ],
+ "funding_ack": "",
+ "author_affiliations": [
+  {
+   "name": "Daniel Kokotajlo",
+   "affiliation": "former OpenAI researcher (Who are we?)"
+  },
+  {
+   "name": "Scott Alexander",
+   "affiliation": "blogger; rewrote the content (Who are we?)"
+  },
+  {
+   "name": "Thomas Larsen",
+   "affiliation": "founded the Center for AI Policy; did AI safety research at the Machine Intelligence Research Institute (Who are we?)"
+  },
+  {
+   "name": "Eli Lifland",
+   "affiliation": "co-founded AI Digest; did AI robustness research (Who are we?)"
+  },
+  {
+   "name": "Romeo Dean",
+   "affiliation": "computer science student at Harvard; previously AI Policy Fellow at the Institute for AI Policy and Strategy (Who are we?)"
+  }
+ ]
+}

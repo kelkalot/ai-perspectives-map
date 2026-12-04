@@ -1,0 +1,47 @@
+{
+ "doc_id": "D_BIS_H200_RULE",
+ "bibliographic": {
+  "title": "Revision to License Review Policy for Advanced Computing Commodities (H200 rule)",
+  "authors": "Bureau of Industry and Security",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Implements the Dec 2025 decision to sell Nvidia H200 / AMD MI325X to approved Chinese buyers: case-by-case licensing, China volume capped at 50% of US shipments",
+ "key_findings": [
+  {
+   "finding": "Policy change",
+   "quote": "The Bureau of Industry and Security (BIS) is revising its license review policy for exports of certain semiconductors to China and Macau—changing it from a presumption of denial to a case-by-case review.",
+   "locator": "Summary; 91 FR 1685"
+  },
+  {
+   "finding": "Stated rationale",
+   "quote": "BIS finds this action necessary to ensure the national security benefits of U.S. leadership in artificial intelligence (AI).",
+   "locator": "Sec. I Background; 91 FR 1685"
+  },
+  {
+   "finding": "Covered chips",
+   "quote": "such as the NVIDIA H200 or AMD MI325X, this final rule specifies certain conditions that, if satisfied, allow for license applicants to move from a presumption of denial to a case-by-case license review policy for exports from the United States destined to China or Macau.",
+   "locator": "Sec. I Background; 91 FR 1685"
+  },
+  {
+   "finding": "Volume cap at 50% of US shipments",
+   "quote": "will be no more than 50 percent of the aggregate TPP shipped to customers in the United States for end-use in the United States for the same advanced computing commodities",
+   "locator": "Certification requirements; 91 FR 1688"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K32",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "Background, p. 2",
+   "comment": "Loosens licensing for H200-class chips to China 'to ensure the national security benefits of U.S. leadership in AI'; makes no claim that export controls preserve a US lead (the note cites it as the loosening).",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-natsec"
+}

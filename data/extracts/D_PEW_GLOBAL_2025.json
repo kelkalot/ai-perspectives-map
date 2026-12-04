@@ -1,0 +1,41 @@
+{
+ "doc_id": "D_PEW_GLOBAL_2025",
+ "bibliographic": {
+  "title": "How People Around the World View AI",
+  "authors": "Poushter; Fagan; Corichi (Pew Research Center)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "25-country median: 34% more concerned than excited, 16% more excited; EU trusted more than US or China to regulate",
+ "key_findings": [
+  {
+   "finding": "Global sentiment",
+   "quote": "A median of 34% of adults say they are more concerned than excited about the increased use of AI, while 42% are equally concerned and excited. A median of 16% are more excited than concerned.",
+   "locator": "PDF p. 6; Overview"
+  },
+  {
+   "finding": "Country range",
+   "quote": "U.S. 50% 38% 10% Italy 50 37 12",
+   "locator": "PDF p. 7; chart: US and Italy highest share more concerned"
+  },
+  {
+   "finding": "Trust to regulate",
+   "quote": "A median of 53% of adults in the surveyed countries trust the EU to regulate AI, while 37% trust the U.S. and 27% trust China.",
+   "locator": "PDF p. 8; Overview"
+  },
+  {
+   "finding": "Own country",
+   "quote": "This includes 89% of adults in India, 74% in Indonesia and 72% in Israel.",
+   "locator": "PDF p. 7; Overview: trust own country to regulate"
+  },
+  {
+   "finding": "Sample",
+   "quote": "nationally representative surveys of 28,333 adults conducted from Jan. 8 to April 26, 2025",
+   "locator": "PDF p. 4; About; plus US ATP 3,605 (Mar 24-30) and 5,023 (Jun 9-15, 2025)"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

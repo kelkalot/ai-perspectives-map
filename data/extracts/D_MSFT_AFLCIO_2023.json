@@ -1,0 +1,41 @@
+{
+ "doc_id": "D_MSFT_AFLCIO_2023",
+ "bibliographic": {
+  "title": "AFL-CIO and Microsoft announce new tech-labor partnership on AI and the future of the workforce",
+  "authors": "AFL-CIO; Microsoft",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "The cooperative wing of labor: a joint announcement promising worker input into AI development and a union-neutrality framework, cited as 'the first of its kind'; 70% of workers worry about being replaced by AI (AFL-CIO poll)",
+ "key_findings": [
+  {
+   "finding": "Three goals of the partnership",
+   "quote": "This partnership is the first of its kind between a labor organization and a technology company to focus on AI and will deliver on three goals: (1) sharing in-depth information with labor leaders and workers on AI technology trends; (2) incorporating worker perspectives and expertise in the development of AI technology; and (3) helping shape public policy that supports the technology skills and needs of frontline workers.",
+   "locator": "para. 1"
+  },
+  {
+   "finding": "Neutrality framework for organizing",
+   "quote": "the partnership also includes an agreement with Microsoft that provides a neutrality framework for future worker organizing by AFL-CIO affiliate unions.",
+   "locator": "para. 2"
+  },
+  {
+   "finding": "Shuler: workers' role in development, deployment and regulation",
+   "quote": "“This partnership reflects a recognition of the critical role workers play in the development, deployment and regulation of AI and related technologies,” said AFL-CIO President Liz Shuler.",
+   "locator": "para. 3"
+  },
+  {
+   "finding": "Microsoft's framing (Brad Smith)",
+   "quote": "“By working directly with labor leaders, we can help ensure that AI serves the country’s workers,” said Brad Smith, vice chair and president of Microsoft.",
+   "locator": "para. 4"
+  },
+  {
+   "finding": "Polling figures cited",
+   "quote": "70% of workers worry about being replaced by AI. At the same time, a recent Microsoft study of workers found that 70% would delegate as much work as possible to AI to lessen their workloads.",
+   "locator": "closing section"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-creators"
+}

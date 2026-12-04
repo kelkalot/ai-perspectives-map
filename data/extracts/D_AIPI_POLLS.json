@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_AIPI_POLLS",
+ "bibliographic": {
+  "title": "AI Policy Institute: Public Perspectives on AI Development (poll summary, homepage)",
+  "authors": "AI Policy Institute",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Advocacy pollster headline: 82% prefer slowing AI development vs 8% speeding up (poll dates and samples not shown on page)",
+ "key_findings": [
+  {
+   "finding": "Slow down",
+   "quote": "82% prefer slowing down the development of AI compared to just 8% who prefer speeding development up.",
+   "locator": "homepage, undated"
+  },
+  {
+   "finding": "Catastrophe",
+   "quote": "83% believe AI could accidentally cause a catastrophic event.",
+   "locator": "homepage, undated"
+  },
+  {
+   "finding": "Concern",
+   "quote": "62% are concerned about artificial intelligence, while just 21% are excited.",
+   "locator": "homepage, undated"
+  },
+  {
+   "finding": "Self-regulation",
+   "quote": "82% don’t trust AI tech executives to self-regulate AI.",
+   "locator": "homepage, undated"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

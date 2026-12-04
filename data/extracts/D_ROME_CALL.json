@@ -1,0 +1,42 @@
+{
+ "doc_id": "D_ROME_CALL",
+ "bibliographic": {
+  "title": "Rome Call for AI Ethics",
+  "authors": "Pontifical Academy for Life; Microsoft; IBM; FAO; Italian Ministry of Innovation",
+  "date": "2020",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Six 'algorethics' principles co-signed by the Vatican, Microsoft, IBM and FAO (28 Feb 2020)",
+ "key_findings": [
+  {
+   "finding": "Purpose",
+   "quote": "does not have as its sole goal greater profit or the gradual replacement of people in the workplace",
+   "locator": "PDF p. 2"
+  },
+  {
+   "finding": "Signatories",
+   "quote": "Archbishop VINCENZO PAGLIA President of the Pontifical Academy for Life DR. BRAD SMITH President of Microsoft DR. JOHN KELLY III IBM Executive Vice President DR. DONGYU QU FAO Director-General",
+   "locator": "PDF p. 2"
+  },
+  {
+   "finding": "Responsibility principle",
+   "quote": "Responsibility: those who design and deploy the use of AI must proceed with responsibility and transparency",
+   "locator": "PDF p. 10"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K42",
+   "camp_id": "C17",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Designing and planning AI systems that we can trust involves seeking a consensus among political decision-makers, UN system agencies and other intergovernmental organizations, researchers, the world of academia and representatives of non-governmental organizations regarding the ethical principles that should be built into these technologies.",
+   "locator": "p. 10, 'Ethics'",
+   "comment": "An inclusive, multistakeholder consensus on ethical principles with UN agencies as one party; nothing on where governance should run or on coalitions of leading states.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

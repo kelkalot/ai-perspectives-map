@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_EU_AI_ACT",
+ "bibliographic": {
+  "title": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), adopted text PE-CONS 24/24",
+  "authors": "European Parliament; Council of the European Union",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Risk-based law: prohibitions, obligations for high-risk uses, and duties for general-purpose models; training compute above 10^25 FLOP presumes systemic risk",
+ "key_findings": [
+  {
+   "finding": "The Act is built on a risk-based approach that tailors rules to the intensity of risk",
+   "quote": "In order to introduce a proportionate and effective set of binding rules for AI systems, a clearly defined risk-based approach should be followed.",
+   "locator": "p. 25, recital 26"
+  },
+  {
+   "finding": "A general-purpose model is presumed to have high-impact capabilities (systemic risk) above 10^25 training FLOP (superscript in source; pdftotext renders 1025)",
+   "quote": "A general-purpose AI model shall be presumed to have high impact capabilities pursuant to paragraph 1, point (a), when the cumulative amount of computation used for its training measured in floating point operations is greater than 1025.",
+   "locator": "p. 261, Art. 51(2)"
+  },
+  {
+   "finding": "Systemic-risk models must undergo state-of-the-art evaluation including adversarial testing",
+   "quote": "perform model evaluation in accordance with standardised protocols and tools reflecting the state of the art, including conducting and documenting adversarial testing of the model with a view to identifying and mitigating systemic risks",
+   "locator": "p. 269, Art. 55(1)(a)"
+  },
+  {
+   "finding": "Providers must report serious incidents to the AI Office",
+   "quote": "keep track of, document, and report, without undue delay, to the AI Office and, as appropriate, to national competent authorities, relevant information about serious incidents and possible corrective measures to address them",
+   "locator": "p. 269, Art. 55(1)(c)"
+  },
+  {
+   "finding": "Open-source models are exempt from some documentation duties, but not if they carry systemic risk",
+   "quote": "This exception shall not apply to general-purpose AI models with systemic risks.",
+   "locator": "p. 265, Art. 53(2)"
+  },
+  {
+   "finding": "GPAI providers need a copyright policy that honours text-and-data-mining opt-outs",
+   "quote": "identify and comply with, including through state-of-the-art technologies, a reservation of rights expressed pursuant to Article 4(3) of Directive (EU) 2019/790",
+   "locator": "p. 265, Art. 53(1)(c)"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K41",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "A general-purpose AI model shall be presumed to have high impact capabilities pursuant to paragraph 1, point (a), when the cumulative amount of computation used for its training measured in floating point operations is greater than 10^25.",
+   "locator": "Art. 51(2), p. 261",
+   "comment": "Compute presumption, with Commission designation on other criteria and power to amend the threshold (Art. 51(1)(b), 51(3)): a qualified use of compute.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-governance"
+}

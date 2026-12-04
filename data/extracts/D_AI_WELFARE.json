@@ -1,0 +1,62 @@
+{
+ "doc_id": "D_AI_WELFARE",
+ "bibliographic": {
+  "title": "Taking AI Welfare Seriously",
+  "authors": "Long; Sebo; Butlin; Finlinson; Fish; Harding; Pfau; Sims; Birch; Chalmers",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Founding text of the camp: a 'realistic possibility' of near-future AI moral patients; asks companies to acknowledge, assess, prepare. Illustrative ~22.5% via the sentience route alone.",
+ "key_findings": [
+  {
+   "finding": "Central thesis: near-future AI moral patienthood is a realistic possibility",
+   "quote": "In this report, we argue that there is a realistic possibility that some AI systems will be conscious and/or robustly agentic in the near future.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Three recommended first steps for AI companies",
+   "quote": "They can (1) acknowledge that AI welfare is an important and difficult issue (and ensure that language model outputs do the same), (2) start assessing AI systems for evidence of consciousness and robust agency, and (3) prepare policies and procedures for treating AI systems with an appropriate level of moral concern.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Two-sided risk: harming AI that matters or caring for AI that does not",
+   "quote": "Otherwise there is a significant risk that we will mishandle decisions about AI welfare, mistakenly harming AI systems that matter morally and/or mistakenly caring for AI systems that do not.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Illustrative probability estimate",
+   "quote": "Assuming independence, it would follow that there is a ~22.5% chance of AI near-future welfare and moral patienthood via the sentience route alone.",
+   "locator": "Section 2.4.4, p. 29"
+  },
+  {
+   "finding": "Even 2% counts as non-negligible",
+   "quote": "Second, even if the chance of near-future AI welfare and moral patienthood were as low as 2%, that would still constitute a non-negligible risk.",
+   "locator": "Section 2.4.4, p. 29"
+  },
+  {
+   "finding": "Precaution holds even if capability progress stalls",
+   "quote": "Existing AI systems already possess indicators of consciousness and robust agency, and developers could further integrate and amplify these capabilities even barring significant further progress.",
+   "locator": "Section 2.4.3, p. 28"
+  },
+  {
+   "finding": "Cites deceptive-alignment behaviour in o1 as a sign of rising agency",
+   "quote": "o1 also exhibits concerning behaviors related to instrumental convergence, deceptive alignment, and reward hacking.",
+   "locator": "Section 2.3, p. 24"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K39",
+   "camp_id": "C14",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "They can (1) acknowledge that AI welfare is an important and difficult issue (and ensure that language model outputs do the same)",
+   "locator": "Summary, p. 1",
+   "comment": "Wants model outputs to treat AI welfare as a serious open issue, while noting people already 'becoming convinced that current chatbots are welfare subjects' (p. 9).",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-welfare"
+}

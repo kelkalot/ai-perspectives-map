@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_NOY_ZHANG",
+ "bibliographic": {
+  "title": "Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence",
+  "authors": "Noy; Zhang",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Preregistered RCT, 444 professionals: ChatGPT cut writing time 0.8 SD and raised quality 0.4 SD, compressing inequality",
+ "key_findings": [
+  {
+   "finding": "Effect sizes (working-paper version; the Science version reports % terms, not checked)",
+   "quote": "Our results show that ChatGPT substantially raises average productivity: time taken decreases by 0.8 SDs and output quality rises by 0.4 SDs.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Compresses inequality",
+   "quote": "Inequality between workers decreases, as ChatGPT compresses the productivity distribution by benefiting low-ability workers more.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Sample",
+   "quote": "we assign occupation-specific, incentivized writing tasks to 444 college-educated professionals, and randomly expose half of them to ChatGPT.",
+   "locator": "Abstract"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

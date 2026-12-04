@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_KORINEK_SUH",
+ "bibliographic": {
+  "title": "Scenarios for the Transition to AGI",
+  "authors": "Korinek; Suh",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "AGI scenarios imply ~10x faster growth (18%/yr steady state) while wages collapse as full automation nears",
+ "key_findings": [
+  {
+   "finding": "Wages race against automation; bounded task complexity means collapse",
+   "quote": "If automation proceeds sufficiently slowly, then there is always enough work for humans, and wages may rise forever. By contrast, if the complexity of tasks that humans can perform is bounded and full automation is reached, then wages collapse.",
+   "locator": "Abstract (PDF p. 2)"
+  },
+  {
+   "finding": "Growth ten times faster in AGI scenarios",
+   "quote": "Our simulation results imply ten times faster growth than in the business-as-usual scenario, especially in the aggressive AGI scenario. However, wages collapse as the economy approaches full automation.",
+   "locator": "Introduction (PDF p. 5); ligatures restored"
+  },
+  {
+   "finding": "Steady-state growth after the wage collapse is 18% a year",
+   "quote": "the economy remains in region 2 where labor and capital are perfectly substitutable, with steady-state growth of 18% per year. In the aggressive AGI scenario, the wage collapse happens after about 3 years.",
+   "locator": "Section on simulations, Figure 8 discussion (PDF p. 26)"
+  },
+  {
+   "finding": "Scenario timing anchored on Hinton's 5-20 year AGI estimate (T = 20 baseline, T = 5 aggressive)",
+   "quote": "T = 20 in the baseline AGI scenario and T = 5 in the aggressive AGI scenario.",
+   "locator": "Section 3, scenario definitions (PDF p. 18); footnote 5 attributes the choice to Hinton's predictions"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K08",
+   "camp_id": "C13",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "T = 20 in the baseline AGI scenario and T = 5 in the aggressive AGI scenario.",
+   "locator": "pdf p. 18",
+   "comment": "Models a 5-year full-automation scenario 'following Hinton's predictions' (5-20 years); a scenario, not the authors' forecast. Archive text has lost 'fi'/'ff' ligatures and interleaves lines here.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K46",
+   "camp_id": "C13",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "After the collapse, wages are equal to the returns to capital, and the economy remains in region 2 where labor and capital are perfectly substitutable, with steady-state growth of 18% per year.",
+   "locator": "pdf p. 26",
+   "comment": "Baseline AGI scenario; matches row note's 18%/yr.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

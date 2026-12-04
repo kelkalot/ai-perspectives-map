@@ -1,0 +1,77 @@
+{
+ "doc_id": "D_ALIBABA_APSARA26",
+ "bibliographic": {
+  "title": "AliViews: Eddie Wu Shares Alibaba's Strategic Full-Stack AI Roadmap at the 2026 Apsara Conference (keynote)",
+  "authors": "Eddie Wu",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Largest Chinese lab states an ASI roadmap: recursive self-improvement, 5-10T-parameter model, >20GW by 2032; no mention of risk or safety",
+ "key_findings": [
+  {
+   "finding": "AGI only a starting point",
+   "quote": "A year ago, we saw AGI as merely the starting point — AI would continue advancing toward self-iterating Artificial Superintelligence (ASI).",
+   "locator": "Keynote, para. 2"
+  },
+  {
+   "finding": "ASI path 'increasingly clear'",
+   "quote": "This year, the technical pathway toward Artificial Superintelligence (ASI) has become increasingly clear.",
+   "locator": "Keynote, 'first cornerstone: the AI model'"
+  },
+  {
+   "finding": "Recursive self-improvement pursued",
+   "quote": "Currently, Alibaba’s Qwen team is exploring RSI and has made meaningful progress.",
+   "locator": "Keynote, AI model section"
+  },
+  {
+   "finding": "Scale-up plan",
+   "quote": "plans to train a new model at the scale of 5 to 10 trillion-parameter, with the goal of completing more complex, longer-horizon tasks and advancing toward ASI.",
+   "locator": "Keynote, AI model section"
+  },
+  {
+   "finding": "Compute supply is the constraint",
+   "quote": "Global shortages across the AI data center supply chain are currently limiting the speed at which we can scale our compute infrastructure.",
+   "locator": "Keynote, AI cloud section"
+  },
+  {
+   "finding": "20GW target",
+   "quote": "Our target is that by 2032, the global data center capacity operated by Alibaba Cloud will surpass 20GW",
+   "locator": "Keynote, AI cloud section"
+  },
+  {
+   "finding": "Machine thinking forecast",
+   "quote": "First, machines will produce over 1,000 times more Thinking than all of humanity combined.",
+   "locator": "Keynote, opening"
+  },
+  {
+   "finding": "Open-weight Qwen",
+   "quote": "On the desktop, our open-source Qwen-27B has emerged as the most popular model among developers worldwide.",
+   "locator": "Keynote, AI chip section"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K08",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "The first cornerstone is the AI model . Last year, we discussed AI moving from autonomous action to self-iteration. This year, the technical pathway toward Artificial Superintelligence (ASI) has become increasingly clear.",
+   "locator": "keynote, 'The first cornerstone is the AI model'",
+   "comment": "Speaks of ASI 'taking shape' and a clearer path via recursive self-improvement, which leans toward the claim, but gives no date or timeframe.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K18",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "The team is continuing to advance research on model architecture and data optimization, and plans to train a new model at the scale of 5 to 10 trillion-parameter, with the goal of completing more complex, longer-horizon tasks and advancing toward ASI.",
+   "locator": "keynote, AI model cornerstone",
+   "comment": "Bets on scale (5-10T parameters, over 20GW of data centres by 2032, both figures as in the note) but names recursive self-improvement and real-world feedback as the path; it never says compute is the main driver, and says supply shortages limit how fast it can scale.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-china"
+}

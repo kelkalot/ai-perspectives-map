@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_CANARIES_TIMING",
+ "bibliographic": {
+  "title": "Canaries, Interest Rates, and Timing: More on the Recent Drivers of Employment Changes for Young Workers",
+  "authors": "Brynjolfsson; Chandar; Chen",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Authors' Feb 2026 reply to critics: interest rates do not explain the gap, but with firm-time controls the decline starts only in 2024",
+ "key_findings": [
+  {
+   "finding": "Interest-rate explanation rejected",
+   "quote": "While interest rates affect overall employment, existing evidence does not suggest they are a good explanation for the disproportionate decline in entry-level hiring in AI-exposed occupations.",
+   "locator": "In brief (9 Feb 2026)"
+  },
+  {
+   "finding": "Timing concession",
+   "quote": "the timing of the employment decline in AI-exposed occupations becomes significant only in 2024; the earlier declines are likely (at least partly) due to some combination of other factors, not just AI.",
+   "locator": "In brief"
+  },
+  {
+   "finding": "Size under strict controls",
+   "quote": "reaching about 16% by October 2025, vs 13% in our paper with data only through July",
+   "locator": "Conclusion"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

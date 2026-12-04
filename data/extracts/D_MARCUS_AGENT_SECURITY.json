@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_MARCUS_AGENT_SECURITY",
+ "bibliographic": {
+  "title": "LLMs + Coding Agents = Security Nightmare",
+  "authors": "Gary Marcus; Nathan Hamiel",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Marcus and Hamiel (Aug 2025), after Black Hat: prompt-injection variants against coding agents are 'basically infinite'; 'hard to imagine enough patches on the planet to thwart them all'; best defence is not using agentic coding.",
+ "key_findings": [
+  {
+   "finding": "Untrusted data in the prompt means untrusted output; no patching it all",
+   "quote": "then you can’t trust the output. Given current implementations of the technology, it's hard to imagine enough patches on the planet to thwart them all.",
+   "locator": "body"
+  },
+  {
+   "finding": "No patch suffices",
+   "quote": "No one patch would be enough, or even a thousand; there are just too many variations on the overall theme",
+   "locator": "body"
+  },
+  {
+   "finding": "Abstinence as the best defence",
+   "quote": "The best defense would be not using agentic coding altogether.",
+   "locator": "body"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-b"
+}

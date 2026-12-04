@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_LUCKEY_60MIN",
+ "bibliographic": {
+  "title": "Why Palmer Luckey thinks AI-powered, autonomous weapons are the future of warfare (60 Minutes transcript)",
+  "authors": "Sharyn Alfonsi (CBS News); Palmer Luckey",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Luckey's case for autonomous weapons ('smart weapons and dumb weapons') and his ranking of AI takeover risk below 'evil people with mediocre advances in technology' (first aired 18 May 2025, updated 24 Aug 2025)",
+ "key_findings": [
+  {
+   "finding": "Autonomous weapons beat 'dumb' ones on ethics",
+   "quote": "There's no moral high ground to making a land mine that can't tell the difference between a school bus full of children and Russian armor. It's not a question between smart weapons and no weapons. It's a question between smart weapons and dumb weapons.",
+   "locator": ""
+  },
+  {
+   "finding": "Ranks AI takeover risk below misuse by evil people",
+   "quote": "I would say that it is something to be aware of. But in the grand scheme of things, things to be afraid of, there's things that I'm much more terrified of and I'm a lot more worried about evil people with mediocre advances in technology than AI deciding that it's gonna wipe us all out.",
+   "locator": ""
+  },
+  {
+   "finding": "Anduril's autonomous weapons select and engage targets without an operator (CBS narration)",
+   "quote": "Once an autonomous weapon is programmed and given a task, it can use artificial intelligence for surveillance or to identify, select and engage targets. No operator needed.",
+   "locator": ""
+  },
+  {
+   "finding": "Human kill switch (CBS narration)",
+   "quote": "Luckey says all Anduril's weapons have a \"kill switch\" that allow a human operator to intervene if needed.",
+   "locator": ""
+  },
+  {
+   "finding": "US as arms supplier to allies",
+   "quote": "I've always said that we need to transition from being the world police to being the world gun store.",
+   "locator": ""
+  },
+  {
+   "finding": "Munitions shortfall in a war with China",
+   "quote": "The war games say we're gonna run out of munitions in eight days in a fight with China.",
+   "locator": ""
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K12",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "I would say that it is something to be aware of. But in the grand scheme of things, things to be afraid of, there's things that I'm much more terrified of and I'm a lot more worried about evil people with mediocre advances in technology than AI deciding that it's gonna wipe us all out.",
+   "locator": "",
+   "comment": "The C10 row is 'supports' (scope camp). Luckey does not deny the risk but ranks AI takeover far below misuse; this is a named dissent (scope 'dissent') rather than a reason to change the stance. Spoken interview, transcript by CBS.",
+   "checked_by": "g-missing-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-missing-b"
+}

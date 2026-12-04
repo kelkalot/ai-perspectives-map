@@ -1,0 +1,112 @@
+{
+ "doc_id": "D_GDM_AGI_SAFETY",
+ "bibliographic": {
+  "title": "An Approach to Technical AGI Safety and Security",
+  "authors": "Shah; Irpan; Turner; et al.; Legg; Dafoe; Dragan",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Google DeepMind's AGI safety plan: no human ceiling; powerful AI 'plausible' by 2030; compute ~4x/yr can continue five years; deceptive alignment the top concern",
+ "key_findings": [
+  {
+   "finding": "Four risk areas.",
+   "quote": "We identify four areas of risk: misuse, misalignment, mistakes, and structural risks.",
+   "locator": "p. 1, Abstract"
+  },
+  {
+   "finding": "No human ceiling under the current paradigm.",
+   "quote": "Under the current paradigm (broadly interpreted), we do not see any fundamental blockers that limit AI systems to human-level capabilities.",
+   "locator": "p. 2, Background assumptions"
+  },
+  {
+   "finding": "Timeline assumption.",
+   "quote": "We are highly uncertain about the timelines until powerful AI systems are developed, but crucially, we find it plausible that they will be developed by 2030.",
+   "locator": "p. 3, Background assumptions"
+  },
+  {
+   "finding": "Scaling drivers identified.",
+   "quote": "Collectively, we believe this literature indicates that scaling compute, data and algorithmic efficiency have been the key drivers of performance gains to date.",
+   "locator": "p. 24, 3.1.1"
+  },
+  {
+   "finding": "Continuation of input growth for five years; compute ~4x/yr.",
+   "quote": "It is plausible that the increases in computation, data and algorithmic efficiency will continue to grow at recent historical rates for the next five years.",
+   "locator": "p. 24, 3.1.1 Claim 2"
+  },
+  {
+   "finding": "Inference-time planning expected; goal misgeneralization the main uncertainty.",
+   "quote": "Inference-time planning is very likely to arise as capabilities increase.",
+   "locator": "p. 52, 4.2.4 Deceptive alignment"
+  },
+  {
+   "finding": "Calls for consensus standards to avoid a race to the bottom.",
+   "quote": "It is especially important to have broader consensus on appropriate standards and best practices, to prevent a potential race to the bottom on safety due to competitive pressures.",
+   "locator": "p. 2, Extended Abstract"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K08",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "We are highly uncertain about the timelines until powerful AI systems are developed, but crucially, we find it plausible that they will be developed by 2030.",
+   "locator": "pdf p. 3",
+   "comment": "Matches row note ('plausible by 2030', 'highly uncertain').",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K12",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "As with any transformative technology, AGI will provide significant benefits while posing significant risks. This includes risks of severe harm: incidents consequential enough to significantly harm humanity.",
+   "locator": "pdf p. 2",
+   "comment": "Same abstract finds powerful AI 'plausible' by 2030; existential risks are named as clear examples of severe harm (p. 15).",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K31",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "can render unilateral actions ineffective: if an incautious AI developer races ahead with no regard to safety, restraint from other developers may not accomplish very much.",
+   "locator": "pdf p. 16",
+   "comment": "Also calls for 'broader consensus on appropriate standards' to prevent a race to the bottom; governance itself declared out of scope.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K46",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Our first claim is that, while there is a significant diversity of views, there is support within the economics literature for the plausibility of very fast (in particular, hyperbolic) growth.",
+   "locator": "3.4",
+   "comment": "GDM's own claim after reviewing both sides (Nordhaus, Acemoglu 0.9% vs Hanson, Erdil & Besiroglu); the row note's 'broad range of economic models predict explosive growth' (p. 33) is also present.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "For this reason, we limit our scope in this paper to severe risks, even though other risks are also important.",
+   "locator": "pdf p. 2",
+   "comment": "Google DeepMind: same pattern as Anthropic's RSP line (present/other harms acknowledged, handled outside the safety framework); agrees with the row.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K36",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Misalignment is an open problem, and there is a broad distribution over how difficult this problem might be",
+   "locator": "",
+   "comment": "",
+   "checked_by": "lead"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-labs"
+}

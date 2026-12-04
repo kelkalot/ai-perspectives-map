@@ -1,0 +1,47 @@
+{
+ "doc_id": "D_SEQUOIA_600B",
+ "bibliographic": {
+  "title": "AI's $600B Question",
+  "authors": "Cahn",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Revenue gap implied by AI capex grew from $125B to $500B a year; 'The AI bubble is reaching a tipping point'",
+ "key_findings": [
+  {
+   "finding": "Headline",
+   "quote": "If you run this analysis again today, here are the results you get: AI’s $200B question is now AI’s $600B question.",
+   "locator": "Opening (published 20 Jun 2024)"
+  },
+  {
+   "finding": "Hole",
+   "quote": "Even if this remains true and we add a few more companies to the list, the $125B hole is now going to become a $500B hole.",
+   "locator": "Section 'The $125B hole is now a $500B hole'"
+  },
+  {
+   "finding": "Bubble language",
+   "quote": "The AI bubble is reaching a tipping point. Navigating what comes next will be essential.",
+   "locator": "Standfirst"
+  },
+  {
+   "finding": "Against AGI-tomorrow investing",
+   "quote": "That delusion says that we’re all going to get rich quick, because AGI is coming tomorrow, and we all need to stockpile the only valuable resource, which is GPUs.",
+   "locator": "Closing section"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K48",
+   "camp_id": "C3",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "At that time, I noticed a big gap between the revenue expectations implied by the AI infrastructure build-out, and actual revenue growth in the AI ecosystem, which is also a proxy for end-user value.",
+   "locator": "opening",
+   "comment": "Cahn: the gap is now a '$500B hole', 'The AI bubble is reaching a tipping point' and speculative frenzies 'lead to high rates of capital incineration', with harm 'primarily to investors'.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

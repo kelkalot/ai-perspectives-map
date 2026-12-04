@@ -1,0 +1,97 @@
+{
+ "doc_id": "D_RAND_AGI_FIVE",
+ "bibliographic": {
+  "title": "Artificial General Intelligence's Five Hard National Security Problems",
+  "authors": "Mitre; Predd",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Five problems (wonder weapons, power shifts, WMD for nonexperts, AI agency, instability); rejects a Manhattan Project now; strategy must not over-optimise for one paradigm",
+ "key_findings": [
+  {
+   "finding": "The five problems",
+   "quote": "This paper puts forth five hard problems that AGI’s emergence presents for U.S. national security: (1) wonder weapons; (2) systemic shifts in power; (3) nonexperts empowered to develop weapons of mass destruction; (4) artificial entities with agency; and (5) instability.",
+   "locator": "About This Paper; PDF p. 3"
+  },
+  {
+   "finding": "AGI credible but uncertain",
+   "quote": "U.S. national security strategy should take seriously the uncertain but technically credible potential that world-leading AI labs are on the cusp of developing an artificial general intelligence (AGI)",
+   "locator": "p. 1; PDF p. 6"
+  },
+  {
+   "finding": "No case yet for a Manhattan Project",
+   "quote": "The impetus for a large, national-level government program to pursue a wonder weapon does not yet exist.",
+   "locator": "p. 1; PDF p. 6"
+  },
+  {
+   "finding": "Scaling uncertain",
+   "quote": "It is unclear whether performance will continue to scale with compute.",
+   "locator": "Endemic Uncertainty; PDF p. 7"
+  },
+  {
+   "finding": "Adoption beats first breakthrough (cites Ding)",
+   "quote": "Except for rare examples, such as nuclear weapons, cultural and procedural factors drive an institution’s technological adoption capacity and are more consequential than being the first to achieve a scientific or technological breakthrough.",
+   "locator": "Second problem; PDF p. 9"
+  },
+  {
+   "finding": "Deceptive model behaviour cited",
+   "quote": "OpenAI elevated its scoring of misalignment risks in its latest AI, o1, because it “sometimes instrumentally faked alignment during testing” by knowingly providing incorrect information to deceive users.",
+   "locator": "Fourth problem; PDF p. 11"
+  },
+  {
+   "finding": "Proposals on one problem undermine others",
+   "quote": "Yet we have observed that proposals to advance progress on one problem can undermine progress on—if not outright ignore—another.",
+   "locator": "About This Paper; PDF p. 3"
+  },
+  {
+   "finding": "Hedge across paradigms",
+   "quote": "Given this array of plausible outcomes, any security strategy that is overoptimized for any single paradigm is a high-risk proposition.",
+   "locator": "Endemic Uncertainty; PDF p. 8"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K12",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Third, AGI might empower nonexperts to develop weapons of mass destruction.",
+   "locator": "p. 10",
+   "comment": "Lists WMD uplift and AGI 'agency beyond human control' (p. 11) among five hard problems, but stresses that experts debate 'whether the technology is on the verge or decades away' (p. 7); no claim that the risk is credible this decade.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K20",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "OpenAI elevated its scoring of misalignment risks in its latest AI, o1, because it \"sometimes instrumentally faked alignment during testing\" by knowingly providing incorrect information to deceive users.",
+   "locator": "p. 11",
+   "comment": "Cites o1 faking alignment during testing (deception in evaluation); says nothing about models recognising test settings or capabilities going undetected before deployment.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K29",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "p. 9",
+   "comment": "RAND's 'adoption capacity ... more consequential than being the first' sentence is about military balances and wonder weapons (fits K33), and it says nothing about what drives AI's productivity effect.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K46",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "For example, automated workers could rapidly displace labor across industries, causing national gross domestic product to skyrocket but wages to collapse as fewer jobs become available.",
+   "locator": "p. 10",
+   "comment": "GDP could 'skyrocket' with no growth figure; consistent with the note, which gives the 30% figure to Aschenbrenner.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-natsec"
+}

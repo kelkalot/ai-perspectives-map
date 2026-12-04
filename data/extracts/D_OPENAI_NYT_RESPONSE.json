@@ -1,0 +1,41 @@
+{
+ "doc_id": "D_OPENAI_NYT_RESPONSE",
+ "bibliographic": {
+  "title": "OpenAI and journalism",
+  "authors": "OpenAI",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "The lab counter-position in its own words: 'Training is fair use, but we provide an opt-out'; calls the NYT suit 'without merit' (8 Jan 2024)",
+ "key_findings": [
+  {
+   "finding": "Training is fair use",
+   "quote": "Training AI models using publicly available internet materials is fair use, as supported by long-standing and widely accepted precedents. We view this principle as fair to creators, necessary for innovators, and critical for US competitiveness.",
+   "locator": "section 2"
+  },
+  {
+   "finding": "Opt-out offered as good citizenship, not a legal duty",
+   "quote": "That being said, legal right is less important to us than being good citizens.",
+   "locator": "section 2"
+  },
+  {
+   "finding": "The NYT suit is without merit",
+   "quote": "We support journalism, partner with news organizations, and believe The New York Times lawsuit is without merit.",
+   "locator": "lead"
+  },
+  {
+   "finding": "Regurgitation framed as a rare bug",
+   "quote": "Memorization is a rare failure of the learning process that we are continually making progress on, but it’s more common when particular content appears more than once in training data, like if pieces of it appear on lots of different public websites.",
+   "locator": "section 3"
+  },
+  {
+   "finding": "Any single source is insignificant to training",
+   "quote": "Because models learn from the enormous aggregate of human knowledge, any one sector—including news—is a tiny slice of overall training data, and any single data source—including The New York Times—is not significant for the model’s intended learning.",
+   "locator": "section 3"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-creators"
+}

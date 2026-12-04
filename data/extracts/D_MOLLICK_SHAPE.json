@@ -1,0 +1,77 @@
+{
+ "doc_id": "D_MOLLICK_SHAPE",
+ "bibliographic": {
+  "title": "The Shape of AI: Jaggedness, Bottlenecks and Salients",
+  "authors": "Mollick",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Mollick's position: the jagged frontier persists; bottlenecks (capability gaps and institutions) limit substitution; progress comes in lurches when a 'reverse salient' breaks",
+ "key_findings": [
+  {
+   "finding": "Jaggedness persists",
+   "quote": "I think jaggedness is going to remain a big part of AIs going forward, but there is less certainty over what it means.",
+   "locator": "opening"
+  },
+  {
+   "finding": "Bottlenecks block substitution",
+   "quote": "This is the pattern: jaggedness creates bottlenecks, and bottlenecks mean that even very smart AI cannot easily substitute for humans.",
+   "locator": "Bottlenecks"
+  },
+  {
+   "finding": "Institutions as bottleneck",
+   "quote": "The bottleneck migrates from intelligence to institutions, and institutions move at institution speed.",
+   "locator": "Bottlenecks"
+  },
+  {
+   "finding": "Watch bottlenecks, not benchmarks",
+   "quote": "If you want to understand where AI is headed, don’t watch the benchmarks. Watch the bottlenecks.",
+   "locator": "Many lurches"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K04",
+   "camp_id": "C6",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "a group of scientists recently tried to map the shape of AI ability and found that it was growing unevenly, just as the jagged frontier would predict.",
+   "locator": "opening section",
+   "comment": "Jagged frontier stated, but Mollick does not tie gains to verifiable domains or to coding; he lists reading, general knowledge and reasoning among fast-improving areas and memory as the laggard.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K05",
+   "camp_id": "C6",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "If you want to understand where AI is headed, don’t watch the benchmarks. Watch the bottlenecks.",
+   "locator": "Many lurches",
+   "comment": "States the qualification; the 'still leans on the METR chart' part of the note comes from D_MOLLICK_30MONTHS, not this post.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K06",
+   "camp_id": "C6",
+   "current_stance": "qualifies",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "",
+   "comment": "Explains how jaggedness and institutional bottlenecks limit automation; says nothing about measured productivity effects.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K29",
+   "camp_id": "C6",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Some bottlenecks are because of processes that have nothing to do with ability.",
+   "locator": "Bottlenecks",
+   "comment": "Institutions are one bottleneck ('The bottleneck migrates from intelligence to institutions') beside capability gaps; Mollick does not say organization matters more than capability, and his reverse-salient argument stresses capability jumps.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

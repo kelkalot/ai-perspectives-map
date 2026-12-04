@@ -1,0 +1,52 @@
+{
+ "doc_id": "D_AW_CLIMATE",
+ "bibliographic": {
+  "title": "Resource consumption of AI: The insatiable industry and its costs (topic overview)",
+  "authors": "Bothe (AlgorithmWatch)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "AlgorithmWatch demands new data centres be matched by additional renewables and that AI resource use be disclosed",
+ "key_findings": [
+  {
+   "finding": "Core demand",
+   "quote": "AlgorithmWatch demands that new data centers should only be built if new, additional renewable energy plants are constructed at the same time",
+   "locator": "blog post, 24 Nov 2025"
+  },
+  {
+   "finding": "Concealment",
+   "quote": "The AI industry goes to considerable lengths to conceal its electricity, water and resource consumption, which makes it difficult to develop effective political strategies to reduce emissions.",
+   "locator": "section 'Combating climate killers with clear rules'"
+  },
+  {
+   "finding": "Fossil supply",
+   "quote": "Data centers already run largely on fossil fuels, and a growing number of these AI factories are now even building their own gas-fired power stations.",
+   "locator": "section 'Will climate protection be undermined...'"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K13",
+   "camp_id": "C5",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "AlgorithmWatch has long called for greater transparency and stronger regulatory mechanisms regarding the resource consumption and environmental impact of AI systems. Climate protection and environmental protection must play a much greater role in the further expansion of infrastructure for the AI industry.",
+   "locator": "Combating climate killers with clear rules",
+   "comment": "Demands regulation of AI's energy and water use; says environment must play a 'much greater role', not that present harms are the primary concern.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K44",
+   "camp_id": "C5",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "If no action is taken, the electricity consumption of AI will lead to fossil-fuel or nuclear power stations running for longer – at the expense of climate protection and the energy transition.",
+   "locator": "AlgorithmWatch topic page, Nov 24, 2025",
+   "comment": "Also gives IEA and German grid figures (data centres 1.5% of global and over 4% of German electricity).",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

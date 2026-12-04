@@ -1,0 +1,72 @@
+{
+ "doc_id": "D_IDAIS_LONDON",
+ "bibliographic": {
+  "title": "IDAIS-London statement on AI-enabled cyberattack and biological misuse",
+  "authors": "Andrew Yao; Yoshua Bengio; Yaqin Zhang; Stuart Russell; Craig Mundie; Fu Ying; Xue Lan; Max Tegmark; et al. (incl. Shanghai AI Lab, Concordia AI)",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "April 2026: non-state actors to gain state-level cyber capabilities within a year; asks US and China to coordinate; delayed release especially for frontier open-weight models",
+ "key_findings": [
+  {
+   "finding": "Imminent cyber threat",
+   "quote": "with minimal capacity will gain access to certain state-level cyberattack capabilities within the next year, creating unprecedented risks to critical infrastructure and national security.",
+   "locator": "'AI-Enabled Cyberattacks Are an Imminent Threat', para. 1"
+  },
+  {
+   "finding": "Already happening",
+   "quote": "AI-enabled cyberattacks are already upon us, and significant damage is likely in the coming year.",
+   "locator": "Closing paragraph"
+  },
+  {
+   "finding": "US and China singled out",
+   "quote": "Leading AI jurisdictions have a particular responsibility for coordination. This includes the US and China in particular, as well as other jurisdictions with significant AI development, deployment, and evaluation capabilities.",
+   "locator": "Introduction"
+  },
+  {
+   "finding": "Open-weight releases need delay because irreversible",
+   "quote": "Such delays are not necessarily permanent; they create space for risk evaluation and remediation, and are particularly important for frontier open-weight releases, which are irreversible.",
+   "locator": "Cyber priorities: pre-deployment testing"
+  },
+  {
+   "finding": "Binding thresholds, not voluntary commitments",
+   "quote": "Governments and developers should jointly establish frontier cyber capability thresholds that trigger pre-deployment testing and delayed release, codified through a legal compact rather than voluntary commitments alone.",
+   "locator": "Cyber priorities: pre-deployment testing"
+  },
+  {
+   "finding": "Open-weight safeguards fragile",
+   "quote": "Current model-level safeguards—particularly for open-weight models—are fragile and routinely bypassed.",
+   "locator": "'AI-Enabled Biological Misuse'"
+  },
+  {
+   "finding": "Bio uplift",
+   "quote": "Frontier AI systems are outperforming PhD-level experts on tasks relevant to pathogen design, putting lower-level biological capabilities within reach of non-experts.",
+   "locator": "Introduction"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K15",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Such delays are not necessarily permanent; they create space for risk evaluation and remediation, and are particularly important for frontier open-weight releases, which are irreversible.",
+   "locator": "cyber recommendations",
+   "comment": "Wants delayed release of frontier open-weight models above cyber thresholds and calls open-weight safeguards 'fragile and routinely bypassed', the restrictive side of the split.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K31",
+   "camp_id": "C12",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Governments and developers should jointly establish frontier cyber capability thresholds that trigger pre-deployment testing and delayed release, codified through a legal compact rather than voluntary commitments alone.",
+   "locator": "cyber recommendations",
+   "comment": "The note's 'legal compact rather than voluntary commitments alone' is verbatim; for bio it adds tiered oversight 'so consequential judgements are not left to developers alone'. Scope is cyber and bio misuse.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-china"
+}

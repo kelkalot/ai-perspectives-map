@@ -1,0 +1,52 @@
+{
+ "doc_id": "D_OPENAI_OSTP_2025",
+ "bibliographic": {
+  "title": "OpenAI Response to OSTP/NSF RFI on the Development of an Artificial Intelligence (AI) Action Plan",
+  "authors": "Chris Lehane",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "OpenAI (13 Mar 2025): voluntary federal partnership in exchange for 'preemption from state-based regulations that focus on frontier model security (e.g., CA SB 1047)'; '781 and counting' state AI bills",
+ "key_findings": [
+  {
+   "finding": "Section 1 is titled 'Preemption'; proposes relief for developers from state AI bills in exchange for voluntary federal partnership",
+   "quote": "1. Preemption: Ensuring the Freedom to Innovate",
+   "locator": "p. 6"
+  },
+  {
+   "finding": "Liability protections including preemption of state frontier-model rules for participating companies (quote limited to one line: see notes on this PDF)",
+   "quote": "companies with liability protections including preemption from state-based",
+   "locator": "p. 6"
+  },
+  {
+   "finding": "Acknowledges that preemption needs Congress",
+   "quote": "Federal preemption over existing or prospective state",
+   "locator": "p. 6 footnote 5"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K32",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "At the same time, the strategy would use export controls to protect America's AI lead, including by making updates to the AI diffusion rule.",
+   "locator": "pdf p. 5",
+   "comment": "OpenAI: export controls as a tool to protect the US lead (with a modified diffusion rule); weaker than Amodei, no claim they already work.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K23",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Create a sandbox for American start-ups, and provide participating companies with liability protections including preemption from state-based regulations that focus on frontier model security (e.g., CA SB 1047).",
+   "locator": "p. 6, section 1 'Preemption: Ensuring the Freedom to Innovate' (quote spans footnote 5)",
+   "comment": "OpenAI is the pro-preemption member of the split, though its version is preemption granted to companies that join a voluntary federal partnership rather than a blanket preemption.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-a"
+}

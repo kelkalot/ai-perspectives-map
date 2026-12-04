@@ -1,0 +1,104 @@
+{
+  "doc_id": "D_EPOCH_2030",
+  "bibliographic": {
+    "title": "Can AI scaling continue through 2030?",
+    "authors": "Jaime Sevilla, Tamay Besiroglu, Ben Cottier, Josh You, Edu Roldán, Pablo Villalobos, Ege Erdil",
+    "date": "2024-08-20 (datePublished in the page's HTML metadata; the visible citation gives only '(2024)')",
+    "venue": "Epoch AI website (epoch.ai/publications/can-ai-scaling-continue-through-2030)",
+    "notes": "The page title is 'Can AI scaling continue through 2030?'. The authors are Jaime Sevilla, Tamay Besiroglu, Ben Cottier, Josh You, Edu Roldán, Pablo Villalobos and Ege Erdil (page citation: 'Jaime Sevilla et al. (2024)'), dated 20 Aug 2024. The page's own citation gives the URL epoch.ai/publications/can-ai-scaling-continue-through-2030. Its headline result: 2e29 FLOP training runs are likely feasible by 2030; power binds first, then chip manufacturing; data (6e28-2e32 FLOP) and latency (3e30-1e32 FLOP) bind later. The page gives no compute-stock growth figure; it uses training compute growth of about 4x per year (4.1x/year in note 36). The page is inconsistent in two places: the summary says data allows '400 trillion to 20 quadrillion tokens' while the data section says '450 trillion to 23 quadrillion tokens'; the summary says chips allow runs '5,000 to 300,000 times larger than GPT-4' while the chip section says '5,000 to 250,000'. The archived text has no figures, which are interactive."
+  },
+  "abstract": "We investigate four constraints to scaling AI training: power, chip manufacturing, data, and latency. We predict 2e29 FLOP runs will be feasible by 2030.",
+  "key_findings": [
+    {
+      "finding": "Training runs of about 2e29 FLOP (roughly 10,000x GPT-4, the same jump as GPT-2 to GPT-4) are likely technically feasible by 2030.",
+      "quote": "our analysis suggests that training runs of around 2e29 FLOP are likely possible by 2030",
+      "locator": "Introduction (Bottom line)"
+    },
+    {
+      "finding": "Power is the constraint most likely to bind first, followed by chip manufacturing capacity.",
+      "quote": "The constraint likely to bind first is power, followed by the capacity to manufacture enough chips.",
+      "locator": "Introduction (Bottom line)"
+    },
+    {
+      "finding": "Power: a geographically distributed US network could draw 2-45 GW, supporting runs of 2e28-2e30 FLOP (single 1-5 GW campuses support 1e28-3e29 FLOP).",
+      "quote": "Given current projections of US data center expansion, a US distributed network could likely accommodate 2 to 45 GW, which assuming sufficient inter-data center bandwidth would support training runs from 2e28 to 2e30 FLOP.",
+      "locator": "Introduction (Power constraints)"
+    },
+    {
+      "finding": "Chips: GPU production is projected to grow 30-100% per year through 2030; the median projection is 100M H100-equivalents available for training, enough for a 9e29 FLOP run (range 20M-400M, i.e. 1e29-5e30 FLOP).",
+      "quote": "Our projections indicate that GPU production through 2030 is expected to expand between 30% to 100% per year, aligning with CoWoS packaging and HBM production growth rates.",
+      "locator": "Chip manufacturing capacity"
+    },
+    {
+      "finding": "Chips: median estimate of capacity for 100M H100-equivalent GPUs dedicated to training, powering a 9e29 FLOP run.",
+      "quote": "there is likely to be enough capacity for 100M H100-equivalent GPUs to be dedicated to training to power a 9e29 FLOP training run",
+      "locator": "Introduction (Chip manufacturing capacity)"
+    },
+    {
+      "finding": "Data: including multimodal data, 400 trillion to 20 quadrillion effective tokens will be available by 2030, allowing 6e28-2e32 FLOP runs (the data section itself says 450 trillion to 23 quadrillion).",
+      "quote": "we estimate the equivalent of 400 trillion to 20 quadrillion tokens available for training by 2030, allowing for 6e28 to 2e32",
+      "locator": "Introduction (Data scarcity)"
+    },
+    {
+      "finding": "Latency wall: cumulative latency on modern GPU setups caps training runs at 3e30-1e32 FLOP.",
+      "quote": "We estimate that cumulative latency on modern GPU setups would cap training runs at 3e30 to 1e32 FLOP.",
+      "locator": "Introduction (Latency wall)"
+    },
+    {
+      "finding": "Taken together, the constraints would let the historical 4x/year scaling trend continue uninterrupted until 2030.",
+      "quote": "This would represent a roughly 10,000-fold scale-up relative to current models, and it would mean that the historical trend of scaling could continue uninterrupted until 2030",
+      "locator": "What constraint is the most limiting?"
+    },
+    {
+      "finding": "The cluster for a 2e29 FLOP run would cost on the order of hundreds of billions of dollars.",
+      "quote": "The price tag of the cluster needed for such a training run will be on the order of hundreds of billions of dollars.",
+      "locator": "Will labs attempt to scale to these new heights?"
+    },
+    {
+      "finding": "Spending on training runs has been growing about 2.5x per year.",
+      "quote": "a scaling-focused view of AI development that has resulted in the amount of spending on training runs growing by around 2.5x/year",
+      "locator": "Will labs attempt to scale to these new heights?"
+    },
+    {
+      "finding": "The analysis is about technical feasibility only; whether labs actually scale this far depends on willingness to invest hundreds of billions, which is out of scope.",
+      "quote": "Whether AI developers will actually pursue this level of scaling depends on their willingness to invest hundreds of billions of dollars in AI expansion over the coming years.",
+      "locator": "Introduction"
+    },
+    {
+      "finding": "Conclusion: the constraints still permit 4x/year scaling through the decade, but present major challenges.",
+      "quote": "Overall, these constraints still permit AI labs to scale at 4x/year through this decade, but these present major challenges that will need to be addressed to continue progress.",
+      "locator": "Conclusion"
+    }
+  ],
+  "positions_check": [
+    {
+      "claim_id": "K02",
+      "camp_id": "C1",
+      "current_stance": "supports",
+      "verdict": "partly",
+      "quote": "This would represent a roughly 10,000-fold scale-up relative to current models, and it would mean that the historical trend of scaling could continue uninterrupted until 2030",
+      "locator": "What constraint is the most limiting?",
+      "comment": "The report establishes that power, chips, data and latency allow the compute trend (~4x/year) to continue to 2030, but it is a feasibility analysis: it says whether labs scale depends on investment (out of scope) and only suggests capability gains ('we might see advances'), so it supports the parenthetical of K02 rather than a prediction that the capability trend will continue."
+    },
+    {
+      "claim_id": "K18",
+      "camp_id": "C1",
+      "current_stance": "supports",
+      "verdict": "partly",
+      "quote": "For LLMs, compute scaling likely accounts for the majority of pre-training performance gains . Post-training techniques can add substantial but highly variable improvements , depending on the specific method and domain. When considering both, the relative importance of compute scaling becomes less clear.",
+      "locator": "Notes (note 1)",
+      "comment": "The intro says compute growth 'accounts for a significant portion of AI performance improvements' and training compute grows ~4x/year (4.1x/year, note 36), but note 1 hedges that compute's relative importance is 'less clear' once post-training is counted; the document gives no compute-stock growth figure."
+    }
+  ],
+  "additional_stances": [],
+  "funding_ack": "",
+  "author_affiliations": [
+    {"name": "Jaime Sevilla", "affiliation": "co-founder and Chief Executive Officer of Epoch AI (About the authors; current bio at fetch time)"},
+    {"name": "Tamay Besiroglu", "affiliation": "co-founded Epoch AI, research advisor; left Epoch to co-lead Mechanize (About the authors)"},
+    {"name": "Ben Cottier", "affiliation": "senior researcher at Epoch AI (About the authors)"},
+    {"name": "Josh You", "affiliation": "researcher who collects and analyzes data on AI systems (About the authors; Epoch AI implied)"},
+    {"name": "Edu Roldán", "affiliation": "software engineer at Epoch AI (About the authors)"},
+    {"name": "Pablo Villalobos", "affiliation": "bio prints no affiliation (About the authors)"},
+    {"name": "Ege Erdil", "affiliation": "former researcher at Epoch AI (About the authors)"}
+  ]
+}

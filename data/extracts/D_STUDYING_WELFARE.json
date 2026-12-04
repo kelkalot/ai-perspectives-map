@@ -1,0 +1,67 @@
+{
+ "doc_id": "D_STUDYING_WELFARE",
+ "bibliographic": {
+  "title": "Studying AI Welfare Empirically",
+  "authors": "Long; Sebo; Butlin; Plunkett; Campbell; Beasley; Saad; Sims",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Jul 2026 Eleos/CMEP methods report: how to assess consciousness, sentience and agency in models, instances and personas; six principles, including independence from AI companies.",
+ "key_findings": [
+  {
+   "finding": "Six principles for the field",
+   "quote": "AI welfare research should be probabilistic, pluralistic, thoughtfully targeted, ethically conducted, transparently reported, and informed by research independent of AI companies.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Claims empirical tractability",
+   "quote": "The science is young, but rigorous empirical work is both possible and necessary.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Expert forecast cited",
+   "quote": "In Caviola and Saad (2025), the median participant assigned 20% probability to digital minds being created by 2030 and 50% probability to digital minds being created by 2050",
+   "locator": "Introduction, p. 4, n. 3"
+  },
+  {
+   "finding": "Mismatch problem for behavioural evidence",
+   "quote": "for a given behavior that both a biological organism and an AI system exhibit, there may be a mismatch between the internal states or properties causing the behavior in each entity.",
+   "locator": "Part I, section 3.1.2, p. 16"
+  },
+  {
+   "finding": "Introspection evidence, with caveats",
+   "quote": "Lindsey (2025) presents evidence that is indicative of capacities like introspection, metacognition, and control over internal states—although “highly unreliable and context-dependent” in various respects.",
+   "locator": "Part II, section 2.3.2, p. 54"
+  },
+  {
+   "finding": "Independence principle",
+   "quote": "The sixth and final principle is that AI welfare research should aim to incorporate input from experts independent of the organizations that develop and deploy AI systems.",
+   "locator": "Conclusion, p. 58"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K09",
+   "camp_id": "C14",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "For instance, many LLMs can discuss abstract laws and principles, deliberate about evidence, reason, and justification, and critically assess their own outputs.",
+   "locator": "Part II, 2.3.2, p. 54",
+   "comment": "Evidence of deliberation and self-critique offered for rational agency, with introspection 'highly unreliable and context-dependent' (p. 55); it does not address planning or whether LLM reasoning generalizes in a principled way.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K38",
+   "camp_id": "C14",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "In that report, we made three recommendations: 1) Acknowledge that AI welfare is a serious issue, 2) Assess AI systems for welfare-relevant features, and 3) Prepare policies for treating AI systems appropriately.",
+   "locator": "Introduction, p. 4",
+   "comment": "Also: 'lower-cost protections might be warranted even under significant uncertainty' (p. 8). On independence the text says research 'should aim to incorporate input from experts independent' of developers (p. 58), softer than the note's 'insist assessors be independent'.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-welfare"
+}

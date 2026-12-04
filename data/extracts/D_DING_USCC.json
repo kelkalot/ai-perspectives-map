@@ -1,0 +1,72 @@
+{
+ "doc_id": "D_DING_USCC",
+ "bibliographic": {
+  "title": "China's Challenges and Capabilities in Human Capital for General-Purpose Technologies (testimony before the US-China Economic and Security Review Commission)",
+  "authors": "Ding",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Diffusion counter-view: judge national AI power by diffusion capacity, not innovation; China ranks 13.8 on innovation indicators but 47.2 on diffusion",
+ "key_findings": [
+  {
+   "finding": "Diffusion over innovation",
+   "quote": "estimates of China’s S&T capabilities should give greater weight to its diffusion capacity, or its ability to spread and adopt innovations, after their initial inception, across productive processes.",
+   "locator": "Sec. I; PDF p. 1"
+  },
+  {
+   "finding": "Diffusion deficit defined",
+   "quote": "a “diffusion deficit” characterizes situations when a state has a strong innovation capacity but weak diffusion capacity, which suggests that it is less likely to sustain its rise than innovation-centric assessments depict.",
+   "locator": "Sec. I; PDF p. 3"
+  },
+  {
+   "finding": "Innovation-centric bias in Washington",
+   "quote": "the U.S.-China Economic and Security Review Commission’s 2022 report to Congress mentions “innovation” 146 times. The term “diffusion” appears just twice.",
+   "locator": "Sec. II; PDF p. 3"
+  },
+  {
+   "finding": "China 13.8 vs 47.2",
+   "quote": "averaging China’s global ranking on indicators for innovation capacity gives an average of 13.8. However, if the same exercise is conducted using diffusion capacity indicators, China’s average ranking drops to 47.2.",
+   "locator": "Sec. II; PDF p. 4"
+  },
+  {
+   "finding": "AI education depth",
+   "quote": "China was home to only 29 universities that met this standard; the U.S. accounted for 159 such universities.",
+   "locator": "Sec. III; PDF p. 5"
+  },
+  {
+   "finding": "Keep calm",
+   "quote": "First, keep calm and avoid overhyping China’s S&T capabilities. My research suggests that the U.S.’s lead in S&T capabilities over China should endure.",
+   "locator": "Sec. IV; PDF p. 6"
+  },
+  {
+   "finding": "Invest in diffusion, not only frontier talent",
+   "quote": "In the context of general-purpose technologies such as AI, policies directed at broadening the AI talent base, such as by further supporting community colleges in developing the AI workforce, may be just as, if not more, important as producing the best and brightest AI experts.",
+   "locator": "Sec. IV; PDF p. 7"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K29",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "As a result, diffusion capacity indicators can be better predictors of a state's long-term growth trajectory than innovation capacity indicators.",
+   "locator": "Sec. I, p. 2",
+   "comment": "General argument about technologies and national growth (diffusion over innovation, 'uncertain, protracted pathway' to productivity); not specific to AI's productivity effect or to organizational systems versus model capability.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K33",
+   "camp_id": "C10",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "In this testimony, the main point I aim to convey is that estimates of China's S&T capabilities should give greater weight to its diffusion capacity, or its ability to spread and adopt innovations, after their initial inception, across productive processes.",
+   "locator": "Introduction / Sec. I, p. 1",
+   "comment": "Ding's diffusion-over-innovation thesis for national S&T power, applied to general-purpose technologies including AI (2023 testimony).",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-natsec"
+}

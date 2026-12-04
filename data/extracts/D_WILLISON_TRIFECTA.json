@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_WILLISON_TRIFECTA",
+ "bibliographic": {
+  "title": "The lethal trifecta for AI agents: private data, untrusted content, and external communication",
+  "authors": "Willison",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Practitioner's statement of why tool-using agents are exploitable by prompt injection and why no guardrail reliably prevents it",
+ "key_findings": [
+  {
+   "finding": "The trifecta",
+   "quote": "If your agent combines these three features, an attacker can easily trick it into accessing your private data and sending it to that attacker.",
+   "locator": "opening"
+  },
+  {
+   "finding": "Instruction source not distinguished",
+   "quote": "LLMs are unable to reliably distinguish the importance of instructions based on where they came from.",
+   "locator": "The problem is that LLMs follow instructions in content"
+  },
+  {
+   "finding": "No reliable prevention",
+   "quote": "Here’s the really bad news: we still don’t know how to 100% reliably prevent this from happening.",
+   "locator": "Guardrails won’t protect you"
+  },
+  {
+   "finding": "95% is failing",
+   "quote": "but in web application security 95% is very much a failing grade.",
+   "locator": "Guardrails won’t protect you"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

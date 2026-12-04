@@ -1,0 +1,77 @@
+{
+ "doc_id": "D_PALANTIR_OSTP_2025",
+ "bibliographic": {
+  "title": "Palantir Comments on Development of an Artificial Intelligence Action Plan (response to OSTP/NSF RFI, Document 2025-02305)",
+  "authors": "Palantir Technologies",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Palantir's AI policy platform (15 Mar 2025): robust chip export controls against China, AI in command and control, 1% of every agency budget for AI, values-based AI race with allies",
+ "key_findings": [
+  {
+   "finding": "Palantir describes its mission in national terms",
+   "quote": "At Palantir, we see our work as a duty and privilege: to support the United States of America, its vital national interests, and the civilization of which it is a part.",
+   "locator": "p. 1"
+  },
+  {
+   "finding": "Export controls to keep advanced chips from China are crucial to the US edge",
+   "quote": "the United States must continue to implement and enforce robust export control policies to prevent the most advanced AI chips from reaching China, a measure crucial for maintaining America's competitive edge in AI development and national security",
+   "locator": "p. 11"
+  },
+  {
+   "finding": "Wants AI-powered tools to detect chip smuggling through third countries",
+   "quote": "it is essential to develop and deploy advanced software technology capable of detecting and preventing smuggling through third-party countries and companies",
+   "locator": "p. 12"
+  },
+  {
+   "finding": "Success needs deployment infrastructure as well as frontier capability",
+   "quote": "America’s success depends not only on continuing to develop cutting-edge technologies of increasing power and sophistication, but also on building and maintaining the critical infrastructure necessary to ensure operational precision in their many applications",
+   "locator": "p. 5"
+  },
+  {
+   "finding": "Proposes that 1% of every agency budget go to AI",
+   "quote": "the Trump Administration should set as a goal that 1% of every agency budget be spent on AI modernization efforts.",
+   "locator": "p. 8"
+  },
+  {
+   "finding": "Cites Project Maven to argue for AI in military command and control",
+   "quote": "AI has already proven crucial to this endeavor, as evidenced by the success of programs like Project Maven.",
+   "locator": "p. 9"
+  },
+  {
+   "finding": "Frames the AI race as a contest of values as well as technology",
+   "quote": "The AI race is as much a competition for the elevation of values and first principles as it is a critical contest for technological supremacy.",
+   "locator": "p. 12"
+  },
+  {
+   "finding": "Wants government pre-release testing for agency AI systems (performance, not frontier risk)",
+   "quote": "the Administration should prioritize establishing dedicated T&E capabilities for AI systems that are able to validate performance prior to general release and assist with ongoing monitoring to track performance in operational use.",
+   "locator": "p. 5"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K33",
+   "camp_id": "C10",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "America’s success depends not only on continuing to develop cutting-edge technologies of increasing power and sophistication, but also on building and maintaining the critical infrastructure necessary to ensure operational precision in their many applications",
+   "locator": "",
+   "comment": "Row is a split; Palantir sits between Ding/RAND and Aschenbrenner.",
+   "checked_by": "g-missing-b"
+  },
+  {
+   "claim_id": "K32",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "the United States must continue to implement and enforce robust export control policies to prevent the most advanced AI chips from reaching China, a measure crucial for maintaining America's competitive edge in AI development and national security",
+   "locator": "",
+   "comment": "",
+   "checked_by": "g-missing-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-missing-b"
+}

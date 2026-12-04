@@ -1,0 +1,52 @@
+{
+ "doc_id": "D_BROOKS_2026",
+ "bibliographic": {
+  "title": "Predictions Scorecard, 2026 January 01",
+  "authors": "Brooks",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Eighth annual scorecard of Brooks's 2018 predictions plus five 10-year predictions; dog-level robot 'NET 2048'; LLMs need 'boxing in'",
+ "key_findings": [
+  {
+   "finding": "Dog-level robot no earlier than 2048",
+   "quote": "This is so much harder than most people imagine it to be--many think we are already there; I say we are not at all there.",
+   "locator": "Predictions table: 'A robot that seems as intelligent, as attentive, and as faithful, as a dog.' NET 2048"
+  },
+  {
+   "finding": "LLMs learn word distributions, not facts",
+   "quote": "What they have learned is not facts about the world but instead a probability distribution of what word is most likely to come next given the question and the words so far produced in response.",
+   "locator": "New predictions > LLMs"
+  },
+  {
+   "finding": "LLMs must be boxed in",
+   "quote": "They will be surrounded by lots of mechanism to keep them boxed in, and those mechanisms, not yet invented for most applications, will be where the arms races occur.",
+   "locator": "My NEW PREDICTIONS, no. 5"
+  },
+  {
+   "finding": "Humanoid dexterity",
+   "quote": "Deployable dexterity will remain pathetic compared to human hands beyond 2036.",
+   "locator": "My NEW PREDICTIONS, no. 3"
+  },
+  {
+   "finding": "Conversational agent with long-term context: too optimistic",
+   "quote": "If we are to do this with LLMs we will need to come up with a side mechanism beyond the token buffer--some form of episodic memory, and probably continuous model updating.",
+   "locator": "Predictions table, 20260101 comment"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K08",
+   "camp_id": "C4",
+   "current_stance": "disputes",
+   "verdict": "partly",
+   "quote": "A robot that seems as intelligent, as attentive, and as faithful, as a dog. NET 2048 This is so much harder than most people imagine it to be--many think we are already there; I say we are not at all there.",
+   "locator": "Robotics, AI and ML predictions table",
+   "comment": "NET 2048 is as the note says, but Brooks dates embodied robot intelligence (also mouse-level ongoing existence NET 2030), not transformative AI in general.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

@@ -1,0 +1,82 @@
+{
+ "doc_id": "D_TONER_DISTILLATION",
+ "bibliographic": {
+  "title": "Testimony before the U.S. Senate Committee on the Judiciary, \"Stealth Stealing: China's Ongoing Theft of U.S. Innovation\"",
+  "authors": "Toner",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Distillation is real but not the main driver of Chinese fast-following; protect weights and the full IP pipeline; frontier labs need transparency to government",
+ "key_findings": [
+  {
+   "finding": "Distillation evidence",
+   "quote": "There is strong evidence that Chinese AI companies are employing distillation techniques in order to extract capabilities from American AI models in order to advance their own research and development (R&D).",
+   "locator": "Key takeaways; PDF p. 1"
+  },
+  {
+   "finding": "Scale of reported distillation",
+   "quote": "The most detailed report (from Anthropic) describes three different Chinese firms (DeepSeek, Moonshot AI, and MiniMax) using over 24,000 accounts for over 16 million interactions that Anthropic judged to be distillation attempts.",
+   "locator": "What is AI Distillation?; PDF p. 3"
+  },
+  {
+   "finding": "Chinese progress is not only theft",
+   "quote": "Chinese AI scientists and engineers are genuinely innovative; making policy on the assumption that Chinese advances rest solely on theft would be mistaken.",
+   "locator": "Key takeaways; PDF p. 2"
+  },
+  {
+   "finding": "Weights are the crown jewels",
+   "quote": "the weights of frontier models are broadly considered the highest priority type of intellectual property for frontier AI companies to protect.",
+   "locator": "IP Vulnerabilities in the U.S. AI Pipeline; PDF p. 4"
+  },
+  {
+   "finding": "Lab CEOs' AGI timelines",
+   "quote": "The CEOs of these companies claim that this goal will likely be reached within the next 2-5 years",
+   "locator": "An Aside: The Importance of Visibility; PDF p. 6"
+  },
+  {
+   "finding": "Takes timelines seriously without endorsing them",
+   "quote": "Even if their projected timelines are overly optimistic, it is not an exaggeration to say that this level of AI would reshape the economy, upend the political system, and transform the international order.",
+   "locator": "An Aside: The Importance of Visibility; PDF p. 6"
+  },
+  {
+   "finding": "Transparency as minimal approach",
+   "quote": "there is broad agreement among AI policy experts with widely varying political views that transparency and disclosure requirements are a minimal, light-touch approach that should be pursued.",
+   "locator": "An Aside: The Importance of Visibility; PDF p. 7"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K08",
+   "camp_id": "C10",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "The CEOs of these companies claim that this goal will likely be reached within the next 2-5 years,10 a view shared by top researchers and engineers both inside and outside of these companies.",
+   "locator": "p. 6",
+   "comment": "Reports the 2-5 year AGI claim as shared by researchers and adds 'Even if their projected timelines are overly optimistic' this level of AI would reshape the economy: credible but uncertain, as the note says.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K30",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Frontier AI companies are increasingly relying on their own (sometimes unreleased) AI models to automate their own work.",
+   "locator": "p. 8",
+   "comment": "Says companies increasingly use their models to automate their own work but asks for data on 'the extent to which AI is in fact accelerating research'; no measured acceleration, as the note says.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K34",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "A 2024 RAND analysis found that there were many areas where frontier AI companies could immediately improve their security, and that there was also a need for significant investments over the longer term to increase their capacity to resist more sophisticated attacks.",
+   "locator": "p. 6",
+   "comment": "Says US labs are vulnerable to intrusions and insider threats and need long-term investment; does not say they cannot currently resist a top-priority nation-state operation.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-natsec"
+}

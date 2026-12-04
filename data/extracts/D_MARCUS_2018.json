@@ -1,0 +1,38 @@
+{
+  "doc_id": "D_MARCUS_2018",
+  "bibliographic": {
+    "title": "Deep Learning: A Critical Appraisal",
+    "authors": "Gary Marcus",
+    "date": "not printed on the document; the acknowledgement refers to comments supplied 'at the close of 2017'; arXiv id 1801.00631 indicates January 2018",
+    "venue": "arXiv:1801.00631 (not printed in the archived text)",
+    "notes": "The paper prints the affiliation 'Departments of Psychology and Neural Science, New York University'. It is a ten-point critique of deep learning. It predates GPT-2 and transformer LLMs: its critique targets deep learning as of 2017 and is hedged 'thus far' in every heading of section 3, so apart from its in-principle extrapolation argument it is not evidence about 2025-era systems. The acknowledgement thanks François Chollet for comments, and the paper opens with a Chollet epigraph."
+  },
+  "abstract": "Although deep learning has historical roots going back decades, neither the term “deep learning” nor the approach was popular just over five years ago, when the field was reignited by papers such as Krizhevsky, Sutskever and Hinton’s now classic 2012 (Krizhevsky, Sutskever, & Hinton, 2012) deep net model of Imagenet. What has the field discovered in the five subsequent years? Against a background of considerable progress in areas such as speech recognition, image recognition, and game playing, and considerable enthusiasm in the popular press, I present ten concerns for deep learning, and suggest that deep learning must be supplemented by other techniques if we are to reach artificial general intelligence.",
+  "key_findings": [
+    {"finding": "Marcus lists ten concerns and argues deep learning must be supplemented by other techniques to reach AGI.", "quote": "I present ten concerns for deep learning, and suggest that deep learning must be supplemented by other techniques if we are to reach artificial general intelligence.", "locator": "Abstract"},
+    {"finding": "He suggests deep learning may be approaching a wall.", "quote": "Yet deep learning may well be approaching a wall, much as I anticipated earlier, at beginning of the resurgence (Marcus, 2012)", "locator": "1. Is deep learning approaching a wall?"},
+    {"finding": "The central limitation is the lack of a general way to generalize outside the training space, which he says calls for different kinds of solutions.", "quote": "As yet there is no general solution within deep learning to the problem of generalizing outside the training space. And it is for that reason, more than any other, that we need to look to different kinds of solutions if we want to reach artificial general intelligence.", "locator": "3.11 Discussion"},
+    {"finding": "Deep learning is said to excel at closed-end classification when data are plentiful and test resembles training.", "quote": "The technique excels at solving closed-end classification problems, in which a wide range of potential signals must be mapped onto a limited number of categories, given that there is enough data available and the test set closely resembles the training set.", "locator": "3.11 Discussion"},
+    {"finding": "Adversarial distractor sentences cut SQuAD reading-comprehension accuracy from a mean of 75% to 36% across sixteen models (Jia and Liang).", "quote": "Across sixteen models, accuracy dropped from a mean of 75% to a mean of 36%.", "locator": "3.2 Deep learning thus far is shallow and has limited capacity for transfer"},
+    {"finding": "He expects the same failures in planning and other domains that need hierarchical structure.", "quote": "Similar issues are likely to emerge in other domains, such as planning and motor control, in which complex hierarchical structure is needed, particular when a system is likely to encounter novel situations.", "locator": "3.3 Deep learning thus far has no natural way to deal with hierarchical structure"},
+    {"finding": "No deep learning system (as of 2017) draws open-ended inferences from real-world knowledge at human-level accuracy.", "quote": "there is, at present, no deep learning system that can draw open-ended inferences based on realworld knowledge with anything like human-level accuracy.", "locator": "3.4 Deep learning thus far has struggled with open-ended inference"},
+    {"finding": "Deep learning is data hungry and often not ideal where data are limited.", "quote": "In problems where data are limited, deep learning often is not an ideal solution.", "locator": "3.1 Deep learning thus far is data hungry"},
+    {"finding": "He proposes hybrid models integrating deep learning with symbolic systems.", "quote": "The right move today may be to integrate deep learning, which excels at perceptual classification, with symbolic systems, which excel at inference and abstraction.", "locator": "5.2 Symbol-manipulation, and the need for hybrid models"},
+    {"finding": "He warns that overhyping AI risks another AI winter.", "quote": "One of the biggest risks in the current overhyping of AI is another AI winter", "locator": "4. Potential risks of excessive hype"},
+    {"finding": "He concludes the concerns persist despite advances in data and compute.", "quote": "many of these concerns remain valid, despite major advances in specific domains like speech recognition, machine translation, and board games, and despite equally impressive advances in infrastructure and the amount of data and compute available.", "locator": "6. Conclusions"},
+    {"finding": "The paper's epigraph quotes François Chollet (Google, 18 December 2017) saying deep learning hit diminishing returns in vision and speech.", "quote": "For most problems where deep learning has enabled transformationally better solutions (vision, speech), we've entered diminishing returns territory in 2016-2017.", "locator": "Epigraph, p. 2"}
+  ],
+  "positions_check": [
+    {"claim_id": "K09", "camp_id": "C4", "current_stance": "disputes", "verdict": "partly",
+     "quote": "As yet there is no general solution within deep learning to the problem of generalizing outside the training space. And it is for that reason, more than any other, that we need to look to different kinds of solutions if we want to reach artificial general intelligence.",
+     "locator": "3.11 Discussion",
+     "comment": "Argues that deep learning (as of 2017, pre-GPT) cannot extrapolate beyond its training space and needs symbolic hybrids, partly in principle (his multilayer-perceptron results), but planning appears only as a domain where problems are 'likely to emerge' and autoregressive LLMs are not discussed, so it is not direct evidence about 2025-era LLM reasoning."}
+  ],
+  "additional_stances": [
+    {"claim_id": "K05", "camp_id": "C4", "stance": "qualifies", "quote": "As is so often the case, the patterns extracted by deep learning are more superficial than they initially appear.", "locator": "3.2 Deep learning thus far is shallow and has limited capacity for transfer", "comment": "Drawn from Jia and Liang's SQuAD result (mean accuracy 75% falling to 36% with distractor sentences) and his 'life is not a Kaggle competition' passage: benchmark scores overstate real capability."}
+  ],
+  "funding_ack": "",
+  "author_affiliations": [
+    {"name": "Gary Marcus", "affiliation": "New York University; Departments of Psychology and Neural Science, New York University"}
+  ]
+}

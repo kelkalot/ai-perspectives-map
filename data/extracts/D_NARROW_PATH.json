@@ -1,0 +1,102 @@
+{
+ "doc_id": "D_NARROW_PATH",
+ "bibliographic": {
+  "title": "A Narrow Path: How to secure our future",
+  "authors": "Andrea Miotti; Tolga Bilge; Dave Kasten; James Newport",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "ControlAI's policy blueprint (first ed. Oct 2024, this ed. April 2025): prohibit superintelligence for 20 years via licensing, compute and capability bounds",
+ "key_findings": [
+  {
+   "finding": "Measurement gap (K05/K14)",
+   "quote": "We currently have no ability to predict the intelligence of advanced AIs prior to developing them, and we have incredibly limited methods to accurately measure their competence after development.",
+   "locator": "Executive Summary, PDF p. 3"
+  },
+  {
+   "finding": "Goal of Phase 0",
+   "quote": "With correct execution, the strength of these measures should prevent anyone from developing artificial superintelligence for the next 20 years.",
+   "locator": "Executive Summary, PDF p. 3"
+  },
+  {
+   "finding": "No metrology of intelligence",
+   "quote": "we have neither a general predictive theory, nor a standard metrology",
+   "locator": "Phase 0 Conditions, PDF p. 11"
+  },
+  {
+   "finding": "Open source prohibited for licensed models (K15)",
+   "quote": "any new model or application that is captured by the licensing regime must not be open sourced",
+   "locator": "Policy 5 licensing, PDF p. 38"
+  },
+  {
+   "finding": "First prohibition",
+   "quote": "Prohibit the development of Artificial Superintelligence",
+   "locator": "Phase 0 policy list"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K14",
+   "camp_id": "C8",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Following a successful training run, the regulator would deploy a battery of appropriate tests to ensure the licensing requirements are met, with models that passed these tests being approved for direct commercial applications.",
+   "locator": "Training Licensing, pdf p. 35",
+   "comment": "Regulator's tests gate deployment, after a pre-training licence with safety cases: the note's qualified stance.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K35",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Given the extinction risk posed by artificial superintelligence, it is necessary to establish a guiding policy principle that prohibits the development of artificial superintelligence in a clear and unequivocal manner, at the national and international level.",
+   "locator": "Phase 0, policy 1, pdf p. 17",
+   "comment": "To be lifted only once there is robust scientific understanding, working controls and international institutions.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K41",
+   "camp_id": "C8",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "We advocate for multiple proxies in order to only limit and constrain the most dangerous part of AI. If countries solely focus on a single proxy - compute for example -, the limitations on this proxy will end up prohibitively strong, to ensure sufficient safety margins.",
+   "locator": "pdf p. 12",
+   "comment": "Warns against compute alone, as the note says; yet its own training licence starts at 10^25 FLOP plus benchmarks (pdf pp. 32, 35).",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K42",
+   "camp_id": "C8",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "The Executive Board, analogous to the UN Security Council, would consist of representatives of major member states and supranational organizations, which would all be permanent members with vetoes on decisions taken by the Executive Board, as well as non-permanent representatives elected by a two-thirds majority of the Council.",
+   "locator": "IASC Organizational Structure, pdf p. 51",
+   "comment": "New treaty bodies with 'broad support across the international community' (pdf p. 44); the Council has one representative per member state, but the text does not say votes are equal.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K24",
+   "camp_id": "C8",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "Importantly, there are catastrophic and extinction level risks regardless of the technical design, business models, or nationalities of those developing artificial superintelligence.",
+   "locator": "The Problem, pdf p. 7",
+   "comment": "ControlAI: who builds ASI does not change the risk, and it calls for a US-China treaty; it does not discuss ceding the US lead. Agrees with MIRI.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K36",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "We do not know how to control AI vastly more powerful than us. Should attempts to build superintelligence succeed, this would risk our extinction as a species.",
+   "locator": "p. 3 (introduction)",
+   "comment": "Paired with the preceding sentences that companies are investing to create superintelligence, this states that the problem is unsolved while the systems are being built.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-xrisk"
+}

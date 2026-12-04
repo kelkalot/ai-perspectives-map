@@ -1,0 +1,62 @@
+{
+ "doc_id": "D_GCG_GSRAI_2026",
+ "bibliographic": {
+  "title": "Global State of Responsible AI Report 2026 (companion to the Global Index on Responsible AI, 2nd edition)",
+  "authors": "Leah Junck; Rachel Adams; Fola Adeleke; Selamawit Engida Abdella; Ayantola Alayande; Zainab Chirwa; Sharon Essilfie; Ana Florido; Mark Gaffley; Nicolás Grossman; Jayeola Gbenga",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Evidence from 135 countries (GIRAI 2026): governments adopt the parts of responsible AI that expand state control and defer labour, environmental and redistributive protections; only 13% of Global South countries have AI labour protections vs 70% in the Global North.",
+ "key_findings": [
+  {
+   "finding": "Labour protections: 13% Global South vs 70% Global North",
+   "quote": "The pattern is more pronounced in the Global South, where 41% of countries have frameworks addressing reskilling and upskilling initiatives, but only 13% that have labour protections. Meanwhile, the Global North has a more balanced landscape with 86% having frameworks that speak to reskilling and upskilling, and 70% having labour protections in place.",
+   "locator": "pdf p. 22"
+  },
+  {
+   "finding": "Data work in the Global South is poorly paid and harmful",
+   "quote": "They therefore tend to approach data work and the gig economy as economic opportunities; yet the work on offer is often low-status, poorly paid, damaging to physical and mental health, and insecure.",
+   "locator": "pdf p. 22"
+  },
+  {
+   "finding": "AI producers in the North, data work in the South",
+   "quote": "Mapping the global flow of data work for AI production reveals that historical socioeconomic and geopolitical inequalities, influenced by colonial and postcolonial relationships have led to the concentration of AI producers in North America and Europe, while data work largely remains concentrated in Global South countries.",
+   "locator": "pdf p. 23"
+  },
+  {
+   "finding": "Environmental harms neglected; <30% of countries act",
+   "quote": "The omission is consequential. The International Energy Agency estimates that data centres consumed around 415 terawatt hours of electricity in 2024 and that consumption could more than double by 2030, with AI the principal driver; the associated water, land and mineral demands fall disproportionately on communities that host the infrastructure but rarely share in its benefits.",
+   "locator": "pdf p. 17"
+  },
+  {
+   "finding": "Funding",
+   "quote": "Both endeavors were supported and funded by the International Development Research Centre (IDRC), and the UK government through its Global Research and Technology Development portfolio, as part of the Artificial Intelligence for Development (AI4D) Programme",
+   "locator": "pdf p. 2"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K43",
+   "camp_id": "C16",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "They therefore tend to approach data work and the gig economy as economic opportunities; yet the work on offer is often low-status, poorly paid, damaging to physical and mental health, and insecure.",
+   "locator": "",
+   "comment": "Adds two more C16 members (GCG, RIA) to Karya and UNDP.",
+   "checked_by": "g-c16"
+  },
+  {
+   "claim_id": "K44",
+   "camp_id": "C16",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "The omission is consequential. The International Energy Agency estimates that data centres consumed around 415 terawatt hours of electricity in 2024 and that consumption could more than double by 2030, with AI the principal driver; the associated water, land and mineral demands fall disproportionately on communities that host the infrastructure but rarely share in its benefits.",
+   "locator": "",
+   "comment": "",
+   "checked_by": "g-c16"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-c16"
+}

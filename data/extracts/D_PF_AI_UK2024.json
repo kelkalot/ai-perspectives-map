@@ -1,0 +1,51 @@
+{
+ "doc_id": "D_PF_AI_UK2024",
+ "bibliographic": {
+  "title": "What does the public think about AI? UK, 2024",
+  "authors": "Jonathan Dupont; Vinous Ali; Amy Price; Seb Wride; Denise Baron",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Public First's July 2024 UK poll (one of four US/UK polls; foreword by the Center for Data Innovation): 47% expect human-level AI by the end of the 2030s; only 21% think building superintelligence is a good idea; 24% put >10% on superintelligence causing extinction within 100 years; 43% put responsible development ahead of staying at the frontier (39%)",
+ "key_findings": [
+  {
+   "finding": "Human-level AI expectations",
+   "quote": "47% of UK residents believe that AI could reach a human level of intelligence by the end of the 2030s, compared to 49% last year.",
+   "locator": "Introduction & Summary, Future"
+  },
+  {
+   "finding": "Superintelligence unpopular",
+   "quote": "Just 21% of UK adults think that trying to create a superintelligence is a good idea, with 40% admitting they were unaware that this was a goal of leading AI labs.",
+   "locator": "Introduction & Summary, Future"
+  },
+  {
+   "finding": "Extinction risk perception",
+   "quote": "Almost a quarter of UK adults (24%) believe that there is a greater than 10% chance that a superintelligence will cause humans to go extinct in the next 100 years.",
+   "locator": "Future, Superintelligence"
+  },
+  {
+   "finding": "Frontier vs responsible development (China framing)",
+   "quote": "39% of UK adults prioritised staying at the frontier, compared to 43% prioritising responsible development",
+   "locator": "Introduction & Summary, Policy"
+  },
+  {
+   "finding": "Only a research ban is unpopular",
+   "quote": "The only policy which more people saw as a bad idea than thought it should be implemented now was banning new research into AI (40%, compared to 17%).",
+   "locator": "Policy"
+  },
+  {
+   "finding": "Support for an international monitoring body",
+   "quote": "68% were in favour of creating an intergovernmental organisation to monitor AI safety and security.",
+   "locator": "Policy"
+  },
+  {
+   "finding": "Unemployment expectations",
+   "quote": "66% of UK adults think it is likely that AI will increase unemployment.",
+   "locator": "Introduction & Summary, Concerns"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-missing-a"
+}

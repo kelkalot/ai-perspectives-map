@@ -1,0 +1,117 @@
+{
+  "doc_id": "D_METR_LIMITS",
+  "bibliographic": {
+    "title": "Clarifying limitations of time horizon",
+    "authors": "Thomas Kwa",
+    "date": "January 22, 2026",
+    "venue": "METR website, Research note (https://metr.org/notes/2026-01-22-time-horizon-limitations/)",
+    "notes": "The page title is 'Clarifying limitations of time horizon'; it was published in 2026 as a 'Research note' by Kwa. Per the page, notes 'have gone through less review than our research posts' and 'do not necessarily reflect the views of METR as a whole', so this is one author's view and not a METR position."
+  },
+  "abstract": "SUMMARY: A research note in which Thomas Kwa, a lead author of METR's 2025 time-horizon paper, sets out the limits of the metric. Time horizon measures how much serial human labor an AI can replace at 50% success, not how long it can work alone. Measurements carry error bars of about 2x in each direction, and horizons differ by orders of magnitude across domains. A 50% horizon does not mean tasks of that length can be delegated, and 80% and 99% horizons are poorly identified with current data. Kwa still stands by the long-run slope (one doubling every 6-7 months) and its extrapolation to a 1-month horizon around 2030, but warns that the ~170-task suite is nearing saturation.",
+  "key_findings": [
+    {
+      "finding": "In the 9 months after the original paper, measured AI time horizons grew about 6x.",
+      "quote": "In the 9 months since the METR time horizon paper (during which AI time horizons have increased by ~6x)",
+      "locator": "Introduction"
+    },
+    {
+      "finding": "Claude Opus 4.5's 50% time horizon is about 4 h 49 min with a 95% CI of 1 h 49 min to 20 h 25 min; error bars have historically been about 2x in each direction.",
+      "quote": "Claude Opus 4.5 has a 50%-time horizon of around 4 hrs 49 mins (95% confidence interval of 1 hr 49 mins to 20 hrs 25 mins)",
+      "locator": "Time horizon is not precise"
+    },
+    {
+      "finding": "Time horizon differs by domain: similar for math, but 40-100x lower for visual computer-use tasks.",
+      "quote": "Applying the same methodology in a follow-up found that time horizons are fairly similar for math, but 40-100x lower for visual computer use tasks, due to eg poor perception.",
+      "locator": "Time horizon differs between domains by orders of magnitude"
+    },
+    {
+      "finding": "Claude 4.5 Sonnet's time horizon on real-world coffee-making is only about 2 minutes.",
+      "quote": "Claude 4.5 Sonnet’s real-world coffee-making time horizon is only ~2 minutes",
+      "locator": "Time horizon differs between domains by orders of magnitude"
+    },
+    {
+      "finding": "Time horizon measures serial human labor replaced at 50% success, not how long an AI can work independently.",
+      "quote": "Rather, it’s the amount of serial human labor they can replace with a 50% success rate. When AIs solve tasks they’re usually much faster than humans.",
+      "locator": "Time horizon is not the length of time AIs can work independently"
+    },
+    {
+      "finding": "A 50% horizon of X hours does not mean tasks under X hours can be delegated, and doubling the horizon does not double automation.",
+      "quote": "Doubling the time horizon does not double the degree of automation.",
+      "locator": "A 50% time horizon of X hours does not mean we can delegate tasks under X hours to AIs."
+    },
+    {
+      "finding": "The 20% and 80% horizons are not estimated independently of the 50% horizon; the 80% horizon was 'kind of an afterthought/robustness check'.",
+      "quote": "We fit a two-parameter logistic model which doesn’t fit the top and bottom of the success curve separately, so improving performance on 20% horizon tasks can lower 80% horizon .",
+      "locator": "20% and 80% time horizons are not fully independent estimates"
+    },
+    {
+      "finding": "Measuring 99% horizons would need about 300 highly diverse tasks in each time bucket.",
+      "quote": "Measuring 99% time horizons would require ~300 highly diverse tasks in each time bucket.",
+      "locator": "Time horizons at 99%+ reliability levels cannot be fit at all"
+    },
+    {
+      "finding": "The author stands by the long-run slope (one doubling every 6-7 months) and its extrapolation to a 1-month (167-hour) horizon around 2030.",
+      "quote": "The most important numbers to estimate were the slope of the long-run trend (one doubling every 6-7 months) and a linear extrapolation of this trend predicting when AIs would reach 1 month / 167 working hours time horizon (2030)",
+      "locator": "Despite these limitations, what conclusions do I still stand by?"
+    },
+    {
+      "finding": "The original suite had only about 170 tasks and now lacks enough tasks of 2+ hours to evaluate future models.",
+      "quote": "The paper had a small number of tasks (only ~170) because we prioritize quality over quantity. The dataset size was originally fine but is now becoming a problem as we lack longer, 2h+ tasks to evaluate future models.",
+      "locator": "Despite these limitations, what conclusions do I still stand by?"
+    },
+    {
+      "finding": "In the AI Futures timelines model, the assumed degree of superexponential growth moves the date of the first Automated Coder between 2028 and 2050.",
+      "quote": "This parameter, “Doubling Difficulty Growth Factor”, can change the date of the first Automated Coder AI between 2028 and 2050.",
+      "locator": "Speculating about the effects of a months- or years-long time horizon is fraught."
+    }
+  ],
+  "positions_check": [
+    {
+      "claim_id": "K03",
+      "camp_id": "C1",
+      "current_stance": "supports",
+      "verdict": "partly",
+      "quote": "Some (reliability-critical and poorly verifiable) tasks require 98%+ success probabilities to be worth automating",
+      "locator": "A 50% time horizon of X hours does not mean we can delegate tasks under X hours to AIs.",
+      "comment": "The note supports the idea that reliability lags 50% capability, but it gives no 80%:50% ratio; the '~5x' comes from D_METR_TH. It also says the 80% horizon is not an independent estimate ('kind of an afterthought/robustness check'), which weakens the 5x figure rather than supporting it."
+    },
+    {
+      "claim_id": "K04",
+      "camp_id": "C1",
+      "current_stance": "qualifies",
+      "verdict": "stated",
+      "quote": "Applying the same methodology in a follow-up found that time horizons are fairly similar for math, but 40-100x lower for visual computer use tasks, due to eg poor perception.",
+      "locator": "Time horizon differs between domains by orders of magnitude",
+      "comment": "The note's numbers are right: math is 'fairly similar' and visual computer use is '40-100x lower'. The note is reporting a separate METR follow-up (the cross-domain study), not its own data, and it also cites coffee-making at ~2 minutes."
+    },
+    {
+      "claim_id": "K05",
+      "camp_id": "C1",
+      "current_stance": "qualifies",
+      "verdict": "stated",
+      "quote": "Although estimates of time horizon are inherently imprecise, estimating time horizons that range over several orders of magnitude allows us to infer the rate of improvement on software/research tasks over time.",
+      "locator": "Despite these limitations, what conclusions do I still stand by?",
+      "comment": "All three parts of the note are in the source: a useful trend indicator (this quote), wide error bars ('a factor of ~2 in each direction'), and benchmarks that 'differ from the real world in many ways'."
+    }
+  ],
+  "additional_stances": [
+    {
+      "claim_id": "K01",
+      "camp_id": "C1",
+      "stance": "supports",
+      "quote": "The most important numbers to estimate were the slope of the long-run trend (one doubling every 6-7 months) and a linear extrapolation of this trend predicting when AIs would reach 1 month / 167 working hours time horizon (2030), not the exact time horizon of any particular model. I think the paper did well here.",
+      "locator": "Despite these limitations, what conclusions do I still stand by?",
+      "comment": "The author reaffirms the exponential slope ('I still believe in the core results') while warning against reading too much into any one model's measurement. The K01 row does not cite this note."
+    },
+    {
+      "claim_id": "K08",
+      "camp_id": "C1",
+      "stance": "qualifies",
+      "quote": "The distribution of tasks from which the suite is drawn is not super well-defined, and so different reasonable extrapolations could get quite different time-horizon trends.",
+      "locator": "Speculating about the effects of a months- or years-long time horizon is fraught.",
+      "comment": "The note cautions against using time-horizon extrapolations for timelines. It points out that one model parameter moves the Automated Coder date between 2028 and 2050. This tempers the K08/C1 'supports' row, which cites 'METR capability trend extrapolations'."
+    }
+  ],
+  "funding_ack": "",
+  "author_affiliations": []
+}

@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_OAI_ATLAS_PI",
+ "bibliographic": {
+  "title": "Continuously hardening ChatGPT Atlas against prompt injection attacks",
+  "authors": "OpenAI",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "OpenAI (22 Dec 2025): RL-trained automated red-teamer found new attacks on the Atlas browser agent; prompt injection 'is unlikely to ever be fully \"solved\"' and stays 'an open challenge for agent security'.",
+ "key_findings": [
+  {
+   "finding": "An open challenge for years to come",
+   "quote": "However, prompt injection remains an open challenge for agent security, and one we expect to continue working on for years to come.",
+   "locator": "Prompt injection as an open challenge for agent security"
+  },
+  {
+   "finding": "Deterministic guarantees are hard",
+   "quote": "The nature of prompt injection makes deterministic security guarantees challenging",
+   "locator": "Automated prompt injection attack discovery"
+  },
+  {
+   "finding": "Unlikely ever to be fully solved",
+   "quote": "Prompt injection, much like scams and social engineering on the web, is unlikely to ever be fully “solved”.",
+   "locator": "Outlook"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-b"
+}

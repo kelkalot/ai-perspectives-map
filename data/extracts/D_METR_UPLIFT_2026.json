@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_METR_UPLIFT_2026",
+ "bibliographic": {
+  "title": "We are Changing our Developer Productivity Experiment Design",
+  "authors": "Becker; Rush; Cunningham; Rein; Mahamud",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "METR follow-up to its RCT (10 returning + 47 new developers): data now unreliable because developers refuse to work without AI; raw estimates -18% (returning) and -4% (new) on METR's scale where the 2025 result was +19% (tasks took longer); all CIs cross zero",
+ "key_findings": [
+  {
+   "finding": "Signal unreliable",
+   "quote": "Unfortunately, given participant feedback and surveys, we believe that the data from our new experiment gives us an unreliable signal of the current productivity effect of AI tools.",
+   "locator": "intro"
+  },
+  {
+   "finding": "Likely more sped up in 2026",
+   "quote": "Based on conversations with study participants, we believe it is likely that developers are more sped up from AI tools now — in early 2026 — compared to our estimates from early 2025.",
+   "locator": "intro"
+  },
+  {
+   "finding": "Raw estimates",
+   "quote": "For the subset of the original developers who participated in the later study, we now estimate a speedup of -18% with a confidence interval between -38% and +9%. Among newly-recruited developers the estimated speedup is -4%, with a confidence interval between -15% and +9%.",
+   "locator": "intro"
+  },
+  {
+   "finding": "Selection: tasks withheld",
+   "quote": "When surveyed, 30% to 50% of developers told us that they were choosing not to submit some tasks because they did not want to do them without AI.",
+   "locator": "Wider adoption of AI has made it more difficult to measure task-level productivity"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

@@ -1,0 +1,66 @@
+{
+ "doc_id": "D_A16Z_FREEDOM_LEARN",
+ "bibliographic": {
+  "title": "Preserving the Freedom to Learn in AI",
+  "authors": "Matt Perault",
+  "date": "February 11, 2026",
+  "venue": "a16z.com",
+  "notes": ""
+ },
+ "abstract": "SUMMARY: Perault argues that the Web let anyone learn from what they could lawfully access, and that contracts, technical barriers and wide readings of copyright now threaten that for AI. He proposes licensing where it adds value but no permission requirement for lawful learning, voluntary machine-readable preference signals, and five policy points: affirm fair use, stop contracts overriding it, bar unlawful access such as circumventing paywalls, prohibit infringing outputs, and open public datasets.",
+ "key_findings": [
+  {
+   "finding": "The threat as a16z sees it",
+   "quote": "AI is threatening to chip away at that freedom, as some proposals seek to fence off public information through contracts, technical barriers, or expansive interpretations of copyright.",
+   "locator": "In Brief"
+  },
+  {
+   "finding": "Licensing without a permission requirement",
+   "quote": "Market evolution: enable licensing and monetization where it adds value, without requiring permission for lawful learning.",
+   "locator": "In Brief"
+  },
+  {
+   "finding": "The freedom has limits: no circumventing paywalls",
+   "quote": "The freedom to learn, like all freedoms, is not infinite. Developers using AI should not have the unlimited ability to access and use data, such as by circumventing paywalls to get to content.",
+   "locator": "introduction"
+  },
+  {
+   "finding": "Training is treated as lawful; infringing outputs are not",
+   "quote": "even though the law permits an AI developer to use publicly available work for AI training, copyright prohibits the production of infringing outputs.",
+   "locator": "market evolution section"
+  },
+  {
+   "finding": "Contracts should not override fair use for training",
+   "quote": "Where copyright law protects the public’s rights to engage in certain uses, such as copying lawfully accessed data for the purposes of AI training, a rightsholder should not be able to override that fair use.",
+   "locator": "policy recommendations"
+  },
+  {
+   "finding": "Policymakers should reject wider copyright",
+   "quote": "People should not lose their existing freedom to learn simply because they are using AI, and policymakers should reject proposals that expand copyright to that effect.",
+   "locator": "policy recommendations"
+  },
+  {
+   "finding": "Licensing burdens fall on startups",
+   "quote": "Unilaterally blocking website crawling for AI development disproportionately hurts Little Tech because it creates an additional barrier to entry for startups and entrepreneurs",
+   "locator": "body"
+  },
+  {
+   "finding": "Preference signals should be voluntary",
+   "quote": "Voluntary standards—rather than legally mandated ones—are also potentially helpful insofar as they allow for flexible application of the stated preference",
+   "locator": "technical standards section"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [
+  {
+   "claim_id": "K25",
+   "camp_id": "C9",
+   "stance": "disputes",
+   "quote": "Where copyright law protects the public’s rights to engage in certain uses, such as copying lawfully accessed data for the purposes of AI training, a rightsholder should not be able to override that fair use.",
+   "locator": "policy recommendations",
+   "comment": "Treats copying lawfully accessed data for AI training as fair use and says the law permits training on publicly available work; accepts limits on access (paywalls) and on infringing outputs."
+  }
+ ],
+ "funding_ack": "",
+ "author_affiliations": "Matt Perault: Andreessen Horowitz (a16z), as the publishing site shows"
+}

@@ -1,0 +1,82 @@
+{
+ "doc_id": "D_DS_GENAI_LABOR",
+ "bibliographic": {
+  "title": "Generative AI and Labor: Power, Hype, and Value at Work",
+  "authors": "Nguyen; Mateescu",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "AI depends on hidden human labor; hype overstates capability and is used to justify cost-cutting",
+ "key_findings": [
+  {
+   "finding": "Dependence on labor",
+   "quote": "AI is dependent on human labor, including data workers, creators whose content is amassed for training AI, and workers whose digital likenesses and voices are commodified and reproduced.",
+   "locator": "PDF p. 4; Executive summary"
+  },
+  {
+   "finding": "Hype",
+   "quote": "The narratives used to describe generative AI can elide its real capabilities, particularly in overstating claims about its abilities to replicate workers’ knowledge and expertise.",
+   "locator": "PDF p. 4; Executive summary"
+  },
+  {
+   "finding": "Legal gray areas",
+   "quote": "AI development often relies on the exploitation of legal gray areas, whether by skirting labor laws in host countries where data work is outsourced, bypassing copyright and licensing protections, or disregarding consent with regards to workers’ digital likenesses.",
+   "locator": "PDF p. 4; Executive summary"
+  },
+  {
+   "finding": "Hidden human input",
+   "quote": "In some cases, the outputs of generative AI require considerable human input in order to appear to be labor-saving, even as they enable employers to justify cost-cutting practices.",
+   "locator": "PDF p. 5; Executive summary"
+  },
+  {
+   "finding": "Automation is partial",
+   "quote": "In practice, automation rarely replaces human workers outright.",
+   "locator": "PDF p. 21; Part 3"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K13",
+   "camp_id": "C5",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Human labor is often devalued and reduced to data, suggesting a need to envision more expansive rights and protections for workers.",
+   "locator": "Executive Summary, printed p. 2 (pdf p. 5)",
+   "comment": "Calls for worker protections against present labor harms; no ranking of policy priorities and no mention of catastrophic or existential risk.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K25",
+   "camp_id": "C5",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "AI development often relies on the exploitation of legal gray areas, whether by skirting labor laws in host countries where data work is outsourced, bypassing copyright and licensing protections, or disregarding consent with regards to workers' digital likenesses.",
+   "locator": "Executive Summary, printed p. 1 (pdf p. 4)",
+   "comment": "Matches the qualified stance; p. 13 adds that the companies' 'fair use' position 'is actively being challenged in court'.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K39",
+   "camp_id": "C5",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "The development of AI relies on a large global network of data workers who have been purposely made invisible in order to make systems appear more autonomous, even sentient.",
+   "locator": "Part 2, pdf p. 9",
+   "comment": "Says the appearance of sentience is manufactured by hiding labor; nothing on how systems should be designed or described.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K26",
+   "camp_id": "C5",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "In addition to contract discussions, labor unions and worker advocates may be able to negotiate with technology companies to take a high road on worker protections that set the standard for the entire industry.",
+   "locator": "Conclusion, pdf p. 27",
+   "comment": "Data & Society: union contract bargaining over AI as one route (hedged 'may be able'); no enforceable right named.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

@@ -1,0 +1,42 @@
+{
+ "doc_id": "D_MARCUS_MISPLACED_PANIC",
+ "bibliographic": {
+  "title": "Misplaced panic over AI progress",
+  "authors": "Gary Marcus",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Marcus (10 May 2026) on METR's Mythos estimate (50% horizon of at least 16 hours): the 80% version is 'much lower'; a 50% bar 'does not address reliable performance'; plenty of headroom at 80% and 95%.",
+ "key_findings": [
+  {
+   "finding": "The 80% curve has the same shape but much lower performance",
+   "quote": "(There is an 80% version, and it looks less ominous; it is the same general shape, but much lower overall performance.)",
+   "locator": "body"
+  },
+  {
+   "finding": "Headroom at 80% and 95%",
+   "quote": "There is plenty of headroom left on the current METR set of tasks if you simply demand 80% success, even more headroom if you demand 95% success.",
+   "locator": "body"
+  },
+  {
+   "finding": "Reliability is the key problem",
+   "quote": "More broadly, the key problem with GenAI has been reliability; a graph that demands only 50% success does not address reliable performance. At all.",
+   "locator": "body"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K04",
+   "camp_id": "C4",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "we don’t have evidence that Mythos is actually an important step towards broad superintelligence. Instead, its techniques likely work best with things like coding and math, where formal verification (good old symbolic AI for the win!) can straightforwardly apply.",
+   "locator": "bottom line paragraph",
+   "comment": "Marcus (May 2026): coding gains do not show general ability ('The graph pertains only to software-development tasks. Not general intelligence.'); D_MARCUS_WALL3 says the same of test-time compute ('improvements in certain domains such as coding and math'). Agrees with the row.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-b"
+}

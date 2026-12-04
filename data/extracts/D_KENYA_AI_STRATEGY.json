@@ -1,0 +1,42 @@
+{
+ "doc_id": "D_KENYA_AI_STRATEGY",
+ "bibliographic": {
+  "title": "Kenya Artificial Intelligence Strategy 2025-2030",
+  "authors": "Ministry of Information, Communications and the Digital Economy (Kenya); National AI Working Group and Steering Committee",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Kenya's national AI strategy (March 2025): Kenya as Africa's AI hub through digital infrastructure, data, R&D and talent; flags job losses, the digital divide and the energy cost of LLMs and data centres; supported by GIZ/BMZ/EU, IDRC and FCDO.",
+ "key_findings": [
+  {
+   "finding": "Energy and environmental cost of LLMs and data centres",
+   "quote": "AI development needs to be balanced with environmental sustainability. AI systems, such as large language models and data centres, require significant energy and could have long-term environmental impacts on Kenya’s natural resources.",
+   "locator": "pdf p. 21"
+  },
+  {
+   "finding": "Emerging markets may be left behind",
+   "quote": "Emerging markets, with less developed digital infrastructure and workforce capabilities, could struggle to leverage AI’s benefits",
+   "locator": "pdf p. 29"
+  },
+  {
+   "finding": "Fear of automation job losses",
+   "quote": "Many fear that AI-driven automation might lead to job losses, particularly in sectors where many Kenyans are employed, like manufacturing, agriculture, and services.",
+   "locator": "pdf p. 20"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K44",
+   "camp_id": "C16",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "AI development needs to be balanced with environmental sustainability. AI systems, such as large language models and data centres, require significant energy and could have long-term environmental impacts on Kenya's natural resources.",
+   "locator": "p. 21, section 1.3.1 'Key AI Concerns in Kenya'",
+   "comment": "Names the energy demand and a possible long-term environmental impact; the impact is framed as 'could have', and the strategy elsewhere treats data-centre expansion as necessary.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-c16"
+}

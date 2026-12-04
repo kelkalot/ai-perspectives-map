@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_LECUN_SENATE",
+ "bibliographic": {
+  "title": "Testimony of Yann LeCun, Senate Select Committee on Intelligence, 19 Sep 2023 (hearing transcript, TechPolicy.Press)",
+  "authors": "LeCun (witness); TechPolicy.Press (transcript)",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "LeCun's opening statement to the Senate Intelligence Committee: open-source base models as the foundation of the AI ecosystem",
+ "key_findings": [
+  {
+   "finding": "Open-source base model as foundation",
+   "quote": "There is a role for both proprietary and open source AI models, but an open source basic model should be the foundation on which industry can build a vibrant ecosystem.",
+   "locator": "Dr. Yann LeCun, opening statement"
+  },
+  {
+   "finding": "Openness makes AI faster, more reliable, more secure",
+   "quote": "An open source model creates an industry standard, much like the model of the internet in the mid nineties. Through this collaborative effort, AI technology will progress faster, more reliably and more securely.",
+   "locator": "opening statement"
+  },
+  {
+   "finding": "Openness as democratization",
+   "quote": "In other words, open sourcing democratizes access, it gives more people and businesses the power to build upon state-of-the-art technology and to remedy potential weaknesses.",
+   "locator": "opening statement"
+  },
+  {
+   "finding": "AI as common platform must be open",
+   "quote": "AI is going to become a common platform and because it's a common platform, it needs to be open source if you want it to be a platform on top of which a whole ecosystem can be built.",
+   "locator": "answer to Chairman Warner on guardrails"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

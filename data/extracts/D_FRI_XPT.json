@@ -1,0 +1,46 @@
+{
+ "doc_id": "D_FRI_XPT",
+ "bibliographic": {
+  "title": "Forecasting Existential Risks: Evidence from a Long-Run Forecasting Tournament",
+  "authors": "Ezra Karger; Josh Rosenberg; Zachary Jacobs; Molly Hickman; Rose Hadshar; Kayla Gamin; Taylor Smith; Bridget Williams; Tegan McCaslin; Stephen Thomas; Philip E. Tetlock",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "169 forecasters: median AI-extinction risk by 2100 is 0.38% (superforecasters) vs 3% (AI domain experts); advanced AI 2060 vs 2046; little convergence",
+ "key_findings": [
+  {
+   "finding": "Headline AI-extinction medians",
+   "quote": "superforecasters and domain experts gave forecasts an order of magnitude apart at the median: 0.38% and 3%, respectively",
+   "locator": "key takeaways, PDF p. 5"
+  },
+  {
+   "finding": "AI catastrophe (>10% of humans die) and extinction medians by 2100, superforecasters / domain experts / non-domain experts",
+   "quote": "AI Catastrophic Risk by 2100 2.13% [1.83, 3.00]% 12% [4.0, 18.5]% 6.16% [5.0, 12.0]%",
+   "locator": "Table 9, PDF p. 27"
+  },
+  {
+   "finding": "Timelines (K08)",
+   "quote": "Domain experts’ median prediction for the date of the first publicly-known “advanced AI” system",
+   "locator": "AI summary, PDF p. 52 (continues: 'was 2046, while superforecasters’ median prediction was 2060')"
+  },
+  {
+   "finding": "Internal inconsistency: summary says 3.9% where tables say 3%",
+   "quote": "the median AI domain expert gave a 3.9% risk of extinction",
+   "locator": "AI summary, PDF p. 52"
+  },
+  {
+   "finding": "No convergence",
+   "quote": "We document large-scale disagreement and minimal convergence of beliefs over the course of the XPT, with the largest disagreement about risks from artificial intelligence.",
+   "locator": "abstract, PDF p. 2"
+  },
+  {
+   "finding": "Funders",
+   "quote": "This research would not have been possible without the generous support of the Musk Foundation and the Long-Term Future Fund.",
+   "locator": "footnote 1, PDF p. 2"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-xrisk"
+}

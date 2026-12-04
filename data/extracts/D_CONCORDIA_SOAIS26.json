@@ -1,0 +1,77 @@
+{
+ "doc_id": "D_CONCORDIA_SOAIS26",
+ "bibliographic": {
+  "title": "State of AI Safety in China (2026)",
+  "authors": "Gabriel Wagner; Erik Lindblad; Kwan Yee Ng; Brian Tse",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Fourth annual survey (July 2025-June 2026): 15th FYP cements diffusion-first 'AI Plus' and only cautiously 'explores pathways towards AGI'; frontier-risk rules stay thin; 5 of 10 labs publish safety evals",
+ "key_findings": [
+  {
+   "finding": "Diffusion-first policy cemented",
+   "quote": "The 15th Five-Year Plan (2026–2030) cements “AI Plus” — the drive to diffuse AI across sectors to spur economic growth — as China’s overarching AI policy, while continuing to prioritize safety and risk management.",
+   "locator": "PDF p. 5 (printed p. 1), Executive Summary"
+  },
+  {
+   "finding": "AGI enters the Five-Year Plan, cautiously",
+   "quote": "The framing is deliberately cautious: “exploring pathways” implies neither a near-term timeline nor confidence in any single development trajectory.",
+   "locator": "PDF p. 13 (printed p. 9), §1.1"
+  },
+  {
+   "finding": "Near-term applications dominate",
+   "quote": "Overall, policy continues to focus on near-term AI applications.",
+   "locator": "PDF p. 14 (printed p. 10), §1.1"
+  },
+  {
+   "finding": "Mandatory filing for public-facing AI",
+   "quote": "China’s algorithm registry (the mandatory filing system for all public-facing AI services)",
+   "locator": "PDF p. 12 (printed p. 8), §1 summary"
+  },
+  {
+   "finding": "Frontier-risk requirements still thin",
+   "quote": "Frontier risks are being discussed more across China’s governance layers, even as concrete requirements remain limited.",
+   "locator": "PDF p. 6 (printed p. 2), Executive Summary"
+  },
+  {
+   "finding": "Lab transparency lags",
+   "quote": "Only five of ten leading foundation-model developers reported safety evaluation results alongside any release this past year, and none did so consistently",
+   "locator": "PDF p. 8 (printed p. 4), Executive Summary"
+  },
+  {
+   "finding": "Chinese models lead HF downloads",
+   "quote": "From February 2025 to February 2026, models from Chinese developers accounted for the largest share of downloads on Hugging Face, the leading open model repository, surpassing those from the United States.",
+   "locator": "PDF p. 66 (printed p. 62), §4.3"
+  },
+  {
+   "finding": "Experts favour governing, not restricting, open source",
+   "quote": "Many Chinese experts acknowledge the risks associated with open source models but treat them as manageable through governance rather than as grounds for restricting open sourcing itself.",
+   "locator": "PDF p. 66 (printed p. 62), §4.3"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K12",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "The opening principles section adds a call for \"consensus-based guidelines to address catastrophic risks of AI\" (section 1), and the risk levels framework mentions \"catastrophic\" threats-terminology that V1.0 did not use.",
+   "locator": "p. 34, Domestic Governance chapter, on TC260 Framework 2.0",
+   "comment": "A survey: reports that TC260 2.0 now names catastrophic risk and that Z.ai and some scholars warn of catastrophe or existential risk, with no timeline; it supports the 'state frameworks name catastrophic risk' part of the note.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K14",
+   "camp_id": "C12",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Crucially, developers must submit detailed documentation on security evaluation results, and regulators must be given pre-deployment access to the models.",
+   "locator": "p. 16, Domestic Governance chapter, algorithm registry",
+   "comment": "Describes China's existing pre-deployment registry (content and security) and finds that only five of ten leading developers published safety evaluations; it reports a gate rather than arguing that capability evaluations should gate frontier deployment.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-china"
+}

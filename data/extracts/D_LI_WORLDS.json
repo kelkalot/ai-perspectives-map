@@ -1,0 +1,67 @@
+{
+ "doc_id": "D_LI_WORLDS",
+ "bibliographic": {
+  "title": "From Words to Worlds: Spatial Intelligence is AI's Next Frontier",
+  "authors": "Li, F.-F.",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "World Labs founder: LLMs are 'wordsmiths in the dark'; spatial intelligence needs world models beyond LLMs",
+ "key_findings": [
+  {
+   "finding": "LLMs ungrounded",
+   "quote": "Yet they remain wordsmiths in the dark; eloquent but inexperienced, knowledgeable but ungrounded.",
+   "locator": "Introduction"
+  },
+  {
+   "finding": "MLLMs near chance on spatial tasks",
+   "quote": "State-of-the-art MLLM models rarely perform better than chance on estimating distance, orientation, and size—or “mentally” rotating objects by regenerating them from new angles.",
+   "locator": "Spatial Intelligence: The scaffolding of human cognition"
+  },
+  {
+   "finding": "World models beyond LLMs required",
+   "quote": "Building spatially intelligent AI requires something even more ambitious than LLMs: world models",
+   "locator": "The next decade of AI"
+  },
+  {
+   "finding": "Rejects utopia/apocalypse narratives",
+   "quote": "Extreme narratives of techno-utopia and apocalypse are abundant these days, but I continue to hold a more pragmatic view: AI is developed by people, used by people, and governed by people.",
+   "locator": "Using world models to build a better world for people"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K10",
+   "camp_id": "C4",
+   "current_stance": "disputes",
+   "verdict": "partly",
+   "quote": "Yet they remain wordsmiths in the dark; eloquent but inexperienced, knowledgeable but ungrounded.",
+   "locator": "introduction",
+   "comment": "Metaphor of ungrounded knowledge; Li does not say whether LLMs understand language or meaning.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K12",
+   "camp_id": "C4",
+   "current_stance": "disputes",
+   "verdict": "partly",
+   "quote": "Extreme narratives of techno-utopia and apocalypse are abundant these days, but I continue to hold a more pragmatic view: AI is developed by people, used by people, and governed by people.",
+   "locator": "Using world models to build a better world for people",
+   "comment": "Li sets apocalypse narratives aside as 'extreme' but does not discuss the likelihood or timing of catastrophe.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K27",
+   "camp_id": "C4",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Our dreams of truly intelligent machines will not be complete without spatial intelligence.",
+   "locator": "closing paragraph",
+   "comment": "Also says current models 'bear fundamental limitations when representing or interacting with the physical world' and world models are the path.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

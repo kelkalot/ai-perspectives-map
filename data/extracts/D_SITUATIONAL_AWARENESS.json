@@ -1,0 +1,142 @@
+{
+ "doc_id": "D_SITUATIONAL_AWARENESS",
+ "bibliographic": {
+  "title": "Situational Awareness: The Decade Ahead",
+  "authors": "Aschenbrenner",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Race-to-AGI pole of the group: \"AGI by 2027 is strikingly plausible\"; lock down the labs; a US government AGI project by 27/28",
+ "key_findings": [
+  {
+   "finding": "Headline timeline claim",
+   "quote": "AGI by 2027 is strikingly plausible.",
+   "locator": "Contents, ch. I; PDF p. 4"
+  },
+  {
+   "finding": "Frames AI as a race or war with China",
+   "quote": "If we’re lucky, we’ll be in an all-out race with the CCP; if we’re unlucky, an all-out war.",
+   "locator": "Introduction; PDF p. 3"
+  },
+  {
+   "finding": "Trend basis: compute and algorithmic efficiency each ~0.5 OOMs/year",
+   "quote": "Tracing trendlines in compute (~0.5 orders of magnitude or OOMs/year), algorithmic efficiencies (~0.5 OOMs/year), and “unhobbling” gains (from chatbot to agent), we should expect another preschooler-to-high-schooler-sized qualitative jump by 2027.",
+   "locator": "Contents, ch. I; PDF p. 4"
+  },
+  {
+   "finding": "Lab security is inadequate against China",
+   "quote": "Currently, they’re basically handing the key secrets for AGI to the CCP on a silver platter.",
+   "locator": "Contents, ch. IIIb; PDF p. 4"
+  },
+  {
+   "finding": "Model weights as the asset to protect",
+   "quote": "If we can’t keep model weights secure, we’re just building AGI for the CCP (and, given the current trajectory of AI lab security, even North Korea).",
+   "locator": "ch. IIIb; PDF p. 93"
+  },
+  {
+   "finding": "Superintelligence gives decisive military advantage",
+   "quote": "Superintelligence will give a decisive economic and military advantage.",
+   "locator": "Contents, ch. IIId; PDF p. 5"
+  },
+  {
+   "finding": "A US lead is the margin for safety",
+   "quote": "The preservation of the free world against the authoritarian states is on the line—and a healthy lead will be the necessary buffer that gives us margin to get AI safety right, too.",
+   "locator": "ch. IIIb; PDF p. 91"
+  },
+  {
+   "finding": "Predicts a government AGI project",
+   "quote": "The USG will wake from its slumber, and by 27/28 we’ll get some form of government AGI project.",
+   "locator": "Contents, ch. IV; PDF p. 5"
+  },
+  {
+   "finding": "Against open-sourcing frontier models",
+   "quote": "The issue with simply open sourcing everything is that it’s not a happy world of a thousand flowers blooming in the US, but a world in which the CCP has free access to US-developed superintelligence, and can outbuild (and apply less caution/regulation) and take over the world.",
+   "locator": "ch. IV sidebar; PDF p. 148"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K08",
+   "camp_id": "C10",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "AGI by 2027 is strikingly plausible. GPT-2 to GPT-4 took us from ~preschooler to ~smart high-schooler abilities in 4 years.",
+   "locator": "contents / ch. I, pdf p. 4",
+   "comment": "States the 'AGI by 2027' side of the split outright (a supports-strength statement); the row's qualifies comes from the other members.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K12",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "There is a real possibility that we will lose control, as we are forced to hand off trust to AI systems during this rapid transition.",
+   "locator": "pdf p. 72",
+   "comment": "Aschenbrenner places the intelligence explosion this decade and says superalignment failure 'could easily be catastrophic' (p. 5); states loss of control as a real possibility.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K15",
+   "camp_id": "C10",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "The issue with simply open sourcing everything is that it's not a happy world of a thousand flowers blooming in the US, but a world in which the CCP has free access to US-developed superintelligence",
+   "locator": "pdf p. 148",
+   "comment": "States the Aschenbrenner side of the split (frontier open-sourcing as proliferation to the CCP and to rogue states); he adds that open models lagging 'a couple years behind' will still play a role.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K24",
+   "camp_id": "C10",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "a healthy lead will be the necessary buffer that gives us margin to get AI safety right, too.",
+   "locator": "pdf p. 91",
+   "comment": "Aschenbrenner side of the split: a US lead is what buys the safety margin; a 1-2 month lead means 'no room at all to get safety right' (p. 101).",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K33",
+   "camp_id": "C10",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Superintelligence will give a decisive economic and military advantage.",
+   "locator": "contents, ch. IIId, pdf p. 5",
+   "comment": "Aschenbrenner side of the split: being first to superintelligence is decisive.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K34",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "We're miles away for sufficient security to protect weights today.",
+   "locator": "pdf p. 94",
+   "comment": "Also says labs are 'barely able to defend against scriptkiddies, let alone have North Korea-proof security' (p. 90).",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K42",
+   "camp_id": "C10",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "United States must lead, and use that lead to enforce safety norms on the rest of the world. That's the path we took with nukes, offering assistance on the peaceful uses of nuclear technology in exchange for an international nonproliferation regime (ultimately underwritten by American military power)-and it's the only path that's been shown to work.",
+   "locator": "pdf p. 138",
+   "comment": "US-led coalition of democracies enforcing norms; calls an international safety treaty 'fanciful' (p. 137); the UN is not mentioned.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K44",
+   "camp_id": "C10",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Well-intentioned but rigid climate commitments (not just by the government, but green datacenter commitments by Microsoft, Google, Amazon, and so on) stand in the way of the obvious, fast solution.",
+   "locator": "p. 85 (IIIa 'Racing to the Trillion-Dollar Cluster')",
+   "comment": "States the qualified stance the note gives: power demand for 100 GW clusters is huge and climate commitments should not block natural gas; it does not say the environmental cost is small (also p. 87: national security 'before ... even, yes, admirable climate commitments').",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-natsec"
+}

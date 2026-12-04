@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_USCO_AI_TRAINING",
+ "bibliographic": {
+  "title": "Copyright and Artificial Intelligence, Part 3: Generative AI Training (pre-publication version)",
+  "authors": "U.S. Copyright Office (Register of Copyrights)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "The US regulator's view: some training is fair and some is not. Commercial use of 'vast troves' of works to compete with them 'goes beyond established fair use boundaries'; market dilution counts; no legislation yet",
+ "key_findings": [
+  {
+   "finding": "Spectrum: some training uses fair, some not",
+   "quote": "The Office expects that some uses of copyrighted works for generative AI training will qualify as fair use, and some will not. On one end of the spectrum, uses for purposes of noncommercial research or analysis that do not enable portions of the works to be reproduced in the outputs are likely to be fair. On the other end, the copying of expressive works from pirate sources in order to generate unrestricted content that competes in the marketplace, when licensing is reasonably available, is unlikely to qualify as fair use.",
+   "locator": "Section IV.E, p. 74 (PDF p. 78)"
+  },
+  {
+   "finding": "Commercial, competing use beyond fair use",
+   "quote": "But making commercial use of vast troves of copyrighted works to produce expressive content that competes with them in existing markets, especially where this is accomplished through illegal access, goes beyond established fair use boundaries.",
+   "locator": "Conclusion, p. 107 (PDF p. 111)"
+  },
+  {
+   "finding": "Market dilution counts under factor four",
+   "quote": "The speed and scale at which AI systems generate content pose a serious risk of diluting markets for works of the same kind as in their training data.",
+   "locator": "Section IV.D.2 Market Dilution, p. 65 (PDF p. 69)"
+  },
+  {
+   "finding": "Illustration of dilution",
+   "quote": "If thousands of AI-generated romance novels are put on the market, fewer of the human-authored romance novels that the AI was trained on are likely to be sold.",
+   "locator": "Section IV.D.2, p. 65 (PDF p. 69)"
+  },
+  {
+   "finding": "No government intervention yet; let licensing develop, ECL for gaps",
+   "quote": "Given the robust growth of voluntary licensing, as well as the lack of stakeholder support for any statutory change, the Office believes government intervention would be premature at this time.",
+   "locator": "Conclusion, p. 107 (PDF p. 111)"
+  },
+  {
+   "finding": "First and fourth factors carry most weight",
+   "quote": "We observe, however, that the first and fourth factors can be expected to assume considerable weight in the analysis.",
+   "locator": "Section IV.E, p. 74 (PDF p. 78)"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K25",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "But making commercial use of vast troves of copyrighted works to produce expressive content that competes with them in existing markets, especially where this is accomplished through illegal access, goes beyond established fair use boundaries.",
+   "locator": "Conclusion, p. 107 (pdf p. 111)",
+   "comment": "US Copyright Office (May 2025): many training uses are 'likely to be transformative', but competing commercial uses go beyond fair use. A qualifies stance like the EU route, reached through fair use rather than a TDM opt-out.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-creators"
+}

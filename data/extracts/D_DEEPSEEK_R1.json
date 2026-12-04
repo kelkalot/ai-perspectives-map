@@ -1,0 +1,142 @@
+{
+ "doc_id": "D_DEEPSEEK_R1",
+ "bibliographic": {
+  "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+  "authors": "DeepSeek-AI (corporate author on the title page). Core contributors listed in §7: Daya Guo; Dejian Yang; Haowei Zhang; Junxiao Song; Peiyi Wang; Qihao Zhu; Runxin Xu; Ruoyu Zhang; Shirong Ma; Xiao Bi; Xiaokang Zhang; Xingkai Yu; et al.",
+  "date": "4 Jan 2026 (arXiv v2; v1 posted Jan 2025 per the arXiv identifier)",
+  "venue": "arXiv:2501.12948v2 [cs.CL]",
+  "notes": "The archived text is version 2 (4 Jan 2026), an expanded version with supplementary sections; version 1 is from 2025. The only cost the paper reports (Supplementary B.4.4, Table 7) is 147K H800 GPU hours, or $294K at an assumed $2 per GPU hour, for R1-Zero RL, SFT-data creation and R1 training on top of DeepSeek-V3-Base. No pre-training cost for the base model is given. The models and six distilled models are released on Hugging Face, and the text calls R1 'an open-source model under the MIT License'. The paper argues neither for efficiency over compute nor about open-weights policy."
+ },
+ "abstract": "General reasoning represents a long-standing and formidable challenge in artificial intelligence. Recent breakthroughs, exemplified by large language models (LLMs) (Brown et al., 2020; OpenAI, 2023) and chain-of-thought prompting (Wei et al., 2022b), have achieved considerable success on foundational reasoning tasks. However, this success is heavily contingent upon extensive human-annotated demonstrations, and models’ capabilities are still insufficient for more complex problems. Here we show that the reasoning abilities of LLMs can be incentivized through pure reinforcement learning (RL), obviating the need for human-labeled reasoning trajectories. The proposed RL framework facilitates the emergent development of advanced reasoning patterns, such as self-reflection, verification, and dynamic strategy adaptation. Consequently, the trained model achieves superior performance on verifiable tasks such as mathematics, coding competitions, and STEM fields, surpassing its counterparts trained via conventional supervised learning on human demonstrations. Moreover, the emergent reasoning patterns exhibited by these large-scale models can be systematically harnessed to guide and enhance the reasoning capabilities of smaller models.",
+ "key_findings": [
+  {
+   "finding": "Method: pure reinforcement learning, without human-labeled reasoning traces, can elicit reasoning in an LLM.",
+   "quote": "Here we show that the reasoning abilities of LLMs can be incentivized through pure reinforcement learning (RL), obviating the need for human-labeled reasoning trajectories.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "During RL training, DeepSeek-R1-Zero's AIME 2024 pass@1 rose from 15.6% to 77.9%.",
+   "quote": "the average pass@1 score on AIME 2024 shows a significant increase, jumping from an initial 15.6% to 77.9%.",
+   "locator": "2.3. Incentivize Reasoning Capability in LLMs"
+  },
+  {
+   "finding": "With self-consistency decoding, R1-Zero reached 86.7% on AIME 2024, above the average human competitor.",
+   "quote": "further improved, achieving an accuracy of 86.7%. This performance significantly surpasses the average performance across all human competitors.",
+   "locator": "2.3. Incentivize Reasoning Capability in LLMs"
+  },
+  {
+   "finding": "DeepSeek-R1 scores 79.8% on AIME 2024 (o1: 79.2%); GPT-4o rises only from 9.3% to 13.4% even with 64-sample majority voting.",
+   "quote": "On AIME 2024, majority voting across 64 samples only increases GPT-4o’s solve rate from 9.3% to 13.4%—still dramatically lower than DeepSeek-R1’s 79.8% solve rate or o1’s 79.2% solve rate.",
+   "locator": "Supplementary E (test-time compute scaling)"
+  },
+  {
+   "finding": "RL focused on reasoning improved reasoning benchmarks but had only marginal effect on general-purpose and user-preference benchmarks.",
+   "quote": "Benchmarks targeting general-purpose tasks, such as AlpacaEval 2.0, show marginal improvement. These results suggest that reasoning-oriented RL considerably enhances reasoning capabilities while exerting limited influence on user preference-oriented benchmarks.",
+   "locator": "4. Experiment"
+  },
+  {
+   "finding": "Reported training cost (Table 7): 147K H800 GPU hours, $294K at an assumed $2/GPU-hour, split as R1-Zero 101K h/$202K, SFT data 5K h/$10K and R1 41K h/$82K. Base-model pre-training is not included.",
+   "quote": "Table 7 | Training costs of DeepSeek-R1, assuming the rental price of H800 is $2 per GPU hour. Training Costs DeepSeek-R1-Zero SFT data creation DeepSeek-R1 Total 101K $202K 5K $10K 41K $82K 147K $294K in H800 GPU Hours in USD",
+   "locator": "Supplementary B.4.4 Training Cost, Table 7"
+  },
+  {
+   "finding": "Open release: R1 is described as an open-source, MIT-licensed model that matches closed models on Chatbot Arena at relatively low cost.",
+   "quote": "It is a huge milestone that an open-source model under the MIT License could achieve comparable performance with closed-source models, especially considering that the cost of DeepSeek-R1 is relatively inexpensive.",
+   "locator": "Supplementary D.2 (ChatbotArena)"
+  },
+  {
+   "finding": "Distillation: a 1.5B-parameter model distilled from R1 beats GPT-4o and Claude-3.5-Sonnet on the paper's math benchmarks.",
+   "quote": "Notably, it is remarkable that a model with only 1.5 billion parameters achieves superior performance compared to the best closed-source models.",
+   "locator": "Supplementary F. DeepSeek-R1 Distillation"
+  },
+  {
+   "finding": "Distillation is economical, but going beyond human-level performance may still need more powerful base models and larger-scale RL.",
+   "quote": "Second, while distillation strategies are both economical and effective, advancing beyond the boundaries of human intelligence may still require more powerful base models and larger-scale reinforcement learning.",
+   "locator": "Supplementary F.1 Distillation v.s. Reinforcement Learning"
+  },
+  {
+   "finding": "RL from a base model worked only with large base models; 7B dense and 16B MoE bases failed to improve.",
+   "quote": "These findings suggest that the effectiveness of reinforcement learning from base models is highly dependent on the underlying model capacity.",
+   "locator": "Supplementary G.1 Key Findings"
+  },
+  {
+   "finding": "The authors attribute success to hard questions, a reliable verifier and sufficient RL compute, not to large-scale human annotation.",
+   "quote": "We believe that the key to unlocking this potential lies not in large-scale human annotation but in the provision of hard reasoning questions, a reliable verifier, and sufficient computational resources for reinforcement learning.",
+   "locator": "6. Conclusion, Limitation, and Future Work"
+  },
+  {
+   "finding": "Safety: R1's inherent safety level is rated moderate, comparable to GPT-4o (2024-05-13).",
+   "quote": "These comprehensive safety analyses conclude that the inherent safety level of the DeepSeek-R1 model, compared to other state-of-the-art models, is generally at a moderate level (comparable to GPT-4o (2024-05-13)).",
+   "locator": "5. Ethics and Safety Statement"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K02",
+   "camp_id": "C6",
+   "current_stance": "qualifies",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "",
+   "comment": "The paper says nothing about whether the capability trend continues to 2030 or about limits from compute, data or power. The note ('Efficiency gains may matter more than raw compute') is not argued anywhere. The paper reports a low incremental RL cost (147K H800 GPU hours, about $294K, excluding V3-Base pre-training), but its own conclusions stress 'sufficient computational resources', dependence on base-model capacity, and that going beyond human level 'may still require more powerful base models and larger-scale reinforcement learning'."
+  },
+  {
+   "claim_id": "K15",
+   "camp_id": "C6",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "It is a huge milestone that an open-source model under the MIT License could achieve comparable performance with closed-source models, especially considering that the cost of DeepSeek-R1 is relatively inexpensive.",
+   "locator": "Supplementary D.2 (ChatbotArena)",
+   "comment": "It releases R1 and distilled models publicly and presents distillation as widening access ('democratizing AI access'). It also says open-sourcing 'introduces potential risks of misuse' and that 'a public model is also vulnerable to further fine-tuning that could compromise inherent safety protections'. It makes no case that open weights are net beneficial or should not be restricted, and it cannot speak to the Hugging Face episode in the note."
+  },
+  {
+   "claim_id": "K18",
+   "camp_id": "C6",
+   "current_stance": "qualifies",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "",
+   "comment": "The paper never compares algorithmic progress with compute scaling as drivers of progress. It shows an algorithmic method (GRPO with rule-based rewards) lifting R1-Zero's AIME pass@1 from 15.6% to 77.9% on a 671B-parameter MoE base (37B active). It also stresses that RL works only with large base models and needs 'sufficient computational resources'. 'Algorithmic efficiency is a comparable driver' is a reader's inference, not the paper's claim."
+  },
+  {
+   "claim_id": "K18",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "",
+   "comment": "Shows reasoning gained through pure RL and reports $294K of H800 rental for the R1 stages (Table 7, Supplementary B.4.4, excluding the V3 base model), but makes no claim about whether compute scaling or efficiency drives progress.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K21",
+   "camp_id": "C12",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "On math tasks, DeepSeek-R1 demonstrates performance on par with OpenAI-o1-1217, surpassing other models by a large margin.",
+   "locator": "p. 42",
+   "comment": "DeepSeek's self-report that its open-weight model matched o1 on maths (with o1 ahead on Aider, comparable on SWE Verified); a parity data point like the row's Z.ai claim, not a statement about the size of the lead and not an independent measurement.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [
+  {
+   "claim_id": "K04",
+   "camp_id": "C6",
+   "stance": "qualifies",
+   "quote": "Benchmarks targeting general-purpose tasks, such as AlpacaEval 2.0, show marginal improvement. These results suggest that reasoning-oriented RL considerably enhances reasoning capabilities while exerting limited influence on user preference-oriented benchmarks.",
+   "locator": "4. Experiment",
+   "comment": "RL on math, code and STEM did not carry over much to general tasks. R1-Zero had 'limited performance in broader areas such as writing and open-domain question answering', and general gains came from adding non-reasoning SFT data and a second RL stage."
+  },
+  {
+   "claim_id": "K09",
+   "camp_id": "C6",
+   "stance": "supports",
+   "quote": "Our results demonstrate that pre-trained checkpoints inherently possess substantial potential for complex reasoning tasks.",
+   "locator": "6. Conclusion, Limitation, and Future Work",
+   "comment": "The paper claims RL brings out self-reflection, verification and strategy adaptation in an autoregressive LLM. The claim is limited to verifiable tasks: it calls scaling pure RL to tasks without reliable reward models 'an open challenge'."
+  }
+ ],
+ "funding_ack": "",
+ "author_affiliations": []
+}

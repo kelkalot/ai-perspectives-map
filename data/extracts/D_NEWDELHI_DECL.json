@@ -1,0 +1,67 @@
+{
+ "doc_id": "D_NEWDELHI_DECL",
+ "bibliographic": {
+  "title": "New Delhi Declaration on AI Impact (AI Impact Summit Declaration, 18-19 February 2026)",
+  "authors": "92 endorsing countries and international organisations (as of 5 March 2026)",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Endorsed by the US, UK, China, Russia and the EU; the declaration text uses neither \"safety\" nor \"risk\"; favours voluntary, industry-led measures and diffusion",
+ "key_findings": [
+  {
+   "finding": "92 endorsers as of 5 March 2026, including USA, UK, China, Russia and the EU (PIB release: \"endorsed by 92 countries and International Organizations\")",
+   "quote": "Endorsing countries/international organizations (as of 5 th March 2026)",
+   "locator": "endorsement list"
+  },
+  {
+   "finding": "Security addressed through industry-led voluntary measures; the words \"safety\" and \"risk\" do not occur in the declaration (word count on the annexed text)",
+   "quote": "we recognize the importance of security in AI systems, industry-led voluntary measures, and the adoption of technical solutions, and appropriate policy frameworks that enable innovation while promoting the public interest",
+   "locator": "Secure and Trusted AI"
+  },
+  {
+   "finding": "Open-source and diffusion as growth drivers",
+   "quote": "Open-source AI applications and other accessible AI approaches, where appropriate, and wide-scale diffusion of AI use cases can contribute to scalability, replicability, and adaptability of AI systems across sectors.",
+   "locator": "Economic Growth and Social Good"
+  },
+  {
+   "finding": "Outputs are voluntary and non-binding",
+   "quote": "voluntary and non-binding guidelines and principles",
+   "locator": "Conclusion"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K12",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "whole press release and declaration text",
+   "comment": "The New Delhi text contains no risk, safety or catastrophe language at all (only 'potential security aspects' and 'industry-led voluntary measures'); this confirms the note's point that it drops risk language, but the document states no stance on the claim.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K45",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "we recognize the importance of enhancing the affordability of and access to AI resources that would be critical to enabling all countries to develop, adopt and deploy AI for the benefit of their citizens.",
+   "locator": "Declaration, 'Democratizing AI Resources'",
+   "comment": "Access is the first pillar; the declaration has no frontier-risk language, so it neither ranks exclusion above frontier risk nor below it.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K44",
+   "camp_id": "C11",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Recognizing the growing demands of AI on energy, infrastructure, and natural resources, we underscore the importance of developing energy efficient AI systems.",
+   "locator": "Declaration, 'Resilience, Innovation, and Efficiency'",
+   "comment": "Acknowledges growing resource demands and asks for efficiency, but never names an environmental cost (no emissions, climate or water harm), so it is weaker than 'a material near-term environmental cost'.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-governance"
+}

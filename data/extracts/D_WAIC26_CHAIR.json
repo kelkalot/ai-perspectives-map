@@ -1,0 +1,67 @@
+{
+ "doc_id": "D_WAIC26_CHAIR",
+ "bibliographic": {
+  "title": "Chair's Statement of the 2026 World Artificial Intelligence Conference & High-Level Meeting on Global AI Governance",
+  "authors": "PRC Ministry of Foreign Affairs (conference chair)",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Announces signing of the agreement establishing WAICO (HQ Shanghai); asks leading firms for guardrails on frontier models; open source as 'vital pathway'",
+ "key_findings": [
+  {
+   "finding": "WAICO founded",
+   "quote": "During the Conference, the signing ceremony of the Agreement on the Establishment of the World Artificial Intelligence Cooperation Organization (WAICO) was held in Shanghai. WAICO will be the world’s first intergovernmental international organization on AI, with its Headquarters located in Shanghai.",
+   "locator": "Final paragraph"
+  },
+  {
+   "finding": "WAICO's purpose is development for the Global South",
+   "quote": "WAICO aims to bridge the AI divide by supporting Global South countries in accelerating AI development",
+   "locator": "Final paragraph"
+  },
+  {
+   "finding": "Frontier-model guardrails asked of leading firms",
+   "quote": "Global leading AI enterprises should advance R&D with prudence, equip large language models with necessary guardrails, ensure the safe deployment of frontier models, and guard against the systemic risks caused by AI.",
+   "locator": "Point 8"
+  },
+  {
+   "finding": "Open source endorsed",
+   "quote": "Open source and openness are vital pathways to the inclusive AI development.",
+   "locator": "Point 3"
+  },
+  {
+   "finding": "Human control",
+   "quote": "ensure that AI always remains under human control.",
+   "locator": "Point 7"
+  },
+  {
+   "finding": "Agent economy as goal",
+   "quote": "We should develop a new model of token economy built on large language models and led by AI agents.",
+   "locator": "Point 2"
+  },
+  {
+   "finding": "Agent boundaries",
+   "quote": "AI agents, as new forms of AI products and services, must operate with clearly defined decision-making authority and behavioral boundaries and mechanisms for behavior tracing and risk alert.",
+   "locator": "Point 9"
+  },
+  {
+   "finding": "UN-centred multilateralism",
+   "quote": "We should practice true multilateralism, play the central role of the U.N. in global governance",
+   "locator": "Point 11"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K15",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "3.Open source and openness are vital pathways to the inclusive AI development. We should encourage in a responsible manner the joint development of open-source ecosystems",
+   "locator": "point 3",
+   "comment": "Endorses open source 'in a responsible manner' and respect for 'the independent choices of enterprises'; no position on restricting frontier open-weight releases.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-china"
+}

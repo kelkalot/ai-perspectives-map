@@ -1,0 +1,82 @@
+{
+ "doc_id": "D_NSM25_AI",
+ "bibliographic": {
+  "title": "National Security Memorandum on Advancing the United States' Leadership in Artificial Intelligence (NSM-25)",
+  "authors": "Biden White House",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "First US national security memorandum on AI: compute-centric lead, protect AI IP from foreign intelligence, AISI voluntary pre-deployment testing",
+ "key_findings": [
+  {
+   "finding": "Drivers of progress expected to continue",
+   "quote": "Predicting technological change with certainty is impossible, but the foundational drivers that have underpinned recent AI progress show little sign of abating.",
+   "locator": "Sec. 1(e); PDF p. 2"
+  },
+  {
+   "finding": "Compute is the basis of the lead",
+   "quote": "The current paradigm of AI development depends heavily on computational resources.",
+   "locator": "Sec. 3.1(d); PDF p. 4"
+  },
+  {
+   "finding": "Foreign intelligence threat to US AI",
+   "quote": "foreign states almost certainly aim to obtain and repurpose the fruits of AI innovation in the United States to serve their national security goals.",
+   "locator": "Sec. 3.2(a); PDF p. 5"
+  },
+  {
+   "finding": "AISI as testing point of contact",
+   "quote": "Commerce shall establish an enduring capability to lead voluntary unclassified pre-deployment safety testing of frontier AI models on behalf of the United States Government",
+   "locator": "Sec. 3.3(c); PDF p. 6"
+  },
+  {
+   "finding": "Pre-deployment test of two frontier models within 180 days",
+   "quote": "AISI shall pursue voluntary preliminary testing of at least two frontier AI models prior to their public deployment or release to evaluate capabilities that might pose a threat to national security.",
+   "locator": "Sec. 3.3(e)(i); PDF p. 7"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K02",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Predicting technological change with certainty is impossible, but the foundational drivers that have underpinned recent AI progress show little sign of abating.",
+   "locator": "Sec. 1(e), p. 2",
+   "comment": "Says the drivers (algorithms, hardware, investment, data) show little sign of abating and AI 'may continue to become more powerful'; no exponential framing and no horizon such as 2030.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K14",
+   "camp_id": "C10",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Commerce shall establish an enduring capability to lead voluntary unclassified pre-deployment safety testing of frontier AI models on behalf of the United States Government",
+   "locator": "Sec. 3.3(c), p. 6",
+   "comment": "Government pre-deployment testing that is voluntary, with feedback to developers on mitigations; no gating, matching the qualifies stance.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K18",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "The current paradigm of AI development depends heavily on computational resources. To retain its lead in AI, the United States must continue developing the world's most sophisticated AI semiconductors",
+   "locator": "Sec. 3.1(d), p. 4",
+   "comment": "Compute as a heavy dependency and lever of US lead; Sec. 1(e) lists algorithmic improvements, hardware, investment and data together as drivers; no claim that compute is the main driver and no growth rate.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K42",
+   "camp_id": "C10",
+   "current_stance": "disputes",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "Sec. 2(c), p. 3; Sec. 4.3, pp. 18-19",
+   "comment": "NSM-25 pursues governance 'with a wide range of allies and partners' but also directs work in the UN and G7 and aligns norms with UNGA Resolution A/78/L.49; it takes no position against UN-centred governance ('select allies and partners' refers to military co-development, p. 14).",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-natsec"
+}

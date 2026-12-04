@@ -1,0 +1,51 @@
+{
+ "doc_id": "D_BARTZ_FAIR_USE",
+ "bibliographic": {
+  "title": "Order on Fair Use, Bartz v. Anthropic PBC, No. C 24-05417 WHA (N.D. Cal.)",
+  "authors": "Judge William Alsup",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "First US ruling on generative-AI training (23 June 2025). Training is fair use ('spectacularly' transformative) and so is the print-to-digital scan, but the 7M+ pirated library copies are not; that holding drove the $1.5bn settlement",
+ "key_findings": [
+  {
+   "finding": "Summary of holdings",
+   "quote": "the use of the books at issue to train Claude and its precursors was exceedingly transformative and was a fair use under Section 107 of the Copyright Act.",
+   "locator": "p. 9"
+  },
+  {
+   "finding": "Piracy not excused",
+   "quote": "However, Anthropic had no entitlement to use pirated copies for its central library. Creating a permanent, general-purpose library was not itself a fair use excusing Anthropic’s piracy.",
+   "locator": "p. 9"
+  },
+  {
+   "finding": "Transformativeness",
+   "quote": "Regardless, the “purpose and character” of using works to train LLMs was transformative — spectacularly so.",
+   "locator": "p. 11"
+  },
+  {
+   "finding": "Human-learning analogy",
+   "quote": "Like any reader aspiring to be a writer, Anthropic’s LLMs trained upon works not to race ahead and replicate or supplant them — but to turn a hard corner and create something different.",
+   "locator": "pp. 13-14"
+  },
+  {
+   "finding": "Scale of piracy",
+   "quote": "Before buying books for its central library, Anthropic downloaded over seven million pirated copies of books, paid nothing, and kept these pirated copies in its library even after deciding it would not use them to train its AI (at all or ever again).",
+   "locator": "p. 18"
+  },
+  {
+   "finding": "Rejects market dilution as cognizable harm",
+   "quote": "But Authors’ complaint is no different than it would be if they complained that training schoolchildren to write well would result in an explosion of competing works. This is not the kind of competitive or creative displacement that concerns the Copyright Act.",
+   "locator": "p. 28"
+  },
+  {
+   "finding": "Disposition",
+   "quote": "This order grants summary judgment for Anthropic that the training use was a fair use. And, it grants that the print-to-digital format change was a fair use for a different reason. But it denies summary judgment for Anthropic that the pirated library copies must be treated as training copies.",
+   "locator": "p. 31"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-creators"
+}

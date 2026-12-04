@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_GATE",
+ "bibliographic": {
+  "title": "GATE: An Integrated Assessment Model for AI Automation",
+  "authors": "Epoch AI",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Integrated compute-to-growth model (interactive sandbox at epoch.ai/GATE); the paper documents the model and gives no single headline growth forecast",
+ "key_findings": [
+  {
+   "finding": "What GATE is",
+   "quote": "We present the Growth and AI Transition Endogenous model (GATE), a dynamic integrated assessment model that simulates the economic effects of AI automation.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Effective compute is the key input",
+   "quote": "an AI development module that links investment in AI capabilities to the stock of effective compute, the key input required for training and running AI systems",
+   "locator": "Section 1, Introduction (PDF p. 4)"
+  },
+  {
+   "finding": "Stated limitation: static task space",
+   "quote": "For the AI automation module, GATE posits a simple and static labor “task space” that gets gradually automated via a simple automation rule.",
+   "locator": "Section 1 (PDF p. 5)"
+  },
+  {
+   "finding": "Default calibration of the baseline economy",
+   "quote": "For our defaults we assume around 3% annual GWP growth, resulting in a default of around $110T.",
+   "locator": "Appendix D, parameter table text (extraction line 3289)"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

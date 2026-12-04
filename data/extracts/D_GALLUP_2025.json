@@ -1,0 +1,41 @@
+{
+ "doc_id": "D_GALLUP_2025",
+ "bibliographic": {
+  "title": "Americans Prioritize AI Safety and Data Security",
+  "authors": "Vigers (Gallup, with SCSP)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "80% want safety rules kept even if development slows; 9% favour speed (3,128 adults, Apr 25-May 5 2025; published 16 Sep 2025)",
+ "key_findings": [
+  {
+   "finding": "Safety over speed",
+   "quote": "80% of U.S. adults believe the government should maintain rules for AI safety and data security, even if it means developing AI capabilities more slowly.",
+   "locator": "lead"
+  },
+  {
+   "finding": "Speed",
+   "quote": "9% say the government should prioritize developing AI capabilities as quickly as possible, even if it means reducing rules for AI safety and data security.",
+   "locator": ""
+  },
+  {
+   "finding": "Bipartisan",
+   "quote": "88% of Democrats and 79% of Republicans and independents favoring maintaining rules for safety and security",
+   "locator": ""
+  },
+  {
+   "finding": "Independent testing",
+   "quote": "A majority (72%) say independent experts should conduct safety tests and evaluations, significantly more than those who think the government (48%) or each company (37%) should conduct tests.",
+   "locator": ""
+  },
+  {
+   "finding": "Sample",
+   "quote": "conducted April 25-May 5, 2025, with a random sample of 3,128 adults",
+   "locator": "Survey Methods"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

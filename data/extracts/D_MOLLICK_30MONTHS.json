@@ -1,0 +1,47 @@
+{
+ "doc_id": "D_MOLLICK_30MONTHS",
+ "bibliographic": {
+  "title": "30 Months on the Exponential (in Charts)",
+  "authors": "Mollick",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Mollick on publication of Co-Existence: METR horizon doubled eight times since GPT-4, to 17 hours by Apr 2026, then 'the benchmark ran out'; frontier still jagged",
+ "key_findings": [
+  {
+   "finding": "Eight doublings",
+   "quote": "From the release of GPT-4 to the end of the METR measure, the amount of work AI could do doubled eight times.",
+   "locator": "We are living in an exponential"
+  },
+  {
+   "finding": "4 minutes to 17 hours",
+   "quote": "In 2024, an AI could do a four minute task. At the moment I turned in my draft of Co-Existence in April of 2026, an AI could do 17 hours of human work.",
+   "locator": "We are living in an exponential"
+  },
+  {
+   "finding": "METR measure ended",
+   "quote": "METR said they could no longer accurately measure the amount of work an AI could do using their current methods.",
+   "locator": "We are living in an exponential"
+  },
+  {
+   "finding": "Still jagged",
+   "quote": "Despite all the progress, the frontier of AI ability is still jagged, just as it was 30 months ago.",
+   "locator": "How humans work with AI is changing"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K01",
+   "camp_id": "C6",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Gains on this benchmark have been startlingly regular. From the release of GPT-4 to the end of the METR measure, the amount of work AI could do doubled eight times. In 2024, an AI could do a four minute task. At the moment I turned in my draft of Co-Existence in April of 2026, an AI could do 17 hours of human work.",
+   "locator": "We are living in an exponential",
+   "comment": "Mollick's half of the split, figures as in the note; he gives no doubling period, and says the METR measure has since run out.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

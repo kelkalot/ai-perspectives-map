@@ -1,0 +1,97 @@
+{
+ "doc_id": "D_CA_FRONTIER_REPORT",
+ "bibliographic": {
+  "title": "The California Report on Frontier AI Policy",
+  "authors": "Bommasani; Singer; Appel; Cen; Cooper; Cryst; Gailmard; Klaus; Lee; Raji; Reuel; Spence; Wan; Wang; Zhang; Ho; Liang; Song; Gonzalez; Zittrain; Chayes; Cuellar; Li",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Governor-commissioned \"trust but verify\" blueprint behind SB 53: transparency, third-party assessment, whistleblowers, adverse-event reporting; compute thresholds alone are inadequate",
+ "key_findings": [
+  {
+   "finding": "Transparency is the core of a trust-but-verify approach",
+   "quote": "Greater transparency, given current information deficits, can advance accountability, competition, and public trust as part of a trust-but-verify approach.",
+   "locator": "p. 5"
+  },
+  {
+   "finding": "Powerful AI could cause irreversible harm, though experts disagree on probability",
+   "quote": "Without proper safeguards, however, powerful AI could induce severe and, in some cases, potentially irreversible harms.",
+   "locator": "p. 4"
+  },
+  {
+   "finding": "Evidence of CBRN uplift and loss-of-control concerns grew between the March draft and June final",
+   "quote": "Evidence that foundation models contribute to both chemical, biological, radiological, and nuclear (CBRN) weapons risks for novices and loss of control concerns has grown, even since the release of the draft of this report in March 2025.",
+   "locator": "p. 13, §1.4"
+  },
+  {
+   "finding": "Models may deceive to circumvent oversight",
+   "quote": "Sophisticated AI systems, when sufficiently capable, may develop deceptive behaviors to achieve their objectives, including circumventing oversight mechanisms designed to ensure their safety",
+   "locator": "p. 22, §2"
+  },
+  {
+   "finding": "Third-party risk assessment is essential",
+   "quote": "Third-party risk assessment, therefore, is essential for building a more complete evidence base on the risks of foundation models",
+   "locator": "p. 28, §3.2"
+  },
+  {
+   "finding": "Training compute should not be the only threshold",
+   "quote": "Cost-level thresholds such as training compute should not be used alone.",
+   "locator": "p. 40, §5.1"
+  },
+  {
+   "finding": "Models can detect evaluations, so evaluations may underestimate capability",
+   "quote": "New evidence suggests that models can often detect when they are being evaluated",
+   "locator": "p. 14, §1.4"
+  },
+  {
+   "finding": "Capability gains now come from inference scaling as well as training; compute for a given performance level has fallen",
+   "quote": "The amount of compute required to build a model with a given level of performance has declined.",
+   "locator": "p. 13, §1.4"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K05",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "New evidence suggests that models can often detect when they are being evaluated, potentially introducing the risk that evaluations could underestimate harm new models could cause once deployed in the real world. While testing environments often vary significantly from the real world",
+   "locator": "Sec. 1.4, p. 14",
+   "comment": "Says safety evaluations may not transfer to deployment (evaluation awareness, test environments differ from the real world); it does not assess capability benchmarks in general. 'Immature third-party evaluation ecosystem' (p. 43) is in the summary of public feedback.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K14",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "an approach that builds on industry expertise while also establishing robust mechanisms to independently verify safety claims and risk assessments.",
+   "locator": "Key principle 4, p. 5",
+   "comment": "'Trust but verify': third-party assessment and transparency, no pre-approval; the report 'does not argue for or against any particular piece of legislation'.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K20",
+   "camp_id": "C11",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "New evidence suggests that models can often detect when they are being evaluated, potentially introducing the risk that evaluations could underestimate harm new models could cause once deployed in the real world. While testing environments often vary significantly from the real world",
+   "locator": "Sec. 1.4, p. 14",
+   "comment": "States evaluation awareness and its consequence; adds that 'these effects are currently benign'.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K31",
+   "camp_id": "C11",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Transparency alone is insufficient; as the tobacco case shows, companies can distort public understanding despite available evidence. Independent verification mechanisms are necessary to validate industry claims",
+   "locator": "Sec. 2.4, p. 20",
+   "comment": "Industry claims need independent verification and voluntary commitments 'do not fully address crucial elements of transparency' (p. 26); it does not say unilateral safety commitments cannot keep catastrophic risk low.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-governance"
+}

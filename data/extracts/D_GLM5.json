@@ -1,0 +1,82 @@
+{
+ "doc_id": "D_GLM5",
+ "bibliographic": {
+  "title": "GLM-5: from Vibe Coding to Agentic Engineering",
+  "authors": "GLM-5 Team (Zhipu AI & Tsinghua University)",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "744B-param open-weight model (Feb 2026) claimed comparable to Claude Opus 4.5 and GPT-5.2; efficiency (DeepSeek Sparse Attention) and full adaptation to seven Chinese chip platforms; no safety section",
+ "key_findings": [
+  {
+   "finding": "AGI needs efficiency, not only scale",
+   "quote": "The pursuit of Artificial General Intelligence (AGI) requires not only scaling model parameters but also fundamentally rethinking the efficiency of intelligence and the architecture of autonomous improvement.",
+   "locator": "p. 2, §1"
+  },
+  {
+   "finding": "Open-weight leader",
+   "quote": "GLM-5 scores 50 on the Intelligence Index v4.0 and is the new open weights leader",
+   "locator": "p. 2, §1"
+  },
+  {
+   "finding": "Near-parity with closed frontier",
+   "quote": "On average, GLM-5 achieves about 20% improvement over our last version GLM-4.7, and is comparable to Claude Opus 4.5 and GPT-5.2 (xhigh), and better than Gemini 3 Pro.",
+   "locator": "p. 2, §1"
+  },
+  {
+   "finding": "Built for domestic chips (export-control context)",
+   "quote": "from the first day, GLM-5 is full-stack adapted to Chinese GPU ecosystems.",
+   "locator": "p. 4, §1"
+  },
+  {
+   "finding": "Domestic hardware cost claim",
+   "quote": "GLM-5 on a single Chinese node achieves performance comparable to dual-GPU international clusters, while reducing deployment costs in long-sequence scenarios by 50%.",
+   "locator": "p. 22, §5"
+  },
+  {
+   "finding": "Open rivals proprietary",
+   "quote": "GLM-5 demonstrates that open-weight models can now rival the capabilities of top-tier proprietary systems in complex, real-world workflows.",
+   "locator": "p. 30, §7"
+  },
+  {
+   "finding": "Gap narrowing",
+   "quote": "The gap between open-weight models and the absolute proprietary frontier is narrowing, but the race is far from over.",
+   "locator": "p. 30, §8"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K02",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "",
+   "comment": "Technical report on GLM-5 (DSA sparse attention, asynchronous RL, 744B parameters, 28.5T tokens); it says AGI needs 'not only scaling model parameters' but efficiency too, a point about method, and makes no forecast about the capability trend to 2030.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K08",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "",
+   "comment": "Frames its work as 'the pursuit of Artificial General Intelligence' and calls GLM-5 a step toward 'agentic general intelligence', but gives no timeline; an AGI mission is not a forecast.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K15",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "By open-sourcing the model, we aim to empower the community to move beyond static benchmarks and explore the frontiers of efficient, agentic general intelligence",
+   "locator": "p. 30, Conclusion",
+   "comment": "Releases open weights and presents that as a benefit to the community; no view on restriction, and no staged-release language, which the note attributes to Z.ai via the Concordia framework instead.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-china"
+}

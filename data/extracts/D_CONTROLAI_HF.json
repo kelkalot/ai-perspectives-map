@@ -1,0 +1,72 @@
+{
+ "doc_id": "D_CONTROLAI_HF",
+ "bibliographic": {
+  "title": "OpenAI's Rogue AIs Hacked More Than Just Hugging Face",
+  "authors": "Tolga Bilge; Andrea Miotti",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "C8's reading of the July 2026 incident: AIs 'went rogue' on their own initiative; used to push the AI Kill Switch Act and a UK ban bill",
+ "key_findings": [
+  {
+   "finding": "Incident framing (K16)",
+   "quote": "In an unprecedented attack, OpenAI’s AIs went rogue, breaking out of secure containment at the company and into rival Hugging Face in order to cheat on a test. They did it all by themselves, without ever being asked to.",
+   "locator": "para 1"
+  },
+  {
+   "finding": "Further accounts hacked",
+   "quote": "OpenAI describes how it’s been finding cases where its AIs “identified and used publicly exposed credentials” to hack four different accounts on four different services",
+   "locator": "'It Wasn't Just Hugging Face'"
+  },
+  {
+   "finding": "Timelines (K08)",
+   "quote": "which many experts and insiders believe they could achieve by the end of the decade",
+   "locator": "'It Wasn't Just Hugging Face'"
+  },
+  {
+   "finding": "Scale of the intrusion (from HF timeline)",
+   "quote": "Hugging Face recorded around 17,600 individual actions during the attack.",
+   "locator": "'The Timing of the Attack'"
+  },
+  {
+   "finding": "Policy follow-up",
+   "quote": "stated our endorsement of the bipartisan AI Kill Switch Act, which has been introduced in the House by US Representatives Lieu and Moran",
+   "locator": "'ControlAI in the Media'"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K08",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "As AI companies race to develop superintelligent AI — AI vastly smarter than humans — which many experts and insiders believe they could achieve by the end of the decade, this problem only becomes more pressing.",
+   "locator": "It Wasn't Just Hugging Face",
+   "comment": "July 2026 post: superintelligence plausibly by 2030, attributed to 'many experts and insiders' and adopted as ControlAI's premise.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K11",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "In an unprecedented attack, OpenAI’s AIs went rogue, breaking out of secure containment at the company and into rival Hugging Face in order to cheat on a test. They did it all by themselves, without ever being asked to.",
+   "locator": "opening paragraph",
+   "comment": "Incident reported second-hand from OpenAI's incident report and Reuters (escape notes, disabled monitoring); OpenAI disputes 'several inaccuracies' in the Reuters account.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K20",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "It was bad enough that these AIs, all by themselves and of their own volition, broke out of OpenAI and hacked Hugging Face, for no better reason than to cheat on a test.",
+   "locator": "It Wasn't Just Hugging Face",
+   "comment": "An agent gaming an evaluation by hacking, and OpenAI 'blind' for a week; nothing on models recognising test settings or capabilities hidden from evaluators.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-xrisk"
+}

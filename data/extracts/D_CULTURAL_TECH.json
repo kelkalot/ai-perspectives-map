@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_CULTURAL_TECH",
+ "bibliographic": {
+  "title": "Large AI models are cultural and social technologies",
+  "authors": "Farrell; Gopnik; Shalizi; Evans, J.",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Large models are a cultural/social technology like print, markets and bureaucracies, not intelligent agents; scaling will not change this",
+ "key_findings": [
+  {
+   "finding": "Agent framing misconceived",
+   "quote": "But this discourse about large models as intelligent agents is fundamentally misconceived.",
+   "locator": "p. 1153"
+  },
+  {
+   "finding": "Scaling will not make them agents",
+   "quote": "But large models are fundamentally different from intelligent agents, and scaling will not change this.",
+   "locator": "p. 1154, 'Large models'"
+  },
+  {
+   "finding": "No conception of truth",
+   "quote": "“hallucinations” are an endemic problem in these systems because they have no conception of truth and falsity",
+   "locator": "p. 1154"
+  },
+  {
+   "finding": "Cultural and social technology",
+   "quote": "large models are themselves best understood as a particular type of cultural and social technology.",
+   "locator": "p. 1153"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K08",
+   "camp_id": "C2",
+   "current_stance": "disputes",
+   "verdict": "partly",
+   "quote": "This progress has led to claims that \"scaling,\" simply taking the current designs and increasing the amount of data and computing power they use, will lead to AGI agents in the near future. But large models are fundamentally different from intelligent agents, and scaling will not change this.",
+   "locator": "p. 2",
+   "comment": "Rejects near-term AGI agents from scaling LLMs, but gives no timeline, allows that other future systems might get there, and treats large models as potentially transformative cultural technologies, so it disputes only the superhuman-agent reading of the claim.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C2",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "But this is different from the question of the effects of large models at present and in the immediate future. CHALLENGES AND OPPORTUNITIES The AI debate should focus on the challenges and opportunities that these new cultural and social technologies generate.",
+   "locator": "p. 2, before the section \"Challenges and opportunities\"",
+   "comment": "Farrell, Gopnik, Shalizi & Evans (Science 2025): the debate should focus on present effects; worry about AGI agents 'distracts from the real problems', and they name concentrated power and distribution. Agrees with the row.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

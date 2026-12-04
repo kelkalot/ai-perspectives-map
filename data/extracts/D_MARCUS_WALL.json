@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_MARCUS_WALL",
+ "bibliographic": {
+  "title": "Deep Learning Is Hitting a Wall",
+  "authors": "Marcus",
+  "date": "2022",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Scaling laws are observations, not laws; diminishing returns on reasoning and truthfulness; argues for neurosymbolic AI",
+ "key_findings": [
+  {
+   "finding": "Possible diminishing returns",
+   "quote": "Indeed, we may already be running into scaling limits in deep learning, perhaps already approaching a point of diminishing returns.",
+   "locator": "section on scaling"
+  },
+  {
+   "finding": "Scaling laws are not laws",
+   "quote": "What’s more, the so-called scaling laws aren’t universal laws like gravity but rather mere observations that might not hold forever, much like Moore’s law",
+   "locator": "section on scaling"
+  },
+  {
+   "finding": "No genuine language understanding",
+   "quote": "In truth, we are still a long way from machines that can genuinely understand human language",
+   "locator": "opening"
+  },
+  {
+   "finding": "Hybrid approaches needed",
+   "quote": "No single AI approach will ever be enough on its own; we must master the art of putting diverse approaches together, if we are to have any hope at all.",
+   "locator": "closing section"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K02",
+   "camp_id": "C4",
+   "current_stance": "disputes",
+   "verdict": "partly",
+   "quote": "Indeed, we may already be running into scaling limits in deep learning, perhaps already approaching a point of diminishing returns.",
+   "locator": "section on scaling laws",
+   "comment": "Hedged 2022 statement that scaling may be hitting diminishing returns and scaling laws 'might not hold forever'; no claim about the trend to 2030.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K10",
+   "camp_id": "C4",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "In truth, we are still a long way from machines that can genuinely understand human language, and nowhere near the ordinary day-to-day intelligence of Rosey the Robot",
+   "locator": "opening section",
+   "comment": "Marcus also endorses the 'stochastic parrots' line ('repeating a lot, understanding little'); 2022 text.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

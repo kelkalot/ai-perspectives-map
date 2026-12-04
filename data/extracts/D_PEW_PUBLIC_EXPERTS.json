@@ -1,0 +1,56 @@
+{
+ "doc_id": "D_PEW_PUBLIC_EXPERTS",
+ "bibliographic": {
+  "title": "How the U.S. Public and AI Experts View Artificial Intelligence",
+  "authors": "McClain; Kennedy; Gottfried; Anderson; Pasquini (Pew Research Center)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Public 51% more concerned than excited vs 15% of experts; both fear too little regulation (5,410 adults Aug 2024; 1,013 experts Aug-Oct 2024)",
+ "key_findings": [
+  {
+   "finding": "Concern gap",
+   "quote": "are more inclined than experts to say they’re more concerned than excited (51% vs. 15% among experts).",
+   "locator": "PDF p. 7; Overview"
+  },
+  {
+   "finding": "Impact on US",
+   "quote": "believe AI will have a very or somewhat positive impact on the United States over the next 20 years (56% vs. 17%).",
+   "locator": "PDF p. 7; Overview (experts vs public)"
+  },
+  {
+   "finding": "Jobs",
+   "quote": "While 73% of AI experts surveyed say AI will have a very or somewhat positive impact on how people do their jobs over the next 20 years, that share drops to 23% among U.S. adults.",
+   "locator": "PDF p. 9; Overview"
+  },
+  {
+   "finding": "Personal harm",
+   "quote": "The public is far more likely to think AI will harm them (43%) than benefit them (24%).",
+   "locator": "PDF p. 8; Overview"
+  },
+  {
+   "finding": "Control",
+   "quote": "More than half of U.S. adults (55%) and a similar share of AI experts (57%) say they want more control over how it is used in their lives.",
+   "locator": "PDF p. 9; Overview"
+  },
+  {
+   "finding": "Regulation",
+   "quote": "About six-in-ten U.S. adults and 56% of experts surveyed say they’re more concerned about this than about the government going too far.",
+   "locator": "PDF p. 17; Overview: worry government 'will not go far enough'"
+  },
+  {
+   "finding": "Low confidence in government",
+   "quote": "62% of the public and 53% of AI experts surveyed have not too much or no confidence in the U.S. government to regulate AI effectively.",
+   "locator": "PDF p. 38; ch. 2"
+  },
+  {
+   "finding": "Samples",
+   "quote": "These are the key findings from a survey of 5,410 U.S. adults, conducted Aug. 12-18, 2024; and a separate survey of 1,013 AI experts conducted Aug. 14-Oct. 31, 2024.",
+   "locator": "PDF p. 11; Overview"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

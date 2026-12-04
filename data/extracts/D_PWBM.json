@@ -1,0 +1,110 @@
+{
+ "doc_id": "D_PWBM",
+ "bibliographic": {
+  "title": "The Projected Impact of Generative AI on Future Productivity Growth",
+  "authors": "Alex Arnon (produced under the direction of Kent Smetters)",
+  "date": "September 8, 2025",
+  "venue": "Penn Wharton Budget Model (budgetmodel.wharton.upenn.edu), web brief",
+  "notes": "The summary says 'AI will increase productivity and GDP by 1.5% by 2035, nearly 3% by 2055, and 3.7% by 2075'; in the body these are cumulative TFP level effects relative to a no-AI path. The analysis builds on Acemoglu ('we combine the task-based framework developed by Acemoglu (2024)'), but its exposed GDP share is 40% against Acemoglu's 20%, because it counts Eloundou et al.'s T2 (50-90%) tasks as exposed. Kent Smetters is credited as director. The document is inconsistent in one place: the Key Points say 40% of current GDP 'could be substantially affected', while the body says 40% of labor income is exposed but only 'just under 10 percent of current GDP is likely to be impacted over time'."
+ },
+ "abstract": "SUMMARY: The Penn Wharton Budget Model applies Acemoglu's task-based framework, with a wider definition of AI-exposed work and an adoption curve based on past technologies (PC, internet, smartphone, cloud), to project generative AI's contribution to US TFP growth. It estimates that 40 percent of labor income is exposed, that just under 10 percent of GDP will be impacted over time, and that average labor cost savings rise from 25 to 40 percent. AI's boost to TFP growth is 0.01 pp in 2025, peaks at about 0.2 pp in 2032 and fades to a permanent 0.04 pp, so TFP and GDP levels are 1.5% higher by 2035, nearly 3% by 2055 and 3.7% by 2075. The authors call this a material but not transformative macroeconomic effect and stress caution because the projections exclude new products, new tasks and innovation effects.",
+ "key_findings": [
+  {
+   "finding": "AI raises productivity and GDP levels by 1.5% by 2035, nearly 3% by 2055 and 3.7% by 2075.",
+   "quote": "We estimate that AI will increase productivity and GDP by 1.5% by 2035, nearly 3% by 2055, and 3.7% by 2075.",
+   "locator": "Summary"
+  },
+  {
+   "finding": "AI's contribution to annual productivity growth peaks at 0.2 percentage points in 2032, then reverts to trend.",
+   "quote": "with a peak annual contribution of 0.2 percentage points in 2032. After adoption saturates, growth reverts to trend.",
+   "locator": "Key Points"
+  },
+  {
+   "finding": "AI's impact on TFP growth is small today: 0.01 percentage points in 2025.",
+   "quote": "remains small today - 0.01 percentage points (pp) in 2025 - as most businesses have yet to deploy and gain experience with AI tools",
+   "locator": "Generative AI's Projected Impact on TFP"
+  },
+  {
+   "finding": "Sectoral shifts leave a permanent boost to growth of a little under 0.04 percentage points.",
+   "quote": "sectoral shifts during the AI transition add a lasting 0.04 percentage point boost to aggregate growth",
+   "locator": "Key Points"
+  },
+  {
+   "finding": "The projection uses Acemoglu's task-based framework plus an adoption timeline from past technologies.",
+   "quote": "we combine the task-based framework developed by Acemoglu (2024) with a projected adoption timeline informed by the historical diffusion of comparable technologies like the commercial web and cloud computing services",
+   "locator": "Introduction"
+  },
+  {
+   "finding": "PWBM's exposed GDP share is 40%, twice Acemoglu's 20%.",
+   "quote": "our estimate of the share of GDP exposed to AI is 40 percent relative to his 20 percent",
+   "locator": "Appendix: Differences from Acemoglu's (2024) Exposure Estimate"
+  },
+  {
+   "finding": "Just under 10% of GDP is likely to be impacted over time, rising to about 15% over two decades.",
+   "quote": "Putting it all together, we estimate that just under 10 percent of current GDP is likely to be impacted over time.",
+   "locator": "Economic Activity Exposed to AI"
+  },
+  {
+   "finding": "Labor cost savings are assumed at about 25% now, rising to 40% over coming decades.",
+   "quote": "We project the average labor cost savings will grow from 25 to 40 percent over the coming decades.",
+   "locator": "Task-Level Cost Savings from AI"
+  },
+  {
+   "finding": "The authors characterize the projected effect as material but not transformative.",
+   "quote": "Our parameterization implies a material but not transformative macroeconomic effect under current evidence.",
+   "locator": "Generative AI's Projected Impact on TFP"
+  },
+  {
+   "finding": "Preliminary analysis suggests AI could reduce federal deficits by $400 billion over 2026-2035.",
+   "quote": "In very preliminary analysis, we estimate that AI could reduce deficits by $400 billion over the ten-year budget window between 2026 and 2035.",
+   "locator": "Key Points"
+  },
+  {
+   "finding": "Employment in fully automatable occupations was 0.75% lower in 2024 than in 2021.",
+   "quote": "For jobs that can be performed entirely by generative AI, employment fell sharply in 2024 and was 0.75 percent lower than in 2021",
+   "locator": "The Timeline for AI Adoption"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K06",
+   "camp_id": "C3",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "remains small today - 0.01 percentage points (pp) in 2025 - as most businesses have yet to deploy and gain experience with AI tools",
+   "locator": "Generative AI's Projected Impact on TFP",
+   "comment": "States that AI's current contribution to TFP growth is small (0.01 pp in 2025); this is a model estimate rather than a measured effect, and cumulative gains reach 1.5% only by 2035."
+  },
+  {
+   "claim_id": "K08",
+   "camp_id": "C3",
+   "current_stance": "disputes",
+   "verdict": "partly",
+   "quote": "Our parameterization implies a material but not transformative macroeconomic effect under current evidence.",
+   "locator": "Generative AI's Projected Impact on TFP",
+   "comment": "Disputes transformative economic impact under current evidence (peak +0.2 pp growth in 2032), but says nothing about AI capability timelines and explicitly excludes new products, new tasks and innovation feedback."
+  },
+  {
+   "claim_id": "K29",
+   "camp_id": "C3",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "we estimate that AI's impact on TFP growth remains small today - 0.01 percentage points (pp) in 2025 - as most businesses have yet to deploy and gain experience with AI tools. Over the next decade, AI's contribution will grow for three reasons: Generative AI tools will increasingly be applied to tasks exposed to AI productivity gains. AI technologies will improve, increasing the potential cost savings from applying AI to a given task.",
+   "locator": "projections section (Figure 5)",
+   "comment": "Gives both halves the note attributes: deployment explains today's 0.01 pp, and improving AI technology is one of three growth drivers.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [
+  {
+   "claim_id": "K07",
+   "camp_id": "C3",
+   "stance": "supports",
+   "quote": "Figure 4 presents suggestive evidence that AI adoption is already affecting the labor market. Calculating the change in employment since 2021 by level of exposure to AI (based on the Eloundou et al. classification), we find that job growth has stagnated in occupations with most AI automation potential.",
+   "locator": "The Timeline for AI Adoption",
+   "comment": "Supports the direction of K07 at occupation level (stagnant job growth in the most exposed occupations, -0.75% for fully automatable jobs 2021-2024), but does not break results down by age or entry level; narrower evidence than D_CANARIES."
+  }
+ ],
+ "funding_ack": "",
+ "author_affiliations": []
+}

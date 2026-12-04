@@ -1,0 +1,67 @@
+{
+ "doc_id": "D_A16Z_ROADMAP",
+ "bibliographic": {
+  "title": "A Roadmap for Federal AI Legislation: Protect People, Empower Builders, Win the Future",
+  "authors": "Ramaswamy; McCune; Perault",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "a16z's nine-pillar federal bill (Dec 2025): federal lead on model development, states police use; accepts federal CBRN and loss-of-control testing and 'AI model facts' disclosure",
+ "key_findings": [
+  {
+   "finding": "Nine-pillar federal agenda",
+   "quote": "The nine pillars below translate that work into a concrete policy agenda that can keep Americans safe while keeping the U.S. in the lead.",
+   "locator": "intro"
+  },
+  {
+   "finding": "Use-based liability",
+   "quote": "AI should not serve as a liability shield. When bad actors use AI to break the law, they should not be able to hide behind the technology.",
+   "locator": "1. Punish harmful uses of AI"
+  },
+  {
+   "finding": "Accepts federal testing of CBRN and loss-of-control capabilities (non-gating)",
+   "quote": "One option is to direct a technical, standard-focused federal government office to identify, test, and benchmark national security capabilities—like the use of AI in chemical, biological, radiological, and nuclear (CBRN) attacks or the ability to evade human control.",
+   "locator": "3. Protect against catastrophic cyber and national security risks"
+  },
+  {
+   "finding": "Claims AI adds no net cyber risk",
+   "quote": "But unlike some technologies that create asymmetric offensive and defensive capabilities, AI does not create net-new incremental risk since AI enhances the capabilities of both attackers and defenders.",
+   "locator": "3. Protect against catastrophic cyber and national security risks"
+  },
+  {
+   "finding": "Light transparency: 'AI model facts'",
+   "quote": "Just as nutrition labels provide basic information that give consumers the ability to make good choices about the food they eat, disclosing a set of “AI model facts” can help people make good choices about how they use AI models.",
+   "locator": "4. Establish a national standard for model transparency"
+  },
+  {
+   "finding": "Federal lead on development; states on harmful use",
+   "quote": "Congress should craft rules that govern the national AI market, while states should regulate harmful uses of AI within their borders.",
+   "locator": "5. Ensure federal leadership in AI development"
+  },
+  {
+   "finding": "Congress, not states, should regulate model development",
+   "quote": "That means that Congress should take the lead in regulating model development, since open source and proprietary tools will necessarily travel across state lines.",
+   "locator": "5. Ensure federal leadership in AI development"
+  },
+  {
+   "finding": "Age limit for AI services",
+   "quote": "As with other online services, children under the age of 13 should be prohibited from using AI services, absent parental consent.",
+   "locator": "2. Protect children from AI-related harms"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K14",
+   "camp_id": "C9",
+   "current_stance": "disputes",
+   "verdict": "partly",
+   "quote": "One option is to direct a technical, standard-focused federal government office to identify, test, and benchmark national security capabilities-like the use of AI in chemical, biological, radiological, and nuclear (CBRN) attacks or the ability to evade human control.",
+   "locator": "pillar 3",
+   "comment": "Proposes federal testing to inform 'proportionate' policy; says nothing against pre-release gating, so it does not itself dispute the claim. 'DMV for AI' is Sacks (D_SACKS_DMV).",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-accel"
+}

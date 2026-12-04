@@ -1,0 +1,82 @@
+{
+ "doc_id": "D_OAI_CONTROL",
+ "bibliographic": {
+  "title": "People must remain in control of the future",
+  "authors": "Sam Altman; Greg Brockman; OpenAI",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Nov 30, 2026: OpenAI proposes evolving limits on how smart superintelligence becomes and shared capability-threshold standards, with perplexity as the measure",
+ "key_findings": [
+  {
+   "finding": "Proposes caps on superintelligence relative to people.",
+   "quote": "First, there should be evolving limits on how smart superintelligence becomes relative to people.",
+   "locator": "Principles"
+  },
+  {
+   "finding": "Proposes that passing capability thresholds require demonstrated safeguards, under shared standards.",
+   "quote": "Second, progress beyond successive capability thresholds should require demonstrating that sufficient safeguards are in place.",
+   "locator": "Principles"
+  },
+  {
+   "finding": "Names perplexity as the basis for threshold standards, with monitorability as the first criterion.",
+   "quote": "We currently believe that perplexity—our closest approximation of model IQ—used alongside other evaluations offers the most promising basis for establishing shared standards based on capability thresholds.",
+   "locator": "Principles"
+  },
+  {
+   "finding": "Reports a September 2026 pause of its most capable models at competitive cost.",
+   "quote": "For example, in September, we paused training and evaluation of our most capable models to undertake safety and security work, at a real competitive cost to OpenAI.",
+   "locator": ""
+  },
+  {
+   "finding": "Conditional commitment not to build superintelligence that escapes human control.",
+   "quote": "We would rather never build superintelligence than build it in a way that surrenders humanity’s control over its own future.",
+   "locator": "Closing"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K14",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "Second, progress beyond successive capability thresholds should require demonstrating that sufficient safeguards are in place.",
+   "locator": "principles",
+   "comment": "Gating on capability thresholds under shared industry standards; does not say evaluations should be independent or governmental.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K24",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "AI developers must continue to compete commercially and nationally while also working together to establish common standards for superintelligence.",
+   "locator": "middle",
+   "comment": "No mention of China and no ranking of the two risks; ends 'We would rather never build superintelligence than build it in a way that surrenders humanity's control', which leans against the claim.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K31",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Shared safety standards are essential to ensuring that progress can continue without putting those who exercise greater caution at a competitive disadvantage.",
+   "locator": "principles",
+   "comment": "Also: making safety decisions 'without knowing whether other labs are operating according to comparable standards'.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K35",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "First, there should be evolving limits on how smart superintelligence becomes relative to people.",
+   "locator": "principles",
+   "comment": "Limits via shared industry standards, not a binding international prohibition, as the row note says.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-labs"
+}

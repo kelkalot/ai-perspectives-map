@@ -1,0 +1,37 @@
+{
+ "doc_id": "D_MECH_LIFE_AFTER_WORK",
+ "bibliographic": {
+  "title": "Life after work",
+  "authors": "Barnett; Besiroglu; Erdil",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Accepts that full automation collapses wages, possibly below subsistence, but argues living standards still rise via capital income and transfers",
+ "key_findings": [
+  {
+   "finding": "Wage collapse expected",
+   "quote": "Economic theory suggests that full automation will cause wages to collapse, potentially below subsistence level: the bare minimum needed to sustain human life.",
+   "locator": "Opening paragraph (21 Oct 2025)"
+  },
+  {
+   "finding": "Yet people better off",
+   "quote": "Plummeting wages will coincide with sharply rising standards of living, rapid medical progress, and an explosion in the variety of goods and services that people can choose from.",
+   "locator": "Second paragraph"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K47",
+   "camp_id": "C13",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Economic theory suggests that full automation will cause wages to collapse, potentially below subsistence level: the bare minimum needed to sustain human life.",
+   "locator": "opening",
+   "comment": "Expects living standards to rise through non-wage income nonetheless.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

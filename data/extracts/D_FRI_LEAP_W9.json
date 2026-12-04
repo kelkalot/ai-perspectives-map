@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_FRI_LEAP_W9",
+ "bibliographic": {
+  "title": "Forecasting Major Risks from AI (LEAP Wave 9)",
+  "authors": "Forecasting Research Institute",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "May-June 2026: median expert AI catastrophe (>10% deaths) by 2100 is 2% if progress is slow, 10% if rapid; major AI harm event by 2050 62% (experts) / 70% (superforecasters)",
+ "key_findings": [
+  {
+   "finding": "Catastrophe medians (K12)",
+   "quote": "If AI capabilities progress slowly, the median expert assigns this a 0.08% probability by 2030, 1% by 2050, and 2% by 2100. In a scenario where AI progress by 2030 is rapid, those forecasts rise to 1%, 5%, and 10%.",
+   "locator": "Insight 2"
+  },
+  {
+   "finding": "Harm event by 2050",
+   "quote": "The median expert gave a 62% probability that this would occur by 2050, while the median superforecaster predicted 70%.",
+   "locator": "Insight 1"
+  },
+  {
+   "finding": "Share of catastrophic risk from AI",
+   "quote": "The median expert attributes about two-thirds (67%) of total global catastrophic risk to AI in a world where AI capabilities progress rapidly, but roughly 30% in a slow progress world.",
+   "locator": "Insight 3"
+  },
+  {
+   "finding": "Government restriction of a release",
+   "quote": "The median expert and superforecaster assign a 50% chance to the U.S., UK, or EU restricting the initial public release of an AI system on safety grounds by 2030.",
+   "locator": "Insight 4"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-xrisk"
+}

@@ -1,0 +1,46 @@
+{
+ "doc_id": "D_LGM_GEMA_OPENAI",
+ "bibliographic": {
+  "title": "Landgericht München I, Pressemitteilung 11/2025: Urteil GEMA gegen Open AI (Az. 42 O 14139/24, 11 Nov 2025)",
+  "authors": "Landgericht München I (press office, Cornelia Kallert)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "First European judgment on AI training: lyrics memorised in GPT-4 and GPT-4o are reproductions; the TDM exception does not cover them; OpenAI, not the user, is responsible for outputs (not final; OpenAI appealed). Court's own summary; full judgment not fetched",
+ "key_findings": [
+  {
+   "finding": "The lyrics are memorised in the models",
+   "quote": "Nach Überzeugung der Kammer seien die streitgegenständlichen Liedtexte reproduzierbar in den Sprachmodellen 4 und 4o der Beklagten enthalten.",
+   "locator": ""
+  },
+  {
+   "finding": "Reproducing works in training is not text and data mining",
+   "quote": "Würden beim Training – wie hier - nicht nur Informationen aus Trainingsdaten extrahiert, sondern Werke vervielfältigt, stelle dies nach Auffassung der Kammer kein Text und Data Mining dar.",
+   "locator": ""
+  },
+  {
+   "finding": "Neither the TDM exception nor the incidental-use exception applies",
+   "quote": "Diese Vervielfältigung in den Modellen sei weder durch die Schrankenbestimmungen des Text und Data Mining des § 44b UrhG noch durch § 57 UrhG als unwesentliches Beiwerk gedeckt.",
+   "locator": ""
+  },
+  {
+   "finding": "No implied consent: model training is not an expected use",
+   "quote": "Der Eingriff der Beklagten in die Verwertungsrechte der Klägerin sei auch nicht durch eine Einwilligung der Rechteinhaber gerechtfertigt, da das Training von Modellen nicht als eine übliche und erwartbare Nutzungsart zu werten sei, mit der der Rechteinhaber rechnen müsse.",
+   "locator": ""
+  },
+  {
+   "finding": "The operator, not the user, is responsible for outputs",
+   "quote": "Hierfür seien die Beklagten und nicht die Nutzer verantwortlich.",
+   "locator": ""
+  },
+  {
+   "finding": "Not final",
+   "quote": "Das Urteil ist nicht rechtskräftig.",
+   "locator": ""
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-missing-b"
+}

@@ -1,0 +1,92 @@
+{
+ "doc_id": "D_CN_AIPLUS",
+ "bibliographic": {
+  "title": "国务院关于深入实施“人工智能+”行动的意见 (Opinions of the State Council on Deepening the Implementation of the 'AI+' Initiative), Guofa [2025] No. 11",
+  "authors": "State Council of the PRC",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Diffusion-first strategy: >70% penetration of smart terminals and agents by 2027, >90% by 2030; open-source ecosystem; efficient training; no AGI target",
+ "key_findings": [
+  {
+   "finding": "Adoption targets (gloss, CSET translation: 'By 2027 ... the penetration rate of new generation smart terminal devices and intelligent agents will exceed 70%')",
+   "quote": "到2027年，率先实现人工智能与6大重点领域广泛深度融合，新一代智能终端、智能体等应用普及率超70%",
+   "locator": "§I General requirements (总体要求), targets"
+  },
+  {
+   "finding": "2030 target (gloss: adoption rate of smart terminals and agents to exceed 90%)",
+   "quote": "新一代智能终端、智能体等应用普及率超90%",
+   "locator": "§I targets, 2030"
+  },
+  {
+   "finding": "Open source as a pillar (gloss, CSET: '(11) Promote a thriving open-source ecosystem. Support the development of open-source AI communities, promote the gathering together and openness of models, tools, and datasets')",
+   "quote": "（十一）促进开源生态繁荣。支持人工智能开源社区建设，促进模型、工具、数据集等汇聚开放，培育优质开源项目。",
+   "locator": "§III (11)"
+  },
+  {
+   "finding": "Multi-path, efficiency-oriented model research (gloss: 'support multi-path technical exploration and innovation in model architecture; accelerate research on more efficient training and inference methods')",
+   "quote": "支持多路径技术探索和模型基础架构创新。加快研究更加高效的模型训练和推理方法",
+   "locator": "§III (7)"
+  },
+  {
+   "finding": "Safety focus on present model failures (gloss, CSET: 'prevent risks arising from black-box model effects, hallucinations, and algorithmic bias, strengthen mechanisms for forward-looking assessment, monitoring, and handling')",
+   "quote": "防范模型的黑箱、幻觉、算法歧视等带来的风险，加强前瞻评估和监测处置",
+   "locator": "§III (14)"
+  },
+  {
+   "finding": "Keeps the filing regime (gloss, CSET: 'Optimize AI-related security assessment and filing management systems.')",
+   "quote": "优化人工智能相关安全评估和备案管理制度。",
+   "locator": "§III (13)"
+  },
+  {
+   "finding": "Domestic chips (gloss, CSET: 'Support breakthrough innovation in AI chips and the cultivation of enabling software ecosystems')",
+   "quote": "支持人工智能芯片攻坚创新与使能软件生态培育",
+   "locator": "§III (9)"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K02",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "",
+   "comment": "Sets adoption targets (70% by 2027, 90% by 2030) and calls for multi-path exploration, more efficient training and very large compute clusters, but forecasts nothing about capability trends or their limits.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K18",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "加强人工智能基础理论研究，支持多路径技术探索和模型基础架构创新。加快研究更加高效的模型训练和推理方法",
+   "locator": "§三(七)",
+   "comment": "Policy support for multi-path exploration and 'more efficient training and inference' alongside very large compute clusters (§三(九)); it does not say what drives progress.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K33",
+   "camp_id": "C12",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "到2027年，率先实现人工智能与6大重点领域广泛深度融合，新一代智能终端、智能体等应用普及率超70%",
+   "locator": "§一 总体要求",
+   "comment": "Diffusion targets (over 70% by 2027, over 90% by 2030, as in the note) and no AGI target, but the text never compares diffusion with frontier leadership as a source of national advantage; it also calls for stronger foundation models (§三(七)).",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K42",
+   "camp_id": "C12",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "支持联合国在人工智能全球治理中发挥主渠道作用，探索形成各国广泛参与的治理框架，共同应对全球性挑战。",
+   "locator": "§二(六)2",
+   "comment": "Supports the UN as the 'main channel' (主渠道) of global AI governance with broad participation of all countries.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-china"
+}

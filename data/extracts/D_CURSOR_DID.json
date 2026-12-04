@@ -1,0 +1,47 @@
+{
+ "doc_id": "D_CURSOR_DID",
+ "bibliographic": {
+  "title": "Speed at the Cost of Quality: How Cursor AI Increases Short-Term Velocity and Long-Term Complexity in Open-Source Projects",
+  "authors": "He; Miller; Agarwal; Kästner; Vasilescu",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Difference-in-differences on GitHub projects adopting Cursor: transient velocity jump (3-5x lines added in month 1), persistent +30% static-analysis warnings and +41% complexity",
+ "key_findings": [
+  {
+   "finding": "Transient velocity",
+   "quote": "Projects experience 3-5x increases in lines added in the first adoption month, but gains dissipate after two months.",
+   "locator": "Introduction, p. 2"
+  },
+  {
+   "finding": "Persistent technical debt",
+   "quote": "Static analysis warnings increase by 30% and code complexity increases by 41% post-adoption",
+   "locator": "Introduction, p. 2"
+  },
+  {
+   "finding": "Debt slows future velocity",
+   "quote": "Panel GMM models reveal that accumulated technical debt subsequently reduces future velocity, creating a self-reinforcing cycle.",
+   "locator": "Introduction, p. 2"
+  },
+  {
+   "finding": "Monthly estimates",
+   "quote": "The models estimate a 55.4% increase in commits in the first month, a 14.5% increase in commits in the second month, a 281.3% increase in lines added in the first month, and a 48.4% increase in lines added in the second month, respectively.",
+   "locator": "Section 4.1.1"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K06",
+   "camp_id": "C6",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "We find that the adoption of Cursor leads to a statistically significant, large, but transient increase in project-level development velocity, along with a substantial and persistent increase in static analysis warnings and code complexity.",
+   "locator": "Abstract, p. 1",
+   "comment": "Project-level gains that fade; a micro study of GitHub projects with no macro estimate.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

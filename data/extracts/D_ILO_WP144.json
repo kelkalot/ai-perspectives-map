@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_ILO_WP144",
+ "bibliographic": {
+  "title": "Global case studies of social dialogue on AI and algorithmic management (ILO Working Paper 144)",
+  "authors": "Virginia Doellgast; Shruti Appalla; Dina Ginzburg; Jeonghun Kim; Wen Li Thian",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "ILO-published case studies (authors' views, Cornell-led) of union bargaining and consultation over AI in Europe, North America, Asia, Latin America and Africa, including the Kenyan content moderators' union",
+ "key_findings": [
+  {
+   "finding": "Social dialogue pushes AI toward complementing and empowering workers",
+   "quote": "In sum, social dialogue can and is playing a crucial role in encouraging an alternative, high road approach to AI investments and uses in workplaces around the world.",
+   "locator": "pdf p. 70 (printed p. 68)"
+  },
+  {
+   "finding": "Concluding recommendation: worker-designed institutions for technology adoption",
+   "quote": "Efforts to promote more socially and economically sustainable approaches to new technology adoption should focus on establishing complementary institutions and practices that are designed by the workers most directly affected by these changes.",
+   "locator": "pdf p. 70 (printed p. 68)"
+  },
+  {
+   "finding": "Data-labelling and content-moderation work at the bottom of AI value chains is low paid",
+   "quote": "Workers performing the most labor-intensive ‘data janitorial’ and content moderation work are often low paid and subject to intensive",
+   "locator": "pdf p. 11"
+  },
+  {
+   "finding": "Lists support for organizing and bargaining rights of data and content-moderation workers among the policies unions seek",
+   "quote": "support union organizing and bargaining rights for data and content moderation workers",
+   "locator": "pdf p. 32 (printed p. 30)"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K26",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "In Germany, for example, laws providing co-determination rights in cases where technology was used for performance and behavior control, or in Sweden, requirements that firms negotiate over technology's impacts on health and safety, were crucial for successful social dialogue",
+   "locator": "p. 69 (also pp. 4, 70: social dialogue 'playing a crucial role')",
+   "comment": "Descriptive comparative study: finds social dialogue and legal co-determination or negotiation rights crucial to good AI outcomes, but makes no recommendation that workers should have an enforceable right to bargain.",
+   "checked_by": "x-evidence-e"
+  },
+  {
+   "claim_id": "K43",
+   "camp_id": "C11",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Companies such as OpenAI and Meta are outsourcing their data annotation projects to firms such as Sama and IMerit that hire people in Global South countries like Kenya, South Africa, and India.",
+   "locator": "PDF p. 63 (printed p. 60), Case study 5 (Kenyan Content Moderators Union)",
+   "comment": "Case study of Global South data annotation and content moderation with mental-health harms ('long term mental health issues', PTSD) and poor conditions; it gives no pay figure in its own text beyond a cited headline.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-a"
+}

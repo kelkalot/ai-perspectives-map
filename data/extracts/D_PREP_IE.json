@@ -1,0 +1,52 @@
+{
+ "doc_id": "D_PREP_IE",
+ "bibliographic": {
+  "title": "Preparing for the Intelligence Explosion",
+  "authors": "MacAskill; Moorhouse",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Forethought's case for 'a century in a decade': AI research effort growing >10x a year could compress 100 years of technological progress into under ten",
+ "key_findings": [
+  {
+   "finding": "Thesis",
+   "quote": "AI that can accelerate research could drive a century of technological progress over just a few years.",
+   "locator": "Abstract (PDF p. 4)"
+  },
+  {
+   "finding": "Research effort comparison",
+   "quote": "Currently, total global research effort grows slowly, increasing at less than 5% per year . But total AI cognitive labour is growing more than 500x faster than total human cognitive labour",
+   "locator": "Section 3 (PDF p. 9)"
+  },
+  {
+   "finding": "Training compute trend",
+   "quote": "Training compute: The estimated amount of raw computation used in notable frontier training runs has been scaling up by around 4.5x per year since 2010.",
+   "locator": "Section 3, Current trends (PDF p. 10)"
+  },
+  {
+   "finding": "How long scaling can continue",
+   "quote": "Training compute: The biggest training runs can continue to scale for roughly another 10,000x increase before running into power and other limits (likely well within a decade from now).",
+   "locator": "Section 3 (PDF p. 15)"
+  },
+  {
+   "finding": "Industrial expansion follows",
+   "quote": "enough to drive a century’s worth of tech progress in less than ten years. Finally, we discuss why this would likely lead to explosive industrial expansion, too.",
+   "locator": "Section 3 (PDF p. 10)"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K18",
+   "camp_id": "C13",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Training compute: The estimated amount of raw computation used in notable frontier training runs has been scaling up by around 4.5x per year since 2010.",
+   "locator": "pdf p. 10",
+   "comment": "Listed alongside algorithmic efficiency (~3x/yr) and post-training enhancements (~3x/yr), 'as if physical training compute is scaling more than 30x per year'; matches row note.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

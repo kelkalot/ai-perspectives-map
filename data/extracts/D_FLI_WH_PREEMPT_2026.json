@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_FLI_WH_PREEMPT_2026",
+ "bibliographic": {
+  "title": "Statement: Head of US Policy on the White House AI legislative recommendations",
+  "authors": "Michael Kleinman",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "FLI (22 Mar 2026) rejects the White House framework's call on Congress to preempt state AI law: 'just another handout to Big Tech'",
+ "key_findings": [
+  {
+   "finding": "Preemption without guardrails rejected",
+   "quote": "Any legislative framework that includes federal preemption without meaningful guardrails isn’t serious about protecting Americans.",
+   "locator": "statement"
+  },
+  {
+   "finding": "Frames preemption as an industry effort to stop state regulation",
+   "quote": "Big Tech and their allies in the administration are desperate to stop states from regulating AI, even as it ravages families, eliminates jobs, and threatens to replace humans wholesale.",
+   "locator": "statement"
+  },
+  {
+   "finding": "Notes the framework asks Congress to codify the moratorium after the December 2025 executive order",
+   "quote": "the legislative proposal is now passing the ball back to Congress and asking it to codify the moratorium.",
+   "locator": "context bullets"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-a"
+}

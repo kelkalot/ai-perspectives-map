@@ -1,0 +1,87 @@
+{
+ "doc_id": "D_EPIC_GENHARMS",
+ "bibliographic": {
+  "title": "Generating Harms: Generative AI's Impact & Paths Forward",
+  "authors": "EPIC (Fergusson; McBrien; Fitzgerald; Schroeder; Frascella; Winters; Iorio)",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Catalogue of present generative-AI harms (fraud, disinformation, privacy, IP, labor, environment) with policy fixes; calls existential risk 'speculative'",
+ "key_findings": [
+  {
+   "finding": "Rollout without protections",
+   "quote": "this rapid rollout will have disastrous results without necessary fairness, accountability, and transparency protections built in from the beginning",
+   "locator": "PDF p. 5; Foreword (Ben Winters)"
+  },
+  {
+   "finding": "Existential risk framed as speculative",
+   "quote": "One thread of public concern focuses on AI’s “existential” risks—speculative long-term risks in which robots replace humans at work, socially, and ultimately taking over, a la “I, Robot.”",
+   "locator": "PDF p. 5; Foreword"
+  },
+  {
+   "finding": "Policy agenda",
+   "quote": "Enacting clear prohibitions on high-risk uses, addressing the easy spread of disinformation, requiring meaningful and proactive disclosures that facilitate informed consent, and bolstering consumer protection agencies are necessary to address the harms and risks specific to generative AI.",
+   "locator": "PDF p. 5; Foreword"
+  },
+  {
+   "finding": "Fair use unsettled",
+   "quote": "The extent to which fair use may apply to generative AI is still unsettled law.",
+   "locator": "PDF p. 40; IP section"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K12",
+   "camp_id": "C5",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "One thread of public concern focuses on AI's \"existential\" risks—speculative long-term risks in which robots replace humans at work, socially, and ultimately taking over, a la \"I, Robot.\"",
+   "locator": "Introduction, p. ii (pdf p. 5)",
+   "comment": "One-line characterisation of existential risk as speculative and long-term; the report does not argue the point further.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C5",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "While generative AI may be new, its harms are not. AI scholars have been warning us of the problems that large AI models can cause for years.",
+   "locator": "Introduction, p. i (pdf p. 4)",
+   "comment": "The report is built around present generative-AI harms and calls existential risks 'speculative', but never says outright that present harms should be the primary policy concern.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K14",
+   "camp_id": "C5",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "Enact legislation that requires both government and commercial use of AI to be provably nondiscriminatory and proactively transparent by mandating audits and impact assessments—and prohibit manipulative or otherwise unacceptably risky uses.",
+   "locator": "Recommendations, pdf p. 65",
+   "comment": "Wants mandated audits of uses, injunctions against systems lacking safeguards and stronger consumer-protection agencies; says nothing about capability evaluations of frontier models.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K31",
+   "camp_id": "C5",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "This rapid deployment of generative AI systems without adequate safeguards is clear evidence that self-regulation has failed.",
+   "locator": "Introduction, p. ii (pdf p. 5)",
+   "comment": "Self-regulation has failed and legislation is needed, judged by consumer and civil-rights harms, not catastrophic risk; the 'wider universe of harms' wording is AI Now's, not EPIC's.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K45",
+   "camp_id": "C5",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "The AI supply chain reflects and reproduces the inequities of imperial colonialism, where the Global North, wielding greater economic power, profit from the proliferation of AI technology while excluding the Global South.",
+   "locator": "Labor section, pdf p. 54 (printed p. 48)",
+   "comment": "Exclusion framed as outsourced labor and profit, not access to compute, data or language; no comparison with frontier risk.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

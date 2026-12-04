@@ -1,0 +1,67 @@
+{
+ "doc_id": "D_WGA_AI",
+ "bibliographic": {
+  "title": "Artificial Intelligence: Know Your Rights (WGA West; 2023 and 2026 MBA AI provisions and Guild action on AI)",
+  "authors": "Writers Guild of America West",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Collectively bargained AI terms: AI is 'not a writer'; companies cannot require writers to use AI; the 2026 MBA adds notice and pay terms when scripts are licensed for AI training (page updated 13 Nov 2026)",
+ "key_findings": [
+  {
+   "finding": "AI output is not literary material under the MBA",
+   "quote": "Neither traditional AI (technologies including those used in CGI and VFX) nor generative AI (GAI, meaning artificial intelligence that produces content including written material) is a writer, so no written material produced by traditional AI or GAI can be considered literary material.",
+   "locator": "MBA Provisions"
+  },
+  {
+   "finding": "Worker choice over using AI",
+   "quote": "A writer can choose to use AI when performing writing services if the company consents and the writer follows any applicable company policies. But the company can’t require the writer to use AI software (e.g., ChatGPT) when performing writing services.",
+   "locator": "MBA Provisions"
+  },
+  {
+   "finding": "Training on writers' work is reserved as a legal question",
+   "quote": "The WGA reserves the right to assert that exploitation of writers’ material to train AI is prohibited by MBA or other law.",
+   "locator": "MBA Provisions"
+  },
+  {
+   "finding": "2026 MBA adds terms for licensing scripts to AI developers",
+   "quote": "The 2026 MBA preserves all of the protections negotiated in 2023 and adds requirements if the companies license writers’ scripts or the produced projects based on those scripts to AI developers to train a commercial AI system. The companies must give the Guild written notice, including any remuneration for writers.",
+   "locator": "MBA Provisions"
+  },
+  {
+   "finding": "Guilds joined amicus briefs for the NYT in Oct 2026",
+   "quote": "On October 29, 2026, WGAW joined SAG-AFTRA, WGAE, AFM and DGA to file an amicus brief in The New York Times v. Microsoft and OpenAI, supporting the plaintiff’s argument by highlighting the harms of AI theft for our union memberships, whose scripts, programming and music have all been used without consent to train AI models.",
+   "locator": "Guild Action on AI"
+  },
+  {
+   "finding": "Guilds backed Thomson Reuters on appeal",
+   "quote": "On November 26, 2025, WGAW joined WGAE, SAG-AFTRA, AI Coalition for Data Integrity and others in filing an amicus brief in Reuters v. Ross Intelligence, supporting the plaintiff’s argument and the U.S. District Court’s decision that AI training using copyrighted material without consent is not fair use.",
+   "locator": "Guild Action on AI"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K25",
+   "camp_id": "C15",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "supporting the plaintiff's argument and the U.S. District Court's decision that AI training using copyrighted material without consent is not fair use.",
+   "locator": "Guild Action on AI (amicus in Reuters v. Ross, Nov 2025)",
+   "comment": "Also joined amicus briefs for The New York Times against OpenAI and Microsoft (Oct 2026).",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K26",
+   "camp_id": "C15",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "A writer can choose to use AI when performing writing services if the company consents and the writer follows any applicable company policies. But the company can't require the writer to use AI software (e.g., ChatGPT) when performing writing services.",
+   "locator": "MBA Provisions",
+   "comment": "Bargained, enforceable AI terms (AI is not a writer, use not compulsory, disclosure, meetings with the Guild, 2026 notice of licensing to AI developers); describes the contract rather than arguing the general right.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-creators"
+}

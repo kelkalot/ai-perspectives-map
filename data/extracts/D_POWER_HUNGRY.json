@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_POWER_HUNGRY",
+ "bibliographic": {
+  "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+  "authors": "Luccioni; Jernite; Strubell",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "First systematic inference-energy comparison: multi-purpose generative models cost orders of magnitude more energy than task-specific ones",
+ "key_findings": [
+  {
+   "finding": "Generative multi-purpose models are far costlier per inference",
+   "quote": "We find that multi-purpose, generative architectures are orders of magnitude more expensive than task-specific systems for a variety of tasks, even when controlling for the number of model parameters.",
+   "locator": "PDF p. 1; abstract"
+  },
+  {
+   "finding": "Image tasks are the most energy-intensive",
+   "quote": "multimodal tasks such as image captioning and image generation are on the highest end of the spectrum (0.06-2.9 kWh for 1,000 inferences)",
+   "locator": "PDF p. 6"
+  },
+  {
+   "finding": "Least efficient image model",
+   "quote": "the least efficient image generation model uses as much energy as 522 smartphone charges (11.49 kWh), or around half a charge per image generation",
+   "locator": "PDF p. 6"
+  },
+  {
+   "finding": "Policy conclusion",
+   "quote": "caution that their utility should be more intentionally weighed against increased costs in terms of energy and emissions",
+   "locator": "PDF p. 1; abstract"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K13",
+   "camp_id": "C5",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "However, this ambition of \"generality\" comes at a steep cost to the environment, given the amount of energy these systems require and the amount of carbon that they emit.",
+   "locator": "Abstract, p. 1",
+   "comment": "Weakest K13 source: an empirical measurement of inference energy whose only normative line is that utility should be weighed against energy cost; water is mentioned only as not yet estimated; no statement on policy priorities.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K50",
+   "camp_id": "C5",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "While it is hard to quantify the environmental impacts of this transition given the lack of transparency of technology companies regarding both the number of parameters, architecture and carbon emissions of their products",
+   "locator": "p. 14 (Discussion)",
+   "comment": "Matches the note; p. 14 also notes 'the growing lack of transparency in model architecture and training details'.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

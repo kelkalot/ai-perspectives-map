@@ -1,0 +1,102 @@
+{
+ "doc_id": "D_MAI_HSI",
+ "bibliographic": {
+  "title": "Towards Humanist Superintelligence",
+  "authors": "Mustafa Suleyman",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Nov 6, 2025: Microsoft AI pursues domain-specific, controllable superintelligence; says no one has a reassuring answer on containment",
+ "key_findings": [
+  {
+   "finding": "Reasoning models as an inflection point toward superintelligence.",
+   "quote": "With the arrival of thinking and reasoning models, we’ve crossed an inflection point on the journey towards superintelligence.",
+   "locator": "A humanist future"
+  },
+  {
+   "finding": "Rejects race framing.",
+   "quote": "In doing this we reject narratives about a race to AGI, and instead see it as part of a wider and deeply human endeavour to improve our lives and future prospects.",
+   "locator": "A humanist future"
+  },
+  {
+   "finding": "No reassuring answer on containment.",
+   "quote": "No AI developer, no safety researcher, no policy expert, no person I’ve encountered has a reassuring answer to this question.",
+   "locator": "Containment is necessary"
+  },
+  {
+   "finding": "Medical superintelligence claim: 85% vs ~20% for doctors on NEJM cases.",
+   "quote": "Our orchestrator, MAI DxO, managed to reach 85% across the Case Challenges. Human doctors max out at about 20%",
+   "locator": "Where Humanist Superintelligence will count"
+  },
+  {
+   "finding": "Collective action problem.",
+   "quote": "There is at present a collective action problem of more unsafe models of superintelligence potentially being able to develop faster and operate more freely.",
+   "locator": "A safer superintelligence"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K08",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "As we get closer to superintelligence in the coming years, how certain are we that we won't lose control?",
+   "locator": "'The purpose of technology'",
+   "comment": "Declines to debate timing ('Instead of endlessly debating capabilities or timing'); says only we get 'closer' in coming years and expects domain-specific medical superintelligence 'in the next few years'.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K12",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Creating superintelligence is one thing; but creating provable, robust containment and alignment alongside it is the urgent challenge facing humanity in the 21st century.",
+   "locator": "'Containment is necessary'",
+   "comment": "Treats loss of control over superintelligence as unsolved and urgent but never calls it catastrophic or existential and rejects 'binaries of boom and doom'.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K31",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "There is at present a collective action problem of more unsafe models of superintelligence potentially being able to develop faster and operate more freely.",
+   "locator": "'A safer superintelligence'",
+   "comment": "Next sentence: overcoming it 'will require meaningful coordination across companies and governments'.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K35",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "Alongside spelling out very precisely the kind of superintelligence we should build, the time has come to also consider what societal boundaries, norms and laws we want around this process.",
+   "locator": "'A safer superintelligence'",
+   "comment": "Wants limits, containment and laws, 'not building a superintelligence at any cost, with no limits'; neither backs nor rejects a prohibition.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K46",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "This is what Satya means when he talks about increasing global GDP growth to 10%",
+   "locator": "'Climbing the exponential slope'",
+   "comment": "Cites Nadella's 10% as an aspiration, not a forecast conditional on automation; matches row note.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K36",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "No AI developer, no safety researcher, no policy expert, no person I've encountered has a reassuring answer to this question. How do we guarantee it's safe?",
+   "locator": "essay section 'Containment is necessary'",
+   "comment": "Suleyman is the pessimistic member of the split, as the note says; the question refers to aligning 'a system that is - by design - intended to keep getting smarter than us'.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-labs"
+}

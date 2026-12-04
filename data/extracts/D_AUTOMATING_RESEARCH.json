@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_AUTOMATING_RESEARCH",
+ "bibliographic": {
+  "title": "When Does Automating Research Produce Explosive Growth?",
+  "authors": "Davidson; Halperin; Houlden; Korinek",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Analytical condition for superexponential growth from automating research; doubling the growth rate already gets 'well over half' way to the explosion threshold",
+ "key_findings": [
+  {
+   "finding": "Model",
+   "quote": "We develop a general semi-endogenous growth model with an innovation network, where research and automation in one sector increases the productivity of research in other sectors, and derive a clean analytical condition under which growth becomes superexponential (“explosive”).",
+   "locator": "Abstract (Jan 2026)"
+  },
+  {
+   "finding": "Calibrated result",
+   "quote": "In our benchmark calibration, the level of automation needed to double the long-run growth rate already achieves well over half of the automation level needed to generate explosive growth.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Effects slow at first, then compound",
+   "quote": "Applying this model to a calibrated, AI-integrated economy, we demonstrate that the growth effects of automation may be slow initially but compound rapidly.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Positions itself against economists' scepticism",
+   "quote": "Economists have traditionally been skeptical about the possibility of explosive growth from recursive self-improvement, pointing to two obstacles:",
+   "locator": "Section 1 (PDF p. 1)"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

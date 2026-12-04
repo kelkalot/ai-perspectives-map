@@ -1,0 +1,72 @@
+{
+  "doc_id": "D_EPOCH_ECI",
+  "bibliographic": {
+    "title": "Epoch’s Capabilities Index stitches together benchmarks across a wide range of difficulties",
+    "authors": "Jaeho Lee, Luke Emberson",
+    "date": "2025-11-06 (datePublished in HTML metadata; citation gives '(2025)'; data CSV 'Updated Nov. 13, 2025')",
+    "venue": "Epoch AI website, Data Insights (epoch.ai/data-insights/interpreting-eci)",
+    "notes": "The page is titled 'Epoch’s Capabilities Index stitches together benchmarks across a wide range of difficulties'; 'interpreting-eci' is only the URL slug. The authors are Jaeho Lee and Luke Emberson (page citation), and it is dated 6 Nov 2025. It is a short data insight on mapping ECI scores back to expected benchmark scores; it contains no time-horizon or doubling-time analysis. The ECI growth rate (14 points/year since reasoning models) is on D_EPOCH_TRENDS, not here."
+  },
+  "abstract": "A core problem in assessing trends in AI capabilities is that benchmarks tend to saturate within 1-3 years. The Epoch Capabilities Index allows comparisons across a wide range of model capabilities, by stitching together benchmarks.",
+  "key_findings": [
+    {
+      "finding": "Benchmarks typically saturate within 1-3 years, which is the problem the ECI is built to solve.",
+      "quote": "A core problem in assessing trends in AI capabilities is that benchmarks tend to saturate within 1-3 years.",
+      "locator": "Introduction"
+    },
+    {
+      "finding": "The ECI stitches many benchmarks into a single capability scale so models across a wide range of capability can be compared.",
+      "quote": "The Epoch Capabilities Index allows comparisons across a wide range of model capabilities, by stitching together benchmarks.",
+      "locator": "Introduction"
+    },
+    {
+      "finding": "The index is fitted on 1,123 evaluations covering 147 models and 39 benchmarks, mixing Epoch-run and externally reported results.",
+      "quote": "Currently, the ECI uses 1123 distinct evaluations, covering 147 models and 39 underlying benchmarks.",
+      "locator": "Data"
+    },
+    {
+      "finding": "The ECI mixes evaluations Epoch runs itself with results reported by benchmark creators and model developers.",
+      "quote": "We utilize both internally run evaluations, as well as benchmark creator- and model developer-reported evaluations.",
+      "locator": "Data"
+    },
+    {
+      "finding": "The statistical model gives each model a capability score (the ECI) and each benchmark a difficulty (location) and slope; performance = sigmoid(slope x (capability - difficulty)).",
+      "quote": "Each AI model is given an estimated capability (which we use to produce the ECI), and each benchmark is given location and slope parameters",
+      "locator": "Analysis"
+    },
+    {
+      "finding": "ECI is an abstract scale; scores are interpreted by mapping them to expected scores on GSM8K, OTIS Mock AIME 2024-2025 and FrontierMath Tier 1-3.",
+      "quote": "The ECI uses an abstract scale, but scores can be interpreted by calculating the expected performance on individual benchmarks.",
+      "locator": "Chart description"
+    },
+    {
+      "finding": "Example from the data: GPT-5 (medium), the highest ECI in the table at 150.00, scores 0.87 on OTIS Mock AIME 2024-2025 (and 0.25 on FrontierMath 2025-02-28 Private).",
+      "quote": "gpt-5-2025-08-07_medium OTIS Mock AIME 2024-2025 2025-08-07 150.00 0.87",
+      "locator": "Data table (Model benchmark performance vs ECI score)"
+    },
+    {
+      "finding": "90% confidence intervals come from bootstrap resampling and refitting the model.",
+      "quote": "We calculate 90% confidence intervals by bootstrap resampling from our observed scores, fitting a new model for each resample",
+      "locator": "Analysis"
+    },
+    {
+      "finding": "Limitation: the intervals cover expected performance, not a prediction interval, so individual models can score outside them.",
+      "quote": "The plotted 90% confidence intervals represent a confidence interval over the expected performance, not a prediction interval for the performance obtainable for a given ECI.",
+      "locator": "Limitations"
+    }
+  ],
+  "positions_check": [
+    {
+      "claim_id": "K01",
+      "camp_id": "C1",
+      "current_stance": "supports",
+      "verdict": "not_stated",
+      "quote": "",
+      "locator": "",
+      "comment": "The page explains how ECI scores map to expected benchmark scores; it never mentions task time horizons, software-task length or a doubling time, so it cannot evidence K01."
+    }
+  ],
+  "additional_stances": [],
+  "funding_ack": "",
+  "author_affiliations": []
+}

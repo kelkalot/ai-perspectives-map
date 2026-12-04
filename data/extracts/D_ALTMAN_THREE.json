@@ -1,0 +1,82 @@
+{
+ "doc_id": "D_ALTMAN_THREE",
+ "bibliographic": {
+  "title": "Three Observations",
+  "authors": "Sam Altman",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Feb 2025: intelligence ~ log of training/inference resources; cost of a given capability falls ~10x every 12 months; no reason for investment growth to stop",
+ "key_findings": [
+  {
+   "finding": "Scaling law stated as economics.",
+   "quote": "The intelligence of an AI model roughly equals the log of the resources used to train and run it.",
+   "locator": "Observation 1"
+  },
+  {
+   "finding": "Cost decline of ~10x per year; GPT-4 to GPT-4o price per token fell ~150x.",
+   "quote": "The cost to use a given level of AI falls about 10x every 12 months, and lower prices lead to much more use.",
+   "locator": "Observation 2"
+  },
+  {
+   "finding": "Super-exponential value implies continued exponential investment.",
+   "quote": "The socioeconomic value of linearly increasing intelligence is super-exponential in nature. A consequence of this is that we see no reason for exponentially increasing investment to stop in the near future.",
+   "locator": "Observation 3"
+  },
+  {
+   "finding": "Expected software agent: junior engineer level, tasks up to a couple of days.",
+   "quote": "Imagine that this agent will eventually be capable of doing most things a software engineer at a top company with a few years of experience could do, for tasks up to a couple of days long.",
+   "locator": ""
+  },
+  {
+   "finding": "Signals openness to open-sourcing more, with safety trade-offs.",
+   "quote": "Many of us expect to need to give people more control over the technology than we have historically, including open-sourcing more, and accept that there is a balance between safety and individual empowerment that will require trade-offs.",
+   "locator": ""
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K02",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "The socioeconomic value of linearly increasing intelligence is super-exponential in nature. A consequence of this is that we see no reason for exponentially increasing investment to stop in the near future.",
+   "locator": "observation 3",
+   "comment": "Says exponential investment will not stop 'in the near future' and scaling laws hold over many orders of magnitude; gives no 2030 horizon and says nothing about data or power limits.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K47",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "In particular, it does seem like the balance of power between capital and labor could easily get messed up, and this may require early intervention.",
+   "locator": "near end",
+   "comment": "Capital-labour balance could be 'messed up'; nothing on labour share size or wages stagnating or falling.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K15",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "Many of us expect to need to give people more control over the technology than we have historically, including open-sourcing more, and accept that there is a balance between safety and individual empowerment that will require trade-offs.",
+   "locator": "middle",
+   "comment": "Leans toward more open-sourcing within safety trade-offs; not about open weights specifically and does not say OpenAI keeps frontier weights closed.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K18",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "The intelligence of an AI model roughly equals the log of the resources used to train and run it. These resources are chiefly training compute, data, and inference compute.",
+   "locator": "observation 1",
+   "comment": "Resources (compute, data) as the determinant of capability; no growth rate for compute given.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-labs"
+}

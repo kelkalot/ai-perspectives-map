@@ -1,0 +1,51 @@
+{
+ "doc_id": "D_LGM_GEMA_SUNO",
+ "bibliographic": {
+  "title": "Landgericht München I, Pressemitteilung 16/2026: Urteil GEMA gegen SUNO (Az. 42 O 763/25, 31 July 2026)",
+  "authors": "Landgericht München I (press office)",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "A German court applies US law and holds Suno's US training not fair use because the works reappear in outputs, distinguishing Bartz and Kadrey; memorisation in models v3.5 and v4 is reproduction outside the TDM exception (not final). Court's own summary; full judgment not fetched",
+ "key_findings": [
+  {
+   "finding": "Training in the US was not fair use under US law, because the works reappear in outputs",
+   "quote": "Da sich die Musikwerke in den Outputs wiederfänden, seien die Vervielfältigungen nach dem anwendbaren US-amerikanischen Recht nicht von der fair use Doktrin nach 17 U.S.C. § 107 gedeckt.",
+   "locator": ""
+  },
+  {
+   "finding": "Distinguishes the US fair-use rulings in Bartz and Kadrey",
+   "quote": "Der Sachverhalt unterscheide sich signifikant von dem, der den Verfahren Bartz und Kadrey zugrunde lag, und in denen zwei US-amerikanische Gerichte das Training von KI-Modellen als von fair use gedeckt ansahen.",
+   "locator": ""
+  },
+  {
+   "finding": "All Warhol fair-use factors weigh against Suno",
+   "quote": "Sämtliche im Rahmen der fair use Prüfung nach den Vorgaben des Supreme Courts in seiner Warhol Entscheidung zu prüfende Faktoren sprächen gegen die Beklagte.",
+   "locator": ""
+  },
+  {
+   "finding": "The training data were stream-ripped from YouTube",
+   "quote": "Die Beklagte setzte sogenannte Stream-Ripping Techniken ein, um diese Musikwerke von der Plattform YouTube zu extrahieren und kopieren.",
+   "locator": ""
+  },
+  {
+   "finding": "Memorisation in the model is reproduction outside the TDM exception",
+   "quote": "Diese Vervielfältigung in den Modellen sei nicht durch die Schrankenbestimmungen des Text und Data Mining des § 44b UrhG gedeckt.",
+   "locator": ""
+  },
+  {
+   "finding": "Offering the model itself infringes the right of communication to the public",
+   "quote": "Zudem stelle bereits das Angebot des Modells und die Anwendung der Beklagten zur Generierung von Musik ein Verstoß gegen das unbenannte Recht der öffentlichen Wiedergabe nach § 15 Abs. 2 UrhG dar.",
+   "locator": ""
+  },
+  {
+   "finding": "Not final",
+   "quote": "Das Urteil ist nicht rechtskräftig.",
+   "locator": ""
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-missing-b"
+}

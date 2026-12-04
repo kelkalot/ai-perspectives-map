@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_GS_7PCT",
+ "bibliographic": {
+  "title": "The Potentially Large Effects of Artificial Intelligence on Economic Growth",
+  "authors": "Briggs; Kodnani",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Optimistic bank forecast: +7% global GDP, +1.5pp/yr US labour productivity growth, 300mn jobs exposed; benchmark that Acemoglu and C13 both argue against from opposite sides",
+ "key_findings": [
+  {
+   "finding": "7% of global GDP",
+   "quote": "we estimate that AI could eventually increase annual global GDP by 7%.",
+   "locator": "PDF p. 1 (26 Mar 2023)"
+  },
+  {
+   "finding": "Jobs exposed",
+   "quote": "Extrapolating our estimates globally suggests that generative AI could expose the equivalent of 300mn full-time jobs to automation.",
+   "locator": "PDF p. 1"
+  },
+  {
+   "finding": "Productivity growth",
+   "quote": "widespread adoption of generative AI could raise overall labor productivity growth by around 1.5pp/year (vs. a recent 1.5% average growth pace)",
+   "locator": "PDF p. 14"
+  },
+  {
+   "finding": "Substitution vs complement",
+   "quote": "these assumptions would be consistent with 7% of current US employment being substituted by AI, 63% being complemented, and 30% being unaffected",
+   "locator": "PDF p. 9"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

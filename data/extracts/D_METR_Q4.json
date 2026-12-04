@@ -1,0 +1,130 @@
+{
+  "doc_id": "D_METR_Q4",
+  "bibliographic": {
+    "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+    "authors": "Megan Kinniment, Manish Shetty, Brian Goodrich, Matt Putz, Spruce Bondera, Rowan Huang, Nikola Jurkovic, Jonathan Gabor, Oscar Sykes, Rif A. Saurous, Beth Barnes",
+    "date": "November 20, 2026",
+    "venue": "METR website, blog post (https://metr.org/blog/2026-11-20-q4-2026-capability-update/)",
+    "notes": "The page title and BibTeX title are 'AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure'; 'November 2026 update on AI capability measurement' is the caption of Figure 1. The page lists 11 contributors (Kinniment, Shetty, Goodrich, Putz, Bondera, Huang, Jurkovic, Gabor, Sykes, Saurous, Barnes) and is dated 20 November 2026. 'TH1.1' is the Time Horizon 1.1 suite (222 tasks from SWAA, HCAST and RE-Bench). 'TH2' is the new suite of 36 tasks in 12 families, split into a verifiable subset (8 families) and a hard-to-verify & judgment subset (4 families). The 'METR Capability Index' (MCI) is an IRT (two-parameter logistic) model of model ability and task difficulty on METR's own tasks, 'very similar in spirit' to Epoch's ECI and not calibrated against human time. The doubling time on combined TH1.1+TH2 is 3.61 months (95% CI 2.08-4.94), or 110 days; the previous TH1.1 trend was 105 days; TH2 verifiable alone gives 1.65 months (95% CI 0.79 to 3.99)."
+  },
+  "abstract": "SUMMARY: METR's November 2026 report on public frontier models up to Opus 5.5 and GPT-6 Astra, focused on capabilities relevant to accelerating AI R&D. It introduces a harder task suite (TH2) alongside the older TH1.1 suite and an IRT-based METR Capability Index (MCI). Results: models usually match or beat skilled humans on well-defined coding and optimization tasks. They do worse on tasks that would be costlier to turn into RL environments, and their judgment is weaker than human experts' where feedback is poor. Time horizons on the combined suite double roughly every 3.6 months, while MCI shows no clear acceleration across the public frontier. The authors conclude that current public evidence cannot rule out drastic AI R&D acceleration within a couple of years, and that their containerized evals may increasingly overestimate real-world capability.",
+  "key_findings": [
+    {
+      "finding": "On the combined TH1.1 and TH2 suites, 50% time horizons double every 3.61 months (95% CI 2.08-4.94), close to the earlier 105-day TH1.1 trend.",
+      "quote": "Across our TH1.1 and TH2 tasks, we find that time horizons are doubling roughly every 3.61 months (95% CI 2.08-4.94), or 110 days, see Figure 10 . This is similar to the previous TH1.1 doubling trend of 105 days.",
+      "locator": "3.C.1 Across TH1.1 and TH2 we find that capabilities are doubling roughly every 3.6 months"
+    },
+    {
+      "finding": "Naive extrapolation puts models at a 200-hour 50% time horizon, the longest threshold in the task set, in July 2027.",
+      "quote": "On these tasks, naive extrapolation would imply that models reach a 50% time horizon equal to the longest score threshold on our task set (200 hours) in July 2027.",
+      "locator": "3.C.1"
+    },
+    {
+      "finding": "The TH2 verifiable subset alone shows a faster 1.65-month doubling (95% CI 0.79-3.99); the authors do not settle whether this reflects real acceleration.",
+      "quote": "Our data is noisy, but for TH2 (verifiable) we see a doubling time of 1.65 months (95% CI 0.79 to 3.99)",
+      "locator": "3.C.1"
+    },
+    {
+      "finding": "Current public frontier models reach an estimated time horizon of up to 27 hours on the TH2 verifiable tasks.",
+      "quote": "Current public frontier models have an estimated time horizon of up to 27 hours on the verifiable subset of our TH2 tasks.",
+      "locator": "3.A.1 Models often match or outperform skilled humans on coding problems and metric optimization with strong feedback signals"
+    },
+    {
+      "finding": "In 15 Al Zimmermann optimization contests, the strongest models place at a median of the 96th-98th percentile of human participants.",
+      "quote": "We find the median placement of the strongest models (Fable 5.1, Opus 5.5 and GPT-6 Astra) is the 96th to 98th percentile of human participants (97 to 413 participants per contest).",
+      "locator": "3.A.2"
+    },
+    {
+      "finding": "Tasks estimated to be costlier to turn into RL environments are harder for models: the costlier subset is 2.9x as expensive and models do 2.9x worse on time horizon.",
+      "quote": "On average, the higher Lifecycle Cost subset is 2.9x as expensive as the lower Lifecycle Cost subset, and models perform 2.9x worse in terms of time horizon, equivalent to 1.5 doublings.",
+      "locator": "3.B.1"
+    },
+    {
+      "finding": "Each doubling of lifecycle cost delays models reaching 50% success by about 4.6 months for tasks of a given length.",
+      "quote": "On our dataset, a doubling in lifecycle cost for a given length of tasks results in model performance reaching 50% success rate approximately 4.6 months later.",
+      "locator": "3.B.1"
+    },
+    {
+      "finding": "Where feedback is unclear, agents show worse judgment than human experts. On LMCA, every public model stays below experts given 15 minutes.",
+      "quote": "Models have shown steady improvement, and many have agreement above the estimated agreement level of expert humans who spent 5 minutes on the task, but all public models are still below the estimated agreement level of expert humans spending 15 minutes.",
+      "locator": "3.B.2"
+    },
+    {
+      "finding": "The MCI shows no obvious acceleration or deceleration across the public frontier; some developer-specific slope changes depend on methodological choices.",
+      "quote": "We believe this result provides moderate evidence against a general deceleration in model capabilities and weak to moderate evidence against a general acceleration over all the models we tested.",
+      "locator": "3.C.2"
+    },
+    {
+      "finding": "Human baselines are directly used for only 9% of the human time estimates; the rest are researcher estimates.",
+      "quote": "Human baselines are directly used for only 9% of our estimates for how long it takes a human to complete the task.",
+      "locator": "1 Background"
+    },
+    {
+      "finding": "The authors conclude that public evidence cannot rule out drastic AI R&D acceleration in the next couple of years.",
+      "quote": "We think that current public evidence is insufficient to rule out drastic AI R&D acceleration in the next couple of years.",
+      "locator": "Overview"
+    },
+    {
+      "finding": "Task suites: TH1.1 has 222 tasks from SWAA, HCAST and RE-Bench; TH2 has 36 tasks in 12 families; MCI is an IRT model similar to Epoch's ECI.",
+      "quote": "The METR Capability Index (MCI) is an IRT model that is very similar in spirit to the Epoch Capabilities Index (ECI).",
+      "locator": "2 Methodology, METR Capability Index (MCI) Methodology"
+    }
+  ],
+  "positions_check": [
+    {
+      "claim_id": "K01",
+      "camp_id": "C1",
+      "current_stance": "supports",
+      "verdict": "stated",
+      "quote": "On the combined suite of TH1.1 and TH2, time horizons are doubling roughly every 3.6 months ( Section 3.C.1 ).",
+      "locator": "Overview",
+      "comment": "The note is correct: 3.61 months (95% CI 2.08-4.94) on the combined suite. That is faster than K01's stated '~4-7 months' range, so the claim wording may need widening."
+    },
+    {
+      "claim_id": "K07",
+      "camp_id": "C1",
+      "current_stance": "qualifies",
+      "verdict": "not_stated",
+      "quote": "",
+      "locator": "",
+      "comment": "The post says nothing about hiring, employment or labor-market effects. Its only mention of jobs is that AI R&D could be accelerated 'before we see good performance on many ‘realistic’ tasks that may be necessary for the automation of ‘normal’ jobs' (Sec. 5). That is a capability point, not a labor-market forecast, so 'Expects larger effects as horizons grow' has no support here."
+    },
+    {
+      "claim_id": "K08",
+      "camp_id": "C1",
+      "current_stance": "supports",
+      "verdict": "partly",
+      "quote": "We think that current public evidence is insufficient to rule out drastic AI R&D acceleration in the next couple of years. By drastic AI R&D acceleration we mean a situation where capabilities improve so quickly that humans are no longer able to meaningfully understand, assess, and react to catastrophic risks posed by new AI systems.",
+      "locator": "Overview",
+      "comment": "The post says drastic AI R&D acceleration cannot be ruled out within a couple of years and extrapolates a 200-hour horizon by July 2027 ('naive extrapolation'). It does not say transformative or superhuman AI plausibly arrives, and it stresses deep uncertainty about which capabilities are needed. Weaker than 'supports'."
+    }
+  ],
+  "additional_stances": [
+    {
+      "claim_id": "K05",
+      "camp_id": "C1",
+      "stance": "qualifies",
+      "quote": "We are increasingly concerned that our easy-to-run, containerized evals could overestimate real-world capabilities, due to similar RL environments becoming common in training.",
+      "locator": "1 Background",
+      "comment": "METR still uses its benchmarks as evidence but now explicitly warns that training on similar RL environments may make them overstate real-world capability. The K05/C1 row does not cite this document."
+    },
+    {
+      "claim_id": "K17",
+      "camp_id": "C1",
+      "stance": "qualifies",
+      "quote": "These results lead us to believe that we may be somewhat undereliciting performance on our clean verifiable optimization tasks due to not using swarms.",
+      "locator": "4 Robustness Checks",
+      "comment": "METR's standard ReAct-style scaffold may under-elicit on verifiable optimization tasks compared with agent swarms (not on other tasks). This qualifies the K17/C1 'disputes' row, which rests only on D_METR_SCAFFOLD."
+    },
+    {
+      "claim_id": "K12",
+      "camp_id": "C1",
+      "stance": "supports",
+      "quote": "Public models have strong enough capabilities in areas like coding and hacking that we no longer think we can construct an argument that risk is very low due to incapability on verifiable SWE-based tasks alone",
+      "locator": "1 Background",
+      "comment": "The framing is negative: METR says it can no longer argue risk is very low and cannot rule out drastic AI R&D acceleration (defined in terms of catastrophic risk) within a couple of years. It gives no probability, so 'qualifies' would also be a defensible reading."
+    }
+  ],
+  "funding_ack": "",
+  "author_affiliations": []
+}

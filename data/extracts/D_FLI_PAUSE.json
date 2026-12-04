@@ -1,0 +1,41 @@
+{
+ "doc_id": "D_FLI_PAUSE",
+ "bibliographic": {
+  "title": "Pause Giant AI Experiments: An Open Letter",
+  "authors": "Future of Life Institute",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Founding text of the pause movement (22 Mar 2023): six-month pause on training beyond GPT-4; 31,810 signatures",
+ "key_findings": [
+  {
+   "finding": "The ask",
+   "quote": "we call on all AI labs to immediately pause for at least 6 months the training of AI systems more powerful than GPT-4",
+   "locator": "main text"
+  },
+  {
+   "finding": "Government backstop",
+   "quote": "If such a pause cannot be enacted quickly, governments should step in and institute a moratorium.",
+   "locator": "main text"
+  },
+  {
+   "finding": "Scope limited to frontier",
+   "quote": "This does not mean a pause on AI development in general, merely a stepping back from the dangerous race to ever-larger unpredictable black-box models with emergent capabilities.",
+   "locator": "main text"
+  },
+  {
+   "finding": "Signature count on 2026-12-04",
+   "quote": "Signatures 31810",
+   "locator": "signature counter"
+  },
+  {
+   "finding": "Cites C5's Stochastic Parrots as evidence of risk, whose authors then rejected the letter",
+   "quote": "Bender, E. M., Gebru, T., McMillan-Major, A., & Shmitchell, S. (2021, March). On the Dangers of Stochastic Parrots",
+   "locator": "note [1]"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-xrisk"
+}

@@ -1,0 +1,67 @@
+{
+ "doc_id": "D_LECUN_AMI_MITTR",
+ "bibliographic": {
+  "title": "Yann LeCun's new venture is a contrarian bet against large language models (MIT Technology Review interview)",
+  "authors": "Chen (interviewer); LeCun",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "LeCun on AMI Labs (Jan 2026): scaling LLMs to human-level is 'simply false'; LLMs can't reason or plan; open platforms; human-level AI not in 1-2 years",
+ "key_findings": [
+  {
+   "finding": "Scaling LLMs will not reach human-level intelligence",
+   "quote": "But people have had this illusion, or delusion, that it is a matter of time until we can scale them up to having human-level intelligence, and that is simply false.",
+   "locator": "Q: 'Can you summarize ... why you believe that LLMs are not enough?'"
+  },
+  {
+   "finding": "LLMs lack a world model, so cannot reason or plan",
+   "quote": "LLMs are limited to the discrete world of text. They can’t truly reason or plan, because they lack a model of the world.",
+   "locator": "same answer"
+  },
+  {
+   "finding": "Human-level AI will come, but not from LLMs and not within two years",
+   "quote": "We are going to have AI systems that have humanlike and human-level intelligence, but they’re not going to be built on LLMs, and it’s not going to happen next year or two years from now.",
+   "locator": "same answer"
+  },
+  {
+   "finding": "Breakthroughs will not come from scaling",
+   "quote": "The breakthroughs are not going to come from scaling up LLMs.",
+   "locator": "Q: 'Do you think the most important innovations will now come from industry?'"
+  },
+  {
+   "finding": "AI should be an open platform; closing up is a strategic mistake",
+   "quote": "What I’m advocating is that AI is going to become a platform, and most platforms tend to become open-source.",
+   "locator": "Q: 'What made you want to pursue that third path?'"
+  },
+  {
+   "finding": "Advice to academics",
+   "quote": "That’s why I tell people in universities: Don’t work on LLMs.",
+   "locator": "Q on academia vs industry"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K15",
+   "camp_id": "C4",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "What I’m advocating is that AI is going to become a platform, and most platforms tend to become open-source. Unfortunately, that’s not really the direction the American industry is taking. Right? As the competition increases, they feel like they have to be secretive. I think that is a strategic mistake.",
+   "locator": "Q2",
+   "comment": "Advocates open platforms and models 'fine-tuned by anyone' for diversity; does not discuss restricting open weights or their risks.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K45",
+   "camp_id": "C4",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "But you know, if there is a future in which all of our information diet is being mediated by AI assistance, and the choice is either English-speaking models produced by proprietary companies always close to the US or Chinese models which may be open-source but need to be fine-tuned so that they answer questions about Tiananmen Square in 1989—you know, it’s not a very pleasant and engaging future.",
+   "locator": "Q2",
+   "comment": "States the qualified stance: concentration in US and Chinese models as an information-diet and sovereignty problem, open models as the remedy.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_NCSC_PROMPT_INJECTION",
+ "bibliographic": {
+  "title": "Prompt injection is not SQL injection (it may be worse)",
+  "authors": "David C (NCSC Technical Director for Platforms Research)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "UK NCSC (8 Dec 2025): LLMs do not separate instructions from data, so prompt injection may never be 'properly mitigated' the way SQL injection is; treat it as a residual risk and limit impact by design.",
+ "key_findings": [
+  {
+   "finding": "No security boundary between instructions and data inside a prompt",
+   "quote": "Current large language models (LLMs) simply do not enforce a security boundary between instructions and data inside a prompt.",
+   "locator": "p. 1"
+  },
+  {
+   "finding": "Prompt injection may never be fully mitigated",
+   "quote": "As there is no inherent distinction between ‘data’ and ‘instruction’, it’s very possible that prompt injection attacks may never be totally mitigated in the way that SQL injection attacks can be.",
+   "locator": "p. 3"
+  },
+  {
+   "finding": "A residual risk that no product can remove",
+   "quote": "security teams and those owning the risk need to be aware that prompt injection attacks will remain a residual risk, and cannot be fully mitigated with a product or appliance etc.",
+   "locator": "p. 4"
+  },
+  {
+   "finding": "Summary: reduce likelihood or impact, not fix",
+   "quote": "SQL injection can be properly mitigated with parameterised queries, but there's a good chance prompt injection will never be properly mitigated in the same way. The best we can hope for is reducing the likelihood or impact of attacks.",
+   "locator": "p. 5"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-b"
+}

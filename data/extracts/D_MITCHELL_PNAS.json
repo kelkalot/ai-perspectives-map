@@ -1,0 +1,42 @@
+{
+  "doc_id": "D_MITCHELL_PNAS",
+  "bibliographic": {
+    "title": "The debate over understanding in AI’s large language models",
+    "authors": "Melanie Mitchell, David C. Krakauer",
+    "date": "Published March 21, 2023 (received October 12, 2022; accepted February 14, 2023)",
+    "venue": "PNAS 2023, Vol. 120, No. 13, e2215907120 (Perspective); doi 10.1073/pnas.2215907120",
+    "notes": "It is a PNAS 'Perspective' (edited by Terrence Sejnowski) that surveys the debate; DOI 10.1073/pnas.2215907120. The copy used is the NSF PAR copy of the PNAS article."
+  },
+  "abstract": "We survey a current, heated debate in the artificial intelligence (AI) research community on whether large pretrained language models can be said to understand language—and the physical and social situations language encodes—in any humanlike sense. We describe arguments that have been made for and against such understanding and key questions for the broader sciences of intelligence that have arisen in light of these arguments. We contend that an extended science of intelligence can be developed that will provide insight into distinct modes of understanding, their strengths and limitations, and the challenge of integrating diverse forms of cognition.",
+  "key_findings": [
+    {"finding": "A 2022 survey of NLP researchers split almost evenly on whether a text-only model could ever understand language.", "quote": "Of 480 people responding, essentially half (51%) agreed, and the other half (49%) disagreed (26).", "locator": "Main text (NLP community metasurvey)"},
+    {"finding": "BERT's near-human score on the Argument Reasoning Comprehension Task fell to chance once spurious cues were removed (shortcut learning).", "quote": "When researchers altered the dataset to prevent these simple correlations, BERT’s performance dropped to essentially random guessing (31).", "locator": "Main text (benchmarks and shortcut learning)"},
+    {"finding": "Benchmarks designed to measure human understanding may not be valid for LLMs.", "quote": "benchmarks or assessments that would be appropriate for measuring human understanding might not be appropriate for assessing such machines", "locator": "Main text"},
+    {"finding": "The authors hold that LLMs have formal linguistic competence but lack the conceptual understanding needed for humanlike functional language use.", "quote": "While LLMs exhibit extraordinary formal linguistic competence—the ability to generate grammatically fluent, humanlike language—they still lack the conceptual understanding needed for humanlike functional language abilities", "locator": "Main text"},
+    {"finding": "One of the debate's key questions is posed as whether attributing understanding to LLMs is a category error.", "quote": "Is talking of understanding in such systems simply a category error, mistaking associations between language tokens for associations between tokens and physical, social, or mental experience?", "locator": "Key questions of the debate"},
+    {"finding": "Existing cognitive-science methods are judged inadequate to settle the question.", "quote": "the cognitive science–based methods currently available for gaining insight into understanding are inadequate for answering such questions about LLMs.", "locator": "Main text"},
+    {"finding": "The authors allow that LLM-style statistical correlation at scale might be a novel, nonhuman form of understanding.", "quote": "perhaps this could be considered a novel form of “understanding”, one that enables extraordinary, superhuman predictive ability", "locator": "Concluding section"},
+    {"finding": "Conclusion: different forms of intelligence will suit different problems.", "quote": "Problems that require enormous quantities of historically encoded knowledge where performance is at a premium will continue to favor large-scale statistical models like LLMs, and those for which we have limited knowledge and strong causal mechanisms will favor human intelligence.", "locator": "Concluding section"}
+  ],
+  "positions_check": [
+    {"claim_id": "K10", "camp_id": "C2", "current_stance": "qualifies", "verdict": "stated",
+     "quote": "While adherents on both sides of the “LLM understanding” debate have strong intuitions supporting their views, the cognitive science–based methods currently available for gaining insight into understanding are inadequate for answering such questions about LLMs.",
+     "locator": "Main text",
+     "comment": "'Neither camp has settled it' is right. Two refinements to the note: the paper frames the question as partly conceptual ('category error?') and methodological, not purely empirical; and the authors' own lean is that current LLMs 'still lack the conceptual understanding needed for humanlike functional language abilities', while leaving room for a 'novel form of understanding'."}
+  ],
+  "additional_stances": [
+    {"claim_id": "K05", "camp_id": "C2", "stance": "qualifies",
+     "quote": "benchmarks or assessments that would be appropriate for measuring human understanding might not be appropriate for assessing such machines",
+     "locator": "Main text",
+     "comment": "Argues benchmark success can come from shortcut learning (BERT on ARCT fell to chance once cues were removed), so benchmark names like 'general language understanding' overstate what is measured."},
+    {"claim_id": "K09", "camp_id": "C2", "stance": "disputes",
+     "quote": "Indeed, these are precisely the abilities lacking in current AI systems, including state-of-the-art LLMs",
+     "locator": "Main text",
+     "comment": "'These abilities' are those that concept-based models give humans, including to 'reason compositionally and counterfactually' and make robust generalizations. Hedged in the same sentence: ever-larger LLMs 'have exhibited limited sparks of these general abilities'."}
+  ],
+  "funding_ack": "This material is based in part upon work supported by the Templeton World Charity Foundation and by the National Science Foundation under grant no. 2020103.",
+  "author_affiliations": [
+    {"name": "Melanie Mitchell", "affiliation": "Santa Fe Institute, Santa Fe, NM 87501"},
+    {"name": "David C. Krakauer", "affiliation": "Santa Fe Institute, Santa Fe, NM 87501"}
+  ]
+}

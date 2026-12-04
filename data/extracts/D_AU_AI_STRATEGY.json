@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_AU_AI_STRATEGY",
+ "bibliographic": {
+  "title": "Continental Artificial Intelligence Strategy: Harnessing AI for Africa's Development and Prosperity",
+  "authors": "African Union",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Africa-centric, development-oriented strategy: compute, data and language gaps are the binding constraints",
+ "key_findings": [
+  {
+   "finding": "Approach",
+   "quote": "The Continental AI Strategy proposes a people-centric, development-oriented and inclusive approach around five focus areas and fifteen policy recommendations.",
+   "locator": "PDF p. 6; Executive summary"
+  },
+  {
+   "finding": "Compute divide",
+   "quote": "The absence of powerful computers to train large-scale models is one of the main barriers to Africa. As of 2023, 100% of the world’s supercomputers reside in only 30 nations.",
+   "locator": "PDF p. 30"
+  },
+  {
+   "finding": "Language data",
+   "quote": "Lack of data is a barrier to developing solutions that use language understanding or speech recognition in different African languages.",
+   "locator": "PDF p. 29"
+  },
+  {
+   "finding": "Existential risk on the agenda",
+   "quote": "coordinate and lead Africa’s participation in multilateral engagements and global debates around AI governance and future planetary and existential risks of AI",
+   "locator": "PDF p. 61; High-level recommendations"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K13",
+   "camp_id": "C16",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "The risks associated with AI development and deployment in African contexts span various dimensions, including environmental impact, social inequalities, democratic values, and the preservation of cultural heritage and indigenous knowledge.",
+   "locator": "p. 28, §1.4.2 Risks",
+   "comment": "Lists present-day harms (environment, bias, surveillance, disinformation) as 'the main risks', which leans toward 'supports'; existential risk appears only as a global debate Africa should take part in, and the strategy's first aim is capturing AI's benefits.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K40",
+   "camp_id": "C16",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Adopt algorithmic or AI transparency registers to publicly list AI systems being used in Member States, the groups and individuals that may be affected, any incidents that occur from their use, and details on how to submit complaints or inquiries.",
+   "locator": "p. 38",
+   "comment": "African Union: public registers that list incidents from AI systems in use, a public-disclosure duty on deployers rather than a developer reporting duty with a deadline; close to India's voluntary incident database in spirit.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

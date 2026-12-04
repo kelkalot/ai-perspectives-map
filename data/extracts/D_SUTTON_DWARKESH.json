@@ -1,0 +1,87 @@
+{
+ "doc_id": "D_SUTTON_DWARKESH",
+ "bibliographic": {
+  "title": "Richard Sutton - Father of RL thinks LLMs are a dead end (Dwarkesh Podcast, transcript)",
+  "authors": "Sutton; Patel",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Bitter Lesson author: LLMs imitate people, have no goal or world model, cannot learn continually; will be superseded by experiential learners",
+ "key_findings": [
+  {
+   "finding": "Imitating people is not a world model",
+   "quote": "To mimic what people say is not really to build a model of the world at all.",
+   "locator": "00:00:00 - Are LLMs a dead end?"
+  },
+  {
+   "finding": "No goal, so no right or wrong",
+   "quote": "Large language models are trying to get by without having a goal or a sense of better or worse. That’s just exactly starting in the wrong place.",
+   "locator": "same section"
+  },
+  {
+   "finding": "Next-token prediction is not a goal",
+   "quote": "That’s not a goal. It doesn’t change the world.",
+   "locator": "same section"
+  },
+  {
+   "finding": "LLMs will be superseded by experiential learners",
+   "quote": "I expect there to be systems that can learn from experience. Which could perform much better and be much more scalable.",
+   "locator": "same section"
+  },
+  {
+   "finding": "Bitter-lesson pattern applied to LLMs",
+   "quote": "They get their lunch eaten by the methods that are truly scalable.",
+   "locator": "same section"
+  },
+  {
+   "finding": "Succession to AI is inevitable",
+   "quote": "I do think succession to digital intelligence or augmented humans is inevitable.",
+   "locator": "00:53:48 - Succession to AI"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K02",
+   "camp_id": "C4",
+   "current_stance": "disputes",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "",
+   "comment": "Sutton says LLMs will be superseded by more scalable experiential learners; he says nothing on whether the capability trend continues through 2030.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K09",
+   "camp_id": "C4",
+   "current_stance": "disputes",
+   "verdict": "partly",
+   "quote": "There's nothing in them which will cause it to generalize well. Gradient descent will cause them to find a solution to the problems they've seen.",
+   "locator": "00:39:56, generalization section",
+   "comment": "Sutton denies that LLMs generalize well or have a world model, but does not speak of reasoning or planning as such.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K18",
+   "camp_id": "C4",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Yet, I expect there to be systems that can learn from experience. Which could perform much better and be much more scalable. In which case, it will be another instance of the bitter lesson, that the things that used human knowledge were eventually superseded by things that just trained from experience and computation.",
+   "locator": "00:09:41",
+   "comment": "Compute-leveraging methods win, but not LLMs, as the split note says.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K27",
+   "camp_id": "C4",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "I would question the idea that they have a world model. A world model would enable you to predict what would happen. They have the ability to predict what a person would say. They don't have the ability to predict what will happen. What we want, to quote Alan Turing, is a machine that can learn from experience",
+   "locator": "00:01:38",
+   "comment": "LLMs lack a world model; learning from experience is what is needed.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

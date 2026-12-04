@@ -1,0 +1,41 @@
+{
+ "doc_id": "D_EXPLOSIVE_REVIEW",
+ "bibliographic": {
+  "title": "Explosive growth from AI automation: A review of the arguments",
+  "authors": "Erdil; Besiroglu",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Odds of widespread automation plus explosive growth this century 'about even'; nine counterarguments judged not decisive",
+ "key_findings": [
+  {
+   "finding": "Order-of-magnitude acceleration plausible",
+   "quote": "We conclude that AI systems capable of broadly substituting for human labor could plausibly lead to economic growth accelerating by an order of magnitude.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Caveats: regulation, bottleneck inputs, value of superhuman ability, speed of automation",
+   "quote": "However, high confidence in this outcome is unwarranted, given current uncertainties about the intensity of regulatory responses to AI, potential production bottlenecks from hard-to-quickly-accumulate inputs such as land, energy, and capital, the economic value of superhuman abilities, and the rate at which AI automation could occur.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Probability estimate",
+   "quote": "We think that the odds of widespread automation and subsequent explosive growth by the end of this century are about even.",
+   "locator": "Section 1 (PDF p. 3)"
+  },
+  {
+   "finding": "Definition: 30% a year",
+   "quote": "Specifically, we define this as annual real gross world product (GWP) exceeding 130% of its maximum value over all previous years.",
+   "locator": "Section 1 (PDF p. 3)"
+  },
+  {
+   "finding": "Conditional on near-complete automation",
+   "quote": "Having gone through the above arguments for and against explosive growth, we think that explosive growth by the end of this century is about as likely as not conditional near-complete AI automation.",
+   "locator": "Section 4, Discussion (PDF p. 19)"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

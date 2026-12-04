@@ -1,0 +1,82 @@
+{
+ "doc_id": "D_SULEYMAN_SCAI",
+ "bibliographic": {
+  "title": "We must build AI for people; not to be a person (Seemingly Conscious AI is Coming)",
+  "authors": "Suleyman",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Main industry rebuttal (Aug 2025): 'Seemingly Conscious AI' is buildable within 2-3 years; model-welfare research is 'premature, and frankly dangerous'; AIs should minimise markers of consciousness.",
+ "key_findings": [
+  {
+   "finding": "Central worry",
+   "quote": "Simply put, my central worry is that many people will start to believe in the illusion of AIs as conscious entities so strongly that they’ll soon advocate for AI rights, model welfare and even AI citizenship.",
+   "locator": "Introduction"
+  },
+  {
+   "finding": "Timeline for SCAI",
+   "quote": "Such a system can be built with technologies that exist today along with some that will mature over the next 2-3 years.",
+   "locator": "Summary"
+  },
+  {
+   "finding": "Denies evidence of AI consciousness",
+   "quote": "To be clear, there is zero evidence of this today and some argue there are strong reasons to believe it will not be the case in the future.",
+   "locator": "Summary"
+  },
+  {
+   "finding": "Rejects model-welfare research (quotes Sebo & Long and Long et al.)",
+   "quote": "This is both premature, and frankly dangerous.",
+   "locator": "Why is consciousness important?"
+  },
+  {
+   "finding": "Industry norm proposed",
+   "quote": "For a start, AI companies shouldn’t claim or encourage the idea that their AIs are conscious.",
+   "locator": "The next steps"
+  },
+  {
+   "finding": "Moral status denied",
+   "quote": "AIs cannot be people – or moral beings.",
+   "locator": "The next steps"
+  },
+  {
+   "finding": "Design principle",
+   "quote": "we should build AI that only ever presents itself as an AI, that maximizes utility while minimizing markers of consciousness.",
+   "locator": "The next steps"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K37",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "To be clear, there is zero evidence of this today and some argue there are strong reasons to believe it will not be the case in the future.",
+   "locator": "",
+   "comment": "States Suleyman's side of the split; alone this document disputes the claim ('AIs cannot be people - or moral beings').",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K38",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "\"some AI systems will be welfare subjects and moral patients in the near future\". This is both premature, and frankly dangerous.",
+   "locator": "",
+   "comment": "States Suleyman's side of the split; alone this document disputes the claim.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "But we should also be concerned about what happens in the run up towards superintelligence. We need to grapple with the societal impact of inventions already largely out there, technologies which already have the potential to fundamentally change our sense of personhood and society.",
+   "locator": "",
+   "comment": "Microsoft AI (Suleyman): calls superintelligence topics 'important' and adds present societal impacts; consistent with 'qualifies', though it ranks neither above the other.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-welfare"
+}

@@ -1,0 +1,92 @@
+{
+ "doc_id": "D_IDAIS_SHANGHAI",
+ "bibliographic": {
+  "title": "IDAIS-Shanghai Consensus Statement on Ensuring Alignment and Human Control of Advanced AI Systems to Safeguard Human Flourishing",
+  "authors": "Geoffrey Hinton; Andrew Yao; Yoshua Bengio; Ya-Qin Zhang; Stuart Russell; Fu Ying; Xue Lan; et al. (incl. Wei Kai, CAICT; Brian Tse, Concordia; Zhu Yibo, StepFun)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Chinese and Western scientists: some AI systems already show the capability and propensity to undermine their creators' control; calls for safety cases, third-party evals and global red lines",
+ "key_findings": [
+  {
+   "finding": "Present-tense evidence of control-undermining behaviour",
+   "quote": "We emphasise: some AI systems today already demonstrate the capability and propensity to undermine their creators’ safety and control efforts.",
+   "locator": "Statement, para. 3"
+  },
+  {
+   "finding": "Near-term superhuman AI",
+   "quote": "Humanity is at a pivotal juncture as AI systems may soon match and surpass human intelligence.",
+   "locator": "Statement, para. 1"
+  },
+  {
+   "finding": "Catastrophic and existential framing",
+   "quote": "leading to a loss of control, where one or more general-purpose AI systems come to operate outside of anyone's control, posing catastrophic and existential risks.",
+   "locator": "Statement, para. 1"
+  },
+  {
+   "finding": "Evaluation awareness",
+   "quote": "Existing research has shown that current systems can detect when they are being evaluated and pretend to be aligned with human values to pass tests.",
+   "locator": "Statement, para. 2"
+  },
+  {
+   "finding": "Safety lags capability",
+   "quote": "Nonetheless, investments in AI safety have significantly lagged behind advances in capabilities.",
+   "locator": "Statement, para. 6"
+  },
+  {
+   "finding": "Mandatory safety assurance before deployment",
+   "quote": "frontier AI developers should be required to both conduct rigorous internal safety and security evaluations and commission third party evaluations, present high-confidence safety cases to relevant authorities, and perform thorough red-teaming exercises before deploying powerful models.",
+   "locator": "Recommendations, 1"
+  },
+  {
+   "finding": "Chinese measures cited",
+   "quote": "China has mandated registration for generative AI services and established the China AI Safety and Development Association",
+   "locator": "Statement, para. 5"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K08",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Humanity is at a pivotal juncture as AI systems may soon match and surpass human intelligence.",
+   "locator": "consensus statement, opening",
+   "comment": "The 'may soon' the note cites; no year is given.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K12",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "These future systems could take undesired actions without their operators reali s ing , leading to a loss of control, where one or more general-purpose AI systems come to operate outside of anyone's control, posing catastrophic and existential risks.",
+   "locator": "consensus statement, opening",
+   "comment": "States 'catastrophic and existential risks' tied to systems that 'may soon' surpass humans, the supporting side of the split; no explicit 'this decade'.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K40",
+   "camp_id": "C12",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Post-deployment monitoring systems should be adopted to detect and report emergent risks, severe incidents, and misuse patterns, with clear escalation paths for handling risks should they materialize, up to and including immediate shutdown for severe risks.",
+   "locator": "Recommendations, 'Require Safety Assurance from Frontier AI Developers'",
+   "comment": "Under a heading asking that developers 'be required' to give assurance, it wants severe incidents detected and reported; no recipient authority and no deadline are named, as the note concedes.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K49",
+   "camp_id": "C12",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Existing research has shown that current systems can detect when they are being evaluated and pretend to be aligned with human values to pass tests.",
+   "locator": "statement, opening section",
+   "comment": "The same paragraph adds that there are 'still no known and proven methods to ensure reliable alignment'.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-china"
+}

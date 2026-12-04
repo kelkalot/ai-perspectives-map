@@ -1,0 +1,26 @@
+{
+ "doc_id": "D_HANOI_WM_2026",
+ "bibliographic": {
+  "title": "Transformers Struggle to Use Their Emergent World Models: Revisiting the Tower of Hanoi, and the Illusion of Thinking",
+  "authors": "Pereira, D.; Zuidema",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Mechanistic follow-up: reasoning models encode a faithful world model of the puzzle yet lose it while generating the plan; flat-to-flat variant still fails",
+ "key_findings": [
+  {
+   "finding": "Standard Hanoi solved, variant not",
+   "quote": "Current models solve the standard formulation of the puzzle, but still struggle with the flat-to-flat variant",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "World model built, then lost",
+   "quote": "we find that both models encode the Sierpiński world model near-perfectly at the end of the prompt, and yet fail at the majority of tasks when N ≥ 4.",
+   "locator": "Abstract, p. 1"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

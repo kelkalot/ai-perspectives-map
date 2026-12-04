@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_GEMA_OPENAI_PR",
+ "bibliographic": {
+  "title": "Europe's first landmark ruling on AI: GEMA prevails against OpenAI",
+  "authors": "GEMA",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "GEMA (11 Nov 2025): OpenAI 'should have acquired the rights' to the lyrics for training and operating ChatGPT; GEMA has offered an AI licence since September 2024",
+ "key_findings": [
+  {
+   "finding": "Training and operation required a licence",
+   "quote": "In the ruling, the Munich Regional Court clearly held that OpenAI should have acquired the rights to the relevant song lyrics by German lyricists and songwriters in the GEMA repertoire in order to use them for the purpose of training and operating ChatGPT.",
+   "locator": ""
+  },
+  {
+   "finding": "CEO Holzmüller",
+   "quote": "The internet is not some kind of self-service buffet, and creative achievements by human beings are not simply templates for use free of charge.",
+   "locator": ""
+  },
+  {
+   "finding": "GEMA's AI licensing model dates from September 2024",
+   "quote": "GEMA already offers a licensing model which was developed specifically for providers of AI tools back in September 2024",
+   "locator": ""
+  },
+  {
+   "finding": "OpenAI declined to license",
+   "quote": "Until now, OpenAI has shown a general unwillingness to follow this or any other licensing model.",
+   "locator": ""
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-missing-b"
+}

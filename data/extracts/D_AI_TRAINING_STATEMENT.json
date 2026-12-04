@@ -1,0 +1,52 @@
+{
+ "doc_id": "D_AI_TRAINING_STATEMENT",
+ "bibliographic": {
+  "title": "Statement on AI training",
+  "authors": "Ed Newton-Rex (organiser); signatories",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "A one-sentence statement that unlicensed training 'must not be permitted'; 50,544 signatories as of 4 Dec 2026, including novelists, musicians, actors and UK parliamentarians",
+ "key_findings": [
+  {
+   "finding": "Full text of the statement",
+   "quote": "The unlicensed use of creative works for training generative AI is a major, unjust threat to the livelihoods of the people behind those works, and must not be permitted.",
+   "locator": "home page"
+  },
+  {
+   "finding": "Signatory count when fetched (4 Dec 2026)",
+   "quote": "Signatories (50,544)",
+   "locator": "home page"
+  },
+  {
+   "finding": "UK parliamentarians, including the chair of the Commons culture committee, have signed",
+   "quote": "Dame Caroline Dinenage DBE MP, Chair of the Culture, Media & Sport Select Committee",
+   "locator": "home page, signatory list"
+  },
+  {
+   "finding": "Baroness Kidron, who led the Lords push on the Data (Use and Access) Bill, is a signatory",
+   "quote": "Baroness Beeban Kidron, Crossbench Peer, House of Lords",
+   "locator": "home page, signatory list"
+  },
+  {
+   "finding": "Leading signatories include a Nobel-laureate novelist and major musicians",
+   "quote": "Björn Ulvaeus, Songwriter Sir John Rutter, Composer and Conductor Sir Kazuo Ishiguro, Novelist",
+   "locator": "home page, signatory list"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K13",
+   "camp_id": "C15",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "The unlicensed use of creative works for training generative AI is a major, unjust threat to the livelihoods of the people behind those works, and must not be permitted.",
+   "locator": "the one-sentence statement",
+   "comment": "Livelihood harm only; the statement says nothing about surveillance or civil rights (named in the note) or about which policy concern should come first.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-creators"
+}

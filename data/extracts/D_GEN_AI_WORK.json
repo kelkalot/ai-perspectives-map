@@ -1,0 +1,96 @@
+{
+ "doc_id": "D_GEN_AI_WORK",
+ "bibliographic": {
+  "title": "Generative AI at Work",
+  "authors": "Erik Brynjolfsson, Danielle Li, Lindsey R. Raymond",
+  "date": "April 2023, revised November 2023",
+  "venue": "NBER Working Paper No. 31161",
+  "notes": "The archived copy is the November 2023 revision of NBER w31161. It finds a 14% average productivity gain (13.8% in the preferred specification), 34% for novice and low-skilled workers, and minimal impact for experienced and highly skilled workers."
+ },
+ "abstract": "New AI tools have the potential to change the way workers perform and learn, but little is known about their impacts on the job. In this paper, we study the staggered introduction of a generative AI-based conversational assistant using data from 5,179 customer support agents. Access to the tool increases productivity, as measured by issues resolved per hour, by 14% on average, including a 34% improvement for novice and low-skilled workers but with minimal impact on experienced and highly skilled workers. We provide suggestive evidence that the AI model disseminates the best practices of more able workers and helps newer workers move down the experience curve. In addition, we find that AI assistance improves customer sentiment, increases employee retention, and may lead to worker learning. Our results suggest that access to generative AI can increase productivity, with large heterogeneity in effects across workers.",
+ "key_findings": [
+  {
+   "finding": "AI assistance raises customer-support productivity (issues resolved per hour) by 14% on average and 34% for novice and low-skilled workers.",
+   "quote": "Access to the tool increases productivity, as measured by issues resolved per hour, by 14% on average, including a 34% improvement for novice and low-skilled workers but with minimal impact on experienced and highly skilled workers.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "The study covers 5,179 customer support agents at one firm.",
+   "quote": "we study the staggered introduction of a generative AI-based conversational assistant using data from 5,179 customer support agents",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "With agent and tenure fixed effects the resolutions-per-hour gain is 0.30 chats, or 13.8%.",
+   "quote": "AI increases RPH by 0.30 chats or 13.8%",
+   "locator": "4.1 Productivity Metrics"
+  },
+  {
+   "finding": "Average chat duration falls 3.8 minutes (9%) and chats handled per hour rise about 14%.",
+   "quote": "Column 1 documents a 3.8 minute decrease in the average duration of customer chats, a 9% decline from the baseline mean",
+   "locator": "4.1 Productivity Metrics"
+  },
+  {
+   "finding": "Resolution rates rise only slightly (1.3 percentage points).",
+   "quote": "Column 3 of Table 3 indicates a small 1.3 percentage point increase in chat resolution rates, significant at the 10% level.",
+   "locator": "4.1 Productivity Metrics"
+  },
+  {
+   "finding": "AI-assisted agents with two months of tenure perform as well as unassisted agents with over six months.",
+   "quote": "treated agents with two months of tenure perform just as well as untreated agents with more than six months of tenure",
+   "locator": "1 Introduction"
+  },
+  {
+   "finding": "AI assistance may lower conversation quality for the most skilled agents.",
+   "quote": "Indeed, we find evidence that AI assistance may decrease the quality of conversations by the most skilled agents.",
+   "locator": "1 Introduction"
+  },
+  {
+   "finding": "Customer sentiment improves by 0.18 points, half a standard deviation.",
+   "quote": "access to AI improves the mean customer sentiments (averaged over an agent-month) by 0.18 points, equivalent to half of a standard deviation",
+   "locator": "6.1 Customer sentiment"
+  },
+  {
+   "finding": "Customer requests to speak to a manager fall almost 25%.",
+   "quote": "AI assistance generates an almost 25% decline in customer requests to speak to a manager",
+   "locator": "6.2 Customer Confidence and Managerial Escalation"
+  },
+  {
+   "finding": "Attrition among agents with under six months' tenure falls about 40%.",
+   "quote": "The magnitude of this coefficient, around 10 percentage points, translates into a 40% decrease relative to a baseline attrition rate in this group of 25%.",
+   "locator": "6.3 Attrition"
+  },
+  {
+   "finding": "The authors state the study cannot speak to aggregate employment or wage effects.",
+   "quote": "We emphasize, however, that our paper is not designed to shed light on the aggregate employment or wage effects of generative AI tools.",
+   "locator": "1 Introduction"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K29",
+   "camp_id": "C3",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Finally, the efficacy of new technologies is likely to depend on how they interact with existing workplace structures. Promising technologies may have more limited effects in practice due to the need for complementary organizational investments, skill development, or business process redesign.",
+   "locator": "p. 10",
+   "comment": "Matches the note (pdf p. 10); a framing statement in the background section, not a finding of the customer-support study.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "funding_ack": "We thank Max Feng for providing excellent research assistance and the Stanford Digital Economy Lab for funding.",
+ "author_affiliations": [
+  {
+   "name": "Erik Brynjolfsson",
+   "affiliation": "Stanford Digital Economy Laboratory and NBER"
+  },
+  {
+   "name": "Danielle Li",
+   "affiliation": "MIT Sloan School of Management and NBER"
+  },
+  {
+   "name": "Lindsey R. Raymond",
+   "affiliation": "MIT Sloan School of Management"
+  }
+ ]
+}

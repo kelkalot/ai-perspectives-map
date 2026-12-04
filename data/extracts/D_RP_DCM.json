@@ -1,0 +1,77 @@
+{
+ "doc_id": "D_RP_DCM",
+ "bibliographic": {
+  "title": "Initial results of the Digital Consciousness Model",
+  "authors": "Derek Shiller; Laura Duffy; Arvo Muñoz Morán; Hayley Clatterbuck; Adrià Moret; Chris Percy",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "First probabilistic multi-theory model of AI consciousness (13 stances, 206 indicators, expert surveys): evidence is against 2024 LLMs being conscious (likelihood ratio 0.433) but not decisive; median posterior 0.08 from a 1/6 prior, which the authors decline to endorse. PDF dated Jan 2026; web page 28 Apr 2026",
+ "key_findings": [
+  {
+   "finding": "Headline result",
+   "quote": "Overall, we find that the evidence is against 2024 LLMs being conscious, but the evidence against 2024 LLMs being conscious is not decisive.",
+   "locator": "p. 1 (abstract)"
+  },
+  {
+   "finding": "Strength of the evidence",
+   "quote": "The total strength of the evidence, as measured by the likelihood ratio (0.433), was not overwhelmingly against LLM consciousness.",
+   "locator": "p. 42"
+  },
+  {
+   "finding": "Posteriors across systems (prior 1/6)",
+   "quote": "Here, the median posterior for LLMs is 0.08, while chickens come in at 0.49, humans at 0.85, and Eliza at 0.006.",
+   "locator": "p. 35"
+  },
+  {
+   "finding": "Authors do not endorse the point estimates",
+   "quote": "we think it would be a mistake to conclude that LLMs have an 8% chance of being conscious or that chickens have a 50% chance.",
+   "locator": "p. 35"
+  },
+  {
+   "finding": "Simple chatbots are clearly ruled out",
+   "quote": "ELIZA is very strongly disconfirmed by the indicator data.",
+   "locator": "p. 43"
+  },
+  {
+   "finding": "Public attribution is driven by intelligence and person-like behaviour",
+   "quote": "If consciousness is attributed primarily on the basis of AIs’ intelligence and human-like social interactions (say, by the AI-using public), AIs are likely to be deemed very good candidates for being conscious",
+   "locator": "p. 42"
+  },
+  {
+   "finding": "Both under- and over-attribution are risks",
+   "quote": "If AIs are not conscious but are believed to be, then we risk giving unwarranted consideration to entities that don’t matter at the expense of individuals who do (e.g. humans or other animals).",
+   "locator": "p. 5"
+  },
+  {
+   "finding": "Precaution may not wait for consensus",
+   "quote": "a non-negligible chance of AI consciousness may be enough to trigger precautionary measures or moral consideration",
+   "locator": "p. 6"
+  },
+  {
+   "finding": "Decisions expected within years",
+   "quote": "We expect that policy decisions will need to be made about how to develop and treat AI systems within the next several years",
+   "locator": "p. 6"
+  },
+  {
+   "finding": "Model size",
+   "quote": "The model currently contains 206 indicators and can be easily updated with new ones.",
+   "locator": "p. 11"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K39",
+   "camp_id": "C14",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "If AIs are conscious but are believed not to be, then we may commit moral harm by using them as mere tools without concern for their welfare. There are also risks in overattributing consciousness",
+   "locator": "",
+   "comment": "Same stance as the existing camp row.",
+   "checked_by": "g-missing-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-missing-a"
+}

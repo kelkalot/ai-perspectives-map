@@ -1,0 +1,97 @@
+{
+ "doc_id": "D_IFP_AI_LEAD",
+ "bibliographic": {
+  "title": "How to Increase America's AI Lead Over China",
+  "authors": "Fist; Adamson; Pilz",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Oct 2026: US lead ~6.5 months on Epoch ECI; 16x compute advantage would give 13 months without distillation; existing authorities could roughly double the lead by end-2027",
+ "key_findings": [
+  {
+   "finding": "Size of the gap",
+   "quote": "The US’s top AI models lead top Chinese models by only about 6.5 months.",
+   "locator": "Executive Summary; PDF p. 2"
+  },
+  {
+   "finding": "Compute vs distillation",
+   "quote": "Without distillation, we estimate that today’s 16x US training compute advantage would yield a 13-month lead over China. With distillation, this gap reduces by roughly 6.5 months",
+   "locator": "Executive Summary; PDF p. 6"
+  },
+  {
+   "finding": "Compute controls matter most",
+   "quote": "This makes compute controls the more important overall intervention.",
+   "locator": "Executive Summary; PDF p. 6"
+  },
+  {
+   "finding": "China compute doubling",
+   "quote": "We estimate China’s access to AI chips will roughly double between the end of 2026 and the end of 2027.",
+   "locator": "Executive Summary; PDF p. 4"
+  },
+  {
+   "finding": "Controls do not cost US sales",
+   "quote": "Restricting Chinese access to US AI chips is unlikely to reduce total US sales, as demand outside China is expected to outpace supply through at least the end of 2027.",
+   "locator": "Executive Summary; PDF p. 5"
+  },
+  {
+   "finding": "Policy package value",
+   "quote": "We estimate these policies would gain 6.6 months of additional lead for the US.",
+   "locator": "Executive Summary; PDF p. 7"
+  },
+  {
+   "finding": "Time horizons double every 3.3 months (US)",
+   "quote": "Fitting log-linear trends, the US frontier doubles every 3.3 months (R²=0.98) and the China frontier every 3.7 months (R²=0.86)",
+   "locator": "Appendix 1, METR time horizon; PDF p. 41"
+  },
+  {
+   "finding": "First model with national-security concern",
+   "quote": "Early this year, Claude Mythos became the first frontier AI model to raise serious national security concerns.",
+   "locator": "How big is the gap?; PDF p. 11"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K21",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "Executive Summary p. 2; Appendix 1, p. 39",
+   "comment": "IFP measures a US-China gap (6.5 months on ECI, 6.6 on time horizons) and states that both its 'US' and 'China' groups pool open- and closed-weight models, so it does not compare closed with open-weight frontiers.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K24",
+   "camp_id": "C10",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "Giving US AI companies breathing room to spend R&D resources making their systems safer and more secure.",
+   "locator": "Executive Summary, p. 2",
+   "comment": "Lists safety breathing room among the benefits of a larger lead; it does not compare the risk of losing the lead with catastrophic failure or discuss slowing US development.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K32",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "The size of the US-China AI capabilities gap is largely downstream of two factors US policymakers can influence today: China's access to AI chips, and China's ability to distill the capabilities of US models.",
+   "locator": "Executive Summary, p. 3",
+   "comment": "Chip access drives the gap and BIS can maintain the compute advantage, but IFP calls the lead 'only about 6.5 months' despite better US compute (p. 2) and expects China's chip access to roughly double by end-2027.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K34",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "requiring stronger model-weight and algorithmic security at US frontier labs, so China cannot quickly close the gap by stealing critical US IP.",
+   "locator": "Executive Summary, p. 9",
+   "comment": "A call for stronger lab security, implying current security is insufficient; no assessment of whether labs can withstand a nation-state theft operation.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-natsec"
+}

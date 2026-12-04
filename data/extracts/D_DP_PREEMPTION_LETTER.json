@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_DP_PREEMPTION_LETTER",
+ "bibliographic": {
+  "title": "Re: Opposition to Federal Preemption of State AI Laws (letter of 140+ organizations to Speaker Johnson and Leader Jeffries)",
+  "authors": "Demand Progress; Data & Society; Distributed AI Research Institute; Electronic Privacy Information Center (EPIC); Mozilla (and 140+ other organizations)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "19 May 2025 coalition letter against the House's 10-year moratorium, co-signed by four C5 members (Data & Society, DAIR, EPIC, Mozilla) plus unions, Encode, ARI and a UCC ministry",
+ "key_findings": [
+  {
+   "finding": "Opposes the moratorium's preemption of all state and local AI law",
+   "quote": "This total immunity provision blocks enforcement of all state and local legislation governing AI systems, AI models, or automated decision systems for a full decade",
+   "locator": "p. 1"
+  },
+  {
+   "finding": "Wants federal protections and state authority side by side, not preemption",
+   "quote": "Americans deserve both meaningful federal protections and the ability of their states to lead in advancing safety, fairness, and accountability when AI systems cause harm.",
+   "locator": "p. 3"
+  },
+  {
+   "finding": "C5 members among the signatories (also: DAIR, EPIC, Mozilla)",
+   "quote": "Distributed AI Research Institute",
+   "locator": "p. 4 (signatories)"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-a"
+}

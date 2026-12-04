@@ -1,0 +1,113 @@
+{
+  "doc_id": "D_ARC_2025",
+  "bibliographic": {
+    "title": "ARC Prize 2025: Technical Report",
+    "authors": "François Chollet, Mike Knoop, Gregory Kamradt, Bryan Landers",
+    "date": "January 19, 2026 (arXiv:2601.10904v1, 15 Jan 2026)",
+    "venue": "arXiv:2601.10904 [cs.AI]",
+    "notes": "The report prints no affiliations. The 24% figure is the top ARC Prize 2025 Kaggle competition score (NVARC, 24.03% on the ARC-AGI-2 private evaluation set, at $0.20 per task), not the top ARC-AGI-2 score overall: the same report says a verified Poetiq refinement harness on Gemini 3 Pro reached 54% (baseline 31%) on ARC-AGI-2. The report names four labs that reported ARC-AGI in public model cards in 2025: Anthropic, Google DeepMind, OpenAI and xAI. Its acknowledgements add that these four labs 'worked with us in 2025 to verify their new AI systems on ARC-AGI'. The model-card claim is the report's own assertion."
+  },
+  "abstract": "The ARC-AGI benchmark series serves as a critical measure of few-shot generalization on novel tasks, a core aspect of intelligence. The ARC Prize 2025 global competition targeted the newly released ARC-AGI-2 dataset, which features greater task complexity compared to its predecessor. The Kaggle competition attracted 1,455 teams and 15,154 entries, with the top score reaching 24% on the ARC-AGI-2 private evaluation set. Paper submissions nearly doubled year-over-year to 90 entries, reflecting the growing research interest in fluid intelligence and abstract reasoning. The defining theme of 2025 is the emergence of the refinement loop – a per-task iterative program optimization loop guided by a feedback signal. Refinement loops come in a variety of forms, in particular evolutionary program synthesis approaches and application-layer refinements to commercial AI systems. Such refinement loops are also possible in weight space, as evidenced by zero-pretraining deep learning methods which are now achieving competitive performance with remarkably small networks (7M parameters). In parallel, four frontier AI labs (Anthropic, Google DeepMind, OpenAI, and xAI) reported ARC-AGI performance in public model cards in 2025, establishing ARC-AGI as an industry standard benchmark for AI reasoning. However, our analysis indicates that current frontier AI reasoning performance remains fundamentally constrained to knowledge coverage, giving rise to new forms of benchmark contamination. In this paper, we survey the top-performing methods, examine the role of refinement loops in AGI progress, discuss knowledge-dependent overfitting, and preview ARC-AGI-3, which introduces interactive reasoning challenges that require exploration, planning, memory, goal acquisition, and alignment capabilities.",
+  "key_findings": [
+    {
+      "finding": "The ARC Prize 2025 Kaggle competition drew 1,455 teams and 15,154 entries; the top score was 24% on the ARC-AGI-2 private evaluation set.",
+      "quote": "The Kaggle competition attracted 1,455 teams and 15,154 entries, with the top score reaching 24% on the ARCAGI-2 private evaluation set.",
+      "locator": "Abstract (archived text reads 'ARCAGI-2': line-break hyphen lost in extraction)"
+    },
+    {
+      "finding": "The winning entry, NVARC, scored 24.03% at a compute cost of $0.20 per task, a new state of the art on the ARC-AGI-2 private set.",
+      "quote": "The top competition score reached a new state-of-the-art on the ARC-AGI-2 private dataset of 24% at a compute cost of $0.20 per task.",
+      "locator": "2.1 Competition Progress"
+    },
+    {
+      "finding": "The report states that four frontier labs, Anthropic, Google DeepMind, OpenAI and xAI, reported ARC-AGI performance in public model cards in 2025.",
+      "quote": "four frontier AI labs (Anthropic, Google DeepMind, OpenAI, and xAI) reported ARC-AGI performance in public model cards in 2025, establishing ARC-AGI as an industry standard benchmark for AI reasoning.",
+      "locator": "Abstract (repeated in 5 Conclusions)"
+    },
+    {
+      "finding": "The same four labs worked with ARC Prize in 2025 to verify their new systems on ARC-AGI.",
+      "quote": "We extend our gratitude to all frontier AI labs who worked with us in 2025 to verify their new AI systems on ARC-AGI, including OpenAI, xAI, Anthropic, and Google DeepMind.",
+      "locator": "6.1 Acknowledgments"
+    },
+    {
+      "finding": "Paper submissions rose to 90 from 47 in 2024.",
+      "quote": "The paper submission track saw significant growth, with 90 papers submitted, up from 47 in 2024.",
+      "locator": "2.1 Competition Progress"
+    },
+    {
+      "finding": "A verified Poetiq refinement harness raised Gemini 3 Pro on ARC-AGI-2 from 31% at $0.81 per task to 54% at $31 per task.",
+      "quote": "We verified a Gemini 3 Pro refinement harness implementation open-sourced by Poetiq, which improves performance on ARC-AGI-2 from a baseline of 31% accuracy at $0.81 per task to 54% accuracy at $31 per task.",
+      "locator": "3.4 Model Refinement Harnesses"
+    },
+    {
+      "finding": "The 7M-parameter Tiny Recursive Model reached 45% on ARC-AGI-1 and 8% on ARC-AGI-2.",
+      "quote": "achieves 45% test accuracy on ARC-AGI-1 and 8% on ARC-AGI-2 with only a 7M parameter network.",
+      "locator": "3.2.1 Tiny Recursive Model (TRM)"
+    },
+    {
+      "finding": "The authors hold that domains with enough pretraining knowledge coverage and a verifiable feedback signal are reliably automatable with no new science needed.",
+      "quote": "As of 2025, with the advent of AI reasoning systems, task domains with the following two characteristics are reliably automatable, with no new science needed:",
+      "locator": "4 AGI Progress & The Future of ARC-AGI"
+    },
+    {
+      "finding": "AI reasoning performance is described as bound to knowledge coverage, unlike human reasoning.",
+      "quote": "The year revealed that AI reasoning performance remains fundamentally constrained by knowledge coverage, a characteristic distinct from human reasoning which is capable of extreme generalization.",
+      "locator": "5 Conclusions"
+    },
+    {
+      "finding": "The authors assert that ARC-AGI-1 and ARC-AGI-2 are now being 'overfit' through knowledge in frontier models, citing Gemini 3 using ARC colour mappings unprompted.",
+      "quote": "We assert that this phenomenon is now occurring with ARC-AGI-1 and ARC-AGI-2 – accidentally or intentionally, although we cannot determine which.",
+      "locator": "4.1 Knowledge Overfitting"
+    },
+    {
+      "finding": "The authors expect diffusion of current AI to take 5-10 more years even in business.",
+      "quote": "We expect diffusion of current technology to require 5-10 additional years, even within business contexts alone.",
+      "locator": "4 AGI Progress & The Future of ARC-AGI"
+    },
+    {
+      "finding": "The remaining ARC-AGI-2 accuracy gap is called an engineering problem, the efficiency gap a matter of new science.",
+      "quote": "we assess that the Grand Prize accuracy gap is now primarily bottlenecked by engineering, while the efficiency gap remains bottlenecked by fundamental science and new ideas.",
+      "locator": "4 AGI Progress & The Future of ARC-AGI"
+    }
+  ],
+  "positions_check": [
+    {
+      "claim_id": "K01",
+      "camp_id": "C4",
+      "current_stance": "qualifies",
+      "verdict": "partly",
+      "quote": "As of 2025, with the advent of AI reasoning systems, task domains with the following two characteristics are reliably automatable, with no new science needed:",
+      "locator": "4 AGI Progress & The Future of ARC-AGI",
+      "comment": "The report accepts gains in knowledge-covered, verifiable domains but never discusses task time horizons or their growth rate; its own fluid-intelligence numbers contradict the note's '<1%' (24.03% top Kaggle and 31%/54% Gemini 3 Pro baseline/harness on ARC-AGI-2): the '<1%' figure belongs to ARC-AGI-3 (D_ARC_AGI3) only."
+    },
+    {
+      "claim_id": "K05",
+      "camp_id": "C4",
+      "current_stance": "qualifies",
+      "verdict": "partly",
+      "quote": "A common AI benchmarking critique is that model providers are incentivized to “benchmark maximize” or “train to the test” to report high scores for marketing purposes that do not generalize to realworld applications. ARC-AGI-1 and ARC-AGI-2 were designed to resist this style of overfitting by employing a private dataset for official scoring and verification.",
+      "locator": "4.1 Knowledge Overfitting",
+      "comment": "'ARC designed to resist it' is stated, but 'most benchmarks measure memorization' appears only as 'a common critique', and the report concedes ARC-AGI-1/2 are now themselves being overfit via knowledge while calling them 'a valuable scientific indicator of AI reasoning progress'."
+    }
+  ],
+  "additional_stances": [
+    {
+      "claim_id": "K09",
+      "camp_id": "C4",
+      "stance": "qualifies",
+      "quote": "AI reasoning systems have altered the landscape in a manner that reflects genuine progress. They have demonstrated non-zero fluid intelligence and can adapt to tasks somewhat removed from their precise knowledge base when the foundational model is grounded in the broader domain.",
+      "locator": "4.1 Knowledge Overfitting",
+      "comment": "Concedes genuine, non-zero fluid intelligence in reasoning models while holding (5 Conclusions) that their reasoning 'remains fundamentally constrained by knowledge coverage', unlike human reasoning: a qualification, not a flat denial."
+    },
+    {
+      "claim_id": "K17",
+      "camp_id": "C4",
+      "stance": "supports",
+      "quote": "An important finding with frontier commercial models released in late 2025 (Gemini 3, Claude Opus 4.5, etc.) is that refinement loops can be implemented at the application layer to meaningfully improve task reliability, rather than relying solely on provider reasoning systems.",
+      "locator": "3.3 Commercial Examples",
+      "comment": "Application-layer harnesses add materially to the bare model (Gemini 3 Pro 31% to 54% on ARC-AGI-2), though at about 38x the cost per task ($0.81 to $31); the harness is a refinement loop, not ReAct/Triframe specifically."
+    }
+  ],
+  "funding_ack": "ARC Prize would not be possible without the full support of the ARC Prize team, our competition partners at Kaggle, and our sponsors.",
+  "author_affiliations": []
+}

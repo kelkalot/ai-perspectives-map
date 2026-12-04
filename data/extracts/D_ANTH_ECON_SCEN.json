@@ -1,0 +1,72 @@
+{
+ "doc_id": "D_ANTH_ECON_SCEN",
+ "bibliographic": {
+  "title": "Economic Scenarios for Transformative AI",
+  "authors": "Korinek; C. Jones; Sacher; Cotter; McCrory",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Extreme scenario: 15%/yr GDP growth, labour share 60%->45%, ~1 in 5 cognitive workers unemployed by 2030; modest scenario adds <0.5 pt to growth",
+ "key_findings": [
+  {
+   "finding": "Modest scenario",
+   "quote": "Under modest change, AI adds less than half a point to GDP growth by 2030 and raises unemployment by a tenth of a point.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Extreme scenario",
+   "quote": "GDP growth then rises to 15 percent per year, the labor share of income falls from 60 to 45 percent, and nearly one in five cognitive workers is unemployed.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "US public's median expectation",
+   "quote": "the median respondent’s answers are consistent with our substantial change scenario in which, by 2030, GDP rises by 8 percent and cognitive employment declines by 4 percent.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Current labour data muted",
+   "quote": "In the macroeconomic data to date, the labor market effects of AI have been relatively muted even as measured AI usage has grown rapidly (though see Humlum and Vestergaard, 2025; Azar et al., 2025, on starting wages in exposed occupations where evidence is mixed).",
+   "locator": "Section 1 (PDF p. 4)"
+  },
+  {
+   "finding": "Extreme scenario beyond bank/consultancy forecasts",
+   "quote": "The extreme change scenario, with GDP 32 percent higher by 2030, lies well beyond these and is best benchmarked against the literature on AGI",
+   "locator": "Section 1 (PDF p. 3)"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K06",
+   "camp_id": "C13",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "In the macroeconomic data to date, the labor market effects of AI have been relatively muted even as measured AI usage has grown rapidly (though see Humlum and Vestergaard, 2025; Azar et al., 2025, on starting wages in exposed occupations where evidence is mixed). Two interpretations are consistent with this fact.",
+   "locator": "pdf p. 4",
+   "comment": "About labour-market effects to date, not measured productivity; the two interpretations (modest scenario vs start of an extreme one) match the 'does not tell us much about the long run' half.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K46",
+   "camp_id": "C13",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "In the extreme change scenario, AI has transformative effects, with AI performing almost half of today's cognitive work by 2030. GDP growth then rises to 15 percent per year",
+   "locator": "abstract",
+   "comment": "A scenario 'not predictions' with no probability attached; 15.4% in 2030 in the main text.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K47",
+   "camp_id": "C13",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "The capital share rises from 40% to 55% while the labor share declines from 60% to 45%.",
+   "locator": "extreme scenario",
+   "comment": "Labour share half stated; but the average wage ends 9.7% above the no-AI path, and only cognitive wages fall (11.5% below path, slightly below mid-2026), so the wage half is not.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

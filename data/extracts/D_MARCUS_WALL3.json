@@ -1,0 +1,52 @@
+{
+ "doc_id": "D_MARCUS_WALL3",
+ "bibliographic": {
+  "title": "Five ways in which the last 3 months - and especially the DeepSeek era - have vindicated 'Deep learning is hitting a wall'",
+  "authors": "Marcus",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Sequel: pure LLM scaling has not delivered despite 'hundreds of billions'; concedes Deep Research works better than expected",
+ "key_findings": [
+  {
+   "finding": "Pure scaling won't reach AGI",
+   "quote": "A key claim of the paper was that pure scaling of LLMs – just adding more data and compute to extant LLM architectures – would not bring us to AGI, and that so-called scaling laws were merely empirical generalizations rather than physical laws.",
+   "locator": "observation 1"
+  },
+  {
+   "finding": "Scaling has not paid off",
+   "quote": "despite literally hundreds of billions of investment, pure LLM scaling has not produced the fruit some people imagined.",
+   "locator": "observation 3"
+  },
+  {
+   "finding": "Concession",
+   "quote": "I think it is fair to say that “Deep Learning is Hitting a Wall” didn’t anticipate how well a system like Deep Research might work",
+   "locator": "closing paragraph"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K02",
+   "camp_id": "C4",
+   "current_stance": "disputes",
+   "verdict": "partly",
+   "quote": "despite literally hundreds of billions of investment, pure LLM scaling has not produced the fruit some people imagined.",
+   "locator": "observation 3",
+   "comment": "Marcus says pure LLM scaling has stalled since GPT-4 but grants test-time compute is 'working to some degree'; he looks back over 2022-25 and makes no forecast to 2030.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K18",
+   "camp_id": "C4",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "A key claim of the paper was that pure scaling of LLMs – just adding more data and compute to extant LLM architectures – would not bring us to AGI, and that so-called scaling laws were merely empirical generalizations rather than physical laws.",
+   "locator": "observation 1",
+   "comment": "Marcus's half of the split; he adds that test-time compute scaling is 'working to some degree' but needed new techniques.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

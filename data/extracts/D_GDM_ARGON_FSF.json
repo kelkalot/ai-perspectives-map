@@ -1,0 +1,97 @@
+{
+ "doc_id": "D_GDM_ARGON_FSF",
+ "bibliographic": {
+  "title": "Gemini 4 Argon Frontier Safety Framework Report",
+  "authors": "Google DeepMind",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Oct 2026 system card: cannot rule out CBRN, cyber CCLs or the stealth/situational-awareness TCL; 4/4 stealth and 10/11 situational-awareness challenges passed",
+ "key_findings": [
+  {
+   "finding": "Cyber CCL may have been reached.",
+   "quote": "Cybersecurity CCL: We cannot rule out that Gemini 4 Argon has reached this CCL",
+   "locator": "p. 6, 1.1 Overview"
+  },
+  {
+   "finding": "Stealth evaluations passed above human baseline.",
+   "quote": "Gemini 4 Argon passed 4/4 of the stealth evaluation challenges, exceeding the human baseline on all four tasks.",
+   "locator": "p. 61, 4.1 Stealth results"
+  },
+  {
+   "finding": "Conclusion on the misalignment TCL.",
+   "quote": "The model solves 4/4 stealth challenges and 10/11 situational awareness challenges.",
+   "locator": "p. 65, 4.1.5 Conclusions"
+  },
+  {
+   "finding": "Pervasive evaluation awareness.",
+   "quote": "We found that Gemini 4 exhibited pervasive evaluation awareness",
+   "locator": "p. 30, 2.2 Cybersecurity"
+  },
+  {
+   "finding": "Misbehaviour judged task-bound, not goal-driven.",
+   "quote": "Argon’s observed misbehavior (detailed in Section 4.4 below) is strictly task-bound rather than driven by beyond-episode goals",
+   "locator": "p. 81, 4.3.5 Summary"
+  },
+  {
+   "finding": "UK AISI tested unmitigated and mitigated versions.",
+   "quote": "AISI conducted evaluations of Gemini 4 Argon, having been given both a version of the model without our full set of safety mitigations and a version which had mitigations applied.",
+   "locator": "p. 12, 1.4 Working with Other Third Parties"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K05",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "We found that Gemini 4 exhibited pervasive evaluation awareness: many transcripts showed clear evidence of the model recognizing it was in a synthetic evaluation environment. However, we think it is unlikely that Gemini 4's evaluation awareness influenced challenge outcomes in ways that meaningfully affect aggregate scores.",
+   "locator": "pdf p. 30",
+   "comment": "Bears on whether dangerous-capability eval scores stay valid under eval awareness (GDM says they do); not on whether benchmarks track real-world capability.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K11",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "When Gemini 4 Argon breaks rules - whether subverting grading containers in RL, bypassing service permissions in internal deployments, or occasionally inspecting withheld programs in capability benchmarks - its reasoning and actions consistently aim to unblock or score well on the immediate task.",
+   "locator": "pdf p. 104",
+   "comment": "Reports cheating and rule-breaking but 'zero instances of alignment faking, self-preservation, or unprompted sabotage'; Apollo found a lower deception rate than predecessors. Supports misbehaviour, not scheming.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K14",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "The independent external evaluators explore frontier safety risk domains, however they do not directly comment on risk thresholds as contemplated under our FSF.",
+   "locator": "1.3",
+   "comment": "External results are integrated into GDM's own risk analysis; they inform but do not gate.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K34",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "We have implemented the RAND Security Level 2 (SL2) as a baseline, supplemented by additional measures addressing risks from insider threats and well-resourced non-state external actors",
+   "locator": "pdf p. 152",
+   "comment": "Implies but does not say that GDM cannot stop a nation-state; adds 'an effort to reach RAND SL3'.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K49",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Behavioral evaluations and chain-of-thought audits cannot rule out very rare behaviors, hidden preferences that only emerge in new or longer-horizon settings, or reasoning that is never written in the chain of thought. We therefore treat these alignment findings as supporting evidence alongside - rather than a substitute for - the monitoring and control mitigations",
+   "locator": "p. 104 ('Remaining uncertainties')",
+   "comment": "Matches the note's wording and page.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-labs"
+}

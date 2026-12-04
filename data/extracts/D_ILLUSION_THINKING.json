@@ -1,0 +1,67 @@
+{
+ "doc_id": "D_ILLUSION_THINKING",
+ "bibliographic": {
+  "title": "The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity",
+  "authors": "Shojaee; Mirzadeh; Alizadeh; Horton; Bengio, S.; Farajtabar",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Large reasoning models collapse to zero accuracy past a complexity threshold and cut reasoning effort as problems get harder",
+ "key_findings": [
+  {
+   "finding": "Complete accuracy collapse",
+   "quote": "Through extensive experimentation across diverse puzzles, we show that frontier LRMs face a complete accuracy collapse beyond certain complexities.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Counter-intuitive scaling limit",
+   "quote": "Moreover, they exhibit a counter-intuitive scaling limit: their reasoning effort increases with problem complexity up to a point, then declines despite having an adequate token budget.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Fail to use explicit algorithms",
+   "quote": "We found that LRMs have limitations in exact computation: they fail to use explicit algorithms and reason inconsistently across scales and problems.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Contamination in standard evals",
+   "quote": "However, this evaluation paradigm often suffers from data contamination and does not provide insights into the reasoning traces’ structure and quality.",
+   "locator": "Abstract, p. 1"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K05",
+   "camp_id": "C4",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Existing evaluations predominantly focus on established mathematical and coding benchmarks, which, while valuable, often suffer from data contamination issues and do not allow for controlled experimental conditions across different settings and complexities.",
+   "locator": "p. 2, Introduction",
+   "comment": "States the contamination half of the note; the GSM8K and variance wording in the note comes from D_GSM_SYMBOLIC, not this paper.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K09",
+   "camp_id": "C4",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "We found that LRMs have limitations in exact computation: they fail to use explicit algorithms and reason inconsistently across scales and problems.",
+   "locator": "p. 1, Abstract",
+   "comment": "Abstract also reports 'complete accuracy collapse beyond certain complexities', matching the note.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K21",
+   "camp_id": "C4",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "A notable open-source example of these improvements is DeepseekR1 [3], which demonstrated that applying RL with verifiable rewards can significantly enhance model reasoning performance, matching that of closed models like OpenAI's o1 [2]",
+   "locator": "p. 4, Related work",
+   "comment": "Passing related-work remark that an open model matched o1; no lag in months, as the note says.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

@@ -1,0 +1,8 @@
+# Downloaded documents are not distributed with the tables. data/library_manifest.csv lists them
+# and scripts/fetch_papers.py rebuilds the folder.
+library/
+
+.DS_Store
+__pycache__/
+*.pyc
+.venv/

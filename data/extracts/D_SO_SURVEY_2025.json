@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_SO_SURVEY_2025",
+ "bibliographic": {
+  "title": "2025 Stack Overflow Developer Survey: AI",
+  "authors": "Stack Overflow",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "84% use or plan to use AI tools; 51% of professionals daily; but 46% distrust accuracy vs 33% trust; favorability fell to 60%",
+ "key_findings": [
+  {
+   "finding": "Usage",
+   "quote": "84% of respondents are using or planning to use AI tools in their development process, an increase over last year (76%). This year we can see 51% of professional developers use AI tools daily.",
+   "locator": "3.1 Sentiment and usage"
+  },
+  {
+   "finding": "Favorability down",
+   "quote": "Conversely to usage, positive sentiment for AI tools has decreased in 2025: 70%+ in 2023 and 2024 to just 60% this year.",
+   "locator": "3.1 AI tool sentiment"
+  },
+  {
+   "finding": "Distrust exceeds trust",
+   "quote": "More developers actively distrust the accuracy of AI tools (46%) than trust it (33%), and only a fraction (3%) report \"highly trusting\" the output.",
+   "locator": "3.2 Accuracy of AI tools"
+  },
+  {
+   "finding": "Almost right, but not quite",
+   "quote": "The biggest single frustration, cited by 66% of developers, is dealing with \"AI solutions that are almost right, but not quite,\" which often leads to the second-biggest frustration: \"Debugging AI-generated code is more time-consuming\" (45%)",
+   "locator": "3.2 AI tool frustrations"
+  },
+  {
+   "finding": "Self-reported productivity",
+   "quote": "52% of developers agree that AI tools and/or AI agents have had a positive effect on their productivity.",
+   "locator": "3.3 AI agents affect on work productivity"
+  },
+  {
+   "finding": "Agents not mainstream",
+   "quote": "A majority of developers (52%) either don't use agents or stick to simpler AI tools, and a significant portion (38%) have no plans to adopt them.",
+   "locator": "3.3 AI agents"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K06",
+   "camp_id": "C6",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "The most recognized impacts are personal efficiency gains, and not team-wide impact. Approximately 70% of agent users agree that agents have reduced the time spent on specific development tasks, and 69% agree they have increased productivity.",
+   "locator": "AI agents: Impacts of AI agents",
+   "comment": "Self-reported gains are personal, not team-wide; the survey has no macro or measured productivity figure.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

@@ -1,0 +1,141 @@
+{
+  "doc_id": "D_METR_TH",
+  "bibliographic": {
+    "title": "Measuring AI Ability to Complete Long Software Tasks",
+    "authors": "Thomas Kwa, Ben West, Joel Becker, Amy Deng, Katharyn Garcia, Max Hasin, Sami Jawhar, Megan Kinniment, Nate Rush, Sydney Von Arx, Ryan Bloom, Thomas Broadley, et al.",
+    "date": "arXiv:2503.14499v4, 10 Jul 2026 (first version March 2025)",
+    "venue": "arXiv:2503.14499 [cs.AI]; 'Preprint. Under review.'",
+    "notes": "The archived text is v4 (10 Jul 2026), titled 'Measuring AI Ability to Complete Long Software Tasks'; its abstract cites o3 at ~110 minutes. The paper was first released in 2025. Kwa and West are equal-contribution first authors; there are 26 authors in all. The doubling time is 207 days (95% CI 166-240 days), about seven months. The document is inconsistent on model count: 12 frontier models in Sec. 1 and 2.3, 11 in the Conclusion. Two authors outside the first 12 carry other affiliations: Luke Harold Miles ('Ohm Chip. Work done at METR.') and Daniel M. Ziegler ('Anthropic. Work done at METR.'). The paper has no funding statement; its 'Acknowledgments and Disclosure of Funding' section lists reviewers only."
+  },
+  "abstract": "Despite rapid progress on AI benchmarks, the real-world meaning of benchmark performance remains unclear. To quantify the capabilities of AI systems in terms of human capabilities, we propose a new metric: 50%-task-completion time horizon, the time humans typically take to complete tasks that AI models can complete with 50% success rate. We first timed humans with relevant domain expertise on a combination of RE-Bench, HCAST, and 66 novel shorter tasks. On these tasks, current frontier AI models such as o3 have a 50% time horizon of around 110 minutes. Furthermore, frontier AI time horizon has doubled approximately every seven months since 2019, though the trend may have accelerated since 2024. The increase in AI models' time horizons seems to be primarily driven by greater reliability, ability to adapt to mistakes, logical reasoning, and capacity for tool use. We discuss the limitations of our results—including their degree of external validity—and the implications of increased autonomy for dangerous capabilities. If these results generalize to real-world software tasks, extrapolation of this trend predicts that within 5 years, AI systems will be capable of automating many software tasks that currently take humans a month.",
+  "key_findings": [
+    {
+      "finding": "On the paper's 170-task suite, frontier models such as o3 have a 50% time horizon of about 110 minutes.",
+      "quote": "On these tasks, current frontier AI models such as o3 have a 50% time horizon of around 110 minutes.",
+      "locator": "Abstract"
+    },
+    {
+      "finding": "The 50% time horizon doubled every 207 days (95% bootstrap CI 166-240 days) over 2019-2025.",
+      "quote": "finding that time horizon has doubled every 207 days with a 95% bootstrapped confidence interval 166-240 days (roughly ±19%)",
+      "locator": "Sec. 3.2"
+    },
+    {
+      "finding": "The 80% time horizon doubles at about the same rate (204 days) but is 4-6x shorter than the 50% horizon; the introduction rounds this to roughly 5x.",
+      "quote": "The doubling time in 80% time horizon (204 days) is similar to the doubling time of 50% time horizon (207 days), within margin of error. However, models’ 80% time horizons are 4-6x shorter",
+      "locator": "Sec. 3.2, 50% vs 80% success rate"
+    },
+    {
+      "finding": "Growth may be faster recently: the 2023-2025 non-SWAA trend is a 172-day doubling against 207 days for 2019-2025, a difference still within margin of error.",
+      "quote": "The measured doubling time over the whole 6 year period 2019–2025 inclusive was 207 days, which is less steep than the 172-day trend based on data from non-SWAA tasks and 2023–2025 models. However, this difference is still within margin of error.",
+      "locator": "Appendix F.1"
+    },
+    {
+      "finding": "With 2024 models the doubling time is 143 days on HCAST+SWAA+RE-Bench and about 70 days on SWE-bench Verified.",
+      "quote": "while the doubling time predicted by HCAST + SWAA + RE-bench using 2024 models is 143 days, the doubling time on SWE-bench Verified results is shorter—around 70 days.",
+      "locator": "Sec. 4.1 SWE-bench Verified"
+    },
+    {
+      "finding": "If the trend continues and generalizes, AI completing 1-month (167-hour) software tasks would arrive between mid-2028 and mid-2030 (80% CI), or as early as 2027 on the 2024-2025 trend.",
+      "quote": "an 80% confidence interval for the release date of AI that can complete 1-month long software tasks spans from mid-2028 to mid-2030 (Section 5)– or even as soon as early 2027 if the 2024–2025 trend continues.",
+      "locator": "Sec. 6 Conclusion"
+    },
+    {
+      "finding": "The extrapolated central estimate for 1-month AI is mid-2029, with an 80% CI about 2 years wide.",
+      "quote": "the uncertainty in the extrapolated date of 1-month AI is fairly small (80% CI width about 2 years, central estimate mid-2029)",
+      "locator": "Sec. 5 Extrapolation"
+    },
+    {
+      "finding": "Models do worse on 'messier' tasks at a given length, but their improvement trend is similar on messier and less messy tasks.",
+      "quote": "Controlling for task length, we find models perform worse on tasks that have higher messiness scores. Notably, trends in AI agent performance over time are similar for the lower and higher messiness subsets of these tasks",
+      "locator": "Sec. 4 External validity and robustness"
+    },
+    {
+      "finding": "On METR's internal pull requests, contractors took 5-18x longer than repository maintainers, and agents performed in line with contractor rather than maintainer times.",
+      "quote": "with contractors taking 5-18x longer to fix issues than repo maintainers. We also find that AI agent performance is worse than would be predicted by maintainer time-to-complete as a measure of task length, but is consistent with contractor time-to-complete",
+      "locator": "Sec. 4 External validity and robustness"
+    },
+    {
+      "finding": "Transcript analysis credits the gains to better tool use, recovery from mistakes and logical reasoning, while agents still struggle in environments without clear feedback loops.",
+      "quote": "models seem to have improved greatly in terms of tool use capabilities, demonstrate a markedly greater ability to adapt to mistakes (as opposed to repeating unsuccessful actions), and perform much better at parts of tasks requiring logical reasoning or code generation.",
+      "locator": "Sec. 3.3 Qualitative analysis"
+    }
+  ],
+  "positions_check": [
+    {
+      "claim_id": "K01",
+      "camp_id": "C1",
+      "current_stance": "supports",
+      "verdict": "stated",
+      "quote": "frontier AI time horizon has doubled approximately every seven months since 2019, though the trend may have accelerated since 2024.",
+      "locator": "Abstract",
+      "comment": "This is the paper's headline result: a 207-day doubling (95% CI 166-240 days), with faster subsets (172 days for 2023-2025, 143 days for 2024 models). The 3.6-month figure in the row's note comes from D_METR_Q4, not from this paper."
+    },
+    {
+      "claim_id": "K03",
+      "camp_id": "C1",
+      "current_stance": "supports",
+      "verdict": "stated",
+      "quote": "However, models’ 80% time horizons are 4-6x shorter, suggesting that even models that sometimes succeed on difficult and diverse tasks cannot reliably perform tasks of moderate length.",
+      "locator": "Sec. 3.2",
+      "comment": "The note's '~5x shorter' is right: the paper says '4-6x' in Sec. 3.2 and 'roughly 5x' in the introduction. The 80% horizon doubles at about the same rate as the 50% horizon (204 vs 207 days), so the gap holds as a stable ratio and does not close. The paper does not measure the claim's 'consistency' separately."
+    },
+    {
+      "claim_id": "K09",
+      "camp_id": "C1",
+      "current_stance": "qualifies",
+      "verdict": "partly",
+      "quote": "However, we noticed that AI agents still seem to struggle in intuitively “messier” environments— specifically, environments without clear feedback loops, or where the agent needs to proactively seek out relevant information.",
+      "locator": "Sec. 3.3 Qualitative analysis",
+      "comment": "The paper reports empirically that logical reasoning improved and that agents still fail in messy environments. It makes no claim about whether autoregressive LLMs can reason or plan in a principled, generalizable way. The note's 'no architectural claim' is accurate; the row rests on a narrow observation."
+    }
+  ],
+  "additional_stances": [
+    {
+      "claim_id": "K05",
+      "camp_id": "C1",
+      "stance": "qualifies",
+      "quote": "Such differences cast doubt on whether the rapid performance improvements seen on this task suite (and other benchmarks) will generalize. It may be that benchmarks like HCAST and SWEBench Verified are insufficient for forecasting real-world AI capabilities",
+      "locator": "Sec. 6 Discussion, Task distribution limitations",
+      "comment": "The authors present time horizon as a meaningful measure but say outright that external validity to real-world tasks is uncertain."
+    },
+    {
+      "claim_id": "K08",
+      "camp_id": "C1",
+      "stance": "qualifies",
+      "quote": "We cannot rule out that a system capable of 1-month tasks, even at 50% reliability, could be transformative for our society, potentially including the ability for catastrophic harm.",
+      "locator": "Sec. 5 Extrapolation",
+      "comment": "Together with the extrapolated 1-month-AI date (80% CI mid-2028 to mid-2030), this is a conditional, hedged version of K08. It depends on the trend continuing and generalizing, and it says only that transformative impact cannot be ruled out."
+    },
+    {
+      "claim_id": "K02",
+      "camp_id": "C1",
+      "stance": "qualifies",
+      "quote": "We think that limits to compute scaling will slow the growth of AI agent time horizons somewhat, but be partially compensated by more investment into algorithmic improvement.",
+      "locator": "Appendix E.2 Important factors that could change time horizon slope",
+      "comment": "The paper doubts that compute can grow 'by many more orders of magnitude in the next 5 years'. It also expects agency training and AI R&D automation to speed growth. On balance it expects the trend to continue, with caveats."
+    },
+    {
+      "claim_id": "K04",
+      "camp_id": "C1",
+      "stance": "qualifies",
+      "quote": "Note that our forecasts concern AI with a 1-month horizon on software tasks, not 1-month AGI, because we evaluate models only on software and research tasks. Nevertheless, given past correlations in different areas of AI performance, 1-month (167 hours) time horizon AI may be significantly generally capable.",
+      "locator": "Sec. 5, footnote 8",
+      "comment": "The paper restricts its measurement to software and research tasks but suggests, hedged with 'may', that gains will carry over to other domains."
+    }
+  ],
+  "funding_ack": "",
+  "author_affiliations": [
+    {"name": "Thomas Kwa", "affiliation": "Model Evaluation & Threat Research (METR)"},
+    {"name": "Ben West", "affiliation": "Model Evaluation & Threat Research (METR)"},
+    {"name": "Joel Becker", "affiliation": "Model Evaluation & Threat Research (METR)"},
+    {"name": "Amy Deng", "affiliation": "Model Evaluation & Threat Research (METR)"},
+    {"name": "Katharyn Garcia", "affiliation": "Model Evaluation & Threat Research (METR)"},
+    {"name": "Max Hasin", "affiliation": "Model Evaluation & Threat Research (METR)"},
+    {"name": "Sami Jawhar", "affiliation": "Model Evaluation & Threat Research (METR)"},
+    {"name": "Megan Kinniment", "affiliation": "Model Evaluation & Threat Research (METR)"},
+    {"name": "Nate Rush", "affiliation": "Model Evaluation & Threat Research (METR)"},
+    {"name": "Sydney Von Arx", "affiliation": "Model Evaluation & Threat Research (METR)"},
+    {"name": "Ryan Bloom", "affiliation": "Model Evaluation & Threat Research (METR)"},
+    {"name": "Thomas Broadley", "affiliation": "Model Evaluation & Threat Research (METR)"}
+  ]
+}

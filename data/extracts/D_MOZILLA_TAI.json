@@ -1,0 +1,62 @@
+{
+ "doc_id": "D_MOZILLA_TAI",
+ "bibliographic": {
+  "title": "Accelerating Progress Toward Trustworthy AI (v0.9 for public input)",
+  "authors": "Surman; Bdeir; Dodson; Felix; Marda",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Mozilla's 'AI realist' position: present harms, openness and competition against Big Tech concentration",
+ "key_findings": [
+  {
+   "finding": "Self-description",
+   "quote": "“At Mozilla, we fall into the camp of AI realists, who are cautiously optimistic about AI’s positive potential and dedicated to solving present day harms.”",
+   "locator": "PDF p. 12"
+  },
+  {
+   "finding": "Openness as safety",
+   "quote": "However, closed models can also be abused by bad actors and deployed by illequipped developers, and openness is actually a key ingredient towards safety, security, and accountability.",
+   "locator": "PDF p. 15"
+  },
+  {
+   "finding": "Incumbents and open source",
+   "quote": "Newer players have entered the market with financial backing from the big tech incumbents, and are advocating for limitations on who can access or build the most powerful AI systems, citing potential security risks as a part of their critique of open source AI.",
+   "locator": "PDF p. 15"
+  },
+  {
+   "finding": "Competition and accountability",
+   "quote": "A lack of openness and competition also makes it harder to promote accountability in AI",
+   "locator": "PDF p. 7"
+  },
+  {
+   "finding": "Mozilla.ai",
+   "quote": "In March 2023, we invested $30 million to create Mozilla.ai",
+   "locator": "PDF p. 24"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K45",
+   "camp_id": "C5",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Additionally, if only a small group of people in Silicon Valley are building AI and developing the trust and safety practices that will shape the industry's future, AI products will lack the nuance of other cultural perspectives and lived experiences.",
+   "locator": "Shifting industry norms, pdf p. 18",
+   "comment": "Concentration in Silicon Valley and the language limits of web data harm communities 'historically shut out of tech'; not framed as the world's main AI problem versus frontier risk.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K26",
+   "camp_id": "C5",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "The agreements don't completely prohibit generative AI, but they do place guardrails around how studios can use it, allaying fears about writers' room cuts and AI-generated likenesses. This early victory bodes well for future labor organizing efforts in other industries.",
+   "locator": "pdf p. 30",
+   "comment": "Mozilla holds up the 2023 WGA/SAG-AFTRA union contracts on AI as a model, like AI Now; like AI Now it names no enforceable or statutory right.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

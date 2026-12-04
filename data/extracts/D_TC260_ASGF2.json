@@ -1,0 +1,97 @@
+{
+ "doc_id": "D_TC260_ASGF2",
+ "bibliographic": {
+  "title": "AI Safety Governance Framework 2.0 (人工智能安全治理框架 2.0)",
+  "authors": "National Technical Committee 260 on Cybersecurity (TC260); drafting led by CNCERT/CC",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "China's national (non-binding) risk framework; v2.0 adds catastrophic risk, loss of control, open-source defect propagation and a 5-level risk grading",
+ "key_findings": [
+  {
+   "finding": "Development comes first among the principles",
+   "quote": "Prioritize the innovative development of AI",
+   "locator": "PDF p. 44 (printed p. 35), §1 principles"
+  },
+  {
+   "finding": "New in v2.0: catastrophic risk named as a governance principle",
+   "quote": "Actively develop consensus-based guidelines for addressing catastrophic risks of AI",
+   "locator": "PDF p. 44 (printed p. 35), §1 principles"
+  },
+  {
+   "finding": "Loss of control treated as a survival-level risk",
+   "quote": "We strictly prevent any uncontrolled risks that could threaten the survival and development of humanity to ensure that AI is always under human control.",
+   "locator": "PDF p. 47 (printed p. 38), §1.5"
+  },
+  {
+   "finding": "Open-sourcing foundation models spreads defects and helps criminals",
+   "quote": "The open-sourcing of foundation models will accelerate the propagation of model defects, widen their impact, and complicate repairs, making it easier for criminals to train",
+   "locator": "PDF p. 50, §3.1.1(f)"
+  },
+  {
+   "finding": "Yet the framework encourages comprehensive open-sourcing",
+   "quote": "We should encourage and support comprehensive open-sourcing of AI technologies, including training and inference frameworks, software tools and key components, training methods, performance benchmarks, and usage restrictions, to further improve model transparency.",
+   "locator": "PDF p. 65, §5.4"
+  },
+  {
+   "finding": "Developers to test for loss-of-control risk",
+   "quote": "Developers will be required to conduct regular testing to determine whether a model would pose a potential risk of loss of control.",
+   "locator": "PDF p. 69, §5.11"
+  },
+  {
+   "finding": "Self-replication and power-seeking scenario",
+   "quote": "In the future, AI may undergo sudden, unexpected leaps in intelligence, enabling it to autonomously acquire external resources, replicate itself, and develop self-awareness.",
+   "locator": "PDF p. 57, §3.3 (f)"
+  },
+  {
+   "finding": "Labor displacement listed as a derivative risk",
+   "quote": "the value of labor as a production factor is diminished, resulting in a significant decline in demand for traditional labor.",
+   "locator": "PDF p. 56, §3.3.1(a)"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K14",
+   "camp_id": "C12",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Scenario-specific evaluation should focus on security reinforcement before deployment and continuous monitoring during operation, tailored to the specific application context.",
+   "locator": "English text, pdf p. 68, §5.8",
+   "comment": "Calls for a national safety assessment system with pre-deployment checks for applications and registration and filing for AI in critical information infrastructure, but not for independent or government capability evaluations that gate frontier models.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "The roles of capital, technology, and data in economic activities are increasingly prominent, while the value of labor as a production factor is diminished, resulting in a significant decline in demand for traditional labor.",
+   "locator": "English text, pdf p. 56, §3.3.1(a)",
+   "comment": "Lists present harms (labour, energy and water use, bias, the regional AI gap) beside WMD and loss-of-control risks (§3.3.2(f)) without ranking them, which is the camp's qualified position; it is non-binding.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K45",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "This could result in systematic and structural social discrimination and bias, while also widening the AI gap between regions.",
+   "locator": "English text, pdf p. 56, §3.3.2(a)",
+   "comment": "Names the regional AI gap as an ethical risk while §3.3.2(f) names AI self-awareness and loss of human control, as the note says: both concerns, no ranking. The gap gets one clause.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K42",
+   "camp_id": "C12",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "We should uphold multilateralism and advance a vision of AI governance based on extensive consultation and joint contribution for shared benefit. We should support the United Nations in playing its role as the main channel, and actively engage in the Independent International Scientific Panel on AI and the Global Dialogue on AI Governance mechanisms.",
+   "locator": "English text, p. 71, §5.14",
+   "comment": "TC260/CAC, a different state body from the State Council/MFA sources: the UN as 'main channel', plus APEC, G20, SCO and BRICS and more voice for developing countries. Agrees with the row.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-china"
+}

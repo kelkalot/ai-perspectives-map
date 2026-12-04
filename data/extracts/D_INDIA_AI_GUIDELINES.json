@@ -1,0 +1,82 @@
+{
+ "doc_id": "D_INDIA_AI_GUIDELINES",
+ "bibliographic": {
+  "title": "India AI Governance Guidelines: Enabling Safe and Trusted AI Innovation",
+  "authors": "MeitY / IndiaAI Mission (drafting committee chaired by B. Ravindran)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Seven sutras incl. 'Innovation over Restraint'; no separate AI law; subsidised compute against resource concentration",
+ "key_findings": [
+  {
+   "finding": "Innovation over restraint",
+   "quote": "All other things being equal, responsible innovation should be prioritised over cautionary restraint.",
+   "locator": "PDF p. 7; Part 1, sutra 3"
+  },
+  {
+   "finding": "No AI-specific law",
+   "quote": "Therefore, at this stage, a separate law to regulate AI is not needed given the current assessment of risks.",
+   "locator": "PDF p. 12; Part 2"
+  },
+  {
+   "finding": "Resource concentration",
+   "quote": "the resource concentration of AI capabilities compute, data, and models is limited to a few global players.",
+   "locator": "PDF p. 4; Foreword"
+  },
+  {
+   "finding": "Subsidised compute",
+   "quote": "Over 38,231 GPUs are being made available to startups, researchers and developers at subsidised rates.",
+   "locator": "PDF p. 16; as on 31 Aug 2025"
+  },
+  {
+   "finding": "Loss of control listed",
+   "quote": "Loss of control over AI systems, which could disrupt public order and safety.",
+   "locator": "PDF p. 27; risk classification"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K12",
+   "camp_id": "C16",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "05 Loss of control over AI systems, which could disrupt public order and safety.",
+   "locator": "p. 27, risk classification list",
+   "comment": "Names loss of control as one of six risk classes (as the note says), framed as disruption of public order rather than catastrophe; no likelihood or timeline.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K14",
+   "camp_id": "C16",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Therefore, at this stage, a separate law to regulate AI is not needed given the current assessment of risks.",
+   "locator": "p. 12",
+   "comment": "Matches the note: voluntary measures, existing laws and AISI safety testing, with no evaluation gate on deployment.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K45",
+   "camp_id": "C16",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "However, the world currently faces a critical challenge: the resource concentration of AI capabilities compute, data, and models is limited to a few global players.",
+   "locator": "p. 4, foreword (IndiaAI Mission)",
+   "comment": "Names concentration of compute, data and models in a few players as a 'critical challenge' and notes Global South countries' limited access; it does not explicitly rank this above frontier risk.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C16",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "All other things being equal, responsible innovation should be prioritised over cautionary restraint.",
+   "locator": "p. 7, sutra 3 'Innovation over Restraint'",
+   "comment": "Matches the note's 'Innovation over Restraint'; it asks for a risk framework based on 'real-world evidence of harm' and lists both present harms and loss of control among its risk classes, without ranking present harms first.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_EU_OMNIBUS_AI",
+ "bibliographic": {
+  "title": "Digital Omnibus on AI: Regulation amending Regulations (EU) 2024/1689, 2018/1139 and 2023/1230 (adopted text PE-CONS 30/26)",
+  "authors": "European Parliament; Council of the European Union (Commission proposal COM(2025) 836)",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Delays high-risk obligations to 2 Dec 2027 (Annex III) and 2 Aug 2028 (Annex I); adds a ban on AI-generated non-consensual intimate content and CSAM. Parliament 16 June 2026, Council final approval 29 June 2026; OJ publication not verified",
+ "key_findings": [
+  {
+   "finding": "Delayed standards and national authorities made compliance heavier than expected",
+   "quote": "has resulted in a compliance burden that is heavier than expected",
+   "locator": "p. 4, recital 2"
+  },
+  {
+   "finding": "High-risk rules postponed: 2 Dec 2027 for stand-alone (Annex III) systems, 2 Aug 2028 for product-embedded (Annex I)",
+   "quote": "it is appropriate that the date of application of Sections 1, 2 and 3 of Chapter III is set to 2 December 2027 for AI systems classified as high-risk pursuant to Article 6(2) and Annex III, and to 2 August 2028 for AI systems classified as high-risk pursuant to Article 6(1) and Annex I",
+   "locator": "p. 34, recital 40"
+  },
+  {
+   "finding": "The co-legislators claim the delay does not lower protection",
+   "quote": "without reducing the level of protection for health, safety and fundamental rights",
+   "locator": "p. 4, recital 2"
+  },
+  {
+   "finding": "Adds a prohibition on systems generating non-consensual intimate material or CSAM",
+   "quote": "systems that generate or manipulate non-consensual intimate material or child sexual abuse",
+   "locator": "p. 12"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-governance"
+}

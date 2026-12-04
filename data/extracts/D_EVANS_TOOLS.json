@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_EVANS_TOOLS",
+ "bibliographic": {
+  "title": "AI, tools and transformation",
+  "authors": "Evans, B.",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Evans: enterprise AI adoption follows PC/web precedent - a few heavy users, pilots that half work, transformation needs process change, not just giving everyone a model",
+ "key_findings": [
+  {
+   "finding": "Uneven enterprise use",
+   "quote": "Every big company gave everyone Copilot (or maybe ChatGPT or Claude) and a small number of people are using this a lot (some of whom actually increased their productivity), while a larger set of people are using it a couple of times a week and a lot of the rest of your company isn't really using it at all.",
+   "locator": "enterprise deployment section"
+  },
+  {
+   "finding": "Pilots: roughly half work",
+   "quote": "how many work (roughly half, as is normal - this is why they’re pilots!)",
+   "locator": "pilots paragraph"
+  },
+  {
+   "finding": "Not solved by easier code",
+   "quote": "None of this is solved by making easier to write code - by making it easier to make tools.",
+   "locator": "tool-builder section"
+  },
+  {
+   "finding": "Thresholds move",
+   "quote": "AI doesn’t change the question: it creates new choices and moves the thresholds.",
+   "locator": "institutionalised vs improvised section"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K06",
+   "camp_id": "C6",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "Every big company gave everyone Copilot (or maybe ChatGPT or Claude) and a small number of people are using this a lot (some of whom actually increased their productivity), while a larger set of people are using it a couple of times a week and a lot of the rest of your company isn't really using it at all.",
+   "locator": "enterprise deployment section",
+   "comment": "Productivity gains confined to a few heavy users within firms; no measured or macro figure.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K29",
+   "camp_id": "C6",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Yes, you did give everybody a PC and Lotus, but that wasn’t how you transformed the efficiency of your invoice processing. Yes, you gave everybody a web browser, but that wasn't how you rebuilt your supply chain management around the internet",
+   "locator": "enterprise deployment section",
+   "comment": "Gains come from redesigning processes through pilots and change, not from handing out the model.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

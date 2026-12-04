@@ -1,0 +1,26 @@
+{
+ "doc_id": "D_SMARTAFRICA_AI_BLUEPRINT",
+ "bibliographic": {
+  "title": "Artificial Intelligence for Africa (Smart Africa AI Blueprint, project page)",
+  "authors": "Smart Africa AI working group (champion: Republic of South Africa)",
+  "date": "2021",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Smart Africa's blueprint for African national AI strategies; the AU strategy cites it. The project page summarises it; the full PDF link cited by the AU (smartafrica.org/knowledge/...) now returns 404.",
+ "key_findings": [
+  {
+   "finding": "AI as a development lever if strategies are coordinated",
+   "quote": "Artificial Intelligence (AI) is a technology that can propel developing economies on a trajectory of sustainable development. This is however achievable only through the application of a coordinated, integrated approach to the development and implementation of AI strategies by Member States.",
+   "locator": "project page"
+  },
+  {
+   "finding": "Africa behind the US, EU and China",
+   "quote": "More developed economies like the United States of America, the European Union and China are at the forefront of the development and implementation of AI policies and strategies.",
+   "locator": "project page"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-c16"
+}

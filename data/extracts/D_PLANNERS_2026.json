@@ -1,0 +1,41 @@
+{
+ "doc_id": "D_PLANNERS_2026",
+ "bibliographic": {
+  "title": "Frontier Large Language Models Rival State-of-the-Art Planners",
+  "authors": "Corrêa; Pereira; Seipp",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "2026 test of the 'LLMs can't plan' claim: Gemini 3.1 Pro solves 245/360 fresh IPC tasks vs 234 for the best classical planner; still competitive when obfuscated",
+ "key_findings": [
+  {
+   "finding": "Overturns 'LLMs cannot plan'",
+   "quote": "A series of influential studies established that large language models cannot reliably solve even simple planning tasks. We show that the latest generation of frontier models overturns this conclusion.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Headline numbers",
+   "quote": "On standard task descriptions, Gemini 3.1 Pro outperforms the strongest planner baseline (245 vs. 234 solved tasks out of 360), while GPT-5 achieves comparable performance to the baselines.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Obfuscation degrades but does not eliminate",
+   "quote": "When all semantic information is obfuscated from the descriptions to test for pure symbolic planning, performance degrades but Gemini 3.1 Pro remains competitive with the strongest baselines.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Longitudinal trend",
+   "quote": "GPT-3.5 cannot solve a single task in our benchmark.",
+   "locator": "Section on model generations"
+  },
+  {
+   "finding": "Open question",
+   "quote": "Frontier LLMs might finally be able to plan; the question now is how far this capability will extend.",
+   "locator": "Abstract, p. 1"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

@@ -1,0 +1,62 @@
+{
+ "doc_id": "D_FLI_PROHUMAN",
+ "bibliographic": {
+  "title": "The Pro-Human AI Declaration",
+  "authors": "Future of Life Institute (coalition statement)",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "March 2026: FLI broadens the superintelligence ban into a left-right coalition text (Bengio, Bannon, Susan Rice, Mustafa Suleyman + 904 more, 313 orgs) that also covers power concentration and children",
+ "key_findings": [
+  {
+   "finding": "Signatories",
+   "quote": "Yoshua Bengio , Steve Bannon , Susan Rice , Mustafa Suleyman and 904 more — plus 313 organizations — have signed.",
+   "locator": "header"
+  },
+  {
+   "finding": "Ban principle",
+   "quote": "Development of superintelligence should be prohibited until there is broad scientific consensus that it can be done safely and controllably, and there is strong public buy-in.",
+   "locator": "§1 'No Superintelligence Race'"
+  },
+  {
+   "finding": "Design prohibitions",
+   "quote": "AI systems must not be designed so that they can self-replicate, autonomously self-improve, resist shutdown, or control weapons of mass destruction.",
+   "locator": "§1 'No Reckless Architectures'"
+  },
+  {
+   "finding": "Present-harm plank (K13 bridge)",
+   "quote": "AI monopolies that concentrate power, stifle innovation, and imperil entrepreneurship must be avoided.",
+   "locator": "§2 'No AI Monopolies'"
+  },
+  {
+   "finding": "Polling (1004 likely voters, March 2026)",
+   "quote": "69% want superintelligence prohibited until proven safe",
+   "locator": "polling box"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K13",
+   "camp_id": "C8",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "No AI Monopolies: AI monopolies that concentrate power, stifle innovation, and imperil entrepreneurship must be avoided.",
+   "locator": "2. Avoiding Concentration of Power",
+   "comment": "FLI's half of the split: power concentration, child protection, privacy and addiction sit beside the superintelligence prohibition, with no ranking.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K31",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Independent Oversight: Highly autonomous AI systems where controllability is not obvious require pre-development review and independent oversight: genuine authority to understand, prohibit, and override, not industry self-regulation.",
+   "locator": "1. Keeping Humans in Charge",
+   "comment": "Matches the note's 'independent oversight ... not industry self-regulation'.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-xrisk"
+}

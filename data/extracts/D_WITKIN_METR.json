@@ -1,0 +1,47 @@
+{
+ "doc_id": "D_WITKIN_METR",
+ "bibliographic": {
+  "title": "Against the METR graph",
+  "authors": "Witkin",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Named critique of METR's time-horizon benchmark: unrealistic tasks, contamination, ~3 baseliners per task from METR's network, hourly pay inflates baselines",
+ "key_findings": [
+  {
+   "finding": "Tells us almost nothing",
+   "quote": "METR’s Long Tasks benchmark tells us almost nothing about whether they might occur.",
+   "locator": "introduction"
+  },
+  {
+   "finding": "Messy tasks under 30%",
+   "quote": "Not a single model topped a success rate of 30% for the messiest — that is, the most realistic — half of tasks.",
+   "locator": "1. Task unrealism"
+  },
+  {
+   "finding": "Contamination",
+   "quote": "That suggests that almost two thirds of the HCAST tasks used in the Long Tasks benchmark pose contamination risks of some kind, and around one third have solutions that can be found in models’ training data.",
+   "locator": "2. HCAST"
+  },
+  {
+   "finding": "Verdict",
+   "quote": "The METR graph cannot be saved.",
+   "locator": "4. Conclusion"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K05",
+   "camp_id": "C2",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "It is impossible to draw meaningful conclusions from METR's Long Tasks benchmark-in particular once one realizes that its numerous flaws are probably compounding in unpredictable ways.",
+   "locator": "section 4, Conclusion",
+   "comment": "As the note says, Witkin rejects the METR benchmark outright (and calls many other benchmarks 'even more compromised'); taken alone the document is a dispute of one benchmark, so the camp's 'qualifies' rests on combining it with HAL and N&K.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

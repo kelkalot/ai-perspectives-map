@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_YALE_AI_NOT_YET",
+ "bibliographic": {
+  "title": "AI Is Probably Not (Yet) the Reason for Labor Market Weakening",
+  "authors": "Nunn",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Synthetic difference-in-differences on CPS microdata (7 May 2026): no clear AI effect on employment or wages despite a cooling labour market",
+ "key_findings": [
+  {
+   "finding": "Headline",
+   "quote": "The results do not yet show clear indication of labor market effects of AI",
+   "locator": "Key Takeaways (published 7 May 2026)"
+  },
+  {
+   "finding": "Context: cooling market",
+   "quote": "From its post-pandemic low of 3.4% in April 2023, the unemployment rate has risen to 4.3% in March 2026",
+   "locator": "Paragraph 1"
+  },
+  {
+   "finding": "Expects effects eventually",
+   "quote": "AI seems quite likely to eventually leave its mark on the labor market, even if it has not already.",
+   "locator": "Final paragraph"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

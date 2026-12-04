@@ -1,0 +1,96 @@
+{
+  "doc_id": "D_EPOCH_TRENDS",
+  "bibliographic": {
+    "title": "Trends in AI",
+    "authors": "Epoch AI (no individual byline)",
+    "date": "not stated in the visible text; HTML metadata (pagefind update_date) gives 5 Nov 2026",
+    "venue": "Epoch AI website, epoch.ai/data/trends (dashboard)",
+    "notes": "The page is titled 'Trends in AI'. It gives no compute-stock figure and no rate of algorithmic progress or software efficiency. Its compute and spending figures are: training compute of frontier language models 5x/year since 2020 (90% CI 4x to 6x; doubling every 5.2 months; 0.7 OOM/year); 'new compute', the aggregate computing power of AI chips sold each quarter, 2.5x/year (90% CI 2.3x to 2.7x; doubling every 9 months; down from roughly 6x in 2023); training cost of frontier language models 3.5x/year since 2020 (90% CI 2.8x to 4.4x); AI chip performance per dollar 1.49x/year since 2023; OpenAI annualized revenue 3.2x/year since 2024; frontier labs have raised more than $370 billion; the ECI frontier has gained 14 points/year since reasoning models. The text of every dashboard card appears to be archived; only the interactive charts (JavaScript) are missing."
+  },
+  "abstract": "Frontier AI systems are advancing rapidly from increases in compute, hardware performance, software efficiency, and investment. This dashboard explores those dynamics.",
+  "key_findings": [
+    {
+      "finding": "Training compute for frontier language models has grown 5x per year since 2020 (90% CI 4x-6x; 0.7 OOM/year), i.e. doubling every 5.2 months.",
+      "quote": "Training compute for frontier language models has been doubling every 5.2 months since 2020.",
+      "locator": "Training compute card"
+    },
+    {
+      "finding": "The page attributes AI progress mainly to scale: more compute, power and data have consistently produced better performance.",
+      "quote": "What drives AI progress? The story is dominated by scale. Training AI systems with more compute, power and data has consistently led to better performance.",
+      "locator": "What drives AI progress?"
+    },
+    {
+      "finding": "New compute (aggregate computing power of AI chips sold each quarter) grows 2.5x per year (90% CI 2.3x-2.7x), doubling every 9 months; the page says this is down from roughly 6x in 2023.",
+      "quote": "The aggregate computing power of AI chips sold each quarter is doubling every 9 months.",
+      "locator": "New compute growth card"
+    },
+    {
+      "finding": "The cost to train frontier language models has grown 3.5x per year since 2020 (90% CI 2.8x-4.4x), doubling every 7 months.",
+      "quote": "The cost to train frontier language models has been doubling every 7 months since 2020.",
+      "locator": "Training cost card"
+    },
+    {
+      "finding": "Since reasoning models appeared (Sept 2024) the Epoch Capabilities Index frontier has risen linearly by 14 points per year (90% CI +12 to +17), versus 6 points per year for non-reasoning models.",
+      "quote": "the Epoch Capabilities Index (ECI) frontier has advanced linearly by 14 points per year, compared with 6 points per year for non-reasoning models.",
+      "locator": "Model performance"
+    },
+    {
+      "finding": "AI chip performance per dollar has grown 49% per year since 2023 (1.49x/year, 90% CI 1.36x-1.66x).",
+      "quote": "AI chip performance per dollar has grown by 49% per year since 2023.",
+      "locator": "Hardware: chip performance per dollar"
+    },
+    {
+      "finding": "The largest known AI data center (Colossus 2, Memphis) has about 1.5 million H100-equivalents of compute.",
+      "quote": "The largest known AI data center has a computing capacity equivalent to 1.5 million NVIDIA H100 chips.",
+      "locator": "Data centers"
+    },
+    {
+      "finding": "A 1 GW AI data center costs roughly $38 billion in up-front capital expenditure.",
+      "quote": "A typical AI data center with 1 gigawatt of IT power costs roughly $38 billion in up-front capital expenditure.",
+      "locator": "Data centers: cost per gigawatt"
+    },
+    {
+      "finding": "Five hyperscalers own 71% of global AI compute.",
+      "quote": "Five hyperscalers own over two-thirds of global AI compute.",
+      "locator": "Data centers: hyperscaler compute share"
+    },
+    {
+      "finding": "OpenAI's annualized revenue has grown 3.2x per year since 2024 (90% CI 3.0x-3.4x), doubling every 7.2 months.",
+      "quote": "OpenAI's annualized revenue has been doubling every 7.2 months since 2024.",
+      "locator": "AI companies: OpenAI revenue growth"
+    },
+    {
+      "finding": "Frontier AI labs have raised more than $370 billion.",
+      "quote": "Frontier AI labs have raised more than $370 billion.",
+      "locator": "AI companies: frontier AI investment"
+    },
+    {
+      "finding": "Only 30% of OpenAI's 2024 compute spending went to inference.",
+      "quote": "Only 30% of OpenAI's compute spending in 2024 was used on inference.",
+      "locator": "AI companies: frontier inference compute"
+    }
+  ],
+  "positions_check": [
+    {
+      "claim_id": "K02",
+      "camp_id": "C1",
+      "current_stance": "supports",
+      "verdict": "partly",
+      "quote": "These trends appear set to continue through 2030",
+      "locator": "What drives AI progress?",
+      "comment": "'These trends' are the input trends (training compute 5x/year, training cost 3.5x/year, gigawatt-scale data centers); the page says scale drives performance but does not itself state that the capability trend will continue to 2030."
+    },
+    {
+      "claim_id": "K18",
+      "camp_id": "C1",
+      "current_stance": "supports",
+      "verdict": "stated",
+      "quote": "What drives AI progress? The story is dominated by scale. Training AI systems with more compute, power and data has consistently led to better performance.",
+      "locator": "What drives AI progress?",
+      "comment": "The page states scale is the dominant driver. It gives no compute-stock figure; its figures are training compute 5x/year since 2020 (90% CI 4x-6x) and new chip compute 2.5x/year, so the claim's '3-4x per year' understates the page's training-compute rate."
+    }
+  ],
+  "additional_stances": [],
+  "funding_ack": "",
+  "author_affiliations": []
+}

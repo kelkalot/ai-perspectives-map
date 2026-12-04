@@ -1,0 +1,72 @@
+{
+ "doc_id": "D_CNAS_EXPAND_CONTROLS",
+ "bibliographic": {
+  "title": "CNAS Insights: America Must Expand AI Export Controls Amid Talks with China",
+  "authors": "Nie Duncan; Remler",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Sept 2026, before the Trump-Xi summit: US lead rests on compute; close remote access, adversarial distillation and allied tool servicing",
+ "key_findings": [
+  {
+   "finding": "US still leads, on borrowed technology",
+   "quote": "The United States still leads China in AI, and much of China’s recent progress has depended on American technology.",
+   "locator": "Introduction"
+  },
+  {
+   "finding": "Compute deficit keeps China off the frontier",
+   "quote": "This compute disadvantage has kept Chinese companies from the frontier.",
+   "locator": "Body"
+  },
+  {
+   "finding": "Government evaluations used to size the gap",
+   "quote": "The United Kingdom’s AI Security Institute and the U.S. Center for AI Standards and Innovation found Kimi K3’s cyber capabilities remained five to six months behind leading U.S. models, while independent nonprofit SaferAI found that Z.ai’s GLM-5.2 trailed the U.S.-led frontier by two to four months.",
+   "locator": "Body"
+  },
+  {
+   "finding": "Domestic chip shortfall",
+   "quote": "According to a Goldman Sachs analysis, China can only domestically produce around 8 percent of the advanced AI chips it needs.",
+   "locator": "Body"
+  },
+  {
+   "finding": "Remote access gap",
+   "quote": "According to one estimate, Chinese companies have remotely accessed an estimated one million H100 equivalents, a measure of computing power based on Nvidia’s H100 chips—totaling one-twentieth of the world’s compute.",
+   "locator": "First gap"
+  },
+  {
+   "finding": "Distillation at scale",
+   "quote": "This month, Anthropic reported the largest distillation attack it has ever observed, carried out by Chinese tech giant Alibaba. The campaign used 3,500 accounts to extract 151 million exchanges from Claude.",
+   "locator": "Second gap"
+  },
+  {
+   "finding": "What export controls are for",
+   "quote": "The purpose of U.S. export controls was never to prevent indigenization forever; it is to widen and lengthen the U.S. lead by slowing Chinese development of chips and AI.",
+   "locator": "Body"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K05",
+   "camp_id": "C10",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "Two expert assessments confirm that American AI models still lead: The United Kingdom's AI Security Institute and the U.S. Center for AI Standards and Innovation found Kimi K3's cyber capabilities remained five to six months behind leading U.S. models",
+   "locator": "web article, US-China balance section",
+   "comment": "Relies on AISI/CAISI and ExploitBench results as evidence of the gap and flags that OpenAI's self-reported scores are unverified; it does not discuss benchmark validity, contamination, Epoch ECI or METR.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K18",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "The United States retains a sizable advantage in compute, which has translated into increasingly capable models.",
+   "locator": "web article, para. after intro",
+   "comment": "Ties the US capability lead to compute and says the compute deficit 'has kept Chinese companies from the frontier'; framed as national advantage, not compute scaling as the main driver of progress, and no growth rate.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-natsec"
+}

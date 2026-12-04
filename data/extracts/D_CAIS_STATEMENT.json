@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_CAIS_STATEMENT",
+ "bibliographic": {
+  "title": "Statement on AI Risk",
+  "authors": "Center for AI Safety (initiated by David Krueger per FLI bio)",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "One-sentence extinction-risk statement signed by Hinton, Bengio and the CEOs of OpenAI, Google DeepMind and Anthropic; cross-camp, so camp blank",
+ "key_findings": [
+  {
+   "finding": "Statement",
+   "quote": "Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war.",
+   "locator": "statement"
+  },
+  {
+   "finding": "Purpose",
+   "quote": "It is also meant to create common knowledge of the growing number of experts and public figures who also take some of advanced AI’s most severe risks seriously.",
+   "locator": "intro"
+  },
+  {
+   "finding": "Lab CEOs among first signatories",
+   "quote": "Demis Hassabis CEO, Google DeepMind",
+   "locator": "signatory list"
+  },
+  {
+   "finding": "Signatory",
+   "quote": "Sam Altman CEO, OpenAI",
+   "locator": "signatory list"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-xrisk"
+}

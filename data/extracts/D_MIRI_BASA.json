@@ -1,0 +1,41 @@
+{
+ "doc_id": "D_MIRI_BASA",
+ "bibliographic": {
+  "title": "MIRI's Position on the Ban Artificial Superintelligence Act of 2026",
+  "authors": "Aaron Scher (endorsed by Malo Bourgon, Nate Soares, Eliezer Yudkowsky)",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "MIRI endorses the first US bill to ban superintelligence (Sanders/Casar, Sept 2026); prefers compute thresholds to evaluations",
+ "key_findings": [
+  {
+   "finding": "Endorsement",
+   "quote": "We hereby endorse the Ban Artificial Superintelligence Act of 2026 because it directly confronts the extinction threat that humanity is facing",
+   "locator": "para 2"
+  },
+  {
+   "finding": "Capability-triggered pause accepted as a component",
+   "quote": "the bill requires that AI training pause if a model develops precursor characteristics, such as the capacity to automate AI R&D or the capacity to avoid human shutdown attempts",
+   "locator": "'What we like about the Act'"
+  },
+  {
+   "finding": "Compute thresholds preferred over evaluations (K14)",
+   "quote": "Training compute thresholds are often a good tool for AI governance because they are measurable ahead of time (unlike evaluating the capabilities of a trained AI model).",
+   "locator": "'What we like about the Act'"
+  },
+  {
+   "finding": "Near-term ask",
+   "quote": "the near term requires a complete, flat ASI ban",
+   "locator": "'What we like about the Act'"
+  },
+  {
+   "finding": "Gap: no chip tracking",
+   "quote": "The bill lacks tracking and monitoring of AI chips.",
+   "locator": "'Ways in which the Act falls short'"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-xrisk"
+}

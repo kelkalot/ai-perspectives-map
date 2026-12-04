@@ -1,0 +1,37 @@
+{
+ "doc_id": "D_BITTER_LESSON",
+ "bibliographic": {
+  "title": "The Bitter Lesson",
+  "authors": "Sutton",
+  "date": "2019",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Canonical argument that general methods leveraging computation win; widely cited for scaling, though Sutton (2025) says LLMs are not its best instance",
+ "key_findings": [
+  {
+   "finding": "Compute-leveraging general methods win",
+   "quote": "The biggest lesson that can be read from 70 years of AI research is that general methods that leverage computation are ultimately the most effective, and by a large margin.",
+   "locator": "para 1"
+  },
+  {
+   "finding": "Only leveraging computation matters long-run",
+   "quote": "the only thing that matters in the long run is the leveraging of computation.",
+   "locator": "para 1"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K18",
+   "camp_id": "C4",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "The biggest lesson that can be read from 70 years of AI research is that general methods that leverage computation are ultimately the most effective, and by a large margin.",
+   "locator": "first paragraph",
+   "comment": "Sutton's half of the split (compute-leveraging methods win); the 2019 essay says nothing about LLMs.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

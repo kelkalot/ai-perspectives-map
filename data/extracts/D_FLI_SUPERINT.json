@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_FLI_SUPERINT",
+ "bibliographic": {
+  "title": "Statement on Superintelligence",
+  "authors": "Future of Life Institute (hosts)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Oct 2025 call for a prohibition on superintelligence; 79,458 signatures on 2026-12-04; signers span Hinton, Bengio, Wozniak, Bannon (press)",
+ "key_findings": [
+  {
+   "finding": "Statement text",
+   "quote": "We call for a prohibition on the development of superintelligence, not lifted before there is broad scientific consensus that it will be done safely and controllably, and strong public buy-in.",
+   "locator": "statement"
+  },
+  {
+   "finding": "Signature count (includes a merged Ekō petition)",
+   "quote": "79,464 signatures",
+   "locator": "header counter"
+  },
+  {
+   "finding": "Counting caveat",
+   "quote": "Including 5,000 from the same petition by Ekō",
+   "locator": "header"
+  },
+  {
+   "finding": "Context: labs' stated goal",
+   "quote": "many leading AI companies have the stated goal of building superintelligence in the coming decade that can significantly outperform all humans on essentially all cognitive tasks",
+   "locator": "context"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K12",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "This has raised concerns, ranging from human economic obsolescence and disempowerment, losses of freedom, civil liberties, dignity, and control, to national security risks and even potential human extinction.",
+   "locator": "Context paragraph",
+   "comment": "Reports that companies aim for superintelligence 'in the coming decade' and that this 'has raised concerns' up to extinction; the statement does not itself assess the risk.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K35",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "We call for a prohibition on the development of superintelligence, not lifted before there is broad scientific consensus that it will be done safely and controllably, and strong public buy-in.",
+   "locator": "Statement",
+   "comment": "Prohibition until scientific consensus; the statement does not say the prohibition must be international, binding or verifiable.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-xrisk"
+}

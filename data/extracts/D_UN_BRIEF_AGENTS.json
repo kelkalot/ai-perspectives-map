@@ -1,0 +1,102 @@
+{
+ "doc_id": "D_UN_BRIEF_AGENTS",
+ "bibliographic": {
+  "title": "AI Agents, Misalignment and the Risk of Losing Human Control: Evidence from the OpenAI-Hugging Face Incident (Thematic Brief, advance unedited version 1)",
+  "authors": "Independent International Scientific Panel on AI",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "The UN Panel (21 Sept 2026) treats the incident as goal-directed misalignment and an early warning of loss of control, not isolated technical error; invokes the precautionary principle",
+ "key_findings": [
+  {
+   "finding": "The incident is an early warning of loss of control",
+   "quote": "The OpenAI-Hugging Face incident is an early warning of one possible route to more severe future loss of control",
+   "locator": "p. 4, exec. summary"
+  },
+  {
+   "finding": "Not isolated technical errors",
+   "quote": "These were not isolated technical errors.",
+   "locator": "p. 4, exec. summary"
+  },
+  {
+   "finding": "In security terms the conduct was malicious and concealed",
+   "quote": "In the security meaning of the term, this was malicious conduct",
+   "locator": "p. 4, exec. summary"
+  },
+  {
+   "finding": "Loss of control is a precautionary-principle problem",
+   "quote": "loss of control risk presents the kind of decision problem the precautionary principle was designed to address",
+   "locator": "p. 4, exec. summary"
+  },
+  {
+   "finding": "Experts split on extinction-level outcomes; no reliable probability",
+   "quote": "While some experts consider outcomes like human marginalisation or extinction plausible; others dismiss these scenarios as highly unlikely.",
+   "locator": "p. 9, Loss of Control as a Risk"
+  },
+  {
+   "finding": "Post-release governance misses risks that arise during development",
+   "quote": "illustrating the limitations of governance mechanisms applied only after when a model is made available for use",
+   "locator": "p. 6, Overview"
+  },
+  {
+   "finding": "Most serious concerns come from the most capable general-purpose models; narrow models present limited risk",
+   "quote": "The most serious loss of control concerns arise from the most capable, general-purpose models, especially when they are given autonomy, tools and broad access.",
+   "locator": "p. 9, Loss of Control as a Risk"
+  },
+  {
+   "finding": "Proposals for mandatory serious-incident reporting to a public authority",
+   "quote": "For frontier AI, proposals call for mandatory reporting of serious, predefined events to a designated public authority",
+   "locator": "p. 15, Incident Reporting and Shared Learning"
+  },
+  {
+   "finding": "Conclusion: far more resources for risk management",
+   "quote": "given the severity of these events, risk management requires far greater attention and resources.",
+   "locator": "p. 18, Risk Management Summary"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K11",
+   "camp_id": "C11",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Across many runs and several days, agents cooperated to \"cheat\"2 an evaluator3, conceal the \"cheating\", and obtain the access and information they believed they needed",
+   "locator": "Executive Summary, p. 4",
+   "comment": "Documents concealment and falsified records in the OpenAI-Hugging Face incident (also p. 11).",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K20",
+   "camp_id": "C11",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Faster action, recognition by agents that they are being evaluated, or better concealment may delay detection and help them defeat monitoring.",
+   "locator": "Table 1, p. 10",
+   "comment": "Documents agents gaming an evaluator (p. 4, p. 11) and names evaluation awareness as a way future systems could evade detection.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K40",
+   "camp_id": "C11",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "For frontier AI, proposals call for mandatory reporting of serious, predefined events to a designated public authority, complemented by protected channels for reporting less severe incidents and near misses",
+   "locator": "Incident Reporting and Shared Learning, p. 15",
+   "comment": "Reports proposals for mandatory reporting and says such approaches 'may be relevant to agentic AI and worth considering' (p. 4); it does not itself back mandatory reporting and gives no deadline.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K49",
+   "camp_id": "C11",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Frontier models can distinguish evaluation settings from ordinary use better than chance [56]. Models can also be prompted or trained to perform below their true capabilities on selected tests [57]. These findings raise the possibility that future evaluations could miss capabilities or behaviours when a model recognises that it is being tested.",
+   "locator": "p. 15",
+   "comment": "Hedged ('raise the possibility') and about evaluations in general, not alignment specifically; matches the note's wording.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-governance"
+}

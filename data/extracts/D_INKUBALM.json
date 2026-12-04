@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_INKUBALM",
+ "bibliographic": {
+  "title": "InkubaLM: A small language model for low-resource African languages",
+  "authors": "Atnafu Lambebo Tonja; Bonaventure F. P. Dossou; Jessica Ojo; Jenalea Rajab; Fadel Thior; Eric Peter Wairagala; Anuoluwapo Aremu; Pelonomi Moiloa; Jade Abbott; Vukosi Marivate; Benjamin Rosman",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Lelapa AI's 0.4-billion-parameter open model for African languages, presented as a challenge to 'the conventional paradigm that effective language models must rely on substantial resources'; compute from Microsoft AI4Good lab.",
+ "key_findings": [
+  {
+   "finding": "Compute scarce in African regions",
+   "quote": "the computational resources required to train and deploy LLMs are frequently scarce in many African regions, limiting the ability of researchers and developers to leverage these powerful tools for use within their communities",
+   "locator": "p. 1"
+  },
+  {
+   "finding": "Small model as a challenge to resource-heavy paradigm",
+   "quote": "This work represents a pivotal advancement in challenging the conventional paradigm that effective language models must rely on substantial resources.",
+   "locator": "p. 1 (Abstract)"
+  },
+  {
+   "finding": "Compute from Microsoft",
+   "quote": "We thank Microsoft AI4Good lab",
+   "locator": "p. 12 (Acknowledgments)"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-c16"
+}

@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_CARNEGIE_IFTHEN",
+ "bibliographic": {
+  "title": "If-Then Commitments for AI Risk Reduction",
+  "authors": "Karnofsky",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Carnegie paper formalising capability-triggered commitments (the logic of frontier safety frameworks) as a route from voluntary practice to regulation",
+ "key_findings": [
+  {
+   "finding": "If-then commitments can be voluntary or enforced by regulators",
+   "quote": "If-then commitments can be voluntarily adopted by AI developers; they also, potentially, can be enforced by regulators.",
+   "locator": "p. 7"
+  },
+  {
+   "finding": "They sidestep the polarized question of whether risks are imminent",
+   "quote": "Such adoption does not require agreement on whether major AI risks are imminent",
+   "locator": "p. 7"
+  },
+  {
+   "finding": "Regulation can follow once practices mature",
+   "quote": "policymakers will be in a position to create regulations based on if-then commitments that have proven practical to implement",
+   "locator": "p. 16"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-governance"
+}

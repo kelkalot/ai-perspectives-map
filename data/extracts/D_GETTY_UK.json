@@ -1,0 +1,46 @@
+{
+ "doc_id": "D_GETTY_UK",
+ "bibliographic": {
+  "title": "Getty Images (US) Inc & Ors v Stability AI Ltd [2025] EWHC 2863 (Ch)",
+  "authors": "Mrs Justice Joanna Smith DBE",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "First UK judgment on generative AI and copyright (4 Nov 2025). The training claim was dropped because training happened outside the UK; model weights are not an 'infringing copy'; limited trade-mark wins only",
+ "key_findings": [
+  {
+   "finding": "Training and outputs claims abandoned before judgment",
+   "quote": "it is now acknowledged by Getty Images that (i) there is no evidence that the training and development of Stable Diffusion took place in the United Kingdom (such that what has been called “the Training and Development Claim” has been abandoned);",
+   "locator": "para 9"
+  },
+  {
+   "finding": "Model weights store no copies",
+   "quote": "While it is true that the model weights are altered during training by exposure to Copyright Works, by the end of that process the Model itself does not store any of those Copyright Works; the model weights are not themselves an infringing copy and they do not store an infringing copy.",
+   "locator": "para 600"
+  },
+  {
+   "finding": "Getty's central submission rejected",
+   "quote": "Getty Images’ central submission that “as soon as it is made, the AI model is an infringing copy” is, accordingly, in my judgment, entirely misconceived.",
+   "locator": "para 600"
+  },
+  {
+   "finding": "Secondary infringement dismissed, though an intangible model can be an 'article'",
+   "quote": "Although an “article” may be an intangible object for the purposes of the CDPA, an AI model such as Stable Diffusion which does not store or reproduce any Copyright Works (and has never done so) is not an “infringing copy” such that there is no infringement under sections 22 and 23 CDPA.",
+   "locator": "para 758(viii)"
+  },
+  {
+   "finding": "Trade-mark success is narrow",
+   "quote": "In summary, although Getty Images succeed (in part) in their Trade Mark Infringement Claim, my findings are both historic and extremely limited in scope. The Secondary Infringement Claim fails.",
+   "locator": "para 757"
+  },
+  {
+   "finding": "No finding on the volume of training data",
+   "quote": "I make no finding as to the number of Visual Assets or Copyright Works used in training Stable Diffusion.",
+   "locator": "para 758(ix)(c)"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-creators"
+}

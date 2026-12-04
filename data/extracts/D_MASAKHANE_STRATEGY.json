@@ -1,0 +1,42 @@
+{
+ "doc_id": "D_MASAKHANE_STRATEGY",
+ "bibliographic": {
+  "title": "Masakhane Research Foundation: 5 year strategy [2025-2029]",
+  "authors": "Masakhane Research Foundation (participatory authorship; board Kathleen Siminyu, David Adelani, Jade Abbott)",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Masakhane's organisational strategy (Sept 2024, funded by the Mozilla Foundation): African-led NLP against 'extractive' Big Tech approaches; 2,500+ members, 40 languages, targets of $3M then $5M raised.",
+ "key_findings": [
+  {
+   "finding": "AI led by a few Silicon Valley firms; Africans at risk of being left behind",
+   "quote": "Given the exponential nature of AI developments, currently being spearheaded by a few Silicon Valley elites and private companies (primarily in North America), African people are once again at risk of being dramatically left out and left behind.",
+   "locator": "p. 9 (Global context)"
+  },
+  {
+   "finding": "Participatory research against Big Tech extraction",
+   "quote": "we have a deeply open and participatory research methodology that counteracts the harms perpetuated by Big Tech and extractive Western-approaches.",
+   "locator": "p. 4"
+  },
+  {
+   "finding": "Strategy funded by Mozilla",
+   "quote": "Funding of the Strategy Development project:\nMozilla Foundation",
+   "locator": "p. 38"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K45",
+   "camp_id": "C16",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Given the exponential nature of AI developments, currently being spearheaded by a few Silicon Valley elites and private companies (primarily in North America), African people are once again at risk of being dramatically left out and left behind.",
+   "locator": "p. 9 (Global Context); p. 13: technology for high-resource languages is 'inherently exclusionary'",
+   "comment": "States the exclusion and concentration case for language and data, as the note says; it does not compare exclusion with frontier risk.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-c16"
+}

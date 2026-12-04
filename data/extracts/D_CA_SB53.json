@@ -1,0 +1,72 @@
+{
+ "doc_id": "D_CA_SB53",
+ "bibliographic": {
+  "title": "SB 53, Transparency in Frontier Artificial Intelligence Act (Stats. 2025, ch. 138), unofficial plaintext copy",
+  "authors": "Wiener",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "First US frontier-AI statute: large developers (>10^26 FLOP, >$500M revenue) publish frameworks and report critical safety incidents to Cal OES within 15 days (24 hours if imminent danger). leginfo.legislature.ca.gov returned 403 to a plain client, so the CSET AGORA copy is used",
+ "key_findings": [
+  {
+   "finding": "Catastrophic risk is defined as >50 deaths/serious injuries or >$1bn damage from one incident",
+   "quote": "will materially contribute to the death of, or serious injury to, more than 50 people or more than one billion dollars ($1,000,000,000) in damage to, or loss of, property arising from a single incident",
+   "locator": "§22757.11(c)"
+  },
+  {
+   "finding": "Evading developer control is one of three catastrophic-risk pathways",
+   "quote": "(C) Evading the control of its frontier developer or user.",
+   "locator": "§22757.11(c)(1)(C)"
+  },
+  {
+   "finding": "Frontier model threshold: 10^26 operations",
+   "quote": "\"Frontier model\" means a foundation model that was trained using a quantity of computing power greater than 10^26 integer or floating-point operations.",
+   "locator": "§22757.11(i)"
+  },
+  {
+   "finding": "A model deceiving its developer to subvert monitoring counts as a reportable critical safety incident",
+   "quote": "A frontier model that uses deceptive techniques against the frontier developer to subvert the controls or monitoring of its frontier developer outside of the context of an evaluation designed to elicit this behavior",
+   "locator": "§22757.11(d)(4)"
+  },
+  {
+   "finding": "Incidents go to the Office of Emergency Services within 15 days",
+   "quote": "a frontier developer shall report any critical safety incident pertaining to one or more of its frontier models to the Office of Emergency Services within 15 days of discovering the critical safety incident.",
+   "locator": "§22757.13(c)(1)"
+  },
+  {
+   "finding": "Frameworks must cover risks from internal use, including models circumventing oversight",
+   "quote": "Assessing and managing catastrophic risk resulting from the internal use of its frontier models, including risks resulting from a frontier model circumventing oversight mechanisms.",
+   "locator": "§22757.12(a)(10)"
+  },
+  {
+   "finding": "The act yields to federal preemption",
+   "quote": "This act shall not apply to the extent that it is preempted by federal law.",
+   "locator": "Sec. 5(e) (section label per AGORA copy)"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K23",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "This act shall not apply to the extent that it is preempted by federal law.",
+   "locator": "Sec. 5(e), p. 16",
+   "comment": "Yields only to actual federal preemption, and lets developers comply via a designated federal standard (22757.13(h)-(i), p. 9).",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K41",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "\"Frontier model\" means a foundation model that was trained using a quantity of computing power greater than 10^26 integer or floating-point operations.",
+   "locator": "22757.11(i), p. 6",
+   "comment": "10^26 plus $500,000,000 revenue for 'large frontier developer' (22757.11(j)), with annual review of the thresholds (22757.14).",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-governance"
+}

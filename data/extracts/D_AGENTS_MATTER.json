@@ -1,0 +1,46 @@
+{
+  "doc_id": "D_AGENTS_MATTER",
+  "bibliographic": {
+    "title": "AI Agents That Matter",
+    "authors": "Sayash Kapoor, Benedikt Stroebl, Zachary S. Siegel, Nitya Nadgir, Arvind Narayanan",
+    "date": "arXiv:2407.01502v1, 1 Jul 2024 (title page dated July 2, 2024)",
+    "venue": "arXiv:2407.01502 [cs.LG]",
+    "notes": "The archived text is version 1 of the arXiv paper. The paper prints the name 'Benedikt Stroebl', with equal contribution with Kapoor."
+  },
+  "abstract": "AI agents are an exciting new research direction, and agent development is driven by benchmarks. Our analysis of current agent benchmarks and evaluation practices reveals several shortcomings that hinder their usefulness in real-world applications. First, there is a narrow focus on accuracy without attention to other metrics. As a result, SOTA agents are needlessly complex and costly, and the community has reached mistaken conclusions about the sources of accuracy gains. Our focus on cost in addition to accuracy motivates the new goal of jointly optimizing the two metrics. We design and implement one such optimization, showing its potential to greatly reduce cost while maintaining accuracy. Second, the benchmarking needs of model and downstream developers have been conflated, making it hard to identify which agent would be best suited for a particular application. Third, many agent benchmarks have inadequate holdout sets, and sometimes none at all. This has led to agents that are fragile because they take shortcuts and overfit to the benchmark in various ways. We prescribe a principled framework for avoiding overfitting. Finally, there is a lack of standardization in evaluation practices, leading to a pervasive lack of reproducibility. We hope that the steps we introduce for addressing these shortcomings will spur the development of agents that are useful in the real world and not just accurate on benchmarks.",
+  "key_findings": [
+    {"finding": "Complex 'state-of-the-art' HumanEval agents (LDB, LATS, Reflexion) did not beat simple retry/warming/escalation baselines in accuracy.", "quote": "“State-of-the-art” agent architectures for HumanEval do not outperform simple baselines.", "locator": "2.3 Two-dimensional evaluation yields surprising insights"},
+    {"finding": "For similar accuracy, agent costs differed by almost two orders of magnitude.", "quote": "For substantially similar accuracy, the cost can differ by almost two orders of magnitude.", "locator": "2.3"},
+    {"finding": "Reflexion and LDB cost over 50% more than the warming baseline, and LATS over 50 times more.", "quote": "Reflexion and LDB cost over 50% more than the warming strategy, and LATS over 50 times more", "locator": "2.3"},
+    {"finding": "Accuracy can be raised by scientifically meaningless methods such as retrying, so evaluations must control for cost.", "quote": "Accuracy alone cannot identify progress because it can be improved by scientifically meaningless methods such as retrying.", "locator": "2.3 (summary)"},
+    {"finding": "Joint cost-accuracy optimization on HotPotQA cut variable cost by 53% (GPT-3.5) and 41% (Llama-3-70B) at similar accuracy.", "quote": "for GPT-3.5, joint optimization leads to 53% lower variable cost with similar accuracy compared to both default DSPy implementations. Similarly, for Llama-3-70B, it leads to a 41% lower cost while maintaining accuracy.", "locator": "3.2 HotPotQA results"},
+    {"finding": "On NovelQA, RAG and long-context models were about equally accurate with RAG over 20x cheaper in realistic use, but the benchmark's setup shows RAG only half as costly.", "quote": "we found that the two approaches are roughly equally accurate, with RAG costing more than 20 times less (Table A5). But on NovelQA, RAG costs half as much (a tenfold overestimate).", "locator": "4.1 Case study of NovelQA"},
+    {"finding": "Of 17 agent benchmarks analysed, most lacked an appropriate hold-out set; 7 had no hold-out and no stated plan for one.", "quote": "the majority of benchmarks do not include an appropriate held-out set, including 7 that have no hold-out and no indication that a holdout set will be added in future editions of the benchmark.", "locator": "5 Agent benchmarks allow shortcuts; Table 1"},
+    {"finding": "The top WebArena agent (STeP, 35.8%) reaches its score partly by hard-coding policies for the benchmark's specific tasks.", "quote": "It turns out that STeP hardcodes policies to solve the specific tasks included in WebArena.", "locator": "5.1 Case study of the STeP agent on WebArena"},
+    {"finding": "Benchmarks ignore humans in the loop; a cited study found simple feedback raised GPT-4 from 0% to over 86% on hard programming problems.", "quote": "Shi et al. [43] find that simple feedback increases the performance of GPT-4 from 0% to over 86% on challenging programming problems", "locator": "5.2 Agent benchmarks don't account for humans in the loop"},
+    {"finding": "Reproduction attempts found many reported accuracy scores above the maximum of five reproduction runs.", "quote": "We found that many reported accuracy scores were above the maximum of five runs that we performed in our reproduction attempts", "locator": "6 Inadequate benchmark standardization"}
+  ],
+  "positions_check": [
+    {"claim_id": "K03", "camp_id": "C2", "current_stance": "supports", "verdict": "not_stated",
+     "quote": "",
+     "locator": "",
+     "comment": "The paper is about cost control, hold-outs/overfitting and reproducibility; it does not measure reliability or consistency against accuracy, nor 80%/50% horizons. The reliability result in the row's note comes from D_RELIABILITY, not from this paper."},
+    {"claim_id": "K05", "camp_id": "C2", "current_stance": "qualifies", "verdict": "stated",
+     "quote": "Benchmarks are useful if they give us an estimate of real-world accuracy. If a benchmark allows shortcuts, accuracy on the benchmark does not translate to the real world",
+     "locator": "5 Agent benchmarks allow shortcuts",
+     "comment": "Matches 'benchmarks reward overfitting; need cost ... metrics' (cost-controlled evaluation, proper hold-outs). The 'reliability metrics' part of the note comes from D_RELIABILITY, not this paper."},
+    {"claim_id": "K17", "camp_id": "C2", "current_stance": "qualifies", "verdict": "partly",
+     "quote": "“State-of-the-art” agent architectures for HumanEval do not outperform simple baselines.",
+     "locator": "2.3",
+     "comment": "The paper does not discuss ReAct/Triframe or under-elicitation in capability evaluations. Its evidence is that elaborate agent designs gave no significant accuracy gain over simple baselines on HumanEval while costing more (LATS 'over 50 times more' than the warming baseline), i.e. scaffold choice drives cost; that runs against K17 for HumanEval, though the authors allow 'System 2' techniques may help on harder tasks such as SWE-bench, and note retries alone raise accuracy."}
+  ],
+  "additional_stances": [],
+  "funding_ack": "We acknowledge compute support from Princeton University’s Center for Statistics and Machine Learning and OpenAI’s researcher access program.",
+  "author_affiliations": [
+    {"name": "Sayash Kapoor", "affiliation": "Princeton University"},
+    {"name": "Benedikt Stroebl", "affiliation": "Princeton University"},
+    {"name": "Zachary S. Siegel", "affiliation": "Princeton University"},
+    {"name": "Nitya Nadgir", "affiliation": "Princeton University"},
+    {"name": "Arvind Narayanan", "affiliation": "Princeton University"}
+  ]
+}

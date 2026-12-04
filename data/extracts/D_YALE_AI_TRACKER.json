@@ -1,0 +1,42 @@
+{
+ "doc_id": "D_YALE_AI_TRACKER",
+ "bibliographic": {
+  "title": "Tracking the Impact of AI on the Labor Market (AI Labor Market Tracker)",
+  "authors": "The Budget Lab at Yale",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "September 2026 update with August 2026 CPS data: still no clear evidence of AI-related labour disruption",
+ "key_findings": [
+  {
+   "finding": "Latest update",
+   "quote": "The Budget Lab's labor market analysis, updated to incorporate August 2026 CPS microdata, does not provide clear evidence of labor market disruption associated with AI.",
+   "locator": "Current Update, 15 Sep 2026 (p. 1)"
+  },
+  {
+   "finding": "Usage measures unrelated to employment",
+   "quote": "Measures of AI usage show no connection to changes in employment or unemployment.",
+   "locator": "Key Takeaways, p. 1"
+  },
+  {
+   "finding": "Flat indicators",
+   "quote": "Churn across occupations, AI exposure among the unemployed, and usage data all remain flat, lie within historical ranges, or continue along pre-AI trends.",
+   "locator": "Current Update, p. 1"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K07",
+   "camp_id": "C3",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "The Budget Lab's labor market analysis, updated to incorporate August 2026 CPS microdata, does not provide clear evidence of labor market disruption associated with AI.",
+   "locator": "p. 2, Current Update (Sept 15, 2026)",
+   "comment": "Supports only the 'no economy-wide job loss' half; the archived tracker page says nothing about entry-level or young workers.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

@@ -1,0 +1,97 @@
+{
+ "doc_id": "D_CN_GAIGAP",
+ "bibliographic": {
+  "title": "Global AI Governance Action Plan",
+  "authors": "2025 World AI Conference and High-Level Meeting on Global AI Governance (published by PRC Ministry of Foreign Affairs)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "13-point plan: AI as international public good, open-source communities, 'AI Plus', UN as main channel; no mention of catastrophic or existential risk",
+ "key_findings": [
+  {
+   "finding": "Opportunity and risk framed together",
+   "quote": "AI presents unprecedented opportunities for development, and it also brings unprecedented risks and challenges.",
+   "locator": "Preamble"
+  },
+  {
+   "finding": "Open-source communities as policy goal",
+   "quote": "We need to build cross-border open-source communities and secure, reliable open-source platforms, facilitate the open sharing of basic resources, lower the thresholds of technological innovation and application, avoid redundant investment and resource waste, and enhance the inclusiveness and accessibility of AI technology services.",
+   "locator": "Point 5"
+  },
+  {
+   "finding": "AI Plus exported as a global agenda",
+   "quote": "deeply explore open application scenarios for “AI Plus,” and take global AI innovation and development to a higher level.",
+   "locator": "Point 2"
+  },
+  {
+   "finding": "Tiered risk management and testing",
+   "quote": "We need to explore categorized and tiered management approaches, build a risk testing and evaluation system for AI, and promote the sharing of information as well as the development of emergency response of AI safety risks and threats.",
+   "locator": "Point 10"
+  },
+  {
+   "finding": "UN as main channel",
+   "quote": "We need to take the U.N. as the main channel, work for the goal of helping developing countries bridge the digital divide",
+   "locator": "Point 11"
+  },
+  {
+   "finding": "Global South access",
+   "quote": "assist the Global South in truly accessing and utilizing AI",
+   "locator": "Point 4"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K15",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "We need to build cross-border open-source communities and secure, reliable open-source platforms, facilitate the open sharing of basic resources, lower the thresholds of technological innovation and application, avoid redundant investment and resource waste, and enhance the inclusiveness and accessibility of AI technology services.",
+   "locator": "point 5",
+   "comment": "Backs open source in general, alongside 'technical safety guidelines for open-source communities' and the open flow of 'non-sensitive' resources; it says nothing on whether frontier open weights should be restricted.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K33",
+   "camp_id": "C12",
+   "current_stance": "supports",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "",
+   "comment": "A global plan calling for worldwide adoption and AI empowerment of industries; it says nothing about national advantage or about diffusion versus frontier leadership.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K42",
+   "camp_id": "C12",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "We need to take the U.N. as the main channel, work for the goal of helping developing countries bridge the digital divide and achieve equitable and inclusive development, and promote the establishment of an inclusive and fair multilateral global digital governance system",
+   "locator": "point 11",
+   "comment": "Also backs the UN Scientific Panel and Global Dialogue; it does not set this against coalitions of leading states explicitly.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K45",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "We need to support countries, especially the Global South, in developing AI technologies and services in line with their national conditions, assist the Global South in truly accessing and utilizing AI, and promote AI development in an inclusive and universally-beneficial manner.",
+   "locator": "point 4",
+   "comment": "Names Global South access and the digital divide as goals (the note's 'truly' is verbatim) next to safety governance, without saying exclusion is the main problem.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K44",
+   "camp_id": "C12",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "7.Effectively addressing energy and environmental issues. We advocate the concept of sustainable AI, support continuous exploration and innovation in resource-saving and environmentally friendly AI development models, jointly establish AI energy and water efficiency standards",
+   "locator": "Action Plan, item 7",
+   "comment": "Treats AI's energy and water use as an issue for efficiency standards, as the note says, but does not state the size of the environmental cost (the stronger wording is in D_TC260_ASGF2).",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-china"
+}

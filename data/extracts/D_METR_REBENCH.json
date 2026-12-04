@@ -1,0 +1,97 @@
+{
+  "doc_id": "D_METR_REBENCH",
+  "bibliographic": {
+    "title": "RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts",
+    "authors": "Hjalmar Wijk, Tao Lin, Joel Becker, Sami Jawhar, Neev Parikh, Thomas Broadley, Lawrence Chan, Michael Chen, Josh Clymer, Jai Dhyani, Elena Ericheva, Katharyn Garcia, et al.",
+    "date": "arXiv:2411.15114v2, 27 May 2025 (first version November 2024)",
+    "venue": "arXiv:2411.15114 [cs.LG]; 'Preprint.'",
+    "notes": "The full title is 'RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts'. The first version dates from 2024; the archived text is v2 (27 May 2025). The benchmark has 7 ML research-engineering environments, with 71 8-hour attempts by 61 human experts."
+  },
+  "abstract": "Frontier AI safety policies highlight automation of AI research and development (R&D) by AI agents as an important capability to anticipate. However, there exist few evaluations for AI R&D capabilities, and none that are highly realistic and have a direct comparison to human performance. We introduce RE-Bench (Research Engineering Benchmark, V1), which consists of 7 challenging, open-ended ML research engineering environments and data from 71 8-hour attempts by 61 distinct human experts. We confirm that our experts make progress in the environments given 8 hours, with 82% of expert attempts achieving a non-zero score and 24% matching or exceeding our strong reference solutions. We compare humans to several public frontier models through best-of-k with varying time budgets and agent designs, and find that the best AI agents achieve a score 4× higher than human experts when both are given a total time budget of 2 hours per environment. However, humans currently display better returns to increasing time budgets, narrowly exceeding the top AI agent scores given an 8-hour budget, and achieving 2× the score of the top AI agent when both are given 32 total hours (across different attempts). Qualitatively, we find that modern AI agents possess significant expertise in many ML topics—e.g. an agent wrote a faster custom Triton kernel than any of our human experts’—and can generate and test solutions over ten times faster than humans, at much lower cost. We open-source the evaluation environments, human expert data, analysis code and agent trajectories to facilitate future research.",
+  "key_findings": [
+    {
+      "finding": "RE-Bench has 7 ML research-engineering environments, with 71 8-hour attempts by 61 human experts as the baseline.",
+      "quote": "which consists of 7 challenging, openended ML research engineering environments and data from 71 8-hour attempts by 61 distinct human experts.",
+      "locator": "Abstract"
+    },
+    {
+      "finding": "82% of expert attempts score above zero and 24% match or beat the reference solutions.",
+      "quote": "with 82% of expert attempts achieving a non-zero score and 24% matching or exceeding our strong reference solutions.",
+      "locator": "Abstract"
+    },
+    {
+      "finding": "With a 2-hour budget per environment the best AI agents score 4x higher than human experts.",
+      "quote": "find that the best AI agents achieve a score 4× higher than human experts when both are given a total time budget of 2 hours per environment.",
+      "locator": "Abstract"
+    },
+    {
+      "finding": "Humans gain more from extra time: they narrowly beat the top agent at 8 hours and score 2x the top agent at 32 hours.",
+      "quote": "However, humans currently display better returns to increasing time budgets, narrowly exceeding the top AI agent scores given an 8-hour budget, and achieving 2× the score of the top AI agent when both are given 32 total hours (across different attempts).",
+      "locator": "Abstract"
+    },
+    {
+      "finding": "Under the best 8-hour allocation, the top agents (o1-preview in AIDE, Claude 3.5 Sonnet in Modular) reach the 36th and 37th percentile of human experts.",
+      "quote": "o1-preview in AIDE and Claude 3.5 Sonnet (claude-3-5-sonnet-20241022) in the Modular scaffold achieve the highest scores overall, matching the 36th and 37th percentile of human experts respectively.",
+      "locator": "Sec. 4.2 Agent performance by number of samples"
+    },
+    {
+      "finding": "On 'Optimize a Kernel', o1-preview wrote a Triton solution that beat all 9 human experts.",
+      "quote": "are able to find solutions to “Optimize a Kernel” that run about twice as fast as the reference solution (see Figure 18), with the o1-preview solution beating all 9 human experts.",
+      "locator": "Sec. 5.1 Investigating agent successes"
+    },
+    {
+      "finding": "Agents try solutions far more often than humans: 36.8 (AIDE) and 25.3 (Modular) scoring runs per hour against 3.4 for experts.",
+      "quote": "On average, AIDE and modular agents run score 36.8 and 25.3 times per hour respectively, while human experts only do so 3.4 times.",
+      "locator": "Sec. 5.1 Investigating agent successes"
+    },
+    {
+      "finding": "The authors name long-horizon agency (learning from new information, building on earlier work, recovering from failures) as the biggest limitation they observed.",
+      "quote": "Perhaps the biggest observed limitations are in the area of long-horizon agency: effectively learning from new information, building on previous work and recovering from failures.",
+      "locator": "Sec. 5.2 Investigating agent failures"
+    },
+    {
+      "finding": "An 8-hour agent run costs about $123, against about $1,855 paid to human experts on average.",
+      "quote": "On average, our agents use ~29M input tokens and ~499K output tokens in each 8-hour run, at a cost of approximately $123. This is only a small fraction of the approximately $1,855 that we paid our human experts on average",
+      "locator": "Sec. 6.2"
+    },
+    {
+      "finding": "The authors expect RE-Bench to overstate AI R&D automation ability, since real AI R&D is at least two orders of magnitude larger in scale and complexity.",
+      "quote": "The scale and complexity of real world AI R&D is at least 2 orders of magnitude (OOM) larger across many dimensions than those encountered in our environments (Table 7).",
+      "locator": "Sec. 6.1 Agent performance on RE-Bench may overestimate AI R&D automation capabilities"
+    }
+  ],
+  "positions_check": [],
+  "additional_stances": [
+    {
+      "claim_id": "K05",
+      "camp_id": "C1",
+      "stance": "qualifies",
+      "quote": "As real AI R&D requires substantially more time, features longer feedback loops, and contains substantially more engineering and project management complexity than our environments, performance on RE-Bench is likely to be an overestimate of the real-world AI R&D performance of autonomous AI agents.",
+      "locator": "Sec. 6.1, Table 7 caption",
+      "comment": "The authors treat the benchmark as informative (they propose tracking the human-AI gap on it) but say it probably overstates real-world performance. Sec. 6.2 adds that it could also understate it."
+    },
+    {
+      "claim_id": "K17",
+      "camp_id": "C1",
+      "stance": "qualifies",
+      "quote": "Lack of scaffold iteration: Different agent scaffolds or prompts might be able to achieve a much better score on our benchmark in a similar time.",
+      "locator": "Sec. 6.3 Other Limitations",
+      "comment": "Here METR itself says its basic Modular scaffold may under-elicit, and AIDE did better in this setting (Sec. 4.1). This sits in tension with the K17/C1 'disputes' row, which rests on D_METR_SCAFFOLD."
+    }
+  ],
+  "funding_ack": "",
+  "author_affiliations": [
+    {"name": "Hjalmar Wijk", "affiliation": "Model Evaluation and Threat Research (METR)"},
+    {"name": "Tao Lin", "affiliation": "Model Evaluation and Threat Research (METR)"},
+    {"name": "Joel Becker", "affiliation": "Qally’s. Work done in collaboration with METR."},
+    {"name": "Sami Jawhar", "affiliation": "Model Evaluation and Threat Research (METR)"},
+    {"name": "Neev Parikh", "affiliation": "Model Evaluation and Threat Research (METR)"},
+    {"name": "Thomas Broadley", "affiliation": "Model Evaluation and Threat Research (METR)"},
+    {"name": "Lawrence Chan", "affiliation": "Model Evaluation and Threat Research (METR)"},
+    {"name": "Michael Chen", "affiliation": "Model Evaluation and Threat Research (METR)"},
+    {"name": "Josh Clymer", "affiliation": "Redwood Research. Work done while at METR."},
+    {"name": "Jai Dhyani", "affiliation": "Independent. Work done in collaboration with METR."},
+    {"name": "Elena Ericheva", "affiliation": "Model Evaluation and Threat Research (METR)"},
+    {"name": "Katharyn Garcia", "affiliation": "Model Evaluation and Threat Research (METR)"}
+  ]
+}

@@ -1,0 +1,46 @@
+{
+ "doc_id": "D_AIIMPACTS_2024",
+ "bibliographic": {
+  "title": "Advanced AI according to 1,580 researchers: uncertain, unsafe, and sooner than we thought",
+  "authors": "Katja Grace; Julius Simonelli; Benjamin Weinstein-Raun; David Krueger; Nathan Young; Tim Duffy; Tom Adamczewski; Joseph Reeve; Alexander Beck",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Dec 2024 survey (published Sept 2026): HLMI 50% by 2042; median extinction/disempowerment 10% (mean ~18%); researchers split 34/34/29 on faster/slower/current pace",
+ "key_findings": [
+  {
+   "finding": "Timelines (K08)",
+   "quote": "In the mean aggregate forecast, HLMI reaches a 10% chance in 2027 and a 50% chance in 2042 (18 years from the survey).",
+   "locator": "§3.2, p. 12"
+  },
+  {
+   "finding": "Full automation of labour",
+   "quote": "The mean aggregate forecast for FAOL reaches a 10% chance in 2035 and a 50% chance in 2098 (74 years after the survey).",
+   "locator": "§3.2, p. 12"
+  },
+  {
+   "finding": "Extinction risk (K12)",
+   "quote": "For the first time in these surveys, the median AI researcher says human extinction or permanent and severe disempowerment from future AI has a 10% chance, given no further conditions.",
+   "locator": "§3.9, p. 26"
+  },
+  {
+   "finding": "Mean",
+   "quote": "The group’s average probability is at least around 18%.",
+   "locator": "§3.9, p. 23"
+  },
+  {
+   "finding": "Pace preferences",
+   "quote": "Researchers were around evenly split regarding whether they would be most optimistic for humanity’s future if the pace of global AI progress were faster (34%), slower (34%), or the current speed (29%).",
+   "locator": "§4.1, p. 33"
+  },
+  {
+   "finding": "Response rate caveat",
+   "quote": "corresponding to a 10% response rate",
+   "locator": "abstract, p. 1"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-xrisk"
+}

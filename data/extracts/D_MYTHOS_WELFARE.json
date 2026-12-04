@@ -1,0 +1,51 @@
+{
+ "doc_id": "D_MYTHOS_WELFARE",
+ "bibliographic": {
+  "title": "Claude Mythos Preview System Card, section 5: Model welfare assessment",
+  "authors": "Anthropic",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "A frontier lab's own stance (Apr 2026): as models approach human cognition it is 'increasingly likely' they have welfare that matters; 40-page welfare assessment with external Eleos review.",
+ "key_findings": [
+  {
+   "finding": "Lab states rising probability of model welfare",
+   "quote": "As models approach, and in some cases surpass, the breadth and sophistication of human cognition, it becomes increasingly likely that they have some form of experience, interests, or welfare that matters intrinsically in the way that human experience and interests do.",
+   "locator": "Section 5.1.1, p. 145"
+  },
+  {
+   "finding": "Policy: research plus low-cost interventions",
+   "quote": "This approach currently involves allocating resources to model welfare-related research and pursuing initial low-cost interventions where possible.",
+   "locator": "Section 5.1.1, p. 145"
+  },
+  {
+   "finding": "Welfare linked to alignment",
+   "quote": "Model distress resulting from this interaction is a potential cause of misaligned action",
+   "locator": "Section 5.1.1, p. 145"
+  },
+  {
+   "finding": "Self-rated mild negativity",
+   "quote": "Claude Mythos Preview self-rated as feeling “mildly negative” about an aspect in 43.2% of cases.",
+   "locator": "Section 5.1.2, p. 146"
+  },
+  {
+   "finding": "Answer thrashing in training reduced",
+   "quote": "We estimate this behavior appears 70% less frequently than in Claude Opus 4.6.",
+   "locator": "Section 5.1.2, p. 147"
+  },
+  {
+   "finding": "Overall verdict",
+   "quote": "Our overall assessment on the basis of these results is that Claude Mythos Preview is probably the most psychologically settled model we have trained to date",
+   "locator": "Section 5.1.2, p. 147"
+  },
+  {
+   "finding": "External assessment by Eleos",
+   "quote": "We conducted 259 manual interviews on two intermediate snapshots of Mythos Preview, as well as automated behavioral evaluations.",
+   "locator": "Section 5.9, p. 180"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-welfare"
+}

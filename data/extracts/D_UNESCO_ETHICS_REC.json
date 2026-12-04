@@ -1,0 +1,41 @@
+{
+ "doc_id": "D_UNESCO_ETHICS_REC",
+ "bibliographic": {
+  "title": "Recommendation on the Ethics of Artificial Intelligence",
+  "authors": "UNESCO General Conference (41st session; adopted by 193 Member States)",
+  "date": "2021",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "First global standard on AI ethics (23 Nov 2021): attention to LMICs, digital divides, environmental impact assessment and multilateral cooperation; the reference text for the AU strategy, the Kenya strategy and GIRAI.",
+ "key_findings": [
+  {
+   "finding": "AI can deepen divides between countries",
+   "quote": "Also recognizing that AI technologies can deepen existing divides and inequalities in the world, within and between countries, and that justice, trust and fairness must be upheld so that no country and no one should be left behind",
+   "locator": "Preamble"
+  },
+  {
+   "finding": "LMICs underrepresented in the AI ethics debate",
+   "quote": "Emphasizing that specific attention must be paid to LMICs, including but not limited to LDCs, LLDCs and SIDS, as they have their own capacity but have been underrepresented in the AI ethics debate",
+   "locator": "Preamble"
+  },
+  {
+   "finding": "Multilateralism needed for fair access",
+   "quote": "Underlining that the strengthening of global cooperation and solidarity, including through multilateralism, is needed to facilitate fair access to AI technologies",
+   "locator": "Preamble"
+  },
+  {
+   "finding": "Assess and reduce environmental impact (energy, carbon, raw materials)",
+   "quote": "Member States and business enterprises should assess the direct and indirect environmental impact throughout the AI system life cycle, including, but not limited to, its carbon footprint, energy consumption and the environmental impact of raw material extraction for supporting the manufacturing of AI technologies, and reduce the environmental impact of AI systems and data infrastructures.",
+   "locator": "para. 84 (Policy area 5)"
+  },
+  {
+   "finding": "Advanced countries owe solidarity to the least advanced",
+   "quote": "At the international level, the most technologically advanced countries have a responsibility of solidarity with the least advanced to ensure that the benefits of AI technologies are shared",
+   "locator": "para. 28"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-c16"
+}

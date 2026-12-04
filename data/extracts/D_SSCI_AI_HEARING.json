@@ -1,0 +1,252 @@
+{
+ "doc_id": "D_SSCI_AI_HEARING",
+ "bibliographic": {
+  "title": "Open Hearing: Advancing Intelligence in the Era of Artificial Intelligence: Addressing the National Security Implications of AI",
+  "authors": "U.S. Senate Select Committee on Intelligence (witnesses: Benjamin Jensen; Yann LeCun; Jeffrey Ding)",
+  "date": "Hearing of September 19, 2023; printed Washington: 2024",
+  "venue": "S. Hrg. 118–118, U.S. Government Publishing Office (One Hundred Eighteenth Congress, First Session)",
+  "notes": "The title on the record begins 'Open Hearing:'. The record was printed in 2024 and includes Meta's written answers dated January 12, 2024; the hearing was in 2023. The three prepared statements (pdf pp. 10-14 Jensen, 17-21 LeCun, 24-31 Ding) and Meta's answers to questions for the record (pdf pp. 62-71) are scanned page images with no text layer ('Insert offset folio ... here')."
+ },
+ "abstract": "SUMMARY: Official record of the Senate Intelligence Committee's open hearing on the national security implications of AI. Benjamin Jensen (CSIS, Marine Corps University) argues that people, bureaucracy and data infrastructure, not models, decide advantage, and that AI assurance will need an FDA-like body. Yann LeCun (Meta, NYU) argues that open-source base models should be the foundation of the AI ecosystem and must not be regulated out of existence, that current LLMs cannot plan or reason, and that human-level AI is perhaps a decade or two away. Jeffrey Ding (GWU) argues that diffusion capacity, not first breakthroughs, decides technological leadership, that China has a diffusion deficit and still trails on LLMs, and that the U.S. should not overhype China's AI capabilities. The record also contains senators' questions and, as scanned pages without text, the prepared statements and Meta's written answers.",
+ "key_findings": [
+  {
+   "finding": "Jensen: AI is now indispensable to military and intelligence decision-makers.",
+   "quote": "In the twenty-first century, the general or spy who doesn’t have a model by their side is basically as helpless as a blind man in a bar fight.",
+   "locator": "Statement of Benjamin Jensen (oral)"
+  },
+  {
+   "finding": "Jensen: without a workforce trained to use machine learning, AI spending is wasted.",
+   "quote": "if we unleash a new suite of machine learning capabilities without the requisite workforce to understand how to use them, we’re throwing good money after bad",
+   "locator": "Statement of Benjamin Jensen (oral)"
+  },
+  {
+   "finding": "Jensen: Congress will need an FDA-like body for AI assurance, perhaps within NIST.",
+   "quote": "I think you’re definitely going to have to create something like the FDA, but for AI assurance.",
+   "locator": "Jensen, answer to Chairman Warner"
+  },
+  {
+   "finding": "LeCun: open-source base models should be the foundation of the AI industry, alongside proprietary models.",
+   "quote": "There is a role for both proprietary and open-source AI models. But an open-source basic model should be the foundation on which industry can build a vibrant ecosystem.",
+   "locator": "Statement of Yann LeCun (oral)"
+  },
+  {
+   "finding": "LeCun: Meta released LLaMA's weights only to vetted researchers, citing three years of open LLMs without materialized harm.",
+   "quote": "Of course, there was a long history of three years of open source LLMs that were available before, and the harm has not materialized so far.",
+   "locator": "LeCun, answer to Senator Heinrich"
+  },
+  {
+   "finding": "LeCun: current LLMs cannot plan or reason and are too unreliable for defense applications.",
+   "quote": "Current LLMs are not capable of planning. They’re not capable of reasoning. You don’t want to use them for defense applications because they can’t plan.",
+   "locator": "LeCun, answer to Chairman Warner"
+  },
+  {
+   "finding": "LeCun: human-level AI perhaps a decade or two away, after which all digital interaction will be mediated by AI assistants.",
+   "quote": "let’s say a decade or two from now—the number may be wrong—every one of our interactions with the digital world will be mediated by an AI system",
+   "locator": "LeCun, answer to Senator Ossoff"
+  },
+  {
+   "finding": "LeCun: the AI systems that will mediate all knowledge must be open, because proprietary control is too dangerous.",
+   "quote": "That cannot be proprietary; it’s too dangerous. It has to be open.",
+   "locator": "LeCun, answer to Senator Ossoff"
+  },
+  {
+   "finding": "LeCun: LLMs are trained on publicly available data, so in his view they pose no privacy risk.",
+   "quote": "they are trained on public data, publicly-available data, not on private user data. So, there’s no possibility of any kind of privacy invasion from that.",
+   "locator": "LeCun, answer to Senator Wyden"
+  },
+  {
+   "finding": "Ding: assessments of AI leadership over-weight innovation capacity and neglect diffusion capacity.",
+   "quote": "they are overly preoccupied with innovation capacity. Which state is going to be the first to generate new-to-the-world breakthroughs, the first to generate that next leap in large language models. They neglect diffusion capacity.",
+   "locator": "Statement of Jeffrey Ding (oral)"
+  },
+  {
+   "finding": "Ding: China has 29 universities meeting a baseline quality metric for AI engineering, the U.S. 159.",
+   "quote": "China has only 29 universities that meet a baseline quality metric for AI engineering, whereas the U.S. has 159.",
+   "locator": "Statement of Jeffrey Ding (oral)"
+  },
+  {
+   "finding": "Ding: U.S. models such as ChatGPT still beat Chinese models even on Chinese-language prompts.",
+   "quote": "on benchmarks and leaderboards where U.S. models are compared to Chinese models on Chinese language prompts, models like ChatGPT still perform better than Chinese counterparts",
+   "locator": "Statement of Jeffrey Ding (oral)"
+  },
+  {
+   "finding": "Ding's main recommendation: do not overhype China's AI capabilities.",
+   "quote": "But I want to emphasize one, which is keep calm and avoid overhyping China’s AI capabilities.",
+   "locator": "Statement of Jeffrey Ding (oral)"
+  },
+  {
+   "finding": "Ding: sensible regulation may slow diffusion briefly but leads to a better long-run rate of diffusion.",
+   "quote": "But I think smart, sensible regulation that ensures more trustworthy AI systems, safer AI systems, in the long run will get us to that more optimal rate of diffusion",
+   "locator": "Ding, answer to Senator Ossoff"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K09",
+   "camp_id": "C4",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "Current LLMs are not capable of planning. They’re not capable of reasoning. You don’t want to use them for defense applications because they can’t plan. They can retrieve existing plans that they’ve been trained on, and adapt them to the current situation, but that’s not really planning. It’s more kind of memory retrieval.",
+   "locator": "",
+   "comment": "",
+   "checked_by": "x-newdocs"
+  },
+  {
+   "claim_id": "K08",
+   "camp_id": "C4",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "Then there is imagining a future in which AI systems reach the level of human intelligence; for example, let’s say a decade or two from now—the number may be wrong—every one of our interactions with the digital world will be mediated by an AI system.",
+   "locator": "",
+   "comment": "",
+   "checked_by": "x-newdocs"
+  },
+  {
+   "claim_id": "K36",
+   "camp_id": "C4",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "These are the AI systems of the future. They’re going to be very different from the ones that currently exist. They’re going to be more controllable, more secure, more useful, smarter.",
+   "locator": "",
+   "comment": "Same thesis as D_LECUN_LEX; scope stays single.",
+   "checked_by": "x-newdocs"
+  },
+  {
+   "claim_id": "K15",
+   "camp_id": "C10",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "I think I agree that open source is important to spur diffusion and in terms of fundamental architecture. So, going back to this Internet example, the protocols for how IP addresses work, it makes sense that open source might be a way we spread that at scale. I’m less convinced that open source is the best model for reducing the harms that you identified, in terms of specific, powerful models that might not be as close to this infrastructure layer.",
+   "locator": "",
+   "comment": "",
+   "checked_by": "x-newdocs"
+  },
+  {
+   "claim_id": "K31",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "I don’t think we should expect vendors to be the sole solution to regulating and ensuring safe and robust AI systems. I think even if there are, like, more good guys or good people, oftentimes the boat example is an example of everybody was trying to do the right thing, but you still had these accidents that can occur.",
+   "locator": "",
+   "comment": "Ding is a second source for the row beside Aschenbrenner. Caveat: Ding speaks of safety and accidents generally, not catastrophic risk, and names no standard.",
+   "checked_by": "x-newdocs"
+  },
+  {
+   "claim_id": "K24",
+   "camp_id": "C10",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "More specifically, claims that U.S. regulatory action on AI will allow China to race ahead in this domain do not hold water, and they should not confound deliberations over sensible guardrails on rapidly-advancing AI systems.",
+   "locator": "p. 30 (Ding prepared statement, Conclusion; OCR scan page)",
+   "comment": "Ding is the disputing member the split note names; the page is an OCR scan.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [
+  {
+   "claim_id": "K15",
+   "camp_id": "C4",
+   "speaker": "LeCun",
+   "stance": "supports",
+   "quote": "I think it should certainly not be mandated. It should not be regulated out of existence. There are people who are arguing that AI technology, particularly in the future, will be too dangerous to be accessible. And what I’m arguing for personally and also Meta’s policy, is, on the contrary, the way to make the technology safe is to actually make it open, at least the basic technology, not the products that are built on top of it, to ensure American leadership.",
+   "locator": "LeCun, answer to Senator Ossoff",
+   "comment": "Openness of base models makes AI safe and must not be regulated away; he adds that not every model 'can or should be open'."
+  },
+  {
+   "claim_id": "K45",
+   "camp_id": "C4",
+   "speaker": "LeCun",
+   "stance": "qualifies",
+   "quote": "That cannot be proprietary; it’s too dangerous. It has to be open. It has to be open and contributed to by very wide population the way, for example, Wikipedia is produced through crowdsourcing. That’s the only way to have enough of a diverse set of views to train those AI systems. They need to be able to speak all of our languages, know about all the world cultures. And this cannot be done by a single private entity.",
+   "locator": "LeCun, answer to Senator Ossoff",
+   "comment": "Concentration in proprietary systems is the danger and language and cultural coverage the requirement, but he does not set exclusion against frontier risk or speak of compute access for the global majority."
+  },
+  {
+   "claim_id": "K09",
+   "camp_id": "C4",
+   "speaker": "LeCun",
+   "stance": "disputes",
+   "quote": "Current LLMs are not capable of planning. They’re not capable of reasoning. You don’t want to use them for defense applications because they can’t plan. They can retrieve existing plans that they’ve been trained on, and adapt them to the current situation, but that’s not really planning. It’s more kind of memory retrieval.",
+   "locator": "LeCun, answer to Chairman Warner",
+   "comment": "Same thesis as his later documents, stated in 2023."
+  },
+  {
+   "claim_id": "K08",
+   "camp_id": "C4",
+   "speaker": "LeCun",
+   "stance": "disputes",
+   "quote": "Then there is imagining a future in which AI systems reach the level of human intelligence; for example, let’s say a decade or two from now—the number may be wrong—every one of our interactions with the digital world will be mediated by an AI system.",
+   "locator": "LeCun, answer to Senator Ossoff",
+   "comment": "Human-level AI 'a decade or two' away (hedged); earlier answer: human-level intelligence 'is still out of reach'."
+  },
+  {
+   "claim_id": "K27",
+   "camp_id": "C4",
+   "speaker": "LeCun",
+   "stance": "supports",
+   "quote": "So, these are AI systems that do not just produce one word after the other like LLMs, but AI systems that plan their answers so that it satisfies a number of constraints and guardrails. These are the AI systems of the future. They’re going to be very different from the ones that currently exist.",
+   "locator": "LeCun, answer to Chairman Warner",
+   "comment": "Future smarter systems will be objective-driven planners, not next-word predictors; the hearing does not mention world models or sensory data, so this supports only the text-prediction half."
+  },
+  {
+   "claim_id": "K36",
+   "camp_id": "C4",
+   "speaker": "LeCun",
+   "stance": "disputes",
+   "quote": "These are the AI systems of the future. They’re going to be very different from the ones that currently exist. They’re going to be more controllable, more secure, more useful, smarter.",
+   "locator": "LeCun, answer to Chairman Warner",
+   "comment": "Objective-driven systems with built-in constraints and guardrails will be more controllable as they get smarter."
+  },
+  {
+   "claim_id": "K33",
+   "camp_id": "C10",
+   "speaker": "Ding",
+   "stance": "supports",
+   "quote": "Today, when various groups—whether that be experts, policymakers, the Intelligence Community—when they try to assess technological leadership, they are overly preoccupied with innovation capacity. Which state is going to be the first to generate new-to-the-world breakthroughs, the first to generate that next leap in large language models. They neglect diffusion capacity.",
+   "locator": "Statement of Jeffrey Ding (oral)",
+   "comment": "Diffusion capacity, not first breakthroughs, decides national advantage; also 'less about the moonshot's singular technological achievement' (answer to Senator King)."
+  },
+  {
+   "claim_id": "K15",
+   "camp_id": "C10",
+   "speaker": "Ding",
+   "stance": "qualifies",
+   "quote": "I think I agree that open source is important to spur diffusion and in terms of fundamental architecture. So, going back to this Internet example, the protocols for how IP addresses work, it makes sense that open source might be a way we spread that at scale. I’m less convinced that open source is the best model for reducing the harms that you identified, in terms of specific, powerful models that might not be as close to this infrastructure layer.",
+   "locator": "Ding, answer to Chairman Warner",
+   "comment": "Open source good for diffusion and infrastructure; for specific powerful models he prefers API access as with ChatGPT."
+  },
+  {
+   "claim_id": "K31",
+   "camp_id": "C10",
+   "speaker": "Ding",
+   "stance": "supports",
+   "quote": "I don’t think we should expect vendors to be the sole solution to regulating and ensuring safe and robust AI systems. I think even if there are, like, more good guys or good people, oftentimes the boat example is an example of everybody was trying to do the right thing, but you still had these accidents that can occur.",
+   "locator": "Ding, answer to Chairman Warner",
+   "comment": "Vendors cannot be the sole guarantors of safety; he speaks of safety and accidents generally, not catastrophic risk, and names no standard."
+  },
+  {
+   "claim_id": "K14",
+   "camp_id": "C10",
+   "speaker": "Ding",
+   "stance": "qualifies",
+   "quote": "And he was proposing ideas about how labs like Meta’s AI Lab could open up checkpoints corresponding to earlier stages in the training of these models, to allow outside researchers to study how the model’s capabilities and behaviors are evolving throughout training.",
+   "locator": "Ding, answer to Chairman Warner",
+   "comment": "Endorses structured access for outside researchers (citing Toby Shevlane) as a check on vendors; proposes no deployment gate."
+  }
+ ],
+ "funding_ack": "",
+ "author_affiliations": [
+  {
+   "name": "Benjamin Jensen",
+   "affiliation": "Senior Fellow, Center for Strategic and International Studies, and Professor, Marine Corps University, School of Advanced Warfighting"
+  },
+  {
+   "name": "Yann LeCun",
+   "affiliation": "Vice President and Chief AI Scientist, Meta Platforms, and Silver Professor of Computer Science and Data Science, New York University"
+  },
+  {
+   "name": "Jeffrey Ding",
+   "affiliation": "Assistant Professor of Political Science, George Washington University"
+  }
+ ]
+}

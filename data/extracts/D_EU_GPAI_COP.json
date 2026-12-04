@@ -1,0 +1,82 @@
+{
+ "doc_id": "D_EU_GPAI_COP",
+ "bibliographic": {
+  "title": "Code of Practice for General-Purpose AI Models: Safety and Security Chapter",
+  "authors": "Samwald; Bengio; Schaake; Ziosi; Privitera; Reuel; Zacherl; Rajkumar; Anderljung",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Operational standard for frontier models in the EU: proceed only if systemic risk is acceptable, independent external evaluators, serious-incident reports within 2-15 days; loss of control is a named systemic risk",
+ "key_findings": [
+  {
+   "finding": "Developers commit not to proceed unless systemic risk is judged acceptable",
+   "quote": "Signatories will only proceed with the development, the making available on the market, and/or the use of the model, if the systemic risks stemming from the model are determined to be acceptable",
+   "locator": "p. 16, Measure 4.2"
+  },
+  {
+   "finding": "Independent external evaluators are required unless the model is \"similarly safe\" or none can be found",
+   "quote": "In addition to internal model evaluations, Signatories will ensure that adequately qualified independent external evaluators conduct model evaluations",
+   "locator": "p. 40, Appendix 3.5"
+  },
+  {
+   "finding": "Loss of control is one of four specified systemic risks (with CBRN, cyber offence, harmful manipulation)",
+   "quote": "Loss of control: Risks from humans losing the ability to reliably direct, modify, or shut down a model.",
+   "locator": "p. 37, Appendix 1.4"
+  },
+  {
+   "finding": "Serious cybersecurity breaches, including self-exfiltration of weights, must be reported within five days",
+   "quote": "a serious cybersecurity breach, including the (self-)exfiltration of model weights and cyberattacks",
+   "locator": "p. 27, Measure 9.3(2)"
+  },
+  {
+   "finding": "The chapter invokes the precautionary principle where data are insufficient",
+   "quote": "The Signatories recognise the important role of the Precautionary Principle, particularly for systemic risks for which the lack or quality of scientific data does not yet permit a complete assessment.",
+   "locator": "p. 4, recital (g)"
+  },
+  {
+   "finding": "The chapter regulates models, not AI systems",
+   "quote": "Chapter\") is only relevant for providers of general-purpose AI models with systemic risk and not AI systems",
+   "locator": "p. 3, recital (b)"
+  },
+  {
+   "finding": "No legal or technical retaliation against external evaluators; publication can be delayed at most 30 business days",
+   "quote": "Signatories will not take any legal or technical retaliation against the independent external evaluators as a consequence of their testing and/or publication of findings",
+   "locator": "p. 14, Measure 3.5"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K11",
+   "camp_id": "C11",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "minimise the risk of model deception during model evaluations (e.g. sandbagging)",
+   "locator": "Appendix 3.2, p. 39",
+   "comment": "Defines deception (including detecting evaluation and under-performing) and lists it as a source of loss of control (p. 37), requiring elicitation that guards against it; treats deception as a risk to manage, not as an observed fact.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K12",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "The Signatories recognise the important role of the Precautionary Principle, particularly for systemic risks for which the lack or quality of scientific data does not yet permit a complete assessment.",
+   "locator": "Recital (g), p. 4",
+   "comment": "Regulates systemic risks (CBRN, loss of control, cyber, manipulation: Appendix 1.4) on precaution without endorsing a probability or timeline.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K40",
+   "camp_id": "C11",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "a serious and irreversible disruption of the management or operation of critical infrastructure, or if the Signatories establish or suspect with reasonable likelihood such a causal relationship between their model and the disruption, not later than two days after the Signatories become aware of the involvement of their model in the incident",
+   "locator": "Measure 9.3, pp. 26-27",
+   "comment": "2 days (critical infrastructure), 5 (cybersecurity breach), 10 (death), 15 (serious harm) to the AI Office: matches the note's 2-15 days.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-governance"
+}

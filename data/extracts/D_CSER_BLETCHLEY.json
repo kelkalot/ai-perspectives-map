@@ -1,0 +1,62 @@
+{
+ "doc_id": "D_CSER_BLETCHLEY",
+ "bibliographic": {
+  "title": "Comment on the Bletchley Declaration",
+  "authors": "Seán Ó hÉigeartaigh",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "CSER/AI:FAR reading of the 2023 summit: frontier AI carries potential catastrophic harms; lab safety policies lack detail and need external oversight; evaluation science is immature; frontier focus must not displace work on present harms",
+ "key_findings": [
+  {
+   "finding": "Welcomes international consensus on catastrophic potential",
+   "quote": "It shows international consensus that frontier AI systems represent significant risks, with the potential for catastrophic harms from future developments if safety is not made a priority.",
+   "locator": "para 2"
+  },
+  {
+   "finding": "Lab safety policies found lacking",
+   "quote": "However, our analysis found that they were still lacking in terms of key detail",
+   "locator": "para 3"
+  },
+  {
+   "finding": "Policies need external oversight",
+   "quote": "It is crucial that the Declaration lead to further focus on developing these policies, with appropriate external oversight by academia, civil society, and government.",
+   "locator": "para 3"
+  },
+  {
+   "finding": "Safety guarantees for open-ended agents are very hard; alignment under-defined",
+   "quote": "it is exceptionally challenging to establish safety guarantees for AI systems capable of taking a broad range of actions in open-ended environments; and key aspects of AI alignment remain under-defined.",
+   "locator": "para 4"
+  },
+  {
+   "finding": "Frontier focus must not displace present harms",
+   "quote": "A focus on the emerging risks of frontier AI must not detract from the crucial work of addressing these concrete harms.",
+   "locator": "para 5"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K13",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "A focus on the emerging risks of frontier AI must not detract from the crucial work of addressing these concrete harms.",
+   "locator": "",
+   "comment": "Same stance as the existing camp row. Encode's supporting quote (D_ENCODE_AMICUS, pdf p. 7): 'Encode works on the issues of today, like deepfakes, children’s safety online, and oversight of algorithmic weapons systems, while also preparing for emerging challenges, like the possibility of transformative AI.'",
+   "checked_by": "g-missing-a"
+  },
+  {
+   "claim_id": "K12",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "It shows international consensus that frontier AI systems represent significant risks, with the potential for catastrophic harms from future developments if safety is not made a priority.",
+   "locator": "web page, 2nd paragraph",
+   "comment": "Accepts catastrophic potential from 'future developments' with no probability or this-decade timeline, which is the qualified stance the row gives C11.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-missing-a"
+}

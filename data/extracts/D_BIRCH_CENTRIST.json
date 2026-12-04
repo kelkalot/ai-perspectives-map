@@ -1,0 +1,51 @@
+{
+ "doc_id": "D_BIRCH_CENTRIST",
+ "bibliographic": {
+  "title": "AI Consciousness: A Centrist Manifesto",
+  "authors": "Birch",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Internal dissent within the camp: misattribution by millions of users and possible alien AI consciousness are both urgent, and steps against one can undercut the other.",
+ "key_findings": [
+  {
+   "finding": "Challenge One: mass misattribution",
+   "quote": "Challenge One is that millions of users will soon misattribute human-like consciousness to AI friends, partners, and assistants on the basis of mimicry and role-play, and we don’t know how to prevent this.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Challenge Two: alien consciousness",
+   "quote": "Challenge Two is that profoundly alien forms of consciousness might genuinely be achieved in AI, but our theoretical understanding of consciousness is too immature to provide confident answers one way or the other.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Agrees with Suleyman on readiness",
+   "quote": "I very much agree with his warning that “we aren’t ready for this shift.”",
+   "locator": "p. 2, n. 5"
+  },
+  {
+   "finding": "Distances himself from his co-authored reports",
+   "quote": "I knew I had to write this when I realized that I’d recently co-authored multiple pieces on LLMs and yet none of them quite captured my own personal view",
+   "locator": "p. 2, n. 3"
+  },
+  {
+   "finding": "Companion products",
+   "quote": "I think it’s irresponsible to encourage the user to falsely believe that their AI friends and partners are real beings endowed with human-like consciousness and to profit from the induced delusion.",
+   "locator": "Section 6, p. 9"
+  },
+  {
+   "finding": "Gaming problem defeats behavioural tests",
+   "quote": "According to this parity principle, any behaviour we take as evidence of consciousness in a living animal, human or otherwise, should also be taken as evidence of consciousness in AI. But this principle is definitely false.",
+   "locator": "Section 10, p. 15"
+  },
+  {
+   "finding": "Funding disclosure",
+   "quote": "My work in general is supported by The Jeremy Coller Foundation and the Good Ventures Foundation.",
+   "locator": "Funding, p. 26"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-welfare"
+}

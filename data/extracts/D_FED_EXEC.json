@@ -1,0 +1,148 @@
+{
+ "doc_id": "D_FED_EXEC",
+ "bibliographic": {
+  "title": "Artificial Intelligence, Productivity, and the Workforce: Evidence from Corporate Executives",
+  "authors": "Salomé Baslandze, Zachary Edwards, John Graham, Ty McClure, Brent H. Meyer, Michael Sparks, Sonya R. Waddell, Daniel Weitz",
+  "date": "March 2026",
+  "venue": "NBER Working Paper No. 34984",
+  "notes": "Five of the eight authors are at the Federal Reserve Bank of Atlanta (Baslandze, McClure, Meyer, Sparks, Weitz), two at the Federal Reserve Bank of Richmond (Edwards, Waddell) and one at Duke Fuqua (Graham). The data come from The CFO Survey, 'a quarterly survey conducted jointly by Duke University and the Federal Reserve Banks of Richmond and Atlanta': 603 responses from Nov 11 to Dec 16 2025, plus 145 FEI/NASDAQ/Duke-alumni responses ('nearly 750'). No Stanford author is involved. The gain set against executives' perceptions is the productivity implied by CFOs' own reported AI-attributed revenue and employment changes, not official statistics: for 2025, 1.8% reported (1.7% weighted) against 0.6% implied (0.6% weighted); for 2026, 3.0% expected against 1.8% (1.9% weighted)."
+ },
+ "abstract": "We use novel data from a survey of nearly 750 corporate executives to study the effects of artificial intelligence (AI) on productivity and the workforce. We document substantial heterogeneity in AI adoption across firms, with more than half having already invested, though many smaller firms are only beginning to do so. Labor productivity gains are positive, vary across sectors, and are expected to strengthen in 2026, with the largest effects concentrated in high-skill services and finance. These gains are not primarily driven by firms' capital deepening but instead reflect increases in revenue-based total factor productivity, closely associated with innovation-and demand-oriented channels. We document a productivity paradox, in which perceived productivity gains are larger than measured productivity gains, likely reflecting a delay in revenue realizations. In labor markets, we find little evidence of near-term aggregate employment declines due to AI, though larger companies anticipate AI-driven workforce reductions, while smaller firms expect modest gains. We also find evidence of compositional reallocation of labor both within and across firms, with routine clerical roles declining and a relative demand for skilled technical roles increasing. We develop an index that ranks job functions most negatively affected by AI.",
+ "key_findings": [
+  {
+   "finding": "The data come from a survey of nearly 750 corporate executives (mostly CFOs).",
+   "quote": "We use novel data from a survey of nearly 750 corporate executives to study the effects of artificial intelligence (AI) on productivity and the workforce.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "The main wave (The CFO Survey, run by Duke and the Richmond and Atlanta Feds) produced 603 responses in Nov-Dec 2025.",
+   "quote": "The primary survey was in the field from November 11 to December 16, 2025, and produced 603 responses; it targets panel members of The CFO Survey, a quarterly survey conducted jointly by Duke University and the Federal Reserve Banks of Richmond and Atlanta.",
+   "locator": "3 Data From a Survey of Corporate Executives"
+  },
+  {
+   "finding": "Perceived productivity gains exceed measured (implied) gains: a 'productivity paradox'.",
+   "quote": "We document a productivity paradox, in which perceived productivity gains are larger than measured productivity gains, likely reflecting a delay in revenue realizations.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "For 2025, mean CFO-reported AI-attributed labor productivity growth is 1.8% (1.7% weighted).",
+   "quote": "For 2025, the mean reported labor productivity growth attributable to AI is 1.8% (1.7%",
+   "locator": "4.1 Reported vs. Implied Labor Productivity Effects"
+  },
+  {
+   "finding": "The implied (revenue and employment based) 2025 figure is only 0.6% (0.6% weighted).",
+   "quote": "while implied labor productivity growth is substantially smaller at 0.6% (0.6% weighted).",
+   "locator": "4.1 Reported vs. Implied Labor Productivity Effects"
+  },
+  {
+   "finding": "For 2026, reported gains are expected to reach 3.0% and implied gains 1.8% (1.9% weighted).",
+   "quote": "For 2026, productivity gains from AI are expected to grow considerably: mean reported labor productivity growth rises to 3.0% (3.0% weighted), while the implied measure reaches 1.8% (1.9%",
+   "locator": "4.1 Reported vs. Implied Labor Productivity Effects"
+  },
+  {
+   "finding": "Implied 2025 gains are about 0.8% in high-skill services and finance, about 0.4% elsewhere.",
+   "quote": "In 2025, firms in high-skill services—particularly finance—experience the largest gains, with implied annual labor productivity growth of about 0.8 percent.",
+   "locator": "1 Introduction"
+  },
+  {
+   "finding": "Aggregate employment is expected to fall by less than 0.4% due to AI in 2026.",
+   "quote": "In particular, firm-size-andsector-weighted aggregate employment is expected to decline by less than 0.4% due to AI in 2026.",
+   "locator": "1 Introduction"
+  },
+  {
+   "finding": "Large firms expect to cut headcount 0.7% in 2026 because of AI.",
+   "quote": "One moderate exception to this statement is that large firms expect to reduce headcount by 0.7% in 2026 due to using AI.",
+   "locator": "3 Effects of AI usage (Figure 5)"
+  },
+  {
+   "finding": "The routine clerical share of employment is expected to fall by more than 2 percentage points over three years.",
+   "quote": "Over the next three years, the share of routine clerical employment is expected to decline by more than 2 percentage points (mostly among large firms)",
+   "locator": "1 Introduction"
+  },
+  {
+   "finding": "Among non-investing firms, 42% call AI too immature to invest in.",
+   "quote": "As of year-end 2025, 42% of firms indicated that they view AI technology as too immature to have invested in",
+   "locator": "3 AI investment"
+  },
+  {
+   "finding": "The authors caution that the survey covers only near-term effects at the typical firm, not economy-wide effects of AI infrastructure.",
+   "quote": "A third caveat is that we examine the effects of AI at the typical company, largely avoiding the important macroeconomic impact of the development of large-scale AI infrastructure and AI technology occurring in a small number of very large companies.",
+   "locator": "6 Conclusion"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K01",
+   "camp_id": "C3",
+   "current_stance": "qualifies",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "",
+   "comment": "The paper never mentions task time horizons, METR-style metrics or capability trends; its perceived-vs-measured gap is about firm productivity accounting, so it cannot evidence any stance on K01."
+  },
+  {
+   "claim_id": "K03",
+   "camp_id": "C3",
+   "current_stance": "supports",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "",
+   "comment": "Nothing on agent reliability, 50% vs 80% horizons or consistency; the perceived-vs-measured gap is a revenue-realization lag, not a reliability gap (the only related item is that 42% of non-investing firms call AI 'too immature')."
+  },
+  {
+   "claim_id": "K06",
+   "camp_id": "C3",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "while implied labor productivity growth is substantially smaller at 0.6% (0.6% weighted).",
+   "locator": "4.1 Reported vs. Implied Labor Productivity Effects",
+   "comment": "Measured (implied) gains are below perceived ones and under 1% for 2025, but the paper frames gains as positive and growing (1.8-1.9% implied for 2026, over 2% in high-skill services), they are firm self-reports for a single year rather than macro measurement, and the authors say they do not estimate economy-wide effects."
+  },
+  {
+   "claim_id": "K29",
+   "camp_id": "C3",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "As of year-end 2025, 42% of firms indicated that they view AI technology as too immature to have invested in, while 36% indicate that their workforce is not yet trained to use AI in the workplace, and 36% say that they have privacy concerns.",
+   "locator": "p. 8",
+   "comment": "Numbers and page match the note, but these are reasons firms give for not investing, a step removed from what determines the productivity effect.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "funding_ack": "No financial relationships of conflicts to report.",
+ "author_affiliations": [
+  {
+   "name": "Salomé Baslandze",
+   "affiliation": "Federal Reserve Bank of Atlanta and Centre for Economic Policy Research (CEPR)"
+  },
+  {
+   "name": "Zachary Edwards",
+   "affiliation": "Federal Reserve Bank of Richmond"
+  },
+  {
+   "name": "John Graham",
+   "affiliation": "Duke University, Fuqua School of Business, and NBER"
+  },
+  {
+   "name": "Ty McClure",
+   "affiliation": "Federal Reserve Bank of Atlanta"
+  },
+  {
+   "name": "Brent H. Meyer",
+   "affiliation": "Federal Reserve Bank of Atlanta"
+  },
+  {
+   "name": "Michael Sparks",
+   "affiliation": "Federal Reserve Bank of Atlanta"
+  },
+  {
+   "name": "Sonya R. Waddell",
+   "affiliation": "Federal Reserve Bank of Richmond"
+  },
+  {
+   "name": "Daniel Weitz",
+   "affiliation": "Federal Reserve Bank of Atlanta"
+  }
+ ]
+}

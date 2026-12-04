@@ -1,0 +1,72 @@
+{
+ "doc_id": "D_BIS_REMOTE_ACCESS",
+ "bibliographic": {
+  "title": "Addressing Remote Access to Advanced Semiconductors (interim final rule)",
+  "authors": "Bureau of Industry and Security",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Nov 2026: licenses for overseas data centres serving Chinese-headquartered firms, five diversion-risk countries, and formal rescission of the AI Diffusion Rule and its model-weight control; calls AI chips \"Super Intelligence (SI)\" chips",
+ "key_findings": [
+  {
+   "finding": "Remote-access control and SI terminology",
+   "quote": "These restrictions will undermine the ability of companies headquartered in countries of concern from using U.S. advanced Super Intelligence (SI) semiconductors to train advanced SI models.",
+   "locator": "Summary; 91 FR 74970"
+  },
+  {
+   "finding": "Five diversion-risk countries",
+   "quote": "a license will be required to export, reexport, or transfer (in-country) advanced semiconductors to Indonesia, Malaysia, Singapore, Thailand, or Brazil",
+   "locator": "Summary; 91 FR 74970"
+  },
+  {
+   "finding": "Formal rescission of the Diffusion Rule",
+   "quote": "Finally, the IFR formally rescinds the regulations implementing the Biden-era AI Diffusion Rule. The AI Diffusion Rule has never been enforced.",
+   "locator": "Summary; 91 FR 74970"
+  },
+  {
+   "finding": "Model-weight control revoked",
+   "quote": "This IFR revokes the controls on model weights published in the AI Diffusion Rule.",
+   "locator": "Sec. A, Revoking Model Weights Controls; 91 FR 74973"
+  },
+  {
+   "finding": "Why compute access matters",
+   "quote": "Access to advanced computing power presents significant national security and foreign policy concerns, primarily by enabling foreign countries or other entities of concern to accelerate the development of weapons of mass destruction (WMD), execute sophisticated zero-day cyberattacks on critical infrastructure, and disrupt global military balances of power",
+   "locator": "Background; 91 FR 74972"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K12",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Access to advanced computing power presents significant national security and foreign policy concerns, primarily by enabling foreign countries or other entities of concern to accelerate the development of weapons of mass destruction (WMD), execute sophisticated zero-day cyberattacks on critical infrastructure",
+   "locator": "Background, p. 3",
+   "comment": "Frames compute access as national-security risk through adversary WMD and cyber uplift; does not call the risk catastrophic or existential or give a timeframe.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K32",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "These restrictions will undermine the ability of companies headquartered in countries of concern from using U.S. advanced Super Intelligence (SI) semiconductors to train advanced SI models.",
+   "locator": "Summary, p. 1",
+   "comment": "Asserts that the new remote-access controls will undercut Chinese model training; it does not say existing controls are preserving a US lead.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K41",
+   "camp_id": "C10",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "This IFR revokes the controls on model weights published in the AI Diffusion Rule. BIS has determined that a more effective approach to address national security and foreign policy concerns that arise from the transfer of model weights is through the use of specified destination-based or end-use license requirements.",
+   "locator": "Sec. III.A, p. 4",
+   "comment": "Replaces the 10^26-based weight controls with destination and end-use licensing as 'more effective'; the rule itself never mentions compute thresholds, so the rejection of compute as trigger is implicit.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-natsec"
+}

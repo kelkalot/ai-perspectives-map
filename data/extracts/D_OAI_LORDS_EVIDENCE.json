@@ -1,0 +1,95 @@
+{
+ "doc_id": "D_OAI_LORDS_EVIDENCE",
+ "bibliographic": {
+  "title": "OpenAI—written evidence (LLM0113). House of Lords Communications and Digital Select Committee inquiry: Large language models",
+  "authors": "OpenAI",
+  "date": "5 December 2023",
+  "venue": "UK Parliament, House of Lords Communications and Digital Select Committee, written evidence LLM0113",
+  "notes": "The document is dated 5 December 2023 (last page). In it OpenAI told Parliament it 'would be impossible to train today's leading AI models without using copyrighted materials' and that 'copyright law does not forbid training'; it also backs independent expert red-teaming that informs 'at least in part' its pre-deployment decisions."
+ },
+ "abstract": "SUMMARY: OpenAI answers four questions from the Lords inquiry into large language models. On trajectories it says future models will be 'significantly more capable' and that capability and safety improve 'in tandem'. On frontier risk it describes its testing, the July 2023 White House voluntary commitments, the Frontier Model Forum and its new Preparedness team, and calls dangerous-capability evaluations a building block for governance, without giving a view on how credible catastrophic risk is. On regulation it asks for internationally coordinated rules that 'incentivize AI safety', better capability evaluations and independent expert red-teaming. On copyright it argues that training on copyrighted works is necessary and lawful and points to opt-outs and licensing deals.",
+ "key_findings": [
+  {
+   "finding": "OpenAI expects near-future models to be significantly more capable and says capability and safety are improving together.",
+   "quote": "Future models, including near-future models, will be significantly more capable than their current iterations. We see both capability and safety continuing to improve in tandem",
+   "locator": "1. Future Trajectories"
+  },
+  {
+   "finding": "OpenAI says it uses GPT-4 to speed up some of its own safety processes from months to hours.",
+   "quote": "we’re leveraging the immense capabilities of GPT-4 to innovate on safety, trimming the time it takes to undertake some safety processes down from months to hours",
+   "locator": "1. Future Trajectories"
+  },
+  {
+   "finding": "Asked how credible catastrophic risk is, OpenAI says it takes 'the full spectrum of safety risks' seriously but gives no estimate; it points to voluntary commitments and the Frontier Model Forum's $10 million AI Safety Fund.",
+   "quote": "FMF recently hired an Executive Director, Chris Meserole, and announced a $10 million AI Safety Fund, which is designed to support independent researchers to accelerate new academic research into AI safety.",
+   "locator": "2. Frontier risk and preparedness"
+  },
+  {
+   "finding": "OpenAI announces its Preparedness team and a forthcoming Preparedness Framework for frontier capability evaluations.",
+   "quote": "We also recently announced that we are creating a team called Preparedness. This team will develop a Preparedness Framework, which will detail our approach to developing rigorous frontier model capability evaluations and monitoring",
+   "locator": "2. Frontier risk and preparedness"
+  },
+  {
+   "finding": "OpenAI calls dangerous-capability evaluations a building block for governance and supports the UK AI Safety Institute.",
+   "quote": "We believe dangerous capability evaluations are an increasingly important building block for accountability and governance in frontier AI development. To that end, we’re supportive of the UK AI Safety Institute",
+   "locator": "2. Frontier risk and preparedness"
+  },
+  {
+   "finding": "OpenAI supports independent expert red-teaming whose assessments inform, at least in part, its pre-deployment decisions.",
+   "quote": "We believe it is important that our safety approaches are externally validated by independent experts, and that our decisions are informed at least in part by independent safety and risk assessments, so we can develop appropriate mitigations prior to deployment.",
+   "locator": "3. Regulation"
+  },
+  {
+   "finding": "OpenAI says leading models cannot be trained without copyrighted material.",
+   "quote": "it would be impossible to train today’s leading AI models without using copyrighted materials",
+   "locator": "4. Copyright"
+  },
+  {
+   "finding": "OpenAI states that copyright law does not forbid training, while offering opt-outs and licensing deals.",
+   "quote": "although we believe that legally copyright law does not forbid training, we also recognize that there is still work to be done to support and empower creators",
+   "locator": "4. Copyright"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K25",
+   "camp_id": "C7",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "Nevertheless, although we believe that legally copyright law does not forbid training, we also recognize that there is still work to be done to support and empower creators.",
+   "locator": "",
+   "comment": "Still OpenAI only: scope stays single.",
+   "checked_by": "x-newdocs"
+  },
+  {
+   "claim_id": "K14",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "We believe it is important that our safety approaches are externally validated by independent experts, and that our decisions are informed at least in part by independent safety and risk assessments, so we can develop appropriate mitigations prior to deployment.",
+   "locator": "",
+   "comment": "Consistent with the row's 'third-party evals discretionary' for OpenAI.",
+   "checked_by": "x-newdocs"
+  }
+ ],
+ "additional_stances": [
+  {
+   "claim_id": "K25",
+   "camp_id": "C7",
+   "stance": "disputes",
+   "quote": "Nevertheless, although we believe that legally copyright law does not forbid training, we also recognize that there is still work to be done to support and empower creators.",
+   "locator": "4. Copyright",
+   "comment": "OpenAI tells the UK Parliament that training on copyrighted works without a licence is lawful ('copyright law does not forbid training'); it does not use the US term fair use here, and offers opt-outs and licensing deals as voluntary measures."
+  },
+  {
+   "claim_id": "K14",
+   "camp_id": "C7",
+   "stance": "qualifies",
+   "quote": "We believe it is important that our safety approaches are externally validated by independent experts, and that our decisions are informed at least in part by independent safety and risk assessments, so we can develop appropriate mitigations prior to deployment.",
+   "locator": "3. Regulation",
+   "comment": "Independent assessments should inform pre-deployment decisions 'at least in part', i.e. shape mitigations, not gate release; evaluations are to help policymakers decide which systems get 'heightened safety obligations'."
+  }
+ ],
+ "funding_ack": "",
+ "author_affiliations": []
+}

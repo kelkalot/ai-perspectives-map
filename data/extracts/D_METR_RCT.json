@@ -1,0 +1,86 @@
+{
+  "doc_id": "D_METR_RCT",
+  "bibliographic": {
+    "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+    "authors": "Joel Becker, Nate Rush, Beth Barnes, David Rein",
+    "date": "arXiv:2507.09089v2, 25 Jul 2025",
+    "venue": "arXiv:2507.09089 [cs.AI]",
+    "notes": "The paper has exactly four authors: Becker, Rush, Barnes and Rein (Becker and Rush contributed equally). Experienced developers were 19% slower with AI while believing they were faster: they forecast a 24% speedup beforehand and estimated 20% afterwards."
+  },
+  "abstract": "Despite widespread adoption, the impact of AI tools on software development in the wild remains understudied. We conduct a randomized controlled trial (RCT) to understand how AI tools at the February–June 2025 frontier affect the productivity of experienced open-source developers. 16 developers with moderate AI experience complete 246 tasks in mature projects on which they have an average of 5 years of prior experience. Each task is randomly assigned to allow or disallow usage of early-2025 AI tools. When AI tools are allowed, developers primarily use Cursor Pro, a popular code editor, and Claude 3.5/3.7 Sonnet. Before starting tasks, developers forecast that allowing AI will reduce completion time by 24%. After completing the study, developers estimate that allowing AI reduced completion time by 20%. Surprisingly, we find that allowing AI actually increases completion time by 19%—AI tooling slowed developers down. This slowdown also contradicts predictions from experts in economics (39% shorter) and ML (38% shorter). To understand this result, we collect and evaluate evidence for 21 properties of our setting that a priori could contribute to the observed slowdown effect—for example, the size and quality standards of projects, or prior developer experience with AI tooling. Although the influence of experimental artifacts cannot be entirely ruled out, the robustness of the slowdown effect across our analyses suggests it is unlikely to primarily be a function of our experimental design.",
+  "key_findings": [
+    {
+      "finding": "Allowing AI tools made experienced open-source developers take 19% longer on their tasks.",
+      "quote": "Surprisingly, we find that allowing AI actually increases completion time by 19%—AI tooling slowed developers down.",
+      "locator": "Abstract"
+    },
+    {
+      "finding": "The sample was 16 developers completing 246 tasks (136 with AI allowed, 110 without) in mature repositories they knew well.",
+      "quote": "16 developers with moderate AI experience complete 246 tasks in mature projects on which they have an average of 5 years of prior experience.",
+      "locator": "Abstract"
+    },
+    {
+      "finding": "Before the study, developers forecast that AI would cut completion time by 24%; afterwards they believed it had cut it by 20%.",
+      "quote": "Before starting tasks, developers forecast that allowing AI will reduce completion time by 24%. After completing the study, developers estimate that allowing AI reduced completion time by 20%.",
+      "locator": "Abstract"
+    },
+    {
+      "finding": "34 economics experts and 54 ML experts forecast that AI would cut implementation time by 39% and 38% respectively.",
+      "quote": "Speedup forecasts from 34 economics experts and 54 machine learning experts overestimate speedup even more drastically than developers, predicting AI will lead to decreases in implementation time of 39% and 38%, respectively (Figure 1).",
+      "locator": "Sec. 3.1 Forecasts, Expert Forecasts"
+    },
+    {
+      "finding": "The raw difference in implementation times is 34%. The 19% figure comes from a regression that adjusts for AI-allowed issues having been forecast as slightly harder.",
+      "quote": "The raw percentage difference in implementation times between AI-allowed and AI-disallowed issues is 34%, which is larger in absolute value than the 19% slowdown estimated using the regression specified in Section D.1.",
+      "locator": "Sec. 3.1, footnote 12"
+    },
+    {
+      "finding": "Of 21 candidate explanations, the authors find evidence that 5 contribute to the slowdown, mixed or unclear evidence for 10, and evidence against 6.",
+      "quote": "We find evidence that 5 factors contribute to the slowdown effect, we find mixed/unclear/no evidence for 10 factors, and we find evidence against 6 factors contributing to the slowdown effect.",
+      "locator": "Sec. 1 Introduction"
+    },
+    {
+      "finding": "Low AI reliability is one contributing factor: developers accepted fewer than 44% of AI generations and spent 9% of their time reviewing or cleaning AI output.",
+      "quote": "Developers accept <44% of AI generations • Majority report making major changes to clean up AI code • 9% of time spent reviewing/cleaning AI outputs",
+      "locator": "Table 1, Low AI reliability (C.1.4)"
+    },
+    {
+      "finding": "The authors read the slowdown as some evidence that real-world AI capability is lower than benchmark results suggest.",
+      "quote": "This observed slowdown serves as some evidence that AI capabilities in the wild may be lower than results on commonly used benchmarks may suggest.",
+      "locator": "Sec. 4 Discussion"
+    },
+    {
+      "finding": "The authors warn against overgeneralizing: high repository familiarity and large, mature repositories drive the slowdown, and the results are consistent with speedups elsewhere.",
+      "quote": "For example, our results are consistent with small greenfield projects or development in unfamiliar codebases seeing substantial speedup from AI assistance.",
+      "locator": "Sec. 4.1 Key Caveats, Setting-specific factors"
+    }
+  ],
+  "positions_check": [
+    {
+      "claim_id": "K06",
+      "camp_id": "C1",
+      "current_stance": "qualifies",
+      "verdict": "partly",
+      "quote": "Agents can make meaningful progress on issues We have preliminary evidence (forthcoming) that fully autonomous AI agents using Claude 3.7 Sonnet can often correctly implement the core functionality of issues on several repositories that are included in our study, although they fail to fully satisfy all requirements",
+      "locator": "Sec. 4.1 Key Caveats",
+      "comment": "K06 is a macro claim; this is a micro RCT in one setting, and the paper makes no statement about macro productivity. The note's 'developers slower' is right (19%). 'Expects this to change' is hedged in the source: AI with higher reliability 'could speed up developers', and 'if progress continues apace (which is a priori at least plausible, although not guaranteed), we may soon see significant speedup in this setting'."
+    }
+  ],
+  "additional_stances": [
+    {
+      "claim_id": "K05",
+      "camp_id": "C1",
+      "stance": "qualifies",
+      "quote": "This observed slowdown serves as some evidence that AI capabilities in the wild may be lower than results on commonly used benchmarks may suggest.",
+      "locator": "Sec. 4 Discussion",
+      "comment": "The paper uses field evidence to question how far benchmark results reflect real-world capability. The introduction says lab tasks 'sacrifice realism for scale and efficiency'."
+    }
+  ],
+  "funding_ack": "",
+  "author_affiliations": [
+    {"name": "Joel Becker", "affiliation": "Model Evaluation & Threat Research (METR)"},
+    {"name": "Nate Rush", "affiliation": "Model Evaluation & Threat Research (METR)"},
+    {"name": "Beth Barnes", "affiliation": "Model Evaluation & Threat Research (METR)"},
+    {"name": "David Rein", "affiliation": "Model Evaluation & Threat Research (METR)"}
+  ]
+}

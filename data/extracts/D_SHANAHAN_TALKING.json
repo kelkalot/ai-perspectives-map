@@ -1,0 +1,42 @@
+{
+ "doc_id": "D_SHANAHAN_TALKING",
+ "bibliographic": {
+  "title": "Talking About Large Language Models",
+  "authors": "Shanahan",
+  "date": "2022",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Warns against 'knows/believes/thinks' language for LLMs; next-token predictors are profoundly unlike humans",
+ "key_findings": [
+  {
+   "finding": "Anthropomorphism grows with fluency",
+   "quote": "The more adept LLMs become at mimicking human language, the more vulnerable we become to anthropomorphism, to seeing the systems in which they are embedded as more human-like than they really are.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Serious mistake to apply human intuitions",
+   "quote": "But it is a serious mistake to unreflectingly apply to AI systems the same intuitions that we deploy in our dealings with each other, especially when those systems are so profoundly different from humans in their underlying operation.",
+   "locator": "Introduction, p. 1"
+  },
+  {
+   "finding": "Tasks reducible to next-token prediction",
+   "quote": "Third, a great many tasks that demand intelligence in humans can be reduced to next token prediction with a sufficiently performant model.",
+   "locator": "Introduction, p. 1"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K10",
+   "camp_id": "C4",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "In contrast to humans like Bob and Alice, a simple LLM-based questionanswering system, such as BOT, has no communicative intent (Bender and Koller, 2020). In no meaningful sense, even under the licence of the intentional stance, does it know that the questions it is asked come from a person, or that a person is on the receiving end of its answers.",
+   "locator": "p. 4",
+   "comment": "Disputes humanlike knowledge and understanding for bare LLM systems; footnote 6 says the paper takes 'no particular stand on meaning', and leaves embodied systems open; 'serious mistake' wording is on p. 1.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

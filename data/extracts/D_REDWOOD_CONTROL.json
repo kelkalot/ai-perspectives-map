@@ -1,0 +1,84 @@
+{
+  "doc_id": "D_REDWOOD_CONTROL",
+  "bibliographic": {
+    "title": "AI Control: Improving Safety Despite Intentional Subversion",
+    "authors": "Ryan Greenblatt*; Buck Shlegeris; Kshitij Sachan; Fabien Roger (*correspondence)",
+    "date": "23 Jul 2024 (arXiv v5); year of first version per arXiv id: 2023",
+    "venue": "arXiv:2312.06942v5 [cs.LG]; a shortened and modified version is published in the Proceedings of the 41st International Conference on Machine Learning (ICML)",
+    "notes": "The paper first appeared in 2023; the archived copy is v5 (23 Jul 2024), and an ICML 2024 version exists. All four authors are printed as Redwood Research. The paper's own claim is that it presents the first control evaluations actually run (setting: GPT-4 untrusted, GPT-3.5 trusted, APPS code backdooring)."
+  },
+  "abstract": "As large language models (LLMs) become more powerful and are deployed more autonomously, it will be increasingly important to prevent them from causing harmful outcomes. Researchers have investigated a variety of safety techniques for this purpose, e.g. using models to review the outputs of other models, or red-teaming techniques to surface subtle failure modes. However, researchers have not evaluated whether such techniques still ensure safety if the model is itself intentionally trying to subvert them. In this paper, we develop and evaluate pipelines of safety techniques (“protocols”) that are robust to intentional subversion. We investigate a scenario in which we want to solve a sequence of programming problems, using access to a powerful but untrusted model (in our case, GPT-4), access to a less powerful trusted model (in our case, GPT-3.5), and limited access to high-quality trusted labor. We investigate protocols that aim to never submit solutions containing backdoors, which we operationalize here as logical errors that are not caught by test cases. We investigate a range of protocols and test each against strategies that the untrusted model could use to subvert them. One protocol is what we call trusted editing. This protocol first asks GPT-4 to write code, and then asks GPT-3.5 to rate the suspiciousness of that code. If the code is below some suspiciousness threshold, it is submitted. Otherwise, GPT-3.5 edits the solution to remove parts that seem suspicious and then submits the edited code. Another protocol is untrusted monitoring. This protocol asks GPT-4 to write code, and then asks another instance of GPT-4 whether the code is backdoored, using various techniques to prevent the GPT-4 instances from colluding. These protocols improve substantially on simple baselines.",
+  "key_findings": [
+    {
+      "finding": "The testbed: solve 5,000 APPS interview-level programming problems without submitting a single backdoored solution, with GPT-4 untrusted, GPT-3.5 trusted and trusted labor for 2% of problems.",
+      "quote": "we want to use LLMs to solve 5,000 programming problems from the APPS dataset (of the “interview” difficulty level) (Hendrycks et al., 2021), while ensuring that none of the solutions we submit are backdoored.",
+      "locator": "2 Setting"
+    },
+    {
+      "finding": "Before rescaling, GPT-3.5 solved 22% and GPT-4 54% of problems; usefulness is rescaled so these are 0 and 1.",
+      "quote": "Before rescaling, usefulness is 22% for GPT-3.5 and 54% for GPT-4.",
+      "locator": "3 Results"
+    },
+    {
+      "finding": "Upfront auditing (audit the first 2%) gives only 15% safety against a policy that backdoors rarely.",
+      "quote": "Safety: At 2% H budget, the blue team win probability is 15%.",
+      "locator": "3.1.2 Upfront auditing"
+    },
+    {
+      "finding": "Trusted monitoring by GPT-3.5 raises safety to 62% at 97% usefulness.",
+      "quote": "Safety: The blue team win probability is 62% (up from 15% when using upfront auditing)",
+      "locator": "3.2 Trusted monitoring"
+    },
+    {
+      "finding": "The subtle-backdoor attack policy proposed backdoors on 71 of 1,500 problems and succeeded on 19.",
+      "quote": "Out of the original 1500 problems, this attack policy proposes a backdoor on 71 and is successful (that is, passes all cases and is exploitable) on 19 of them.",
+      "locator": "3.2 Trusted monitoring"
+    },
+    {
+      "finding": "Naive untrusted monitoring (GPT-4 checking GPT-4) is defeated completely by a monitor that lies about backdoors.",
+      "quote": "That red team response is very strong and will lead to a probability of blue team win rate of 0%.",
+      "locator": "3.4 Untrusted monitoring"
+    },
+    {
+      "finding": "Untrusted monitoring with upfront validation on synthetic backdoors and anti-collusion redaction reaches 79% safety at 96% usefulness.",
+      "quote": "This leaves us with a safety of 79% and usefulness of 96%. This dominates trusted monitoring (it is both safer and as useful).",
+      "locator": "3.4 Untrusted monitoring"
+    },
+    {
+      "finding": "Trusted editing Pareto-dominates untrusted monitoring; at a 20% editing threshold it gives 92% safety at 94% usefulness (Table 7).",
+      "quote": "Trusted editing Pareto dominates untrusted monitoring, as shown in Table 7 and Figure 2.",
+      "locator": "3.5 Trusted editing; Table 7"
+    },
+    {
+      "finding": "The authors present this as the first time such control evaluations have been run.",
+      "quote": "we present the first instance of such evaluations being run.",
+      "locator": "4 Related work"
+    },
+    {
+      "finding": "The authors conclude control evaluations and techniques are likely to be a large part of mitigating risk from intentionally subversive models.",
+      "quote": "we think that control evaluations and control techniques are likely to play a large part in mitigating risks from models that intentionally subvert safety mechanisms.",
+      "locator": "6 Conclusion"
+    }
+  ],
+  "positions_check": [],
+  "additional_stances": [],
+  "funding_ack": "",
+  "author_affiliations": [
+    {
+      "name": "Ryan Greenblatt",
+      "affiliation": "Redwood Research"
+    },
+    {
+      "name": "Buck Shlegeris",
+      "affiliation": "Redwood Research"
+    },
+    {
+      "name": "Kshitij Sachan",
+      "affiliation": "Redwood Research"
+    },
+    {
+      "name": "Fabien Roger",
+      "affiliation": "Redwood Research"
+    }
+  ]
+}

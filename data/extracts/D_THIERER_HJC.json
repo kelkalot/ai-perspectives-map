@@ -1,0 +1,82 @@
+{
+ "doc_id": "D_THIERER_HJC",
+ "bibliographic": {
+  "title": "Testimony before the House Judiciary Subcommittee on Courts, IP, AI and the Internet: 'AI at a Crossroads: A Nationwide Strategy or Californication?'",
+  "authors": "Thierer",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Think-tank case for preempting state AI laws: 'more than 1,000 AI-related bills'; frontier-model safety to NIST/CAISI, not states",
+ "key_findings": [
+  {
+   "finding": "Calls for a national framework",
+   "quote": "My message today boils down to one simple point: Congress needs to act promptly to formulate a clear national policy framework for artificial intelligence (AI) to ensure our nation is prepared to win the computational revolution.",
+   "locator": "p. 2"
+  },
+  {
+   "finding": "Regulate-first vs try-first",
+   "quote": "Europe’s tech policy model is “regulate-first” while America’s philosophy is “try-first.”",
+   "locator": "p. 2"
+  },
+  {
+   "finding": "Count of pending state bills",
+   "quote": "With more than 1,000 AI-related bills already pending across the nation, this danger is real.",
+   "locator": "p. 4"
+  },
+  {
+   "finding": "California and New York volumes",
+   "quote": "Almost 50 AI-related laws are pending in California currently and New York is considering over 130 AI measures.",
+   "locator": "p. 4"
+  },
+  {
+   "finding": "Preempt state rules on frontier labs and models",
+   "quote": "First, Congress should expressly preempt state regulations related to AI frontier labs and models because the costs associated with such parochial regulations would outweigh any local benefits.",
+   "locator": "p. 7"
+  },
+  {
+   "finding": "Frontier safety to federal standards bodies",
+   "quote": "The National Institute of Standards and Technology (NIST) and the new Center for AI Standards and Innovation (CAISI) within NIST should oversee frontier model safety and security issues",
+   "locator": "p. 7"
+  },
+  {
+   "finding": "Open to light-touch federal safety rules",
+   "quote": "federal lawmakers can simultaneously consider what sort of new “light-touch” rules might be necessary at the federal level to address various AI safety concerns.",
+   "locator": "p. 8"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K14",
+   "camp_id": "C9",
+   "current_stance": "disputes",
+   "verdict": "partly",
+   "quote": "At the heart of the European regulatory approach lies the implicit assumption that emerging tech entrepreneurs are essentially \"guilty until proven innocent\" of some theoretical future crime.",
+   "locator": "pdf p. 2",
+   "comment": "General attack on 'regulate-first' rules; also wants NIST/CAISI to 'oversee frontier model safety and security issues' without saying whether that gates deployment.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K23",
+   "camp_id": "C9",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "First, Congress should expressly preempt state regulations related to AI frontier labs and models because the costs associated with such parochial regulations would outweigh any local benefits.",
+   "locator": "pdf p. 7",
+   "comment": "Also: states 'will continue to be able to police harmful uses of AI within their borders in an ex post fashion'.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C9",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Importantly, however, states will continue to be able to police harmful uses of AI within their borders in an ex post fashion through various generally applicable laws.",
+   "locator": "pdf p. 7",
+   "comment": "R Street (Thierer): harmful uses policed ex post under existing law; agrees with the row's 'enforce existing law against misuse'.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-accel"
+}

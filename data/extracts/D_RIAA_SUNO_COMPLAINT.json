@@ -1,0 +1,52 @@
+{
+ "doc_id": "D_RIAA_SUNO_COMPLAINT",
+ "bibliographic": {
+  "title": "UMG Recordings, Inc. et al. v. Suno, Inc.: Complaint (D. Mass. 1:24-cv-11611, Dkt. 1)",
+  "authors": "UMG Recordings; Capitol Records; Sony Music Entertainment; Atlantic Recording Corporation; Warner Records and others (RIAA-managed)",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "The majors' case (24 June 2024) that copying 'decades worth of the world's most popular sound recordings' to train Suno is willful infringement and not fair use; a parallel complaint was filed against Udio in S.D.N.Y.",
+ "key_findings": [
+  {
+   "finding": "No AI exemption from copyright",
+   "quote": "There is nothing that exempts AI technology from copyright law or that excuses AI companies from playing by the rules.",
+   "locator": "p. 2"
+  },
+  {
+   "finding": "Training copied decades of popular recordings",
+   "quote": "For Suno specifically, this process involved copying decades worth of the world’s most popular sound recordings and then ingesting those copies into Suno’s AI model so it can generate outputs that imitate the qualities of genuine human sound recordings.",
+   "locator": "p. 3"
+  },
+  {
+   "finding": "Fair use rejected",
+   "quote": "Suno cannot avoid liability for its willful copyright infringement by claiming fair use.",
+   "locator": "p. 6"
+  },
+  {
+   "finding": "Market harm includes the emerging market for AI training licences",
+   "quote": "Suno’s unauthorized use of the Copyrighted Recordings threatens to eliminate the existing market for licensing sound recordings, as well as the future market for licensing sound recordings to generative AI companies.",
+   "locator": "p. 28"
+  },
+  {
+   "finding": "The labels present themselves as licensors of new technology",
+   "quote": "Plaintiffs have a track record of embracing innovation and have entered into voluntary free-market licensing deals that authorize the use of their protected sound recordings in emerging technologies.",
+   "locator": "p. 3"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K25",
+   "camp_id": "C15",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Suno cannot avoid liability for its willful copyright infringement by claiming fair use.",
+   "locator": "",
+   "comment": "GEMA's release makes the same point (D_GEMA_SUNO_PR): 'The Regional Court confirmed that even under U.S. copyright law, AI service providers are required to obtain appropriate licences from GEMA.' Both rest on outputs that reproduce the works, as the court did when it distinguished Bartz and Kadrey.",
+   "checked_by": "g-missing-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-missing-b"
+}

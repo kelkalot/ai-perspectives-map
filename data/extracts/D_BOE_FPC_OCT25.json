@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_BOE_FPC_OCT25",
+ "bibliographic": {
+  "title": "Financial Policy Committee Record – October 2025",
+  "authors": "Bank of England Financial Policy Committee",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Central-bank warning: AI-tech equity valuations 'stretched', CAPE-implied yield comparable to the dot-com peak, top-5 S&P share ~30%",
+ "key_findings": [
+  {
+   "finding": "Stretched AI valuations",
+   "quote": "On a number of measures, equity market valuations appear stretched, particularly for technology companies focused on Artificial Intelligence (AI). This, when combined with increasing concentration within market indices, leaves equity markets particularly exposed should expectations around the impact of AI become less optimistic.",
+   "locator": "Headline judgements (record published 8 Oct 2025, meeting 2 Oct 2025)"
+  },
+  {
+   "finding": "Dot-com comparison",
+   "quote": "the earnings yield implied by the Cyclically-Adjusted Price-to-Earnings (CAPE) ratio was close to the lowest level in 25 years – comparable to the peak of the dot com bubble.",
+   "locator": "Para 6"
+  },
+  {
+   "finding": "Concentration",
+   "quote": "The market share of the top 5 members of the S&P 500, at close to 30%, was higher than at any point in the past 50 years.",
+   "locator": "Para 5"
+  },
+  {
+   "finding": "Triggers",
+   "quote": "Downside factors included disappointing AI capability/adoption progress or increased competition, which could drive a re-evaluation of currently high expected future earnings.",
+   "locator": "Para 7"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

@@ -1,0 +1,72 @@
+{
+ "doc_id": "D_AI_DIFFUSION_RULE",
+ "bibliographic": {
+  "title": "Framework for Artificial Intelligence Diffusion (interim final rule)",
+  "authors": "Bureau of Industry and Security",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Biden-era global licensing of AI chips with country tiers and the first export control on closed model weights (>10^26 operations); never enforced, rescinded 2025-2026",
+ "key_findings": [
+  {
+   "finding": "Compute scaling as the basis of control",
+   "quote": "Leading AI developers have increased the computing power and data used to produce their largest models by many orders of magnitude over the last decade and continue to increase their scale by several multiples each year.",
+   "locator": "Sec. I.ii; 90 FR 4546"
+  },
+  {
+   "finding": "Global license requirement",
+   "quote": "This rule requires a license to export, reexport, or transfer (in-country) advanced computing ICs or the model weights of the most advanced AI models to any end user in any destination.",
+   "locator": "Sec. I.iii; 90 FR 4546"
+  },
+  {
+   "finding": "Diffusion raises theft risk even to allies",
+   "quote": "exporting advanced AI models, or the means to produce them, to any destination outside the United States increases the risk of theft or diversion to countries and end users of concern.",
+   "locator": "Sec. I.i; 90 FR 4546"
+  },
+  {
+   "finding": "Open-weight models exempt",
+   "quote": "BIS will not require a license for the export of the model weights of open-weight models",
+   "locator": "Sec. I.iii; 90 FR 4547"
+  },
+  {
+   "finding": "Closed-weight threshold 10^26 operations (superscript in original)",
+   "quote": "BIS is requiring a license to export, reexport, or transfer (in-country) the model weights of any closed-weight AI model—i.e., a model with weights that are not published—that has been trained on more than 10^26 computational operations.",
+   "locator": "Sec. II.A; 90 FR 4553"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K02",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "continue to increase their scale by several multiples each year. By the end of this decade, leading AI developers plan to construct clusters of advanced ICs many times larger than those that exist today",
+   "locator": "Background ii, p. 3",
+   "comment": "States compute scale grows several-fold a year and developers plan much larger clusters by 2030, and that performance improvements 'may continue' (p. 2); a compute trend, not a forecast that the capability trend continues.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K15",
+   "camp_id": "C10",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "BIS has also determined that, for now, the economic and social benefits of allowing the model weights of openweight models to be published without a license currently outweigh the risks posed by those models.",
+   "locator": "Sec. on model weights, p. 11",
+   "comment": "States the exemption of open weights named in the note, conditional ('for now') and with continued monitoring of open-weight risks.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K18",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Progress in AI models has resulted partly from dramatic increases in the computing power and training data used to develop the largest AI models.",
+   "locator": "Background ii, p. 3",
+   "comment": "Compute and data are 'partly' responsible for progress and developers scale 'by several multiples each year'; it does not call compute the main driver.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-natsec"
+}

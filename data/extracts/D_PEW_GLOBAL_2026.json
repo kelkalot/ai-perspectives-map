@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_PEW_GLOBAL_2026",
+ "bibliographic": {
+  "title": "Globally, More People Expect AI to Cause Job Loss Than Growth",
+  "authors": "Silver; Wike; Fagan; Lippert (Pew Research Center)",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "37 countries: job-loss expectation dominates in 34; 37% median more concerned than excited; US under-35s 40% to 55% since 2024",
+ "key_findings": [
+  {
+   "finding": "Jobs",
+   "quote": "In 34 of 37 countries Pew Research Center surveyed earlier this year, people tend to believe AI will lead to fewer jobs rather than more jobs.",
+   "locator": "report, 17 Sep 2026"
+  },
+  {
+   "finding": "Sentiment",
+   "quote": "Across 37 countries, a 37% median are more concerned than excited, while a 41% median are equally concerned and excited.",
+   "locator": ""
+  },
+  {
+   "finding": "Young Americans",
+   "quote": "Since 2024, the share of Americans ages 18 to 34 who are more concerned than excited about AI has jumped from 40% to 55%.",
+   "locator": ""
+  },
+  {
+   "finding": "Sample",
+   "quote": "We surveyed 42,151 people across 36 countries from Feb. 8 to May 13, 2026",
+   "locator": "How we did this; US: 5,119 (Feb 17-23) and 3,488 (Jun 22-28, 2026)"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

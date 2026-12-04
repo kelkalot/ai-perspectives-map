@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_ILLUSION_REPLY",
+ "bibliographic": {
+  "title": "The Illusion of the Illusion of Thinking: A Comment on Shojaee et al. (2025)",
+  "authors": "Lawsen",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Rebuttal: Apple's collapse reflects token limits and unsolvable River Crossing instances, not reasoning failure",
+ "key_findings": [
+  {
+   "finding": "Design limits, not reasoning failure",
+   "quote": "We demonstrate that their findings primarily reflect experimental design limitations rather than fundamental reasoning failures.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Unsolvable instances scored as failures",
+   "quote": "their River Crossing benchmarks include mathematically impossible instances for N ≥ 6 due to insufficient boat capacity, yet models are scored as failures for not solving these unsolvable problems.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "High accuracy with generating functions",
+   "quote": "When we control for these experimental artifacts, by requesting generating functions instead of exhaustive move lists, preliminary experiments across multiple models indicate high accuracy on Tower of Hanoi instances previously reported as complete failures.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Claude Opus contributed",
+   "quote": "Claude Opus contributed enough to deserve, in Alex’s view, to be listed as first author, but this violates arXiv’s policies and Claude’s name has therefore been removed.",
+   "locator": "footnote, p. 1"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

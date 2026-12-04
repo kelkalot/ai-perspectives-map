@@ -1,0 +1,52 @@
+{
+ "doc_id": "D_MECH_DOOM",
+ "bibliographic": {
+  "title": "Unfalsifiable stories of doom",
+  "authors": "Barnett; Erdil; Besiroglu",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Mechanize founders' reply to Yudkowsky & Soares: AI-doom arguments lack evidence and are unfalsifiable; marks C13's internal split on existential risk",
+ "key_findings": [
+  {
+   "finding": "Context",
+   "quote": "Our critics tell us that our work will destroy the world.",
+   "locator": "Opening line (25 Nov 2025)"
+  },
+  {
+   "finding": "Evidence standard",
+   "quote": "But their predictions are only credible if they follow from a theory that has evidential support.",
+   "locator": "Section 'Their arguments aren’t rooted in evidence'"
+  },
+  {
+   "finding": "Verdict on the cited evidence",
+   "quote": "But in fact, none of these lines of evidence support their theory.",
+   "locator": "Section 'Their arguments aren’t rooted in evidence'"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K12",
+   "camp_id": "C13",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "These behaviors are certainly concerning, but there's a huge difference between acknowledging that AI systems pose specific risks in certain contexts and concluding that AI will inevitably kill all humans with very high probability.",
+   "locator": "conclusion",
+   "comment": "Mechanize's side of the split: rejects Yudkowsky-Soares doom arguments as unfalsifiable; does not say catastrophic risk is zero.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K49",
+   "camp_id": "C13",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Likewise, it is logically possible that current AIs are merely pretending to be nice, while secretly harboring malicious motives beneath the surface. They could all be alien shoggoths on the inside with goals completely orthogonal to human goals. Perhaps every day, AIs across millions of contexts decide to hide their alien motives as part of a long-term plan to violently take over the world and kill every human on Earth. But since we have no specific evidence to think that any of these hypotheses are true, they are implausible.",
+   "locator": "essay, section answering Y&S on niceness as evidence",
+   "comment": "Mechanize is the disputing member of the split: it treats observed behaviour as evidence of motives and calls hidden-motive hypotheses implausible absent specific evidence; it speaks of current AIs.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

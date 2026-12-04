@@ -1,0 +1,47 @@
+{
+ "doc_id": "D_NORDHAUS_SINGULARITY",
+ "bibliographic": {
+  "title": "Are We Approaching an Economic Singularity? Information Technology and the Future of Economic Growth",
+  "authors": "Nordhaus",
+  "date": "2015",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "The sceptical test C13 must pass: 5 of 7 tests negative; Singularity (growth >20%/yr) 100+ years away",
+ "key_findings": [
+  {
+   "finding": "Conclusion",
+   "quote": "The tests suggest that the Singularity is not near.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Test tally",
+   "quote": "Five of the seven tests are negative for Singularity while two are positive.",
+   "locator": "Section IX, p. 28"
+  },
+  {
+   "finding": "Definition and timing",
+   "quote": "I define Singularity as a time when the economic growth rate crosses 20% per year. Using simple extrapolation for the two positive tests, the time at which the economy might plausibly cross the Singularity is 100 years or more.",
+   "locator": "Section IX, p. 28"
+  },
+  {
+   "finding": "Key parameter",
+   "quote": "The key question for Singularity is the substitutability between information and conventional inputs.",
+   "locator": "Abstract"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K08",
+   "camp_id": "C3",
+   "current_stance": "disputes",
+   "verdict": "partly",
+   "quote": "I define Singularity as a time when the economic growth rate crosses 20% per year. Using simple extrapolation for the two positive tests, the time at which the economy might plausibly cross the Singularity is 100 years or more.",
+   "locator": "pdf p. 31 (printed p. 28), section VIII",
+   "comment": "Disputes a near economic singularity (growth above 20% a year), not the arrival of transformative or superhuman AI as such; the paper reports others' AI forecasts of 10 to 100 years without judging them.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

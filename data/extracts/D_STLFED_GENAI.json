@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_STLFED_GENAI",
+ "bibliographic": {
+  "title": "The Impact of Generative AI on Work Productivity",
+  "authors": "Bick; Blandin; Deming",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "St. Louis Fed note (27 Feb 2025): self-reported time savings imply a 1.1% rise in aggregate productivity",
+ "key_findings": [
+  {
+   "finding": "Adoption",
+   "quote": "28% of all workers used generative AI at work to some degree.",
+   "locator": "Paragraph on first national survey; curl timed out, read via WebFetch (excerpt limit 125 chars)"
+  },
+  {
+   "finding": "Time savings",
+   "quote": "We found an average time savings of 5.4% of work hours in the November 2024 survey.",
+   "locator": "Time-savings paragraph (WebFetch excerpt)"
+  },
+  {
+   "finding": "Aggregate productivity",
+   "quote": "translate to a 1.1% increase in aggregate productivity",
+   "locator": "Aggregate-productivity paragraph (WebFetch excerpt)"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

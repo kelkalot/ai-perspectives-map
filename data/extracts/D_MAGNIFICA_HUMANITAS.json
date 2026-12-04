@@ -1,0 +1,97 @@
+{
+ "doc_id": "D_MAGNIFICA_HUMANITAS",
+ "bibliographic": {
+  "title": "Magnifica Humanitas: On Safeguarding the Human Person in the Time of Artificial Intelligence (encyclical)",
+  "authors": "Pope Leo XIV",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "First papal encyclical on AI (signed 15 May 2026): independent oversight, slower adoption where needed, 'disarm' the AI race, no lethal decisions to machines",
+ "key_findings": [
+  {
+   "finding": "Power concentration",
+   "quote": "When such power is concentrated in the hands of a few, it tends to become opaque and evade public oversight, increasing the risk of distorted forms of development that give rise to new dependencies, exclusions, manipulations and inequalities.",
+   "locator": "para. 95"
+  },
+  {
+   "finding": "Pace and evaluation",
+   "quote": "Calling for prudence, rigorous evaluation and even, at times, a slower pace in adopting AI does not mean opposing progress; instead, it is an exercise of responsible care for the human family.",
+   "locator": "para. 106"
+  },
+  {
+   "finding": "Oversight",
+   "quote": "It is not enough to invoke ethics in the abstract; robust legal frameworks, independent oversight, informed users and a political system that does not abdicate its responsibility are required.",
+   "locator": "para. 106"
+  },
+  {
+   "finding": "On 'alignment'",
+   "quote": "We cannot be satisfied with merely calling for the moralization of machines — the so-called “alignment” of AI with human values — without also having the courage to insist on a further condition",
+   "locator": "para. 107"
+  },
+  {
+   "finding": "Disarm the race",
+   "quote": "Disarming AI means freeing it from the mentality of “armed” competition, which today is not limited simply to the military context, but is also an economic and cognitive phenomenon.",
+   "locator": "para. 110"
+  },
+  {
+   "finding": "Data workers",
+   "quote": "A significant part of the digital economy’s functioning relies on the silent work of millions of people engaged in essential yet largely unseen activities, such as data labeling, model training and content moderation, often involving disturbing material.",
+   "locator": "para. 173"
+  },
+  {
+   "finding": "Lethal decisions",
+   "quote": "it is not permissible to entrust lethal or otherwise irreversible decisions to artificial systems.",
+   "locator": "para. 198"
+  },
+  {
+   "finding": "Access",
+   "quote": "when these goods remain concentrated in the hands of a few, without adequate forms of sharing and access, a new imbalance is created that contradicts the universal destination of goods.",
+   "locator": "para. 67"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K26",
+   "camp_id": "C17",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "every introduction of automation and AI should be accompanied by verifiable measures to protect the employment, retraining and participation of workers.",
+   "locator": "",
+   "comment": "scope single (Vatican). qualifies rather than supports because the encyclical asks for worker participation and union representation, not a right to bargain over deployment.",
+   "checked_by": "g-c16"
+  },
+  {
+   "claim_id": "K31",
+   "camp_id": "C17",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "It is not enough to invoke ethics in the abstract; robust legal frameworks, independent oversight, informed users and a political system that does not abdicate its responsibility are required.",
+   "locator": "para. 106",
+   "comment": "The note's quote is verbatim, but it sets law and oversight against 'ethics in the abstract', not against unilateral lab safety commitments, and it is not about catastrophic risk; para. 107 adds that 'alignment' must be subject to shared standards.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K47",
+   "camp_id": "C17",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "In many sectors, this can already be seen in new forms of job insecurity and inequality, characterized by outsized remuneration for a highly specialized minority alongside declining wages for a large portion of the workforce.",
+   "locator": "para. 151",
+   "comment": "Matches the note's 'declining wages', but describes current trends and a 'legitimate fear' of job contraction, not the labour share under near-full automation.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K44",
+   "camp_id": "C17",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Current AI systems require enormous amounts of energy and water, significantly influencing carbon dioxide emissions, and place heavy demands on natural resources.",
+   "locator": "encyclical text, section on environmental impact",
+   "comment": "This document says 'enormous amounts', not the 'vast amounts' the note quotes (that wording presumably comes from D_ANTIQUA_ET_NOVA).",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

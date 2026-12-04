@@ -1,0 +1,46 @@
+{
+ "doc_id": "D_DREKSLER_SURVEY",
+ "bibliographic": {
+  "title": "Subjective Experience in AI Systems: What Do AI Researchers and the Public Believe?",
+  "authors": "Dreksler; Caviola; Chalmers; Allen; Rand; Lewis; Waggoner; Mays; Sebo",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Survey (May 2024) of 582 AI researchers and 825 US adults: median 1% for AI subjective experience now, 25% by 2034, 70% by 2100 (researchers); 68% of researchers and 85% of public back developer safeguards now.",
+ "key_findings": [
+  {
+   "finding": "Samples",
+   "quote": "We surveyed 582 AI researchers who published in leading AI venues and 825 nationally representative US adults",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "AI researchers' forecast",
+   "quote": "the median probability reported by AI researchers that AI systems possessed subjective experience at the time of the survey in 2024 was 1% (M = 12.47%, SD = 22.39%), while the median rose to 25% by 2034",
+   "locator": "Results, p. 4"
+  },
+  {
+   "finding": "Public forecast",
+   "quote": "In the public sample, the median probability that AI systems currently possess subjective experience was 5% (M = 16.26%, SD = 23.70%), while the median rose to 30% by 2034",
+   "locator": "Results, p. 4"
+  },
+  {
+   "finding": "Support for safeguards now",
+   "quote": "The majority of the public (85%) and AI researchers (68%) agreed that AI developers should begin implementing safeguards now to prevent potential risks and harms",
+   "locator": "Results, p. 8"
+  },
+  {
+   "finding": "Should such systems be built at all",
+   "quote": "41% agreed and 31% disagreed that developers should never choose to build AI systems with subjective experience, while only 17% of AI researchers agreed and 59% disagreed.",
+   "locator": "Results, p. 8"
+  },
+  {
+   "finding": "Fieldwork date",
+   "quote": "The survey was fielded between the 8th and 30th of May 2024.",
+   "locator": "Methods, p. 11"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-welfare"
+}

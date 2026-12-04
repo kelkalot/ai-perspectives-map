@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_AFLCIO_AI_PRINCIPLES",
+ "bibliographic": {
+  "title": "Artificial Intelligence: Principles to Protect Workers",
+  "authors": "AFL-CIO",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "The US labor federation's eight AI principles (15 Oct 2025): bargain over deployment, human review and appeal rights, testing before use, and no training on creative works 'without explicit consent and compensation'",
+ "key_findings": [
+  {
+   "finding": "Adopting new technology should be bargained",
+   "quote": "The adoption of new technology in a workplace should be negotiated by labor and management to make sure it makes work better, respects labor rights, minimizes harm to the workforce, and is developed and deployed through genuine labor-management collaboration.",
+   "locator": "Priority 1, p. 2"
+  },
+  {
+   "finding": "Consent and compensation for creative works used in training",
+   "quote": "Upholding these protections, like making sure AI isn’t trained on creative works without explicit consent and compensation, ensures creative professionals maintain their pay, health care, retirement security and future job opportunities.",
+   "locator": "Priority 3, p. 3"
+  },
+  {
+   "finding": "Human review and appeal rights for algorithmic management",
+   "quote": "Automated decisions must be reviewed by a human, and workers must be given the right to appeal AI-driven decisions about scheduling, discipline, pay, hiring and firing, with protection from retaliation.",
+   "locator": "Priority 2, p. 2"
+  },
+  {
+   "finding": "Testing before and during use",
+   "quote": "AI systems must be tested before and during use to reduce dangers and dangerous directives that harm workers and the public.",
+   "locator": "Priority 2, p. 2"
+  },
+  {
+   "finding": "Public agencies must negotiate before adopting AI tools",
+   "quote": "A federal, state or local agency should not incorporate new AI-enabled tools that impact work or services without negotiating and collaborating, in early stages of development, with the workforce and their unions.",
+   "locator": "Priority 7, p. 4"
+  },
+  {
+   "finding": "Present harms framed as urgent; criticises reliance on developers' self-regulation",
+   "quote": "There is an urgency to have a meaningful national conversation about how to both propel innovation and adopt sensible policies that protect working people and the general public from the well-documented negative consequences of unregulated AI.",
+   "locator": "Introduction, p. 1"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K25",
+   "camp_id": "C15",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Upholding these protections, like making sure AI isn't trained on creative works without explicit consent and compensation, ensures creative professionals maintain their pay, health care, retirement security and future job opportunities.",
+   "locator": "Priority 3, p. 3",
+   "comment": "A policy principle (no training without consent and compensation), not a fair-use legal argument; same normative position as the row's anchor statement.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-creators"
+}

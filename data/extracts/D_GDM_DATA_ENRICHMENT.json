@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_GDM_DATA_ENRICHMENT",
+ "bibliographic": {
+  "title": "Best practices for data enrichment",
+  "authors": "Google DeepMind",
+  "date": "2022",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "DeepMind (16 Nov 2022) with Partnership on AI: crowdsourced data-labelling work raises 'worker pay, welfare, and equity' concerns; commits to pay above the local living wage",
+ "key_findings": [
+  {
+   "finding": "Admits crowdsourced data enrichment often raises pay and welfare concerns and lacks governance",
+   "quote": "These types of tasks are usually conducted on crowdsourcing platforms, often raising ethical considerations related to worker pay, welfare, and equity which can lack the necessary guidance or governance systems to ensure sufficient standards are met.",
+   "locator": "para 4"
+  },
+  {
+   "finding": "Labs' reliance on data enrichment will grow",
+   "quote": "As research labs accelerate the development of increasingly sophisticated models, reliance on data enrichment practices will likely grow and alongside this, the need for stronger guidance.",
+   "locator": "para 4"
+  },
+  {
+   "finding": "First of five steps: pay above the local living wage",
+   "quote": "Select an appropriate payment model and ensure all workers are paid above the local living wage.",
+   "locator": "list of five steps"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-a"
+}

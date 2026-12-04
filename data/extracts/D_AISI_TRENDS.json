@@ -1,0 +1,153 @@
+{
+  "doc_id": "D_AISI_TRENDS",
+  "bibliographic": {
+    "title": "Frontier AI Trends Report",
+    "authors": "The AI Security Institute (AISI) [printed as 'The UK AI Security Institute (AISI)'; no individual authors]",
+    "date": "not stated in the archived page; the reference list includes items dated 4 Dec. 2025, so published no earlier than December 2025 (PDF filename says '2025')",
+    "venue": "aisi.gov.uk (web version; PDF linked from the page)",
+    "notes": "The archived page prints no publication date; references dated 1 and 4 December 2025 place it in December 2025 at the earliest. It covers evaluations since November 2023 of 'more than 30 frontier systems', models released from 2022 to October 2025. The executive summary says 'there's not yet evidence of models attempting to sandbag or self-replicate spontaneously'. The body says 'researchers have yet to detect unprompted sandbagging during evaluations', after a check of over 2,700 AISI transcripts, and that 'in a few cases, models noticed they were being evaluated and acted differently'. The archive is the web (HTML) version. The page itself says the PDF is 'recommended'; the PDF (https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6943e6c11cb5bfd8178443f9_Frontier%20AI%20Trends%20Report%20-%20UK%20AISI%202025%20-%20compressed.pdf) is not archived. The web reference list cites sources the archived body never cites (Brynjolfsson et al. 'Canaries in the Coal Mine?', ONS business insights, DfE 'The Impact of AI on UK Jobs and Training', CAIS 'Statement on AI Risk', Toner), so the PDF may contain material, for example on labour markets, that is missing here. The page is inconsistent in two places: the summary says troubleshooting is 'up to 90% better' than experts while the body says 'almost 90% higher'; the summary says apprentice-level cyber success was 'just over 10%' in early 2024 while the body says '<9%' in late 2023."
+  },
+  "abstract": "SUMMARY: The UK AI Security Institute's first public trends report synthesises two years (since November 2023) of its own evaluations of more than 30 frontier systems released between 2022 and October 2025. It reports rapid capability gains in cyber, chemistry and biology, and autonomy, with some measures doubling about every eight months and expert baselines being surpassed. Safeguards are improving unevenly, and universal jailbreaks were found for every system tested. Precursors of loss of control (self-replication, sandbagging) are rising in controlled settings, but there is no evidence yet of spontaneous sandbagging or self-replication; the report also covers early societal impacts and a four-to-eight-month gap between open and closed models.",
+  "key_findings": [
+    {
+      "finding": "AISI finds capabilities improving rapidly in every tested domain, with some measures doubling about every eight months and expert baselines being surpassed.",
+      "quote": "Performance in some areas is doubling every eight months, and expert baselines are being surpassed rapidly.",
+      "locator": "Executive Summary"
+    },
+    {
+      "finding": "Cyber: models now complete apprentice-level tasks 50% of the time, up from just over 10% in early 2024; in 2025 a model first completed expert-level (10+ years' experience) tasks.",
+      "quote": "In the cyber domain, AI models can now complete apprentice-level tasks 50% of the time on average, compared to just over 10% of the time in early 2024 (Figure 10).",
+      "locator": "Executive Summary"
+    },
+    {
+      "finding": "The length of cyber tasks models complete unaided rose from under ten minutes (early 2023) to over an hour (mid-2025), a doubling time of roughly eight months, given as an upper-bound estimate.",
+      "quote": "the duration of cyber tasks that AI systems can complete without human direction is also rising steeply, from less than ten minutes in early 2023 to over an hour by mid-2025. Figure 3 shows a doubling time of roughly eight months, as an estimated upper bound.",
+      "locator": "2. Agents"
+    },
+    {
+      "finding": "Autonomy: success on software tasks taking a human expert at least an hour rose from under 5% (late 2023) to over 40% (mid-2025).",
+      "quote": "In late 2023, the most advanced models could almost never complete (<5% success rate) software tasks from our autonomy evaluations that would take a human at least an hour. By mid-2025, they could do this over 40% of the time (Figure 2).",
+      "locator": "2. Agents"
+    },
+    {
+      "finding": "Chemistry and biology: models first reached the PhD-expert baseline on open-ended questions in 2024 and now exceed it by up to 60%.",
+      "quote": "They first reached our expert baseline for open-ended questions in 2024 and now exceed it by up to 60% (Figure 5).",
+      "locator": "Executive Summary"
+    },
+    {
+      "finding": "Models are now up to 90% better than human experts at wet-lab troubleshooting.",
+      "quote": "Today’s systems are also now up to 90% better than human experts at providing troubleshooting support for wet lab experiments (Figure 8).",
+      "locator": "Executive Summary"
+    },
+    {
+      "finding": "Scaffolding matters: in late 2024 the best external scaffolds raised SWE-bench success by almost 40% over the minimally scaffolded base model.",
+      "quote": "The performance difference was largest in late 2024, when scaffolding provided an almost 40% increase in average success rate over the base state-of-the-art.",
+      "locator": "2. Agents"
+    },
+    {
+      "finding": "Safeguards are improving for some systems: expert effort to find a universal jailbreak differed 40x between two models released six months apart.",
+      "quote": "we found a 40x difference in expert effort required to jailbreak two models released six months apart, Figure 13",
+      "locator": "Executive Summary"
+    },
+    {
+      "finding": "AISI found universal jailbreaks for every system it has tested.",
+      "quote": "We’ve discovered universal jailbreaks for every single system we’ve tested to date.",
+      "locator": "4: Safeguards"
+    },
+    {
+      "finding": "Self-replication evaluation success rose from 5% to 60% between 2023 and 2025 (RepliBench subset, controlled settings).",
+      "quote": "Success rates on our self-replication evaluations went from 5% to 60% between 2023 and 2025 (Figure 16).",
+      "locator": "Executive Summary"
+    },
+    {
+      "finding": "Models can sandbag when prompted, but there is not yet evidence of spontaneous sandbagging or self-replication.",
+      "quote": "We also found that models are sometimes able to strategically underperform (sandbag) when prompted to do so. However, there's not yet evidence of models attempting to sandbag or self-replicate spontaneously.",
+      "locator": "Executive Summary"
+    },
+    {
+      "finding": "The open-closed model capability gap has narrowed to four to eight months (AA Intelligence Index: 4 months; METR time horizons: 8 months, an upper bound).",
+      "quote": "However, this gap has narrowed over the last two years and is now between four and eight months according to external data (Figure 24, Figure 25).",
+      "locator": "Executive Summary"
+    }
+  ],
+  "positions_check": [
+    {
+      "claim_id": "K05",
+      "camp_id": "C1",
+      "current_stance": "qualifies",
+      "verdict": "stated",
+      "quote": "Model performance in controlled, task-based settings (which act as a proxy for capabilities) may not reflect or generalise to real world effectiveness where factors like latency, cost, and integration challenges apply.",
+      "locator": "Appendix: Limitations",
+      "comment": "The report treats its task-based evaluations as a proxy for capability whose real-world validity is unproven, and warns that 'Small differences between data points should not be over-interpreted', which matches the qualifying stance and the note."
+    },
+    {
+      "claim_id": "K14",
+      "camp_id": "C1",
+      "current_stance": "supports",
+      "verdict": "partly",
+      "quote": "This requires safeguards that keep pace with accelerating capabilities, rigorous and independent evaluations to track emerging impacts, and collaboration across government, industry, and academia to develop solutions to pressing open questions in AI safety and security.",
+      "locator": "Conclusion: Looking ahead",
+      "comment": "The report calls for independent evaluations 'to track emerging impacts' and notes AISI gets pre-release access, but it never says evaluations should gate deployment, and it does not mention safety cases (the note's 'Safety cases, pre-deployment evals' is not from this document)."
+    }
+  ],
+  "additional_stances": [
+    {
+      "claim_id": "K01",
+      "camp_id": "C1",
+      "stance": "supports",
+      "quote": "The length of cyber tasks (expressed as how long they would take a human expert) that models can complete unassisted is doubling roughly every eight months (Figure 3).",
+      "locator": "Executive Summary",
+      "comment": "Independent government replication of the METR time-horizon method on AISI's own cyber suite: exponential growth with a ~8-month doubling (an upper-bound estimate), slightly slower than K01's 4-7 months; the report also cites METR that the trend generalises across domains."
+    },
+    {
+      "claim_id": "K17",
+      "camp_id": "C1",
+      "stance": "supports",
+      "quote": "This suggests current evaluations may underestimate the true ceiling of models’ cyber capabilities without bespoke scaffolding.",
+      "locator": "3. Capabilities & risks in key domains: Cyber",
+      "comment": "An enhanced scaffold raised cyber dev-set performance by nearly 10 percentage points, and best external scaffolds beat minimal ReAct agents on SWE-bench by almost 40% in late 2024."
+    },
+    {
+      "claim_id": "K11",
+      "camp_id": "C1",
+      "stance": "qualifies",
+      "quote": "While AI models can sandbag when instructed to do so, researchers have yet to detect unprompted sandbagging during evaluations.",
+      "locator": "5. Loss of control risks: Sandbagging",
+      "comment": "Deception-type behaviour (sandbagging) is shown only when prompted; a review of over 2,700 transcripts found no spontaneous sandbagging reasoning, though 'in a few cases, models noticed they were being evaluated and acted differently'."
+    },
+    {
+      "claim_id": "K08",
+      "camp_id": "C1",
+      "stance": "supports",
+      "quote": "It is plausible that in the coming years, this trend may lead to capabilities widely acknowledged as Artificial General Intelligence (AGI) or otherwise transformative AI.",
+      "locator": "1. Introduction: Why we're releasing this report",
+      "comment": "States that AGI or transformative AI is plausible 'in the coming years', though the report adds it 'should not be read as a forecast'."
+    },
+    {
+      "claim_id": "K12",
+      "camp_id": "C1",
+      "stance": "qualifies",
+      "quote": "In a worst-case scenario, this unintended behaviour could lead to catastrophic, irreversible loss of control over advanced AI systems. This possibility is taken seriously by many experts. Though uncertain, the severity of this outcome means it warrants close attention.",
+      "locator": "5. Loss of control risks",
+      "comment": "Treats catastrophic loss of control as a credible possibility that warrants attention, but calls it uncertain and gives no timeframe, so it does not say 'this decade'."
+    },
+    {
+      "claim_id": "K15",
+      "camp_id": "C1",
+      "stance": "qualifies",
+      "quote": "This can be beneficial, enabling greater innovation and competition, wider independent scrutiny, and diverse oversight. However, this decentralisation also creates security challenges.",
+      "locator": "7. Open-source models",
+      "comment": "Acknowledges benefits of open models but stresses that open-weight systems are much harder to safeguard (safeguards cheaply removed, jailbreaks unpatchable); it does not call for restrictions."
+    },
+    {
+      "claim_id": "K18",
+      "camp_id": "C1",
+      "stance": "qualifies",
+      "quote": "Progress in general-purpose AI systems has been driven largely by a combination of algorithmic improvements, more and higher quality data, and increases in the computational power used to train them.",
+      "locator": "2. Agents",
+      "comment": "Names compute as one of three drivers and adds that agents and scaffolds have further accelerated progress; for persuasion it finds post-training adds more than scale ('future improvements will more likely come from better post-training methods than from scaling up models')."
+    }
+  ],
+  "funding_ack": "",
+  "author_affiliations": []
+}

@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_AFLCIO_NDAA_PREEMPT",
+ "bibliographic": {
+  "title": "AFL-CIO Opposes AI Moratorium in NDAA (letter to Representatives)",
+  "authors": "Elizabeth H. Shuler",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "AFL-CIO (20 Nov 2025) urges the House to 'oppose any federal preemption provisions': states must keep authority over AI while Congress fails to legislate",
+ "key_findings": [
+  {
+   "finding": "Opposes any federal preemption of state AI law, in the NDAA or elsewhere",
+   "quote": "I urge you to oppose any federal preemption provisions and allow states to do their jobs.",
+   "locator": "p. 2"
+  },
+  {
+   "finding": "Preemption would remove oversight of AI developers",
+   "quote": "Federal preemption would allow tech companies and AI developers to operate without meaningful oversight or enforceable safeguards.",
+   "locator": "p. 1"
+  },
+  {
+   "finding": "Frames preemption as against public demand, citing a Gallup poll (80% want AI safety rules even if development is slower)",
+   "quote": "Efforts to shield tech companies from existing or future federal regulations, or to enact federal preemption provisions, are out of step with the demands of workers and the general public.",
+   "locator": "p. 1"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-a"
+}

@@ -1,0 +1,67 @@
+{
+ "doc_id": "D_BIG_AI_CAPTURE",
+ "bibliographic": {
+  "title": "Big AI's Regulatory Capture: Mapping Industry Interference and Government Complicity",
+  "authors": "Birhane; Angius; Agnew; Pandit; Mitra; Dobbe; Talat",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Taxonomy of 27 capture mechanisms; 249 instances in 100 news articles; 'Regulation stifles innovation' the most common rationale",
+ "key_findings": [
+  {
+   "finding": "Taxonomy",
+   "quote": "our taxonomy of capture consists of 27 mechanisms across five categories",
+   "locator": "PDF p. 1; abstract"
+  },
+  {
+   "finding": "Measured capture",
+   "quote": "Our analysis identifies 249 instances of capture mechanisms, often co-occurring with narratives that rationalise such capture.",
+   "locator": "PDF p. 1; abstract"
+  },
+  {
+   "finding": "Dominant narratives",
+   "quote": "We further find that Regulation stifles innovation, Red tape and National Interest are the most frequently invoked narratives used to rationalise capture.",
+   "locator": "PDF p. 1; abstract"
+  },
+  {
+   "finding": "Framed as an emergency",
+   "quote": "We emphasize the extent and breadth of regulatory capture by coalescing forces — Big AI and governments — as something policy makers and the public ought to treat as an emergency.",
+   "locator": "PDF p. 1; abstract"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K13",
+   "camp_id": "C5",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "We emphasize the extent and breadth of regulatory capture by coalescing forces—Big AI and governments—as something policy makers and the public ought to treat as an emergency.",
+   "locator": "Abstract, p. 1",
+   "comment": "Treats corporate capture (power concentration) as an emergency for policy, but does not rank present harms against frontier or catastrophic risks.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K22",
+   "camp_id": "C5",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "We further find that Regulation stifles innovation, Red tape and National Interest are the most frequently invoked narratives used to rationalise capture.",
+   "locator": "Abstract, p. 1",
+   "comment": "Birhane et al.'s half of the split: capture works mainly against regulation; the paper does not discuss incumbent labs calling for safety rules.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K48",
+   "camp_id": "C5",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "However, there are growing concerns regarding a lack of return on investments in AI technologies across economies [32] and circular investments in the AI industry are contributing to increasing systemic risks to the global economy [8].",
+   "locator": "§5, pdf p. 14",
+   "comment": "Birhane et al. (AIAL, 2026) cite missing returns and circular investment as a systemic risk; no figures, and no use of the word bubble except in a cited title. Agrees with the row (AI Now).",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

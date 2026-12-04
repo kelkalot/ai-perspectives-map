@@ -1,0 +1,42 @@
+{
+ "doc_id": "D_UNIONS_MORATORIUM_LETTER",
+ "bibliographic": {
+  "title": "Letter from unions to the US Senate opposing the state AI moratorium in the One Big Beautiful Bill Act",
+  "authors": "AFL-CIO; SAG-AFTRA; Writers Guild of America East; Communications Workers of America; American Federation of Musicians; IATSE; SEIU; National Nurses United (and other unions)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Joint union letter (18 June 2025; AFL-CIO, SAG-AFTRA, WGA East, AFM, IATSE, CWA, SEIU, UAW and others) calls the moratorium's preemption of state AI laws 'reckless'",
+ "key_findings": [
+  {
+   "finding": "Opposes federal preemption of state AI rules in the reconciliation bill",
+   "quote": "This federal preemption provision would override state and local authority, stripping our communities of the ability to safeguard workers and the general public against harmful and unregulated AI use.",
+   "locator": "p. 1"
+  },
+  {
+   "finding": "States are the only AI regulators while Congress has not acted",
+   "quote": "With Congress failing to enact meaningful AI regulation, states remain our last line of defense.",
+   "locator": "p. 2"
+  },
+  {
+   "finding": "Signatories include creative-sector unions: SAG-AFTRA, Writers Guild of America East, Actors' Equity, American Federation of Musicians, IATSE",
+   "quote": "Writers Guild of America East",
+   "locator": "pdf p. 3 (signatory list)"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K23",
+   "camp_id": "C15",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "With Congress failing to enact meaningful AI regulation, states remain our last line of defense. We urge you to oppose this dangerous provision and allow states to do their jobs.",
+   "locator": "p. 2",
+   "comment": "June 18, 2025 letter against the Senate moratorium; signatories include AFL-CIO, SAG-AFTRA, Writers Guild of America East, American Federation of Musicians and IATSE, as the note says.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-a"
+}

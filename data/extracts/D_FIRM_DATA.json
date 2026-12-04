@@ -1,0 +1,49 @@
+{
+  "doc_id": "D_FIRM_DATA",
+  "bibliographic": {
+    "title": "Firm Data on AI",
+    "authors": "Ivan Yotzov, Jose Maria Barrero, Nicholas Bloom, Philip Bunn, Chanya Chawla, Steven J. Davis, Kevin M. Foster, Aaron Jalca, Brent H. Meyer, Paul Mizen, Michael A. Navarrete, Samil Oh, et al.",
+    "date": "February 2026, Revised October 2026",
+    "venue": "NBER Working Paper No. 34836",
+    "notes": "The author order is Yotzov, Barrero, Bloom, Bunn, Chawla, Davis, Foster, Jalca, Meyer, Mizen, Navarrete, Oh, Garcia Loredo, Reid, Smietanka, Thwaites, Wang; Chanya Chawla is at the Bank of Canada. The archived version is the October 2026 revision: 'nearly 9,000' CFOs, CEOs and senior executives in 7 countries (US, UK, Germany, Australia, Canada, Mexico, South Africa), surveyed in waves in Nov 2025-Jan 2026 and May-July 2026. More than 80% of firms (87% in Sec. 4) report no impact on employment; for productivity, 83% report no impact over the past three years. The abstract gives productivity +0.2% a year over the last 3 years and +0.6% a year expected; the body gives about 0.5% cumulative over 3 years and about 1.7% over the next 3 years. It is an NBER working paper; four authors are at the Federal Reserve Bank of Atlanta (Foster, Jalca, Meyer, Navarrete) and Bloom and Davis at Stanford."
+  },
+  "abstract": "We survey nearly 9,000 CFOs, CEOs and senior executives at firms in the US, UK, Germany, Australia, Canada, Mexico and South Africa in Summer 2026 on AI adoption and its effects on jobs and productivity. We establish four key facts. First, 78% of firms use AI, with US firms expecting to spend $2,000 per employee on AI-related expenditures in 2026, implying around $300 billion in aggregate annual firm spending. This AI spending is highly concentrated, with just 2% of firms accounting for over 50% of total spending. Second, 80% of executives report regularly using AI, with an average use of 2.1 hours per week, up from 1.5 hours per week in Winter 2026, highlighting the rapid growth in managerial AI use. Third, executives report that AI has had essentially no net effect on firm employment over the last 3 years, and predict little net impact over the next 3 years. These small net effects, however, mask considerable job churn: more than 40% of firms anticipate positive or negative employment effects that roughly offset only in the aggregate. Fourth, executives report AI adoption has raised annual labor productivity growth by 0.2% over the last 3 years, a modest impact, but expect a substantially larger 0.6% per annum boost over the next 3 years.",
+  "key_findings": [
+    {"finding": "The survey covers nearly 9,000 senior executives in seven countries in Summer 2026.", "quote": "We survey nearly 9,000 CFOs, CEOs and senior executives at firms in the US, UK, Germany, Australia, Canada, Mexico and South Africa in Summer 2026 on AI adoption and its effects on jobs and productivity.", "locator": "Abstract"},
+    {"finding": "78% of firms use AI; US firms expect to spend $2,000 per employee in 2026, about $300 billion in aggregate.", "quote": "First, 78% of firms use AI, with US firms expecting to spend $2,000 per employee on AI-related expenditures in 2026, implying around $300 billion in aggregate annual firm spending.", "locator": "Abstract"},
+    {"finding": "AI spending is highly concentrated: 2% of firms account for over half.", "quote": "This AI spending is highly concentrated, with just 2% of firms accounting for over 50%of total spending.", "locator": "Abstract"},
+    {"finding": "80% of executives use AI, averaging 2.1 hours a week, up from 1.5 hours in Winter 2026.", "quote": "Second, 80% of executives report regularly using AI, with an average use of 2.1 hours per week, up from 1.5 hours per week in Winter 2026", "locator": "Abstract"},
+    {"finding": "Executives report essentially no net employment effect of AI over the last 3 years and little expected over the next 3.", "quote": "Third, executives report that AI has had essentially no net effect on firm employment over the last 3 years, and predict little net impact over the next 3 years.", "locator": "Abstract"},
+    {"finding": "More than 80% of executives report no employment effect at their firm over the past three years (87% averaged across the seven surveys).", "quote": "Third, more than 80% of executives report that AI has had no effect on employment at their own firms over the past three years.", "locator": "1. Introduction"},
+    {"finding": "Firms expect AI to cut their own employment by about 0.4% over the next three years.", "quote": "Looking ahead, executives expect AI to reduce employment at their own firms by an average of around 0.4% over the next three years.", "locator": "1. Introduction"},
+    {"finding": "More than 40% of firms expect positive or negative employment effects that offset in aggregate (churn).", "quote": "more than 40% of firms anticipate positive or negative employment effects that roughly offset only in the aggregate", "locator": "Abstract"},
+    {"finding": "Executives report AI raised labor productivity growth by 0.2% a year over the last 3 years and expect 0.6% a year over the next 3.", "quote": "Fourth, executives report AI adoption has raised annual labor productivity growth by 0.2% over the last 3 years, a modest impact, but expect a substantially larger 0.6% per annum boost over the next 3 years.", "locator": "Abstract"},
+    {"finding": "The share reporting no productivity impact fell from 89% to 83% between waves.", "quote": "The share of executives that report no impact of AI on productivity dropped from 89% to 83%, and the share that report positive impacts almost doubled, going from 8% to 15%.", "locator": "1. Introduction"},
+    {"finding": "Firms expect AI to raise labor productivity about 1.7% over the next three years (about 0.6% a year).", "quote": "Over the next three years, firms across the seven countries expect AI to increase labor productivity by an average of around 1.7%, implying an increase in annual productivity growth of about 0.6%.", "locator": "4. Productivity"},
+    {"finding": "Growth accounting implies a TFP contribution of about +0.13 pp a year so far and +0.68 pp a year over the next three years (UK DMP-based calculation).", "quote": "implies corresponding contributions to total factor productivity (TFP) growth of approximately +0.13 percentage points per year over the past three years and +0.68 percentage points per year over the next three years", "locator": "4. Aggregate productivity accounting"}
+  ],
+  "positions_check": [
+    {"claim_id": "K06", "camp_id": "C3", "current_stance": "supports", "verdict": "stated",
+     "quote": "Across the seven surveys, 83% of firms on average estimate no impact over the last three years.", "locator": "4. Productivity",
+     "comment": "States small realized productivity effects so far (83% no impact; +0.2% a year, about 0.5% cumulative over 3 years), though from executive self-reports, not national accounts; the note's '80%+ of firms report no effect' should cite 83% for productivity (the >80%/87% figures are for employment)."},
+    {"claim_id": "K07", "camp_id": "C3", "current_stance": "supports", "verdict": "partly",
+     "quote": "A limitation of our analysis is that we cannot assess how AI affects employment across different groups of workers. For example, a decline in employment among younger workers could be offset by an increase among older workers, leaving little change in a firm's total employment.", "locator": "4. Employment and productivity summary",
+     "comment": "Supports the 'without economy-wide job loss' half (essentially no net employment effect) but explicitly says the survey cannot see entry-level or age-group effects; it only cites Brynjolfsson et al. for those."}
+  ],
+  "additional_stances": [],
+  "funding_ack": "We would like to thank the Economic and Social Research Council, Smith Richardson Foundation and Stanford Impact Labs for funding.",
+  "author_affiliations": [
+    {"name": "Ivan Yotzov", "affiliation": "Bank of England"},
+    {"name": "Jose Maria Barrero", "affiliation": "Instituto Tecnológico Autónomo de México (ITAM) Business School"},
+    {"name": "Nicholas Bloom", "affiliation": "Stanford University, Department of Economics, and NBER"},
+    {"name": "Philip Bunn", "affiliation": "Bank of England"},
+    {"name": "Chanya Chawla", "affiliation": "Bank of Canada"},
+    {"name": "Steven J. Davis", "affiliation": "Stanford University, Hoover Institution, and NBER"},
+    {"name": "Kevin M. Foster", "affiliation": "Federal Reserve Bank of Atlanta"},
+    {"name": "Aaron Jalca", "affiliation": "Federal Reserve Bank of Atlanta"},
+    {"name": "Brent H. Meyer", "affiliation": "Federal Reserve Bank of Atlanta"},
+    {"name": "Paul Mizen", "affiliation": "King's College London, Department of Economics"},
+    {"name": "Michael A. Navarrete", "affiliation": "Federal Reserve Bank of Atlanta"},
+    {"name": "Samil Oh", "affiliation": "Bank of Korea"}
+  ]
+}

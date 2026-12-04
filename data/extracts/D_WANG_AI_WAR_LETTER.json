@@ -1,0 +1,47 @@
+{
+ "doc_id": "D_WANG_AI_WAR_LETTER",
+ "bibliographic": {
+  "title": "Letter from Alexandr Wang to President Trump on Winning the AI War",
+  "authors": "Alexandr Wang",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Full-page open letter (21 Jan 2025): 'We are in a new kind of technological arms race'; China's government outspends the US government about 10 times on AI adoption; five steps to 'win the AI war'",
+ "key_findings": [
+  {
+   "finding": "Frames AI as an arms race with China",
+   "quote": "We are in a new kind of technological arms race.",
+   "locator": "p. 1"
+  },
+  {
+   "finding": "Says Chinese models no longer trail by a year",
+   "quote": "In 2023, Chinese AI models were more than a year behind, but this is no longer the case.",
+   "locator": "p. 1"
+  },
+  {
+   "finding": "China's government outspends the US government on AI adoption",
+   "quote": "China’s government outspends our government by about 10 times on AI implementation and adoption.",
+   "locator": "p. 1"
+  },
+  {
+   "finding": "Use-based regulation plus testing of frontier models",
+   "quote": "For AI, this is achieved through a sector-specific, use-case-based approach and by testing frontier AI models and systems to address unforeseen risks.",
+   "locator": "p. 2"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K21",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "p. 1",
+   "comment": "The letter speaks only of the US-China gap ('In 2023, Chinese AI models were more than a year behind, but this is no longer the case') and never mentions open-weight or open-source models, so it bears on closed vs open-weight only through the row's US-China proxy.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-missing-b"
+}

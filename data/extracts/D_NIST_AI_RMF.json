@@ -1,0 +1,41 @@
+{
+ "doc_id": "D_NIST_AI_RMF",
+ "bibliographic": {
+  "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1",
+  "authors": "National Institute of Standards and Technology",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "The US voluntary, use-case-agnostic risk framework; the 2025 Action Plan ordered its revision",
+ "key_findings": [
+  {
+   "finding": "The framework is voluntary and not tied to sector or use case",
+   "quote": "voluntary, rights-preserving, non-sector-specific, and use-case agnostic",
+   "locator": "p. 7"
+  },
+  {
+   "finding": "Ill-defined risks are hard to measure, and failure to measure says nothing about the level of risk",
+   "quote": "AI risks or failures that are not well-defined or adequately understood are difficult to measure quantitatively or qualitatively.",
+   "locator": "p. 10, §1.2.1"
+  },
+  {
+   "finding": "Lab measurements may differ from real-world risk",
+   "quote": "While measuring AI risks in a laboratory or a controlled environment may yield important insights pre-deployment, these measurements may differ from risks that emerge in operational, real-world settings.",
+   "locator": "p. 11, §1.2.1"
+  },
+  {
+   "finding": "Where risks are catastrophic or harms are occurring, development and deployment should stop",
+   "quote": "development and deployment should cease in a safe manner until risks can be sufficiently managed",
+   "locator": "p. 13, §1.2.3"
+  },
+  {
+   "finding": "NIST does not set risk tolerance",
+   "quote": "While the AI RMF can be used to prioritize risk, it does not prescribe risk tolerance.",
+   "locator": "p. 12, §1.2.2"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-governance"
+}

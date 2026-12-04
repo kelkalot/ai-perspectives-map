@@ -1,0 +1,42 @@
+{
+ "doc_id": "D_OAI_PREPAREDNESS",
+ "bibliographic": {
+  "title": "Preparedness Framework (Version 2)",
+  "authors": "OpenAI",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "OpenAI's current safety framework (Apr 15, 2025): High/Critical thresholds in bio-chem, cyber, AI self-improvement; may relax if rivals ship without safeguards",
+ "key_findings": [
+  {
+   "finding": "No model had Critical capability when written; Critical requires safeguards during development.",
+   "quote": "We do not currently possess any models that have Critical levels of capability, and we expect to further update this Preparedness Framework before reaching such a level with any model.",
+   "locator": "p. 13, 4.4 Increasing safeguards before internal use"
+  },
+  {
+   "finding": "Competitor clause: safeguards may be adjusted if a rival releases a high-risk system without comparable safeguards.",
+   "quote": "If we are able to rigorously confirm that such a scenario has occurred, then we could adjust accordingly the level of safeguards that we require in that capability area",
+   "locator": "p. 13, 4.3 Marginal risk"
+  },
+  {
+   "finding": "Third-party evaluation is discretionary.",
+   "quote": "then when available and feasible, OpenAI will work with third-parties to independently evaluate models.",
+   "locator": "p. 14, 5.2 Transparency and external participation"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K14",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "If we deem that a deployment warrants deeper testing of Tracked Categories of capability (as described in Section 3.1), for example based on results of Capabilities Report presented to them, then when available and feasible, OpenAI will work with third-parties to independently evaluate models.",
+   "locator": "5.2",
+   "comment": "Third-party evaluation is discretionary; internal evaluations and SAG gate deployment, as the row note says.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-labs"
+}

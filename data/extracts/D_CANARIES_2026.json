@@ -1,0 +1,52 @@
+{
+ "doc_id": "D_CANARIES_2026",
+ "bibliographic": {
+  "title": "No Widespread Displacement, but the AI Employment Gap for Young Workers Has Widened to 19%",
+  "authors": "Brynjolfsson; Chandar; Chen",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Aug 2026 revision of Canaries: gap for 22-25-year-olds in exposed jobs widened from 15% (Jul 2025 vintage) to 19% (Jun 2026); no economy-wide displacement",
+ "key_findings": [
+  {
+   "finding": "No economy-wide displacement",
+   "quote": "We do not see widespread, economy-wide job displacement associated with AI.",
+   "locator": "Our six main facts (12 Aug 2026)"
+  },
+  {
+   "finding": "19% gap",
+   "quote": "Employment among workers ages 22–25 in highly AI-exposed occupations now stands about 19% below where it would be if it had kept pace with employment among similarly aged workers in less-exposed occupations.",
+   "locator": "Our six main facts"
+  },
+  {
+   "finding": "Widening",
+   "quote": "the shortfall was 15% at the July 2025 data vintage and is 19% as of June 2026.",
+   "locator": "Our six main facts"
+  },
+  {
+   "finding": "Not causal",
+   "quote": "These are descriptive patterns, not causal estimates of the effect of AI.",
+   "locator": "After the figures"
+  },
+  {
+   "finding": "Authors' own caveats",
+   "quote": "The gaps between more- and less-exposed young workers shrink when we account for education. Some differential trends are visible before the widespread use of generative AI.",
+   "locator": "Is AI causing these changes?"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K07",
+   "camp_id": "C3",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "We do not see widespread, economy-wide job displacement associated with AI. However, young workers in AI-exposed occupations are increasingly falling behind their less-exposed peers.",
+   "locator": "'Our six main facts'",
+   "comment": "Gives the 19% gap for ages 22-25 through June 2026 and says the adjustment runs 'primarily through reduced hiring of young workers'; matches the note, including that these are 'descriptive patterns, not causal estimates' and the authors 'cannot yet answer' whether AI causes them.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

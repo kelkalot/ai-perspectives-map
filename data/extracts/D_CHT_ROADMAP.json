@@ -1,0 +1,107 @@
+{
+ "doc_id": "D_CHT_ROADMAP",
+ "bibliographic": {
+  "title": "The AI Roadmap: How We Ensure AI Serves Humanity",
+  "authors": "Center for Humane Technology",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Seven principles: independent oversight, duty of care, no automating away meaningful work, international limits, balance of power",
+ "key_findings": [
+  {
+   "finding": "Independent oversight",
+   "quote": "AI development should enable users, governments, and businesses to confidently use AI with clear safety standards, rigorous testing, and independent oversight to ensure systems are reliable.",
+   "locator": "PDF p. 9; Principle 1"
+  },
+  {
+   "finding": "Audit and certification",
+   "quote": "Develop independent audit and certification schemes",
+   "locator": "PDF p. 10; Principle 1, How we get there"
+  },
+  {
+   "finding": "Labor",
+   "quote": "Starting in 2025, we began to see the first signs of economic fallout, from job cuts and reduced hiring at software companies to the mass selloff of SaaS stocks.",
+   "locator": "PDF p. 19; Principle 4"
+  },
+  {
+   "finding": "Loss of control",
+   "quote": "frontier models that could potentially evade human control",
+   "locator": "PDF p. 26; Principle 6"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K12",
+   "camp_id": "C17",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "AI companies point to the \"global arms race\" around AI to absolve themselves of their reckless product development, including unsafe consumer products and frontier models that could potentially evade human control.",
+   "locator": "p. 26, Principle 6",
+   "comment": "Mentions in passing frontier models 'that could potentially evade human control' and harms that 'could eventually ladder up to more catastrophic scenarios'; no assessment of credibility or timing.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C17",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Whether it's about a data center being built, or jobs being automated, or the effects of AI products on kids, we can all call our local and national representatives today and demand they prioritize the AI issues that are most impacting our lives and futures.",
+   "locator": "p. 33, 'The Road Ahead'",
+   "comment": "Centres present harms (labour, children, data centres, power) and asks citizens to prioritise them, but the roadmap also calls for catastrophic-risk duties and limits on frontier development; no explicit ranking against catastrophic risk.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K14",
+   "camp_id": "C17",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Require mandatory predeployment testing and risk management - AI companies should be required to identify and mitigate key risks before deploying their systems. Developers should follow clear safety standards with guidance from relevant government agencies.",
+   "locator": "p. 9, Principle 1",
+   "comment": "Adds independent audit and certification schemes to replace voluntary, unstandardised self-testing; the testing is by companies under government guidance, framed as oversight rather than capability thresholds, as the note says.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K39",
+   "camp_id": "C17",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Don't humanize AI. AI products should be designed as tools that support human development and social connection, not as human-like, hyper-sycophantic confidants. We must preserve the boundary between people and machines by not designing anthropomorphic AI",
+   "locator": "p. 16, Principle 3 norms",
+   "comment": "Asks for no anthropomorphic design and no legal personhood; the reason given is psychological harm and blurred boundaries rather than mistaken beliefs about consciousness.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K42",
+   "camp_id": "C17",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "From the UN General Assembly's resolution on autonomous weapons, to the Convention on Certain Conventional Weapons, the United Nations continues to be out in front on cutting-edge AI issues, especially as they relate to weapons and war.",
+   "locator": "p. 28, Principle 6, 'What's Already in Motion'",
+   "comment": "Wants nations to cooperate on limits and red lines and praises UN work on weapons, but also cites the REAIM summit and does not say governance should run through UN-centred institutions rather than coalitions.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K47",
+   "camp_id": "C17",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "AI is thus accelerating the devaluation of human labor and contributions, as companies across multiple industries use novel AI products-or even the sheer prospect of them-to justify layoffs or limit hiring.",
+   "locator": "p. 19, Principle 4",
+   "comment": "Devaluation of labour, layoffs and a 'trajectory toward massive economic disruption', but no claim about the labour share or average wages under near-full automation.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K44",
+   "camp_id": "C17",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "AI companies' pursuit of market power has placed a heavy burden on the public-from data centers that threaten water supplies and ramp up home energy prices, to AI products that harm mental health.",
+   "locator": "p. 29 (Principle 7, power concentration)",
+   "comment": "A single passing line in the power-concentration principle; the water threat is environmental, the energy point is framed as household prices rather than emissions.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

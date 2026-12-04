@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_ANTH_EI_2025",
+ "bibliographic": {
+  "title": "Which Economic Tasks are Performed with AI? Evidence from Millions of Claude Conversations",
+  "authors": "Handa; Tamkin; McCain; Huang; Durmus; et al.",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "First Anthropic Economic Index: ~36% of occupations use AI for >=25% of tasks; 57% augmentation vs 43% automation",
+ "key_findings": [
+  {
+   "finding": "Concentration",
+   "quote": "Our analysis reveals that AI usage primarily concentrates in software development and writing tasks, which together account for nearly half of all total usage.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Breadth",
+   "quote": "However, usage of AI extends more broadly across the economy, with ∼ 36% of occupations using AI for at least a quarter of their associated tasks.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Augmentation vs automation",
+   "quote": "finding 57% of usage suggests augmentation of human capabilities (e.g., learning or iterating on an output) while 43% suggests automation (e.g., fulfilling a request with minimal human involvement).",
+   "locator": "Abstract"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

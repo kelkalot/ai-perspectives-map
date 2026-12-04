@@ -1,0 +1,87 @@
+{
+ "doc_id": "D_SAVE_WORLD",
+ "bibliographic": {
+  "title": "Why AI Will Save the World",
+  "authors": "Andreessen",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Founding text of the camp: AI x-risk is 'a profound category error', safety advocates are 'Baptists and Bootleggers', the real risk is China",
+ "key_findings": [
+  {
+   "finding": "Frames AI development as a moral duty, not a risk",
+   "quote": "The development and proliferation of AI – far from a risk that we should fear – is a moral obligation that we have to ourselves, to our children, and to our future.",
+   "locator": "Why AI Can Make Everything We Care About Better"
+  },
+  {
+   "finding": "Rejects the existential-risk argument outright",
+   "quote": "My view is that the idea that AI will decide to literally kill humanity is a profound category error.",
+   "locator": "AI Risk #1: Will AI Kill Us All?"
+  },
+  {
+   "finding": "Treats paid safety researchers as interested parties",
+   "quote": "There is a whole profession of “AI safety expert”, “AI ethicist”, “AI risk researcher”. They are paid to be doomers, and their statements should be processed appropriately.",
+   "locator": "AI Risk #1: Will AI Kill Us All?"
+  },
+  {
+   "finding": "Regulatory-capture charge (Baptists and Bootleggers)",
+   "quote": "the result of reform movements like these is often that the Bootleggers get what they want – regulatory capture, insulation from competition, the formation of a cartel",
+   "locator": "The Baptists And Bootleggers Of AI"
+  },
+  {
+   "finding": "Job-loss fears dismissed as the lump-of-labour fallacy",
+   "quote": "The core mistake the automation-kills-jobs doomers keep making is called the Lump Of Labor Fallacy.",
+   "locator": "AI Risk #3: Will AI Take All Our Jobs?"
+  },
+  {
+   "finding": "Accepts one risk: misuse by bad actors",
+   "quote": "But now let’s address the fifth, the one I actually agree with: AI will make it easier for bad people to do bad things.",
+   "locator": "AI Risk #5: Will AI Lead to Bad People Doing Bad Things?"
+  },
+  {
+   "finding": "China framed as the greatest AI risk",
+   "quote": "The single greatest risk of AI is that China wins global AI dominance and we – the United States and the West – do not.",
+   "locator": "The Actual Risk Of Not Pursuing AI With Maximum Force And Speed"
+  },
+  {
+   "finding": "No regulatory barriers to open source",
+   "quote": "There should be no regulatory barriers to open source whatsoever.",
+   "locator": "What Is To Be Done?"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K07",
+   "camp_id": "C9",
+   "current_stance": "qualifies",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "AI Risk #3",
+   "comment": "Forecasts (2023) that AI will bring record job and wage growth (lump-of-labour argument); nothing on current or entry-level hiring.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C9",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "First, we have laws on the books to criminalize most of the bad things that anyone is going to do with AI.",
+   "locator": "AI Risk #5",
+   "comment": "Misuse is 'the one I actually agree with'; inequality 'not being driven by technology'; attacks 'trust and safety'. The 'tech ethics' enemy wording is in D_TECHNO_OPT.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K47",
+   "camp_id": "C9",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Suppose AI once again replaces that labor? The cycle would repeat, driving consumer welfare, economic growth, and job and wage growth even higher.",
+   "locator": "AI Risk #3",
+   "comment": "Andreessen's side of the split; alone this document disputes the claim.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-accel"
+}

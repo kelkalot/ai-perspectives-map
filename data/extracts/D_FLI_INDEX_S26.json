@@ -1,0 +1,97 @@
+{
+ "doc_id": "D_FLI_INDEX_S26",
+ "bibliographic": {
+  "title": "AI Safety Index: Summer 2026",
+  "authors": "Future of Life Institute; review panel: David Krueger, Sharon Li, Tegan Maharaj, Sneha Revanur, Stuart Russell, Robert Trager, Yi Zeng",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Grades nine labs on 37 indicators; best is Anthropic C+ (2.66); existential safety is the weakest domain; labs weakened pause pledges",
+ "key_findings": [
+  {
+   "finding": "Weakest domain",
+   "quote": "Existential Safety is the weakest domain industry-wide. No company exceeds C-; most score D or below.",
+   "locator": "§1.1, p. 4"
+  },
+  {
+   "finding": "Pause pledges weakened",
+   "quote": "Anthropic, OpenAI, Google DeepMind, and Meta have weakened or voided pledges to pause unilaterally if redlines are approached",
+   "locator": "§1.1, p. 4"
+  },
+  {
+   "finding": "Panel's view of detection-based safety (K14)",
+   "quote": "detection is not prevention",
+   "locator": "§1.1, p. 4"
+  },
+  {
+   "finding": "Labs' 2026 conditional pause endorsements",
+   "quote": "Within days of one another, Anthropic and OpenAI each announced that they endorse the option to slow or pause frontier development",
+   "locator": "§2, p. 8"
+  },
+  {
+   "finding": "Benchmarks saturating (K05)",
+   "quote": "Systems have saturated some of the benchmarks built to measure their most dangerous capabilities",
+   "locator": "§5 Conclusion, PDF p. 24"
+  },
+  {
+   "finding": "Regional spread",
+   "quote": "Inadequate safety is a global problem, not a regional one.",
+   "locator": "§1.1, p. 3"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K05",
+   "camp_id": "C8",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Systems have saturated some of the benchmarks built to measure their most dangerous capabilities, while real-world harm has escalated sharply",
+   "locator": "5 Conclusion, p. 24",
+   "comment": "Saturation of dangerous-capability benchmarks as the note says; 'no metrology of intelligence' is Narrow Path's wording, not FLI's.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K31",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "The panel maintained that the credibility of frontier AI safety can no longer rest on self-governance; it requires external verification and a floor of practice that holds companies under competitive pressure to safety.",
+   "locator": "5 Conclusion, p. 24",
+   "comment": "The pause-pledge finding in the note is on p. 4; the panel also insists the unilateral pause pledges be honoured, alongside external verification.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K40",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Proactive incident reporting enables collective learning from safety failures and near-misses across the AI industry, preventing repeated mistakes and identifying emerging risks before they materialize. Transparency about dangerous capabilities and misalignment incidents is critical for government oversight.",
+   "locator": "Grading sheet, Serious Incident Reporting & Government Notifications, pdf p. 102",
+   "comment": "Grades companies' voluntary incident-reporting commitments; no call for a legal mandate or a deadline.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K15",
+   "camp_id": "C8",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "Releasing full model weights may allow malicious actors to strip or override safety mechanisms, creating uncensored or harmful versions.",
+   "locator": "Grading sheet, Protecting Safeguards from Fine-tuning, pdf p. 47",
+   "comment": "FLI grades open weight releases without tamper-resistant safeguards as a risk; it calls for no ban. Agrees with Narrow Path's direction.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K36",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Frontier AI companies have been consistently weak in this domain: the leading AI companies are advancing towards transformative AI at unprecedented speeds, yet they lack credible plans to control it.",
+   "locator": "p. 21 (Existential Safety domain findings); p. 4 executive summary has 'No company exceeds C-' and 'entirely inadequate'",
+   "comment": "Note's wording and grades match the p. 4 summary; the finding is about company plans for alignment and control, graded by FLI's reviewer panel.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-xrisk"
+}

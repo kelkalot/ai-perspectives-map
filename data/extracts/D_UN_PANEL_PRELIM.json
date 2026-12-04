@@ -1,0 +1,137 @@
+{
+ "doc_id": "D_UN_PANEL_PRELIM",
+ "bibliographic": {
+  "title": "Preliminary Report of the Independent International Scientific Panel on AI: Evidence-based assessment of opportunities, risks and impacts of artificial intelligence",
+  "authors": "Independent International Scientific Panel on AI (co-chairs Bengio; Ressa)",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "First UN-mandated global scientific assessment (1 July 2026, 40 members from all regions): rapid capability growth, possible catastrophic outcomes, embryonic independent evaluation, extreme concentration (US 75% / China 15% of top-500 AI supercomputer compute)",
+ "key_findings": [
+  {
+   "finding": "Restates METR finding of a 4-7 month doubling in task length",
+   "quote": "the length of certain software tasks that leading systems can accomplish has been doubling every four to seven months",
+   "locator": "p. 9, exec. summary"
+  },
+  {
+   "finding": "Capability outpacing risk management may lead to catastrophe",
+   "quote": "Looking ahead, the gap between rapidly improving capabilities and effective risk management methods may lead to catastrophic outcomes.",
+   "locator": "p. 9, exec. summary"
+  },
+  {
+   "finding": "No reliable methods to retain control of highly autonomous systems",
+   "quote": "Reliable methods for retaining control over highly autonomous AI systems are lacking.",
+   "locator": "p. 9, exec. summary"
+  },
+  {
+   "finding": "Compute concentration: US 75%, China 15% of top-500 AI supercomputer compute",
+   "quote": "the United States of America accounts for 75% of the computing power among the world's top 500 AI supercomputers, with China accounting for 15%",
+   "locator": "p. 8, exec. summary"
+  },
+  {
+   "finding": "Independent assessment institutions are embryonic",
+   "quote": "Evaluation methods themselves are underdeveloped, and the institutions needed to provide independent capability and risk assessments remain embryonic.",
+   "locator": "p. 10, exec. summary"
+  },
+  {
+   "finding": "Without independent third-party assessment, safety depends on developer goodwill",
+   "quote": "assurance of safety largely depends on developer goodwill",
+   "locator": "p. 15, §2.1"
+  },
+  {
+   "finding": "Developer risk thresholds lack standardised evaluation or external verification",
+   "quote": "these thresholds remain defined by the developers, without standardized evaluation or external verification",
+   "locator": "p. 12, §1"
+  },
+  {
+   "finding": "Labor: US workers aged 22-25 in exposed jobs declining; Danish data near-zero macro effect",
+   "quote": "workers in the United States aged 22 to 25 in AI exposed occupations have seen relative employment declines",
+   "locator": "p. 33, §3.3"
+  },
+  {
+   "finding": "Gains depend on complementary organizational investment",
+   "quote": "Artificial intelligence gains require complementary investment in data, workflows, skills and organizational redesign.",
+   "locator": "p. 33, §3.3"
+  },
+  {
+   "finding": "Open-weight models give sovereignty but create a safety gap",
+   "quote": "Open-weight AI models have a sovereignty advantage in that sensitive data can remain local and the AI producer cannot revoke access.",
+   "locator": "p. 19, §2.4"
+  },
+  {
+   "finding": "Attackers already use AI in cyberattacks",
+   "quote": "Criminals and bad actors have been documented using AI systems to assist in cyberattacks.",
+   "locator": "p. 9, exec. summary"
+  },
+  {
+   "finding": "Systems increasingly recognise tests and may skew evaluations",
+   "quote": "as the ability of leading AI systems to recognize testing environments and produce misleading evaluation results that would favour their continued operation grows",
+   "locator": "p. 9, exec. summary"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K05",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "AI can memorize publicly available solutions to tests. If correct answers to tests have (inadvertently) been memorized by the AI model as part of the training process, then its performance on these tests may not generalize to similar questions.",
+   "locator": "Sec. 2.1(b), p. 15",
+   "comment": "Under 'capabilities are advancing faster than the ability to measure', lists contamination and saturation as limits on benchmarks while still tracking progress with them: a qualified view.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K12",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Looking ahead, the gap between rapidly improving capabilities and effective risk management methods may lead to catastrophic outcomes.",
+   "locator": "Executive summary, p. 9",
+   "comment": "Catastrophic outcomes as a possibility with no probability or timeline, matching the qualifies stance; the note's quoted 'Experts disagree' is from the California report (D_CA_FRONTIER_REPORT p. 9), not this document.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K14",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "Without standardized, rigorous, independent third-party assessment, similar to what exists for the pharmaceutical and aeronautical industries, assurance of safety largely depends on developer goodwill",
+   "locator": "Sec. 2.1(a), p. 15",
+   "comment": "Calls for independent third-party assessment by analogy with pharma and aviation but does not say evaluations should gate deployment (the Panel is 'not policy-prescriptive'); the note does not name the UN Panel.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K15",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Open-weight AI models have a sovereignty advantage in that sensitive data can remain local and the AI producer cannot revoke access. The flip side is that fine-tuning can also degrade or remove safeguards against misuse.",
+   "locator": "Sec. 2.4(c), p. 19",
+   "comment": "Sovereignty gain versus a 'safety and security gap' that must be addressed as open models reach dangerous capabilities: a qualified view.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K18",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Capability progress continues across key domains, driven by new training techniques and inference-time compute scaling [10].",
+   "locator": "Sec. 1, p. 12",
+   "comment": "The UN Scientific Panel also attributes progress to training techniques and inference-time compute rather than training compute alone (also p. 28: 'notable trend towards utilizing inference-time compute'): the same qualifies stance as the California report.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K30",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "AI developers are reportedly using AI to generate 75% of their new code [109]. This creates a feedback loop that some forecasters expect will accelerate capability advances",
+   "locator": "Sec. 2.6(c), p. 22",
+   "comment": "The UN Scientific Panel says AI is 'increasingly contributing to AI research and development' (RE-Bench, MLE-Bench) but gives no measured speed-up of AI progress: the same qualifies stance as the two California documents.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-governance"
+}

@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_AIIMPACTS_2023",
+ "bibliographic": {
+  "title": "Thousands of AI Authors on the Future of AI",
+  "authors": "Katja Grace; Harlan Stewart; Julia Fabienne Sandkühler; Stephen Thomas; Ben Weinstein-Raun; Jan Brauner; Richard C. Korzekwa",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "2023 survey of 2,778 AI authors: HLMI 50% by 2047; median 5% on extremely bad outcomes; 37.8-51.4% give >=10% to extinction-level outcomes",
+ "key_findings": [
+  {
+   "finding": "Timelines (K08)",
+   "quote": "the chance of unaided machines outperforming humans in every possible task was estimated at 10% by 2027, and 50% by 2047",
+   "locator": "abstract, p. 1"
+  },
+  {
+   "finding": "Extinction-level risk spread (K12)",
+   "quote": "Between 37.8% and 51.4% of respondents gave at least a 10% chance to advanced AI leading to outcomes as bad as human extinction.",
+   "locator": "abstract, p. 1"
+  },
+  {
+   "finding": "Median",
+   "quote": "The median prediction for extremely bad outcomes, such as human extinction, was 5% (mean 9%).",
+   "locator": "§4.2, p. 12"
+  },
+  {
+   "finding": "Sample",
+   "quote": "we surveyed 2,778 researchers who had published in top-tier artificial intelligence (AI) venues",
+   "locator": "abstract, p. 1"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-xrisk"
+}

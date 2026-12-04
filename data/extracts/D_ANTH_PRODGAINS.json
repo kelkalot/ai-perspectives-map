@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_ANTH_PRODGAINS",
+ "bibliographic": {
+  "title": "Estimating AI productivity gains from Claude conversations",
+  "authors": "Tamkin; McCrory",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Claude-estimated task time savings of 80% extrapolate to +1.8%/yr US labour productivity growth over a decade (not a forecast)",
+ "key_findings": [
+  {
+   "finding": "Extrapolation",
+   "quote": "Extrapolating these estimates out suggests current-generation AI models could increase annual US labor productivity growth by 1.8% over the next decade",
+   "locator": "Overview (web version https://www.anthropic.com/research/estimating-productivity-gains)"
+  },
+  {
+   "finding": "Caveat",
+   "quote": "But this isn’t a prediction of the future, since we don’t take into account the rate of adoption or what might happen once AI models improve further.",
+   "locator": "Overview"
+  },
+  {
+   "finding": "Task-level saving",
+   "quote": "Across one hundred thousand real world conversations, Claude estimates that AI reduces task completion time by 80%.",
+   "locator": "Overview"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

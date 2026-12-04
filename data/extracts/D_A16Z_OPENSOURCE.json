@@ -1,0 +1,62 @@
+{
+ "doc_id": "D_A16Z_OPENSOURCE",
+ "bibliographic": {
+  "title": "Asserting American Leadership in Open Source AI",
+  "authors": "Ramaswamy; Perault",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Open source recast as US-China competition: 80% of open-source builders use Chinese tools; open developers should not be liable for downstream misuse",
+ "key_findings": [
+  {
+   "finding": "Chinese tools dominate open-source building",
+   "quote": "Currently, among developers building with open source tools, 80% are using Chinese open source tools.",
+   "locator": "intro"
+  },
+  {
+   "finding": "Chinese open models' share of usage",
+   "quote": "A recent study conducted by a16z and OpenRouter indicates that open Chinese models accounted for as much as 30% of all AI usage in some weeks in 2025.",
+   "locator": "intro"
+  },
+  {
+   "finding": "Qwen milestone",
+   "quote": "its Qwen family of AI models became the most widely adopted open AI system in the world, surpassing 700 million downloads on Hugging Face alone.",
+   "locator": "intro"
+  },
+  {
+   "finding": "Claimed consumer gain from open models",
+   "quote": "switching from closed AI models to open ones in 2025 would have reduced average prices by over 70% and generated $25 billion in consumer savings for the year.",
+   "locator": "Open source AI"
+  },
+  {
+   "finding": "Names Anthropic's CEO among drivers of the post-ChatGPT backlash",
+   "quote": "Anthropic CEO, Dario Amodei, testified to the US Senate that bad actors could repurpose open sourced AI models for bioattacks.",
+   "locator": "The policy of open source"
+  },
+  {
+   "finding": "SB 1047 cast as a threat to open source",
+   "quote": "California lawmakers introduced a bill, SB 1047, that threatened open source developers by requiring monitoring and control over downstream uses.",
+   "locator": "The policy of open source"
+  },
+  {
+   "finding": "No liability for downstream misuse",
+   "quote": "Importantly, open source developers should not be held liable for downstream misuse.",
+   "locator": "Protecting open source AI"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K15",
+   "camp_id": "C9",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Policymakers should protect and promote American open source development, taking steps to protect open source tools from undue restraints while also promoting open source use and adoption.",
+   "locator": "introduction",
+   "comment": "Also 'open source developers should not be held liable for downstream misuse'.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-accel"
+}

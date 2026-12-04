@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_CSO_OPENNESS_LETTER",
+ "bibliographic": {
+  "title": "Openness and Transparency in AI Provide Significant Benefits for Society (civil-society letter to Commerce Secretary Raimondo for the NTIA open-weights process)",
+  "authors": "Accountable Tech; Allen Institute for AI; Center for Democracy & Technology; Chamber of Progress; Computing Research Association; Creative Commons; Data & Society; Electronic Frontier Foundation; EleutherAI; Engine; Federation of American Scientists; Fight for the Future; Mozilla; New America's Open Technology Institute; Open Source Initiative; Partnership on AI; Public Knowledge; R Street Institute; et al.; 24 academic signers incl. Arvind Narayanan, Sayash Kapoor, Percy Liang, Joelle Pineau",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "25 March 2024: CDT and Mozilla (named contacts Kevin Bankston and Jennifer Hodges) led ~50 organizations and academics in defending open models: benefits for innovation, civil-rights auditing and safety research; regulate marginal risk only; no broad export controls on weights; risk proxies 'not solely based' on training compute",
+ "key_findings": [
+  {
+   "finding": "First point of consensus",
+   "quote": "Open models can provide significant benefits to society, and policy should sustain and expand these benefits.",
+   "locator": "p. 1, point 1"
+  },
+  {
+   "finding": "Openness as a civil-rights auditing tool",
+   "quote": "Open models make it easier for regulators and civil society to assess AI systems for compliance with laws protecting civil rights, privacy, consumers, and workers.",
+   "locator": "p. 2"
+  },
+  {
+   "finding": "Marginal-risk standard",
+   "quote": "Policy should be based on clear evidence of marginal risks that open models pose compared to closed models.",
+   "locator": "p. 2, point 2"
+  },
+  {
+   "finding": "Compute alone is a poor risk proxy",
+   "quote": "including developing better proxies for risk that are not solely based on the amount of computing power used to train a model.",
+   "locator": "p. 3"
+  },
+  {
+   "finding": "Concession: openness not always beneficial",
+   "quote": "We do not claim that openness is always beneficial, and there are some situations where openness may exacerbate risks from AI.",
+   "locator": "p. 3, point 3"
+  },
+  {
+   "finding": "Against broad export controls on weights",
+   "quote": "heavy-handed approaches to restrict the availability of model weights, such as broad export controls, could come with significant negative consequences",
+   "locator": "p. 3, point 3"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K15",
+   "camp_id": "C5",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Open models can provide significant benefits to society, and policy should sustain and expand these benefits.",
+   "locator": "",
+   "comment": "Removes 'single': CDT (lead) plus Data & Society are C5 members besides Mozilla. Set scope to camp. The letter concedes openness 'is not always beneficial', but its stance is against restricting weights.",
+   "checked_by": "g-missing-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-missing-a"
+}

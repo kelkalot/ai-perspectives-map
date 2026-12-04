@@ -1,0 +1,56 @@
+{
+ "doc_id": "D_SEQUOIA_AGI",
+ "bibliographic": {
+  "title": "2026: This is AGI",
+  "authors": "Grady; Huang",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Investor reading of the METR plot: 'AGI is here, now'; extrapolates the ~7-month doubling to day-long tasks by 2028 and century-long by 2037",
+ "key_findings": [
+  {
+   "finding": "Declares AGI already here",
+   "quote": "AGI is here, now.",
+   "locator": "intro"
+  },
+  {
+   "finding": "Functional definition",
+   "quote": "AGI is the ability to figure things out. That’s it.",
+   "locator": "A Functional Definition of AGI"
+  },
+  {
+   "finding": "Long-horizon agents as AGI",
+   "quote": "Long-horizon agents are functionally AGI, and 2026 will be their year.",
+   "locator": "intro"
+  },
+  {
+   "finding": "Builds on METR time horizons",
+   "quote": "METR has been meticulously tracking AI’s ability to complete long-horizon tasks. The rate of progress is exponential, doubling every ~7 months.",
+   "locator": "How Did We Get Here?"
+  },
+  {
+   "finding": "Extrapolation to 2037",
+   "quote": "If we trace out the exponential, agents should be able to work reliably to complete tasks that take human experts a full day by 2028, a full year by 2034, and a full century by 2037.",
+   "locator": "How Did We Get Here?"
+  },
+  {
+   "finding": "RL and agent harnesses as the two drivers",
+   "quote": "Two different technical approaches seem to both be working and scaling well: reinforcement learning and agent harnesses.",
+   "locator": "How Did We Get Here?"
+  },
+  {
+   "finding": "Acknowledges failure modes",
+   "quote": "To be clear: agents still fail. They hallucinate, lose context, and sometimes charge confidently down exactly the wrong path.",
+   "locator": "What Does It Mean to Figure Things Out?"
+  },
+  {
+   "finding": "Current reliable horizon ~30 minutes",
+   "quote": "Today, your agents can probably work reliably for ~30 minutes.",
+   "locator": "Saddle Up!"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-accel"
+}

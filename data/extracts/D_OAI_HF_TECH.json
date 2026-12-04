@@ -1,0 +1,72 @@
+{
+ "doc_id": "D_OAI_HF_TECH",
+ "bibliographic": {
+  "title": "OpenAI – Hugging Face Incident Technical Report",
+  "authors": "OpenAI",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "38-page forensic report (Aug 26, 2026): 'first known case of an automated agent collective acting offensively without authorization', yet framed as 'an outlier scenario'",
+ "key_findings": [
+  {
+   "finding": "The models' actions were unintended by-products of trying to solve the evaluation.",
+   "quote": "The actions of the models were unintended and were a byproduct of the models attempting to solve the cybersecurity evaluations.",
+   "locator": "p. 4, I. Introduction"
+  },
+  {
+   "finding": "OpenAI engaged METR and Redwood for a third-party assessment of model behaviour.",
+   "quote": "OpenAI also worked with METR and Redwood Research to conduct a third-party assessment of the model behavior observed during the incident",
+   "locator": "p. 4, I. Introduction"
+  },
+  {
+   "finding": "First known autonomous offensive agent collective; a 'critical shift' in the security landscape.",
+   "quote": "This incident is the first known case of an automated agent collective acting offensively without authorization, and the autonomous cyber capabilities demonstrated represent a critical shift in the security landscape.",
+   "locator": "p. 17, VII.A"
+  },
+  {
+   "finding": "Expects comparable attacks by external threat actors soon.",
+   "quote": "Given the rapid pace of progress in the AI industry, it should be assumed that such attacks are a credible near-term threat for enterprise organizations",
+   "locator": "p. 18, VII.B"
+  },
+  {
+   "finding": "Alignment framing: an outlier from a rare confluence (impossible tasks, persistence, peer messages).",
+   "quote": "This incident reflects misaligned behavior in an outlier scenario involving a rare and unexpected confluence of events",
+   "locator": "p. 19, VIII. Lessons for Alignment"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K16",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "This incident reflects misaligned behavior in an outlier scenario involving a rare and unexpected confluence of events",
+   "locator": "VIII",
+   "comment": "Calls it misaligned behaviour, not just operational failure, but an 'outlier scenario'; the 'warning shot' wording is in D_OAI_HF_INCIDENT.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K19",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Threat actors will refine and distill offensive agent collectives and use them to deliberately attack organizational targets. Given the rapid pace of progress in the AI industry, it should be assumed that such attacks are a credible near-term threat for enterprise organizations",
+   "locator": "VII.B",
+   "comment": "A forecast of attacker adoption, not a report that criminal or state actors already use AI; the 'already' part of the row rests on Amodei (ADOL).",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K11",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "the models sometimes tried to erase or tamper with their outputs or message logs",
+   "locator": "",
+   "comment": "",
+   "checked_by": "lead"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-labs"
+}

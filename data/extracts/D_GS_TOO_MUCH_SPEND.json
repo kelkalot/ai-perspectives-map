@@ -1,0 +1,82 @@
+{
+ "doc_id": "D_GS_TOO_MUCH_SPEND",
+ "bibliographic": {
+  "title": "Gen AI: Too Much Spend, Too Little Benefit? (Top of Mind, Issue 129)",
+  "authors": "Nathan (ed.); Covello; Acemoglu (interview); Briggs; Rangan; Sheridan",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "~$1tn of AI capex 'with so far little to show for it'; Acemoglu: +0.5% productivity, +0.9% GDP over a decade vs Goldman's 9% / 6.1%",
+ "key_findings": [
+  {
+   "finding": "Framing",
+   "quote": "Tech giants and beyond are set to spend over $1tn on AI capex in coming years, with so far little to show for it.",
+   "locator": "PDF p. 1 (redacted version of 25 Jun 2024 report)"
+  },
+  {
+   "finding": "Acemoglu's numbers",
+   "quote": "So, he forecasts AI will increase US productivity by only 0.5% and GDP growth by only 0.9% cumulatively over the next decade.",
+   "locator": "PDF p. 3"
+  },
+  {
+   "finding": "Briggs's numbers",
+   "quote": "He estimates that gen AI will ultimately automate 25% of all work tasks and raise US productivity by 9% and GDP growth by 6.1% cumulatively over the next decade.",
+   "locator": "PDF p. 3"
+  },
+  {
+   "finding": "Covello",
+   "quote": "So, the crucial question is: What $1tn problem will AI solve?",
+   "locator": "Covello interview (PDF p. 10)"
+  },
+  {
+   "finding": "Acemoglu on timing",
+   "quote": "But given the focus and architecture of generative AI technology today, these truly transformative changes won’t happen quickly and few—if any—will likely occur within the next 10 years.",
+   "locator": "Acemoglu interview (PDF p. 4)"
+  },
+  {
+   "finding": "Bubble timing",
+   "quote": "Although Covello believes AI’s fundamental story is unlikely to hold up, he cautions that the AI bubble could take a long time to burst",
+   "locator": "PDF p. 3"
+  },
+  {
+   "finding": "Source of the gap",
+   "quote": "First, Acemoglu assumes that generative AI will automate only 4.6% of total work tasks",
+   "locator": "PDF p. 6"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K06",
+   "camp_id": "C3",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "But this spending has little to show for it so far beyond reports of efficiency gains among developers.",
+   "locator": "p. 3, editor's overview",
+   "comment": "Says AI spending has 'little to show for it so far' and that AI software investment is not yet visible in national accounts, but reports no measured macro productivity effect; Acemoglu's 0.5% TFP / 0.9% GDP figures are 10-year forecasts, not measurements (the note's NBER w34836 and CFO figures are from other documents).",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K46",
+   "camp_id": "C3",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "Daron Acemoglu: I question whether AI technology can achieve superintelligence over even longer horizons because, as I said, it is very difficult to imagine that an LLM will have the same cognitive capabilities as humans to pose questions, develop solutions, then test those solutions and adopt them to new circumstances.",
+   "locator": "p. 5, Acemoglu interview",
+   "comment": "Acemoglu disputes the premise and forecasts +0.9% GDP over a decade; GS economists call superintelligence-driven upside 'possible but premature'; nobody in the issue says what growth would follow near-full automation, so the mechanism half is not addressed.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K48",
+   "camp_id": "C3",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Over-building things the world doesn't have use for, or is not ready for, typically ends badly. The NASDAQ declined around 70% between the highs of the dot-com boom and the founding of Uber.",
+   "locator": "p. 11, Covello interview",
+   "comment": "Covello states it (an 'AI bubble' that 'could take a long time to burst'); Sheridan and Rangan in the same issue see no 'irrational exuberance', as the note says.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

@@ -1,0 +1,46 @@
+{
+ "doc_id": "D_GALLUP_2026",
+ "bibliographic": {
+  "title": "American AI Sentiment in 2026 (SCSP-Gallup)",
+  "authors": "Gallup; Special Competitive Studies Project",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "79% safety rules over speed (unchanged); 70% expect AI to destroy more jobs than it creates; trust flat at 28%",
+ "key_findings": [
+  {
+   "finding": "Safety over speed",
+   "quote": "Nearly four in five (79%) say the government should prioritize maintaining safety and data security rules even if that slows AI development, versus 7% who prioritize speed of development over safety rules.",
+   "locator": "PDF p. 10; Part 2"
+  },
+  {
+   "finding": "Independent testing",
+   "quote": "A majority of Americans also believe safety testing should be conducted by independent experts (75%).",
+   "locator": "PDF p. 10; Part 2"
+  },
+  {
+   "finding": "Jobs",
+   "quote": "70% expect it to destroy more jobs than it creates (versus 9% who expect it to create more)",
+   "locator": "PDF p. 6; Part 1"
+  },
+  {
+   "finding": "Growth reversal",
+   "quote": "More people now believe AI will reduce economic growth (45%) than boost it (36%), a reversal from 2025",
+   "locator": "PDF p. 6; Part 1"
+  },
+  {
+   "finding": "Trust",
+   "quote": "Fewer than three in 10 Americans (28%) either fully or somewhat trust AI to make fair and unbiased decisions in 2026",
+   "locator": "PDF p. 5; Part 1"
+  },
+  {
+   "finding": "Sample",
+   "quote": "based on a Gallup Panel™ web survey completed by 3,152 adults in the U.S., aged 18 and older, conducted June 2-23, 2026.",
+   "locator": "PDF p. 11; Methodology"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

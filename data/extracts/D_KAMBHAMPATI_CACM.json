@@ -1,0 +1,33 @@
+{
+  "doc_id": "D_KAMBHAMPATI_CACM",
+  "bibliographic": {
+    "title": "Can Large Language Models Reason and Plan?",
+    "authors": "Subbarao Kambhampati",
+    "date": "arXiv:2403.04121v2, 8 Mar 2024",
+    "venue": "arXiv:2403.04121 [cs.AI]. The document states: 'A version appears in the Annals of The New York Academy of Sciences' (https://nyaspubs.onlinelibrary.wiley.com/doi/10.1111/nyas.15125)",
+    "notes": "The archived document is the arXiv version (arXiv:2403.04121). It says a version appears in the Annals of the New York Academy of Sciences (doi 10.1111/nyas.15125), not Communications of the ACM; D_LLM_MODULO's reference list also cites it as 'Can LLMs reason and plan? Annals of the New York Academy of Sciences, 2024'. The phrase 'approximate retrieval' is the author's own. The paper's thesis is that LLMs cannot do principled reasoning or planning."
+  },
+  "abstract": "SUMMARY: A short essay arguing that LLMs, described as 'n-gram models on steroids' trained on web-scale text, do not do principled reasoning or planning but 'a form of universal approximate retrieval'. It reports the author's group's results on International Planning Competition domains: GPT-4 reached 30% accuracy on Blocks World, and its performance 'plummeted precipitously' when action and object names were obfuscated. It argues that fine-tuning, human back-prompting (a 'Clever Hans' effect) and LLM self-critique do not demonstrate planning, and that self-verification made performance worse in two of the lab's studies. It proposes 'LLM-Modulo' frameworks in which LLM-generated candidates are checked by external sound verifiers or expert humans.",
+  "key_findings": [
+    {"finding": "The author's central characterization: LLMs do approximate retrieval, not principled reasoning.", "quote": "What LLMs are good at is a form of universal approximate retrieval.", "locator": "Introduction"},
+    {"finding": "Definition of the term 'approximate retrieval' as the paper uses it.", "quote": "Unlike databases that index and retrieve data exactly, LLMs, as ngram models, probabilistically reconstruct completions for the prompt word by word–a process we shall refer to as approximate retrieval.", "locator": "Introduction"},
+    {"finding": "On planning benchmarks, GPT-4 reached 30% accuracy on Blocks World and lower elsewhere.", "quote": "with GPT4 reaching 30% empirical accuracy in the Blocks World (albeit still lower in other domains)", "locator": "Planning experiments"},
+    {"finding": "Obfuscating action and object names made GPT-4's planning performance collapse, while standard planners were unaffected.", "quote": "GPT4’s empirical performance plummeted precipitously, despite the fact that none of the standard off-the-shelf AI planners have any trouble with such obfuscation.", "locator": "Planning experiments"},
+    {"finding": "Fine-tuning on planning problems is said to convert planning into memory-based retrieval rather than show planning ability.", "quote": "all that such fine tuning is doing is converting the planning task into a memory-based approximate retrieval", "locator": "Fine tuning"},
+    {"finding": "In the lab's plan-verification and constraint-verification studies, LLM self-verification made performance worse.", "quote": "seem to throw cold water on this optimism by showing that with “self-verification” performance actually worsens.", "locator": "Self-critique"},
+    {"finding": "None of the group's studies showed GPT-4 generating executable plans autonomously.", "quote": "nothing in our studies showed that GPT4 is capable of generating executable plans autonomously.", "locator": "Footnote on obfuscation results"},
+    {"finding": "Constructive proposal: treat LLM outputs as candidates to be checked by external verifiers (LLM-Modulo).", "quote": "The trick to avoiding ascribing autonomous reasoning capabilities to LLMs is to recognize that LLMs are generating potential answers that still need to be checked by external verifiers.", "locator": "LLM-Modulo"},
+    {"finding": "Overall conclusion: no compelling evidence that LLMs reason or plan as normally understood.", "quote": "nothing that I have read, verified, or done gives me any compelling reason to believe that LLMs do reasoning/planning, as normally understood.", "locator": "Summary"}
+  ],
+  "positions_check": [
+    {"claim_id": "K09", "camp_id": "C2", "current_stance": "disputes", "verdict": "stated",
+     "quote": "To summarize, nothing that I have read, verified, or done gives me any compelling reason to believe that LLMs do reasoning/planning, as normally understood. What they do instead, armed with web-scale training, is a form of universal approximate retrieval",
+     "locator": "Summary",
+     "comment": "States the stance directly, and the note's phrase 'approximate retrieval' is the author's own term ('a process we shall refer to as approximate retrieval'). The paper also grants LLMs a constructive role as idea generators inside LLM-Modulo frameworks, which the note could mention."}
+  ],
+  "additional_stances": [],
+  "funding_ack": "",
+  "author_affiliations": [
+    {"name": "Subbarao Kambhampati", "affiliation": "School of Computing & Augmented Intelligence, Arizona State University"}
+  ]
+}

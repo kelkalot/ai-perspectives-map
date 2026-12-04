@@ -1,0 +1,51 @@
+{
+ "doc_id": "D_UK_COPYRIGHT_AI_REPORT",
+ "bibliographic": {
+  "title": "Report on Copyright and Artificial Intelligence (presented to Parliament pursuant to Section 136 of the Data (Use and Access) Act 2025)",
+  "authors": "Department for Science, Innovation and Technology; Department for Culture, Media and Sport",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Outcome of the UK fight (March 2026). Of 11,520 consultation responses, 81% preferred licensing in all cases and 3% the government's opt-out exception; the government dropped the exception and deferred reform",
+ "key_findings": [
+  {
+   "finding": "Response volume",
+   "quote": "We received 11,520 responses: 10,110 via Citizen Space and 1,410 by email.",
+   "locator": "para 12, PDF p. 9"
+  },
+  {
+   "finding": "Opt-out exception rejected",
+   "quote": "The government’s originally preferred consultation proposal – a broad exception with opt-out (option 3) – was rejected by most respondents to the consultation.",
+   "locator": "para 17, PDF p. 10"
+  },
+  {
+   "finding": "Support for each option",
+   "quote": "It was supported by a majority of respondents to the consultation: 81% of respondents stated option 1 as their preference.",
+   "locator": "Option 1 section, para 71, PDF p. 46"
+  },
+  {
+   "finding": "Exception with opt-out had 3% support",
+   "quote": "This option was supported by 3% of consultation respondents.",
+   "locator": "Opt-out section, para 16, PDF p. 39"
+  },
+  {
+   "finding": "Policy outcome",
+   "quote": "In light of the strong views from the consultation, the gaps in evidence and the rapidly evolving AI sector and international context, a broad copyright exception with opt-out is no longer the government’s preferred way forward.",
+   "locator": "para 27, PDF p. 12"
+  },
+  {
+   "finding": "No reform until confident",
+   "quote": "We will not introduce reforms to copyright law until we are confident that they will meet our objectives for the economy and UK citizens.",
+   "locator": "para 18, PDF p. 11"
+  },
+  {
+   "finding": "Transparency: creative industries want mandates, tech wants industry-led",
+   "quote": "There was strong support for mandatory standards on transparency from the creative industries, who saw it as key to enforcing their rights. While technology companies also supported transparency, they argued that commitments should be high-level and industry-led, to help ensure they were proportionate.",
+   "locator": "para 29, PDF p. 12"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-creators"
+}

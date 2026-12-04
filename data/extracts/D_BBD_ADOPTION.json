@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_BBD_ADOPTION",
+ "bibliographic": {
+  "title": "The Rapid Adoption of Generative AI",
+  "authors": "Bick; Blandin; Deming",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "St. Louis Fed/Harvard survey: ~40% of adults use genAI; 1-5% of work hours assisted; time savings = 1.4% of all work hours",
+ "key_findings": [
+  {
+   "finding": "Adoption",
+   "quote": "As of late 2024, nearly 40 percent of the U.S. population age 18-64 uses generative AI.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Pace vs PC and internet",
+   "quote": "Relative to each technology’s first mass-market product launch, work adoption of generative AI has been as fast as the personal computer (PC), and overall adoption has been faster than either PCs or the internet.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Hours and time savings",
+   "quote": "Between 1 and 5 percent of all work hours are currently assisted by generative AI, and respondents report time savings equivalent to 1.4 percent of total work hours.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "User-level saving",
+   "quote": "We estimate a mean time savings of 5.4 percent among all genAI work users, which implies a mean time savings of 1.4 percent among all workers (including non-users).",
+   "locator": "Introduction (PDF p. 5)"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

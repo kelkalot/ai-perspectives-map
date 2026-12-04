@@ -1,0 +1,42 @@
+{
+ "doc_id": "D_LIANG_36KR_2024",
+ "bibliographic": {
+  "title": "揭秘DeepSeek:一个更极致的中国技术理想主义故事 (36Kr / 暗涌 Waves interview with Liang Wenfeng)",
+  "authors": "于丽丽 (Yu Lili), 36Kr",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "DeepSeek's founder (Jul 2024): 'our problem has never been money, but the embargo on high-end chips'; Chinese labs need about 4x the compute for the same result; the real US-China gap is originality vs imitation.",
+ "key_findings": [
+  {
+   "finding": "The chip embargo, not money, is the binding constraint",
+   "quote": "短期内没有融资计划，我们面临的问题从来不是钱，而是高端芯片被禁运。",
+   "locator": "Q on financing"
+  },
+  {
+   "finding": "Efficiency gap means 4x more compute",
+   "quote": "合起来就要多消耗4倍算力。",
+   "locator": "Q on training efficiency"
+  },
+  {
+   "finding": "1-2 year gap; the real gap is originality",
+   "quote": "我们经常说中国AI和美国有一两年差距，但真实的gap是原创和模仿之差。",
+   "locator": "Q on the bigger bet"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K32",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "短期内没有融资计划,我们面临的问题从来不是钱,而是高端芯片被禁运。",
+   "locator": "36Kr interview, Jul 22, 2024 (Chinese)",
+   "comment": "Liang's half of the split as the note translates it ('our problem has never been money, but the embargo on high-end chips'); the same interview also says 'the real gap is between originality and imitation' (真实的gap是原创和模仿之差), which puts the gap down to more than chips.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-b"
+}

@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_GEMA_SUNO_PR",
+ "bibliographic": {
+  "title": "Court rules in favour of music creators: GEMA prevails over SUNO, raising the bar for international copyright law",
+  "authors": "GEMA",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "GEMA's reading of its Suno win (31 July 2026): exploitation and reproduction of its repertoire 'require a licence', and 'even under U.S. copyright law' AI providers must obtain one",
+ "key_findings": [
+  {
+   "finding": "GEMA's position: training and reproduction require a licence and payment",
+   "quote": "Thus the court has agreed with GEMA’s contention: that both the exploitation and reproduction of musical works from the GEMA repertoire require a licence, and that AI service providers must pay the creators appropriate remuneration.",
+   "locator": ""
+  },
+  {
+   "finding": "Licences needed even under US law",
+   "quote": "The Regional Court confirmed that even under U.S. copyright law, AI service providers are required to obtain appropriate licences from GEMA.",
+   "locator": ""
+  },
+  {
+   "finding": "Suno admitted training on GEMA works without licences",
+   "quote": "Prior to the lawsuit, SUNO admitted that the company had trained its systems on these and other GEMA works without paying licence fees, but has consistently disputed the obligation to pay such fees.",
+   "locator": ""
+  },
+  {
+   "finding": "CEO Holzmüller on the ruling",
+   "quote": "AI models built on stolen intellectual property have no protection under the law.",
+   "locator": ""
+  },
+  {
+   "finding": "OpenAI appealed the 2025 ruling",
+   "quote": "OpenAI has lodged an appeal against the ruling with the Munich Higher Regional Court.",
+   "locator": ""
+  },
+  {
+   "finding": "Asks European lawmakers to stop forum-shopping by AI firms",
+   "quote": "to assert our rights effectively and prevent AI service providers from relocating to countries where copyright is not respected, we also need the support of European lawmakers.",
+   "locator": ""
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K25",
+   "camp_id": "C15",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "The Regional Court confirmed that even under U.S. copyright law, AI service providers are required to obtain appropriate licences from GEMA.",
+   "locator": "",
+   "comment": "",
+   "checked_by": "g-missing-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-missing-b"
+}

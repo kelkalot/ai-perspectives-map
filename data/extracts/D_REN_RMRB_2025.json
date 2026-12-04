@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_REN_RMRB_2025",
+ "bibliographic": {
+  "title": "国家越开放，会促使我们更加进步 (People's Daily interview with Ren Zhengfei, front page, 10 June 2025)",
+  "authors": "胡健 (Hu Jian); 陈家兴 (Chen Jiaxing) (People's Daily)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Huawei's CEO in the Party daily: Huawei's single chips are one generation behind the US, but stacking and clustering give results comparable to the most advanced, so 'no need to worry' about chips.",
+ "key_findings": [
+  {
+   "finding": "One generation behind on single chips, compensated by clusters",
+   "quote": "我们单芯片还是落后美国一代，我们用数学补物理、非摩尔补摩尔，用群计算补单芯片，在结果上也能达到实用状况。",
+   "locator": "Q&A on Ascend chips"
+  },
+  {
+   "finding": "No need to worry about chips",
+   "quote": "芯片问题其实没必要担心，用叠加和集群等方法，计算结果上与最先进水平是相当的。",
+   "locator": "Q&A on AI advantages"
+  },
+  {
+   "finding": "AI is applied fast in Chinese manufacturing",
+   "quote": "实践层面看，中国制造业人工智能运用非常快，会诞生很多中国模型。",
+   "locator": "Q&A on manufacturing"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-b"
+}

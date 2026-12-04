@@ -1,0 +1,97 @@
+{
+ "doc_id": "D_MANAGING_RISKS",
+ "bibliographic": {
+  "title": "Managing extreme AI risks amid rapid progress",
+  "authors": "Yoshua Bengio; Geoffrey Hinton; Andrew Yao; Dawn Song; Pieter Abbeel; Trevor Darrell; Yuval Noah Harari; Ya-Qin Zhang; Lan Xue; Shai Shalev-Shwartz; Gillian Hadfield; Jeff Clune; Tegan Maharaj; Frank Hutter; Atılım Güneş Baydin; Sheila McIlraith; Qiqi Gao; Ashwin Acharya; David Krueger; Anca Dragan; Philip Torr; Stuart Russell; Daniel Kahneman; Jan Brauner; Sören Mindermann",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Science 2024 consensus paper of the 'godfathers' wing: irreversible loss of control possible this decade or next; asks one-third of AI R&D for safety and capability-triggered halts",
+ "key_findings": [
+  {
+   "finding": "Timeline",
+   "quote": "the possibility that highly powerful generalist AI systems—outperforming human abilities across many critical domains—will be developed within the current decade or the next",
+   "locator": "p. 2"
+  },
+  {
+   "finding": "Room to scale (K02)",
+   "quote": "There is much room for further advances, as tech companies have the cash reserves needed to scale the latest training runs by multiples of 100 to 1000",
+   "locator": "p. 2"
+  },
+  {
+   "finding": "Loss of control",
+   "quote": "Without sufficient caution, we may irreversibly lose control of autonomous AI systems, rendering human intervention ineffective.",
+   "locator": "p. 3"
+  },
+  {
+   "finding": "Present vs future harms (K13)",
+   "quote": "This is not a question of either/or.",
+   "locator": "p. 3"
+  },
+  {
+   "finding": "Limits of evals (K14)",
+   "quote": "These evaluations can sometimes demonstrate dangerous capabilities but cannot reliably rule them out",
+   "locator": "p. 4"
+  },
+  {
+   "finding": "Evaluation awareness (K20)",
+   "quote": "Purely behavioral evaluations may fail for advanced AI systems: like humans, they might behave differently under evaluation, faking alignment",
+   "locator": "p. 4"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K08",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "However, we must take seriously the possibility that highly powerful generalist AI systems—outperforming human abilities across many critical domains—will be developed within the current decade or the next.",
+   "locator": "p. 2",
+   "comment": "Window is 'this decade or the next' (2024 paper), wider than five years, as the note says.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K12",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "This unchecked AI advancement could culminate in a large-scale loss of life and the biosphere, and the marginalization or extinction of humanity.",
+   "locator": "p. 3",
+   "comment": "Catastrophic and existential risk stated; timing hedged to 'this decade or the next' (p. 2).",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K20",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "These evaluations can sometimes demonstrate dangerous capabilities but cannot reliably rule them out: AI systems that lacked certain capabilities in the tests may well demonstrate them in slightly different settings or with post-training enhancements.",
+   "locator": "p. 4",
+   "comment": "Evaluations can miss dangerous capabilities; test-awareness appears only as a future possibility ('they might behave differently under evaluation, faking alignment'), not as an observed trend.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K18",
+   "camp_id": "C8",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Hardware and algorithms will also improve: AI computing chips have been getting 1.4 times more cost-effective, and AI training algorithms 2.5 times more efficient, each year",
+   "locator": "p. 2",
+   "comment": "Bengio, Hinton et al.: progress from investment (training spend 'tripling annually'), hardware and algorithms together, as MIRI's row says; Narrow Path (pdf pp. 8, 12) likewise warns that algorithms advance beside compute.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K49",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Purely behavioral evaluations may fail for advanced AI systems: like humans, they might behave differently under evaluation, faking alignment",
+   "locator": "p. 4 ('Evaluating AI alignment')",
+   "comment": "Matches the note's quotation.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-xrisk"
+}

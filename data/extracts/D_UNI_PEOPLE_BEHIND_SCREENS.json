@@ -1,0 +1,41 @@
+{
+ "doc_id": "D_UNI_PEOPLE_BEHIND_SCREENS",
+ "bibliographic": {
+  "title": "The People Behind the Screens: Why Tech Companies Need New Protocols for Safe Content Moderation",
+  "authors": "UNI Global Union",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Survey of 206 content moderators in the Big Tech outsourcing chain: 'a hidden workforce enduring precarious contracts, low wages and psychological distress'; AI 'depends on human labour at every stage'",
+ "key_findings": [
+  {
+   "finding": "Headline finding of the moderator survey",
+   "quote": "Our findings expose a hidden workforce enduring precarious contracts, low wages and psychological distress.",
+   "locator": "p. 3"
+  },
+  {
+   "finding": "Platforms outsource moderation to BPO firms that put the jobs in lower-wage countries",
+   "quote": "These companies outsource moderation to Business Process Outsourcing (BPO) firms like Accenture, Concentrix and Telus Digital and Teleperformance which concentrate jobs in lower-wage countries and regions around the world.",
+   "locator": "p. 3"
+  },
+  {
+   "finding": "Moderators train AI; AI adds to their burden",
+   "quote": "Automation is frequently cited as the future of content moderation, yet AI remains deeply reliant on human labour. Moderators train AI systems, review their errors and must identify the most disturbing content",
+   "locator": "p. 3"
+  },
+  {
+   "finding": "The labour behind AI is unrecognised",
+   "quote": "The hidden labour behind AI remains largely unrecognized in mainstream discussions, which tend to focus on technological breakthroughs rather than the human workers making them happen.",
+   "locator": "p. 7"
+  },
+  {
+   "finding": "Over 80% of moderators say their employer must do more for their mental health",
+   "quote": "Over 80% of content moderators said their employer",
+   "locator": "p. 3"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-a"
+}

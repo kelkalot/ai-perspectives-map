@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_NMA_AI_WHITEPAPER",
+ "bibliographic": {
+  "title": "White Paper: How the pervasive copying of expressive works to train and fuel generative artificial intelligence systems is copyright infringement and not a fair use",
+  "authors": "News/Media Alliance; Cynthia S. Arato (Shapiro Arato Bach LLP); Ian B. Crosby (Susman Godfrey LLP)",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Publishers' legal case against fair use; curated LLM training sets overweight publisher content by 'over 5 to almost 100' times compared with Common Crawl",
+ "key_findings": [
+  {
+   "finding": "Publisher content is heavily overweighted in curated training sets",
+   "quote": "our analysis of a representative sample of news, magazine, and digital media publications shows that the popular curated datasets underlying some of the most widely used LLMs significantly overweight publisher content by a factor ranging from over 5 to almost 100 as compared to the generic collection of content that the well-known entity Common Crawl has scraped from the web.",
+   "locator": "Executive Summary, p. 1 (PDF p. 3)"
+  },
+  {
+   "finding": "Training is copying 'almost always without authorization or compensation'",
+   "quote": "These systems have been developed by copying massive amounts of the creative output of the Alliance’s members, almost always without authorization or compensation.",
+   "locator": "Executive Summary, p. 1 (PDF p. 3)"
+  },
+  {
+   "finding": "Thesis: infringing, not fair use, on factors one and four",
+   "quote": "This pervasive copying infringes N/MA members’ exclusive rights in their copyrighted works and is not excused by the fair use doctrine, as the two most important fair use factors (the purpose and character of the use and the effect of the use on the market for the original) demonstrate:",
+   "locator": "Executive Summary, p. 2 (PDF p. 4)"
+  },
+  {
+   "finding": "Position on LLM capability: mimicry, not learning",
+   "quote": "What large language models do not do is “learn” facts or derive “rules” of language from the large amounts of expression used to train them that are scraped and copied from the Internet without authorization.",
+   "locator": "Section IV.A, p. 8 (PDF p. 10)"
+  },
+  {
+   "finding": "Recommends mandatory transparency",
+   "quote": "Publishers have a right to know who copied their content and what they are using it for. The Alliance calls for strong regulations and policies imposing transparency requirements to the extent necessary for publishers to enforce their rights.",
+   "locator": "Section VI Recommendations, p. 37 (PDF p. 39)"
+  },
+  {
+   "finding": "Recommends that unlicensed training be recognized as infringing, to force licensing negotiations",
+   "quote": "GAI use of publisher content, without authorization, must be recognized as infringing.",
+   "locator": "Section VI Recommendations, p. 37 (PDF p. 39)"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K25",
+   "camp_id": "C15",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "This pervasive copying infringes N/MA members' exclusive rights in their copyrighted works and is not excused by the fair use doctrine",
+   "locator": "Executive Summary, p. 4",
+   "comment": "Title: training copying 'is copyright infringement and not a fair use'.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-creators"
+}

@@ -1,0 +1,151 @@
+{
+  "doc_id": "D_ARC_AGI3",
+  "bibliographic": {
+    "title": "ARC-AGI-3: A New Challenge for Frontier Agentic Intelligence",
+    "authors": "ARC Prize Foundation (footnoted development team: Hunter Henry, David Wexler, Derek Smith, Benjamin Morgan, Vadym Andriianov, Fraser Scott, Pablo Romero Saavedra, Jonathan Pappas, Flynn Swainston-Calcutt, Tom Elliot, Kevin Johnson, Bryan Landers, et al. [also Gregory Kamradt, Mike Knoop, François Chollet])",
+    "date": "April 20, 2026 (archived version arXiv:2603.24621v2, 17 Apr 2026; v1 was a March 2026 submission per the arXiv id)",
+    "venue": "arXiv:2603.24621 [cs.AI]",
+    "notes": "The archived file is version 2 (printed date April 20, 2026), so page numbers may differ from version 1. Humans solved 100% of the environments: each environment was attempted by 10 people and was included only if at least two solved it fully on first contact. This does not mean that humans score 100%. Frontier systems scored below 1% 'as of March 2026' on the semi-private set, with the best model Opus 4.6 (Max) at 0.50% (Gemini 3.1 Pro Preview 0.40%, GPT 5.4 (High) 0.20%, Grok-4.20 0.10%), run with no harness. A footnote prints 'President, Board member: Gregory Kamradt' and 'Co-founder, Board member: Mike Knoop'."
+  },
+  "abstract": "We introduce ARC-AGI-3, an interactive benchmark for studying agentic intelligence through novel, abstract, turn-based environments in which agents must explore, infer goals, build internal models of environment dynamics, and plan effective action sequences without explicit instructions. Like its predecessors ARC-AGI-1 and 2, ARC-AGI-3 focuses entirely on evaluating fluid adaptive efficiency on novel tasks, while avoiding language and external knowledge. ARC-AGI-3 environments only leverage Core Knowledge priors and are difficulty-calibrated via extensive testing with human test-takers. Our testing shows humans can solve 100% of the environments, in contrast to frontier AI systems which, as of March 2026, score below 1%. In this paper, we present the benchmark design, its efficiency-based scoring framework grounded in human action baselines, and the methodology used to construct, validate, and calibrate the environments.",
+  "key_findings": [
+    {
+      "finding": "Humans can solve 100% of ARC-AGI-3 environments while frontier AI systems scored below 1% as of March 2026.",
+      "quote": "Our testing shows humans can solve 100% of the environments, in contrast to frontier AI systems which, as of March 2026, score below 1%.",
+      "locator": "Abstract"
+    },
+    {
+      "finding": "At release the official (semi-private) leaderboard scores were Opus 4.6 (Max) 0.50%, Gemini 3.1 Pro Preview 0.40%, GPT 5.4 (High) 0.20% and Grok-4.20 (Beta 0309 Reasoning) 0.10% (Table 2, columns listed in that order).",
+      "quote": "Opus 4.6 (Max) Gemini 3.1 Pro Preview GPT 5.4 (High) Grok-4.20 (Beta 0309 Reasoning) 0.50% 0.40% 0.20% 0.10%",
+      "locator": "4.3.1 Official leaderboard, Table 2"
+    },
+    {
+      "finding": "The human '100%' means every included environment was fully solved by at least two of the 10 first-time testers who attempted it.",
+      "quote": "Each environment was attempted by 10 people. Only environments that could be fully solved by at least two human participants (independently) were considered for inclusion in the public, semi-private and fully-private sets.",
+      "locator": "5 Human calibration and solvability"
+    },
+    {
+      "finding": "Scores use RHAE, a squared ratio of human-baseline to AI action counts per level, so taking 10x the human actions earns 1% credit for that level.",
+      "quote": "If the upper-median best human completed a level in only 10 actions, but the AI agent took 100 to complete it, then the AI agent scores (10/100)2 for that level, which gets reported as 1%.",
+      "locator": "4.1 Scoring methodology"
+    },
+    {
+      "finding": "A handcrafted harness lifted Opus 4.6 from 0.0% to 97.1% on one environment variant but left it at 0.0% on another, which the authors read as harness gains not transferring.",
+      "quote": "Opus 4.6 scores 0.0% with no harness and 97.1% with the Duke harness (11), yet in environment BP35, Opus 4.6 scores 0.0% under both configurations.",
+      "locator": "4.3.1 Official leaderboard"
+    },
+    {
+      "finding": "The official leaderboard runs models without any harness, on the position that AGI will not need task-specific handholding.",
+      "quote": "To measure this, the official leaderboard will not use a harness to report official scores. Our position is that future AGI systems will not need task-specific external handholding to approach new tasks.",
+      "locator": "4.3.1 Official leaderboard"
+    },
+    {
+      "finding": "The 2025 ARC-AGI-3 preview competition was won by StochasticGoose (Tufa Labs) at 12.58%.",
+      "quote": "StochasticGoose, Tufa Labs (12.58%, first place)",
+      "locator": "6.1 Agent Preview Competition"
+    },
+    {
+      "finding": "Base LLMs without test-time adaptation are said to be limited to memorization and to still perform poorly on ARC-AGI-1 as of March 2026.",
+      "quote": "ARC-AGI-1 resisted pretraining scaling because base LLMs (without test-time adaptation) are limited to memorization and interpolative retrieval of patterns found in their training data and cannot generalize to never-seen-before tasks, even when these tasks are elementary.",
+      "locator": "1.3.1 Predictive power"
+    },
+    {
+      "finding": "The authors credit modern reasoning models with excellent reasoning and real commercial impact in coding.",
+      "quote": "Modern-day models excel at reasoning, precisely corroborated by ARC-AGI-2 progress. These new capabilities have enabled systems to achieve considerable product-market fit with coding tools (such as Claude Code and Codex).",
+      "locator": "1.3.1 Predictive power"
+    },
+    {
+      "finding": "They argue LRM reasoning is tied to domain knowledge and verifiable feedback, unlike human reasoning.",
+      "quote": "This strongly suggests that AI reasoning capability is tied to LRM knowledge. Take a moment to appreciate how strange this is: Human reasoning capability is not bound by domain knowledge.",
+      "locator": "1.3.2 Known limits of LRM fluid intelligence"
+    },
+    {
+      "finding": "They believe frontier models have overfit ARC-AGI-1 and ARC-AGI-2, incidentally or intentionally.",
+      "quote": "We believe this has happened to ARC-AGI-1 and ARC-AGI-2 with frontier LRMs – either incidentally or intentionally.",
+      "locator": "1.3.3 Overfitting and memorization shortcuts"
+    },
+    {
+      "finding": "In ARC Prize 2025 NVARC won with 24% using a 4B-parameter model; the 85% grand prize stayed unclaimed in 2024 and 2025.",
+      "quote": "NVIDIA’s NVARC team took first place (19) with 24% accuracy, using synthetic data generation and test-time training on a 4B parameter model. The 85% grand prize threshold remained unclaimed across both competition years.",
+      "locator": "1.2 Prior competitions"
+    }
+  ],
+  "positions_check": [
+    {
+      "claim_id": "K01",
+      "camp_id": "C4",
+      "current_stance": "qualifies",
+      "verdict": "partly",
+      "quote": "Modern-day models excel at reasoning, precisely corroborated by ARC-AGI-2 progress. These new capabilities have enabled systems to achieve considerable product-market fit with coding tools (such as Claude Code and Codex).",
+      "locator": "1.3.1 Predictive power",
+      "comment": "The paper never measures or discusses task time horizons; it accepts large gains (not just on 'memorizable tasks': it says models 'excel at reasoning') and reports below 1% on ARC-AGI-3 only (best 0.50%, Opus 4.6, semi-private, March 2026), so the note's '<1%' must not be generalized to 'fluid-intelligence benchmarks'."
+    },
+    {
+      "claim_id": "K02",
+      "camp_id": "C4",
+      "current_stance": "disputes",
+      "verdict": "not_stated",
+      "quote": "ARC-AGI-1 resisted pretraining scaling because base LLMs (without test-time adaptation) are limited to memorization and interpolative retrieval of patterns found in their training data and cannot generalize to never-seen-before tasks, even when these tasks are elementary.",
+      "locator": "1.3.1 Predictive power",
+      "comment": "Nearest passage shown: the paper makes no forecast to 2030 and no claim that LLM scaling will plateau; it says pretraining scaling alone failed on ARC-AGI-1 but test-time reasoning inside LLMs (no new architecture) then produced 'non-zero fluid intelligence', which if anything cuts against 'needs a new architecture'."
+    },
+    {
+      "claim_id": "K04",
+      "camp_id": "C4",
+      "current_stance": "disputes",
+      "verdict": "stated",
+      "quote": "Collecting domain knowledge and building verifiers is expensive, as seen with programming environments for AI coding agents. Future LLM automation of new areas will be driven by industry investment, first in domains where it is possible to assemble the necessary data, compute, and labor and where the return on investment is positive.",
+      "locator": "1.3.2 Known limits of LRM fluid intelligence",
+      "comment": "States that capability is tied to domain knowledge and each new area needs its own data and verifiers (also: LRMs 'show limited ability to cover novel domains'); the note's 'near zero' is right for ARC-AGI-3 (0.10%-0.50%), though the paper also expects agents to transform 'eventually most of the economy'."
+    }
+  ],
+  "additional_stances": [
+    {
+      "claim_id": "K05",
+      "camp_id": "C4",
+      "stance": "qualifies",
+      "quote": "With many benchmarks, the test data shares a high degree of similarity with the training data, leading such overfit models to perform well on the test data despite having limited power to generalize to new instances in the wild.",
+      "locator": "1.3.3 Overfitting and memorization shortcuts",
+      "comment": "Many benchmarks overstate generalization because test resembles training data; the paper still treats ARC-AGI-1/2 as having had real predictive power."
+    },
+    {
+      "claim_id": "K09",
+      "camp_id": "C4",
+      "stance": "qualifies",
+      "quote": "This leads to imprecise descriptions of LLMs as “jagged intelligence”, when in reality LLMs remain bound to task-specific training, albeit now over task-specific reasoning chains instead of the literal task data.",
+      "locator": "1.3.2 Known limits of LRM fluid intelligence",
+      "comment": "Denies human-like generalization (and frontier models score below 1% on novel planning environments) while conceding reasoning models 'excel at reasoning' and show 'non-zero fluid intelligence'."
+    },
+    {
+      "claim_id": "K17",
+      "camp_id": "C4",
+      "stance": "qualifies",
+      "quote": "Specifically engineered harnesses are not a useful way to measure AGI progress, as their performance on seen environments does not translate to unseen environments, much less to novel domains.",
+      "locator": "4.3.1 Official leaderboard",
+      "comment": "Harnesses can raise a model enormously on targeted environments (Opus 4.6: 0.0% to 97.1% on a TR87 variant) but not on unseen ones (BP35: 0.0% both ways), so ARC Prize reads harness gains as human-engineered rather than latent capability."
+    }
+  ],
+  "funding_ack": "",
+  "author_affiliations": [
+    {
+      "name": "Hunter Henry",
+      "affiliation": "ARC Prize Foundation development team - Lead environment designer"
+    },
+    {
+      "name": "Bryan Landers",
+      "affiliation": "ARC Prize Foundation development team - Design and communications"
+    },
+    {
+      "name": "Gregory Kamradt",
+      "affiliation": "ARC Prize Foundation - President, Board member"
+    },
+    {
+      "name": "Mike Knoop",
+      "affiliation": "ARC Prize Foundation - Co-founder, Board member"
+    },
+    {
+      "name": "François Chollet",
+      "affiliation": "ARC Prize Foundation - Benchmark designer, Co-founder, Board member"
+    }
+  ]
+}

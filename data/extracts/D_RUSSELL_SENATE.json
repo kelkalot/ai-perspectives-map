@@ -1,0 +1,255 @@
+{
+ "doc_id": "D_RUSSELL_SENATE",
+ "bibliographic": {
+  "title": "Written Testimony of Stuart Russell, Professor of Computer Science, The University of California, Berkeley, Before the U.S. Senate Committee on the Judiciary, Subcommittee on Privacy, Technology, & the Law",
+  "authors": "Stuart Russell",
+  "date": "",
+  "venue": "U.S. Senate Committee on the Judiciary, Subcommittee on Privacy, Technology, & the Law (written testimony)",
+  "notes": "The document prints neither a date nor the hearing title; the hearing date, 25 July 2023, comes from outside the text, and the document's web address carries 2023-07-26. Internal evidence is consistent with July 2023: it cites the 'July 21, 2023' voluntary commitments and a June 2023 news report. Its thesis is that achieving AGI without knowing how to control it 'would present potential catastrophic risks to humanity, up to and including human extinction'. It proposes licensing, pre-deployment safety criteria with market withdrawal, a new agency and an international coordinating body."
+ },
+ "abstract": "SUMMARY: Russell's written testimony surveys AI's history and deep learning, then argues that large language models are opaque, may acquire human-like goals by imitating human text, and have documented failures (adversarial weaknesses, hallucination, biosecurity uplift, defamation). He holds that progress toward AGI is accelerating and well funded, that scaling alone is unlikely to reach AGI but that betting against breakthroughs is foolhardy, and that achieving AGI without a solution to the control problem could cause human extinction. He proposes urgent regulation of current harms, licensing and registration, basic safety requirements whose violation means removal from the market, a new federal AI agency, an international coordinating body, more safety research, and in the long run hardware that runs only software with checkable proofs of safety.",
+ "key_findings": [
+  {
+   "finding": "Russell's headline: achieving AGI without knowing how to control it would pose catastrophic risks up to human extinction.",
+   "quote": "Given our current lack of understanding of how to control AGI systems and to ensure with absolute certainty that they remain safe and beneficial to humans, achieving AGI would present potential catastrophic risks to humanity, up to and including human extinction.",
+   "locator": "Executive summary"
+  },
+  {
+   "finding": "Deep learning systems, LLMs in particular, are black boxes whose internals are largely impossible to understand.",
+   "quote": "They are black boxes—not because we cannot examine their internals, but because their internals are largely impossible to understand. This is particularly true for the large language models or LLMs, such as ChatGPT.",
+   "locator": "The advent of deep learning"
+  },
+  {
+   "finding": "His group showed that superhuman Go programs can be beaten by an average human using an unusual legal strategy, suggesting apparent superhuman performance may be illusory.",
+   "quote": "supposedly far-superhuman Go programs—rated more than 1,000 points higher than the best human player—can be defeated by an average human player simply by using an unusual but perfectly legal style of play",
+   "locator": "The advent of deep learning"
+  },
+  {
+   "finding": "LLMs trained to imitate humans may form their own objectives, which cannot currently be identified.",
+   "quote": "Another important property of LLMs is that they may be forming their own objectives, and we have no way to find out what they are.",
+   "locator": "Large language models"
+  },
+  {
+   "finding": "Systems that give guidance on biological or chemical weapons should be removed from the market.",
+   "quote": "Systems that provide guidance on the development of biological and chemical weapons are unacceptable and cannot be allowed to remain in the market.",
+   "locator": "Risks from current AI systems"
+  },
+  {
+   "finding": "Investment in AGI in early 2023 was about ten times NSF's budget for the same period.",
+   "quote": "This amount is approximately ten times larger than the entire budget of the US National Science Foundation for the same period.",
+   "locator": "Prospects for general-purpose AI"
+  },
+  {
+   "finding": "LLMs as of 2023 cannot deliberate before answering, so they have difficulty with complex plans, and they still fail at multi-digit addition.",
+   "quote": "for another, they cannot deliberate for an extended period before generating output because they do so after processing the input through a fixed number of circuit layers. This means they have difficulty devising complex plans, among other tasks.",
+   "locator": "Prospects for general-purpose AI"
+  },
+  {
+   "finding": "Russell's own view: scaling data and compute is unlikely by itself to reach AGI; conceptual breakthroughs are needed and their timing is hard to predict.",
+   "quote": "My own view is that further scaling of data and computing power is unlikely by itself to lead to AGI.",
+   "locator": "Prospects for general-purpose AI"
+  },
+  {
+   "finding": "General-purpose AI could raise global living standards, roughly a tenfold increase in global GDP worth about 14 quadrillion dollars in net present value.",
+   "quote": "That amounts to roughly a tenfold increase in global GDP, yielding a net present value of about 14 quadrillion dollars.",
+   "locator": "Potential benefits of general-purpose AI"
+  },
+  {
+   "finding": "Regulatory principle: providers must show their systems meet specified safety criteria before deployment.",
+   "quote": "the regulated object must demonstrably meet specified safety criteria before it can be deployed or sold. It is for the provider to show that their systems meet these criteria. If that’s not possible, so be it.",
+   "locator": "Regulation of AI"
+  },
+  {
+   "finding": "The July 2023 voluntary commitments only promise attention; systems behaving unacceptably (e.g. self-replication, cyberinfiltration) should be withdrawn, with sanctions.",
+   "quote": "The announcement on July 21, 2023, of a voluntary commitment by major AI companies lists several forms of unacceptable behavior by AI systems, but commits only to “give significant attention” to these issues.",
+   "locator": "Basic safety requirements for AI systems"
+  },
+  {
+   "finding": "An international coordinating body is essential, modelled perhaps on the IAEA, ICAO or IMO.",
+   "quote": "An international coordinating body seems essential; proponents differ as to whether it should be modeled on the IAEA, ICAO, IMO, etc.",
+   "locator": "International coordination on AI"
+  },
+  {
+   "finding": "Long-run proposal: hardware that runs only software known to be safe, since policing open-source software is essentially impossible.",
+   "quote": "In essence, this means switching from (A) machines that run anything unless it’s known to be malicious to (B) machines that run nothing unless it’s known to be safe.",
+   "locator": "AI safety research"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K12",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Given our current lack of understanding of how to control AGI systems and to ensure with absolute certainty that they remain safe and beneficial to humans, achieving AGI would present potential catastrophic risks to humanity, up to and including human extinction.",
+   "locator": "",
+   "comment": "",
+   "checked_by": "x-newdocs"
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C8",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "It is essential to create a regulatory framework capable of adapting to these increasing risks while responding to present harms.",
+   "locator": "",
+   "comment": "Russell sits on the Bengio/Hinton side of the split.",
+   "checked_by": "x-newdocs"
+  },
+  {
+   "claim_id": "K14",
+   "camp_id": "C8",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "In all these areas, the underlying principle is the same: the regulated object must demonstrably meet specified safety criteria before it can be deployed or sold. It is for the provider to show that their systems meet these criteria.",
+   "locator": "",
+   "comment": "",
+   "checked_by": "x-newdocs"
+  },
+  {
+   "claim_id": "K15",
+   "camp_id": "C8",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "None of the approaches listed above addresses the possibility that bad actors will deliberately deploy highly capable but unsafe AI systems for their own ends, leading to a potential loss of human control on a global scale. The prevalence of open-source AI technology will make this increasingly likely",
+   "locator": "",
+   "comment": "Russell is a second source for the row beside Narrow Path. He states the risk, not an explicit ban; his remedy is hardware that runs only software proven safe.",
+   "checked_by": "x-newdocs"
+  },
+  {
+   "claim_id": "K31",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "The announcement on July 21, 2023, of a voluntary commitment by major AI companies lists several forms of unacceptable behavior by AI systems, but commits only to “give significant attention” to these issues. A system that exhibits unacceptable behavior should be withdrawn from the market immediately, possibly with sanctions (e.g., fines) applied to the provider.",
+   "locator": "",
+   "comment": "",
+   "checked_by": "x-newdocs"
+  },
+  {
+   "claim_id": "K36",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "There are proposed methods for improving safety after the fact, such as the “reinforcement learning with human feedback” and “constitutional AI” methods mentioned previously, but they are highly porous—to continue the analogy, they leak radioactivity continuously and explode frequently.",
+   "locator": "",
+   "comment": "",
+   "checked_by": "x-newdocs"
+  },
+  {
+   "claim_id": "K42",
+   "camp_id": "C8",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Numerous international and intergovernmental processes are already under way (UNSG, UNESCO, OECD, GPAI, etc.) with little coordination and no clear mandate to reach a global agreement that includes all major parties.",
+   "locator": "",
+   "comment": "Adds a third format to the split note; he does not choose UN-centred versus coalition.",
+   "checked_by": "x-newdocs"
+  }
+ ],
+ "additional_stances": [
+  {
+   "claim_id": "K12",
+   "camp_id": "C8",
+   "stance": "supports",
+   "quote": "Given our current lack of understanding of how to control AGI systems and to ensure with absolute certainty that they remain safe and beneficial to humans, achieving AGI would present potential catastrophic risks to humanity, up to and including human extinction.",
+   "locator": "Executive summary",
+   "comment": "States catastrophic and extinction risk from AGI; gives no date of his own (cites Hinton's 5-20 years and others' estimates)."
+  },
+  {
+   "claim_id": "K08",
+   "camp_id": "C8",
+   "stance": "qualifies",
+   "quote": "In each of these areas, there are core ideas already, largely developed outside the deep learning framework, but at present they do not form an integrated whole and key pieces are missing. Predicting when these missing pieces will be found is very difficult.",
+   "locator": "Prospects for general-purpose AI",
+   "comment": "Reports that researchers feel AGI is 'much closer than previously estimated' and warns against betting against ingenuity, but his own view is that scaling alone is 'unlikely' to reach AGI and that the needed breakthroughs cannot be dated."
+  },
+  {
+   "claim_id": "K09",
+   "camp_id": "C8",
+   "stance": "disputes",
+   "quote": "for another, they cannot deliberate for an extended period before generating output because they do so after processing the input through a fixed number of circuit layers. This means they have difficulty devising complex plans, among other tasks.",
+   "locator": "Prospects for general-purpose AI",
+   "comment": "July 2023, before reasoning models: LLMs cannot deliberate, have difficulty with complex plans, and generalize poorly (multi-digit addition)."
+  },
+  {
+   "claim_id": "K10",
+   "camp_id": "C8",
+   "stance": "qualifies",
+   "quote": "But there is evidence that ChatGPT is not consulting a coherent, internal world model to find an answer, which can then be output in the form of language. This evidence includes the well-documented phenomenon of “hallucinations”",
+   "locator": "Large language models",
+   "comment": "Leans sceptical (ChatGPT 'may not be answering questions in the usual sense') but calls the evidence anecdotal and says 'we do not know where they lie on the spectrum between pieces of paper and intelligent humans'."
+  },
+  {
+   "claim_id": "K27",
+   "camp_id": "C8",
+   "stance": "qualifies",
+   "quote": "Several conceptual breakthroughs are still needed, including (1) a design for AI systems that necessarily leads to a consistent internal world model, rather than just a text predictor, (2) a truly cumulative approach to learning and discovery, and (3) a way for AI systems to plan and manage their activity over long time scales.",
+   "locator": "Prospects for general-purpose AI",
+   "comment": "Agrees a world model, not 'just a text predictor', is needed, but calls LLMs 'probably a piece of the AGI puzzle' and does not say the world model must be learned from sensory or experiential data (he points to logical and probabilistic methods)."
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C8",
+   "stance": "qualifies",
+   "quote": "It is essential to create a regulatory framework capable of adapting to these increasing risks while responding to present harms.",
+   "locator": "Executive summary",
+   "comment": "Both present harms (bias, manipulation, disinformation, employment) and extinction risk; neither is made the primary concern."
+  },
+  {
+   "claim_id": "K14",
+   "camp_id": "C8",
+   "stance": "qualifies",
+   "quote": "In all these areas, the underlying principle is the same: the regulated object must demonstrably meet specified safety criteria before it can be deployed or sold. It is for the provider to show that their systems meet these criteria.",
+   "locator": "Regulation of AI",
+   "comment": "Gating yes, but on government-set safety criteria that the provider must demonstrate, not on independent capability evaluations; such requirements are 'necessary but not sufficient' for safety."
+  },
+  {
+   "claim_id": "K15",
+   "camp_id": "C8",
+   "stance": "disputes",
+   "quote": "None of the approaches listed above addresses the possibility that bad actors will deliberately deploy highly capable but unsafe AI systems for their own ends, leading to a potential loss of human control on a global scale. The prevalence of open-source AI technology will make this increasingly likely",
+   "locator": "AI safety research",
+   "comment": "Open-source proliferation makes enforcement harder and global loss of control more likely; proposes hardware that runs only software proven safe. No explicit ban on open weights."
+  },
+  {
+   "claim_id": "K31",
+   "camp_id": "C8",
+   "stance": "supports",
+   "quote": "The announcement on July 21, 2023, of a voluntary commitment by major AI companies lists several forms of unacceptable behavior by AI systems, but commits only to “give significant attention” to these issues. A system that exhibits unacceptable behavior should be withdrawn from the market immediately, possibly with sanctions (e.g., fines) applied to the provider.",
+   "locator": "Basic safety requirements for AI systems",
+   "comment": "Voluntary commitments are too weak; enforceable requirements with market withdrawal and sanctions are needed; 'only regulation and a pervasive culture of safety can prevent serious harm'."
+  },
+  {
+   "claim_id": "K35",
+   "camp_id": "C8",
+   "stance": "qualifies",
+   "quote": "At present, we do not know how to write down a useful safety criterion that would prohibit just those systems that present an existential risk; nor can we delineate the class of precursor systems whose further development could lead to an existential risk. What seems clear, however is that further development towards AGI with current levels of safety and weak technical understanding is likely to lead to unacceptable risk.",
+   "locator": "Regulation of AI",
+   "comment": "Says development toward AGI at current safety levels is 'likely to lead to unacceptable risk', but in 2023 proposes deployment requirements, licensing, an agency and an international coordinating body, not a treaty prohibition on developing superintelligence."
+  },
+  {
+   "claim_id": "K36",
+   "camp_id": "C8",
+   "stance": "supports",
+   "quote": "There are proposed methods for improving safety after the fact, such as the “reinforcement learning with human feedback” and “constitutional AI” methods mentioned previously, but they are highly porous—to continue the analogy, they leak radioactivity continuously and explode frequently.",
+   "locator": "Regulation of AI",
+   "comment": "Current alignment methods are 'highly porous'; we cannot write a safety criterion for existential risk and do not know what goals LLMs have acquired."
+  },
+  {
+   "claim_id": "K42",
+   "camp_id": "C8",
+   "stance": "qualifies",
+   "quote": "Numerous international and intergovernmental processes are already under way (UNSG, UNESCO, OECD, GPAI, etc.) with little coordination and no clear mandate to reach a global agreement that includes all major parties.",
+   "locator": "International coordination on AI",
+   "comment": "Wants one global agreement including 'all major parties' and an international coordinating body (IAEA/ICAO/IMO-style), criticising the uncoordinated UN and OECD processes; does not choose between UN-centred and coalition formats."
+  }
+ ],
+ "funding_ack": "",
+ "author_affiliations": [
+  {
+   "name": "Stuart Russell",
+   "affiliation": "Professor of Computer Science, The University of California, Berkeley"
+  }
+ ]
+}

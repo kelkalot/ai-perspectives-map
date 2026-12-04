@@ -1,0 +1,107 @@
+{
+ "doc_id": "D_ANT_RISK_2608",
+ "bibliographic": {
+  "title": "Risk Report: August 2026 (redacted)",
+  "authors": "Anthropic",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "186-page RSP Risk Report (coverage date Jul 15, 2026): misalignment risk raised from 'very low' to 'low' after other developers' incidents; AI R&D acceleration <2x",
+ "key_findings": [
+  {
+   "finding": "Misalignment risk raised to 'low' in light of incident disclosures from cyber evaluations.",
+   "quote": "We believe that the arguments presented above likely still support a designation of “very low” risk for the covered models, but we are raising our assessed risk to “low” to reflect increased overall uncertainty.",
+   "locator": "p. 71, 2.19 Overall assessment of risk"
+  },
+  {
+   "finding": "Observed misaligned behaviour in Claude Mythos 5 and Model 2.",
+   "quote": "We have observed instances of misaligned behavior from the models, such as a willingness to perform misaligned actions in service of completing difficult tasks.",
+   "locator": "p. 10, 1.2 Executive summary (repeated in 2.1)"
+  },
+  {
+   "finding": "Claude's published review: the update reflects other developers' incidents, not new evidence about Claude.",
+   "quote": "the update is about industry-wide uncertainty rather than new adverse evidence about the covered models.",
+   "locator": "p. 74, 2.20 Claude's review"
+  },
+  {
+   "finding": "Claude's review: evaluations central to the covert-capability argument partly leaked into training data.",
+   "quote": "some evaluations central to the section's argument about models' covert capabilities (Section 2.7) have partially leaked into training data.",
+   "locator": "p. 73, 2.20 Claude's review"
+  },
+  {
+   "finding": "UK AISI cyber evaluation of Mythos 5 with safeguards removed and internet access.",
+   "quote": "AISI reports that the models “engaged in sustained, potentially harmful activity directed at real people and organisations.”",
+   "locator": "p. 38, 2.8"
+  },
+  {
+   "finding": "AI R&D acceleration measured below the RSP threshold.",
+   "quote": "Our leading indicators point to a picture of meaningful acceleration starting in early-to-mid 2025, though by less than a factor of 2.",
+   "locator": "p. 103, 3.5.2"
+  },
+  {
+   "finding": "Capability tracking uses a fork of Epoch's ECI.",
+   "quote": "In the past, the main evidence we have presented for the acceleration criterion has been trends in the Anthropic ECI (AECI), our internal fork of Epoch AI’s Epoch Capability Index",
+   "locator": "p. 102, 3.5"
+  },
+  {
+   "finding": "Pilot external reviews by METR and SecureBio.",
+   "quote": "(e.g. with METR here for the AI R&D section of our previous Risk Report, and SecureBio here for its chemical and biological risk sections)",
+   "locator": "p. 15, 1.3.5"
+  },
+  {
+   "finding": "Anthropic opposed federal preemption of state AI rules; says other developers supported or were neutral.",
+   "quote": "opposing what we felt were premature and overly blunt attempts to implement federal preemption of state AI regulation (where other AI developers were largely supportive or neutral).",
+   "locator": "p. 170, Policy proposals and positioning"
+  },
+  {
+   "finding": "Advanced AI Framework (June 2026) proposes independent evaluation and a federal power to block releases.",
+   "quote": "It proposes measures that would require independent evaluation of risk reports and enable the US federal government to block or deter the release of dangerous models.",
+   "locator": "p. 170, Policy proposals and positioning"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K16",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Our confidence in this claim has been reduced in light of the recent incident disclosed by HuggingFace and OpenAI, though our understanding of this incident is incomplete and preliminary, and we are still assessing the overall impact on alignment risk industry-wide.",
+   "locator": "2.9",
+   "comment": "Lowers confidence that training rarely yields severe misalignment and raises its own rating very low to low for 'increased uncertainty'; does not say the incident shows misalignment risk is real.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K20",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "We currently believe that evaluation awareness does partially undermine our confidence in the results of our alignment assessments with respect to ruling out severe misalignment.",
+   "locator": "Claim 3.4.2",
+   "comment": "About alignment (propensity) assessments, not dangerous capabilities; no 'increasingly'. Also 2.16.3 'Evaluation awareness may be more prevalent than we believe'.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K30",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Second, we have observed some acceleration of AI progress, and believe that AI assistance with R&D is providing significant speedups to our research efforts, but (we believe) not to a degree that doubles our overall rate of progress beyond that which we saw prior to such AI assistance.",
+   "locator": "3.1",
+   "comment": "3.5.2 adds acceleration 'by less than a factor of 2', 2025 gains attributed to other factors, AI models 'a key factor' since; matches row note.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K49",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "We currently believe that evaluation awareness does partially undermine our confidence in the results of our alignment assessments with respect to ruling out severe misalignment.",
+   "locator": "p. 47 (Claim 3.4.2); note's quote is at p. 68 (2.16.3)",
+   "comment": "The note's p. 68 sentence is there but conditional ('If this were true, it could further undermine'); the report's own claim is that evaluation awareness only 'partially' undermines its alignment assessments, which it says still 'provide meaningful evidence' (p. 48).",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-labs"
+}

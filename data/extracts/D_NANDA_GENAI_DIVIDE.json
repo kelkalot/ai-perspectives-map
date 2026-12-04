@@ -1,0 +1,77 @@
+{
+ "doc_id": "D_NANDA_GENAI_DIVIDE",
+ "bibliographic": {
+  "title": "The GenAI Divide: State of AI in Business 2025",
+  "authors": "Challapally; Pease; Raskar; Chari",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "'95% of organizations are getting zero return' on $30-40bn of GenAI spend; thin, self-reported evidence base (52 interviews, 153 survey responses) and internally inconsistent sector counts",
+ "key_findings": [
+  {
+   "finding": "Headline",
+   "quote": "Despite $30–40 billion in enterprise investment into GenAI, this report uncovers a surprising result in that 95% of organizations are getting zero return.",
+   "locator": "Executive Summary (PDF p. 3)"
+  },
+  {
+   "finding": "Pilots",
+   "quote": "Just 5% of integrated AI pilots are extracting millions in value, while the vast majority remain stuck with no measurable P&L impact.",
+   "locator": "Executive Summary (PDF p. 3)"
+  },
+  {
+   "finding": "Method (criticised as thin)",
+   "quote": "a systematic review of over 300 publicly disclosed AI initiatives, structured interviews with representatives from 52 organizations, and survey responses from 153 senior leaders collected across four major industry conferences.",
+   "locator": "Methodology note (PDF p. 2)"
+  },
+  {
+   "finding": "Definition of success is self-reported",
+   "quote": "We define successfully implemented for task-specific GenAI tools as ones users or executives have remarked as causing a marked and sustained productivity and/or P&L impact",
+   "locator": "Research Note (PDF p. 6-7)"
+  },
+  {
+   "finding": "Internal inconsistency: 'Only 2 of 8 major sectors show meaningful structural change' (p. 3) vs '7 of 9 sectors show no real structural change' (p. 7)",
+   "quote": "Limited disruption: Only 2 of 8 major sectors show meaningful structural change",
+   "locator": "Executive Summary (PDF p. 3)"
+  },
+  {
+   "finding": "Divide attributed to approach, not model quality",
+   "quote": "This divide does not seem to be driven by model quality or regulation, but seems to be determined by approach.",
+   "locator": "Executive Summary (PDF p. 3)"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K06",
+   "camp_id": "C3",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Despite $30-40 billion in enterprise investment into GenAI, this report uncovers a surprising result in that 95% of organizations are getting zero return.",
+   "locator": "p. 3, executive summary",
+   "comment": "Firm-level returns from a self-reported survey and interviews, not a measured macro productivity effect; it also says chatbots 'primarily enhance individual productivity, not P&L performance'.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K29",
+   "camp_id": "C3",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Just 5% of integrated AI pilots are extracting millions in value, while the vast majority remain stuck with no measurable P&L impact. This divide does not seem to be driven by model quality or regulation, but seems to be determined by approach.",
+   "locator": "p. 3, executive summary",
+   "comment": "States the organizational side the note attributes to NANDA (approach, not model quality).",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K48",
+   "camp_id": "C3",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Despite $30-40 billion in enterprise investment into GenAI, this report uncovers a surprising result in that 95% of organizations are getting zero return.",
+   "locator": "p. 3, executive summary",
+   "comment": "Enterprise adoption spending with little return, not AI infrastructure capex; it says nothing about valuations or a market correction.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

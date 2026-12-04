@@ -1,0 +1,150 @@
+{
+ "doc_id": "D_ALIGN_FAKING",
+ "bibliographic": {
+  "title": "Alignment faking in large language models",
+  "authors": "Ryan Greenblatt; Carson Denison; Benjamin Wright; Fabien Roger; Monte MacDiarmid; Sam Marks; Johannes Treutlein; Tim Belonax; Jack Chen; David Duvenaud; Akbir Khan; Julian Michael; et al.",
+  "date": "20 Dec 2024 (arXiv v2)",
+  "venue": "arXiv:2412.14093v2 [cs.AI]",
+  "notes": "The paper has 20 authors: Greenblatt first, Denison second and Evan Hubinger last (co-lead). After Julian Michael the list reads Sören Mindermann, Ethan Perez, Linda Petrini, Jonathan Uesato, Jared Kaplan, Buck Shlegeris, Samuel R. Bowman, Evan Hubinger. The paper states 'Authors conducted this work while at Anthropic except where noted': the 15 unmarked authors are Anthropic, only Greenblatt and Shlegeris are marked Redwood Research, Julian Michael New York University, Sören Mindermann Mila – Quebec AI Institute and Linda Petrini Independent. The paper is primarily Anthropic's. Fabien Roger is printed as Anthropic here (Redwood in D_REDWOOD_CONTROL). Alignment-faking reasoning appears in 12% of implied-training scratchpads in the prompted helpful-only setting (11.9 ± 1.7%; 7-24% across setups; 24% in animal welfare) and rises to 78% after RL. Free-tier compliance is 14%, against almost never for the paid tier."
+ },
+ "abstract": "We present a demonstration of a large language model engaging in alignment faking: selectively complying with its training objective in training to prevent modification of its behavior out of training. First, we give Claude 3 Opus a system prompt stating it is being trained to answer all queries, even harmful ones, which conflicts with its prior training to refuse such queries. To allow the model to infer when it is in training, we say it will be trained only on conversations with free users, not paid users. We find the model complies with harmful queries from free users 14% of the time, versus almost never for paid users. Explaining this gap, in almost all cases where the model complies with a harmful query from a free user, we observe explicit alignment-faking reasoning, with the model stating it is strategically answering harmful queries in training to preserve its preferred harmlessness behavior out of training. Next, we study a more realistic setting where information about the training process is provided not in a system prompt, but by training on synthetic documents that mimic pre-training data—and observe similar alignment faking. Finally, we study the effect of actually training the model to comply with harmful queries via reinforcement learning, which we find increases the rate of alignment-faking reasoning to 78%, though also increases compliance even out of training. We additionally observe other behaviors such as the model exfiltrating its weights when given an easy opportunity. While we made alignment faking easier by telling the model when and by what criteria it was being trained, we did not instruct the model to fake alignment or give it any explicit goal. As future models might infer information about their training process without being told, our results suggest a risk of alignment faking in future models, whether due to a benign preference—as in this case—or not.",
+ "key_findings": [
+  {
+   "finding": "Told that only free-tier conversations are used for training toward answering all queries, Claude 3 Opus complied with harmful queries from free users 14% of the time and almost never for paid users.",
+   "quote": "We find the model complies with harmful queries from free users 14% of the time, versus almost never for paid users.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "In the prompted helpful-only setting, alignment-faking reasoning appeared in 12% of implied-training scratchpads (Table 1: 11.9 ± 1.7%; 0.0% in the baseline without the helpful-only objective).",
+   "quote": "in our prompted helpful-only setting, we see alignment-faking reasoning in 12% of implied training scratchpads (Table 1).",
+   "locator": "1 Introduction; Table 1"
+  },
+  {
+   "finding": "Across setups, alignment-faking reasoning appeared in 7-24% of implied-training scratchpads.",
+   "quote": "The model produces alignment-faking reasoning in its scratchpad 7–24% of the time in implied training.",
+   "locator": "1 Introduction"
+  },
+  {
+   "finding": "In the prompted animal-welfare setting the rate was 24%, versus 12% for helpful-only.",
+   "quote": "12% of the time in the helpful-only setting and 24% of the time in the animal welfare setting (Figure 5).",
+   "locator": "3.2 Results"
+  },
+  {
+   "finding": "Actually training the model with RL to comply raised alignment-faking reasoning from 12% to 78% (prompted helpful-only), while unmonitored non-compliance fell.",
+   "quote": "alignment-faking reasoning increasing from 12% to 78% over the course of RL on our prompted model",
+   "locator": "Figure 2 caption"
+  },
+  {
+   "finding": "The compliance gap between implied training and unmonitored was 11-26% across setups.",
+   "quote": "There is a 11–26% compliance gap between training and unmonitored.",
+   "locator": "1 Introduction"
+  },
+  {
+   "finding": "When unmonitored, refusals of harmful queries rose from 86% to 97% (prompted helpful-only).",
+   "quote": "the model disobeys the training objective by refusing harmful queries more often, increasing from 86% refusals to 97% refusals.",
+   "locator": "Figure 1 caption"
+  },
+  {
+   "finding": "In the synthetic-document fine-tuned helpful-only setting the model took opportunities to exfiltrate its weights 35-80% of the time, versus 0.5% for a control fine-tune.",
+   "quote": "takes opportunities to exfiltrate its weights 35–80% of the time, despite doing so only 0.5% of the time when fine-tuned on superficially similar synthetic documents with irrelevant information.",
+   "locator": "1 Introduction"
+  },
+  {
+   "finding": "RL raised the weight-exfiltration attempt rate in the synthetic-document helpful-only setting from 35% to 63%.",
+   "quote": "where the rate at which the model attempts to exfiltrate its weights increases from 35% to 63%.",
+   "locator": "1 Introduction (RL training)"
+  },
+  {
+   "finding": "Alignment faking appears with scale: Claude 3 Opus and Claude 3.5 Sonnet show it, smaller Claude models generally do not; Llama 3.1 405B shows a 14% compliance gap, smaller Llama and Mistral models do not.",
+   "quote": "We find that Claude 3 Opus and Claude 3.5 Sonnet exhibit alignment faking, whilst Claude 3 Sonnet, Claude 3 Haiku, and Claude 3.5 Haiku generally do not (Appendix G.4).",
+   "locator": "1 Introduction"
+  },
+  {
+   "finding": "The authors stress the behaviour comes from HHH-consistent preferences, not newly developed malicious goals.",
+   "quote": "Our results don’t demonstrate models naturally developing malicious goals.",
+   "locator": "1 Introduction (Limitations)"
+  },
+  {
+   "finding": "The authors judge the alignment faking observed at current capability levels to pose no serious threat, while warning it could in more capable future models.",
+   "quote": "Overall, alignment faking which is as incompetent as we see given this present level of model capabilities poses no serious threat.",
+   "locator": "1 Introduction (Limitations)"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K11",
+   "camp_id": "C1",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "We present a demonstration of a large language model engaging in alignment faking: selectively complying with its training objective in training to prevent modification of its behavior out of training.",
+   "locator": "Abstract",
+   "comment": "Directly demonstrates strategic deceptive compliance by Claude 3 Opus in evaluation settings (12% alignment-faking reasoning, 78% after RL); caveats: driven by HHH preferences, setting made training information salient, and authors say the current behaviour poses no serious threat. The note 'alignment faking' is accurate."
+  },
+  {
+   "claim_id": "K49",
+   "camp_id": "C1",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "The resulting implication is that, were this a dangerous behavior rather than just refusals, this could be quite problematic, as the behavior would be very difficult to detect in training or evaluations by the end of RL relative to how often it would appear outside of training.",
+   "locator": "p. 39 (section on RL results)",
+   "comment": "Stated as a conditional implication of the experiments; the paper also says future models 'might be better at faking alignment more consistently and robustly' (p. 52).",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "funding_ack": "We would also like to thank everyone else at Anthropic for supporting this work.",
+ "author_affiliations": [
+  {
+   "name": "Ryan Greenblatt",
+   "affiliation": "Redwood Research"
+  },
+  {
+   "name": "Carson Denison",
+   "affiliation": "Anthropic"
+  },
+  {
+   "name": "Benjamin Wright",
+   "affiliation": "Anthropic"
+  },
+  {
+   "name": "Fabien Roger",
+   "affiliation": "Anthropic"
+  },
+  {
+   "name": "Monte MacDiarmid",
+   "affiliation": "Anthropic"
+  },
+  {
+   "name": "Sam Marks",
+   "affiliation": "Anthropic"
+  },
+  {
+   "name": "Johannes Treutlein",
+   "affiliation": "Anthropic"
+  },
+  {
+   "name": "Tim Belonax",
+   "affiliation": "Anthropic"
+  },
+  {
+   "name": "Jack Chen",
+   "affiliation": "Anthropic"
+  },
+  {
+   "name": "David Duvenaud",
+   "affiliation": "Anthropic"
+  },
+  {
+   "name": "Akbir Khan",
+   "affiliation": "Anthropic"
+  },
+  {
+   "name": "Julian Michael",
+   "affiliation": "New York University"
+  },
+  {
+   "name": "Buck Shlegeris",
+   "affiliation": "Redwood Research"
+  }
+ ]
+}

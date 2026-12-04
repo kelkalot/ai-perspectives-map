@@ -1,0 +1,67 @@
+{
+ "doc_id": "D_ENCODE_PRIORITIES",
+ "bibliographic": {
+  "title": "Our values and priorities",
+  "authors": "Encode",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Encode's stated programme: prevent AI-enabled catastrophe (misuse and loss of control), protect children, prevent extreme power concentration; explains SB 53 sponsorship, the Illinois audit provision and its opposition to preemption without a robust federal standard",
+ "key_findings": [
+  {
+   "finding": "Catastrophic risk from misuse and loss of control",
+   "quote": "We believe AI could cause catastrophic risks, whether through deliberate misuse or the loss of human control.",
+   "locator": "Prevention"
+  },
+  {
+   "finding": "Power concentration",
+   "quote": "We believe AI should expand liberty and prosperity for everyone, not power and wealth for a few.",
+   "locator": "Strategic vision"
+  },
+  {
+   "finding": "SB 1047 was vetoed; SB 53 was the second attempt",
+   "quote": "our own previous attempt in California failed when SB 53’s predecessor was approved by the legislature but ultimately vetoed by the governor.",
+   "locator": "How we operate"
+  },
+  {
+   "finding": "Goal of SB 53: transparency on risks of internal and external deployment",
+   "quote": "to require transparency for risks associated with the internal and external deployments of the most capable AI systems.",
+   "locator": "How we operate"
+  },
+  {
+   "finding": "Third-party audits dropped in California, restored in Illinois",
+   "quote": "Industry lobbied to remove a third-party auditing provision in California, so we lobbied to restore it in Illinois.",
+   "locator": "How we operate"
+  },
+  {
+   "finding": "Opposes preemption of state laws absent a robust federal standard",
+   "quote": "which is precisely why we are so invested in staving off preemption of state AI laws without a robust federal standard.",
+   "locator": "How we operate"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K12",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "We believe AI could cause catastrophic risks, whether through deliberate misuse or the loss of human control.",
+   "locator": "",
+   "comment": "Same stance as the existing camp row (precautionary, no timeline).",
+   "checked_by": "g-missing-a"
+  },
+  {
+   "claim_id": "K23",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "which is precisely why we are so invested in staving off preemption of state AI laws without a robust federal standard.",
+   "locator": "",
+   "comment": "Adds a non-government C11 member to the California/New York side of the split.",
+   "checked_by": "g-missing-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-missing-a"
+}

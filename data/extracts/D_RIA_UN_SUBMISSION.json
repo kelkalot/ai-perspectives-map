@@ -1,0 +1,42 @@
+{
+ "doc_id": "D_RIA_UN_SUBMISSION",
+ "bibliographic": {
+  "title": "AI Panel and Dialogue: Public Submission to UN Office for Digital and Emerging Technologies",
+  "authors": "Scott Timcke (Research ICT Africa)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "RIA's input to the UN consultation that set up the Independent International Scientific Panel on AI and the Global Dialogue: a universal forum aiming at 'binding targets' for frontier models. IDRC-funded.",
+ "key_findings": [
+  {
+   "finding": "Global Dialogue as the overarching universal forum",
+   "quote": "The mandate of the Global Dialogue on AI Governance should support the consolidation of, and further discussion about, an international AI policy framework, recognizing that AI’s impact is a transnational issue. The Global Dialogue should serve as an overarching forum of universal character, aligned with WSIS or IGF.",
+   "locator": "Part 2"
+  },
+  {
+   "finding": "Binding commitments for frontier models",
+   "quote": "the Dialogue should progress toward establishing concrete commitments, specific actions, binding targets, and implementation mechanisms for the global governance of foundational architectures and frontier models.",
+   "locator": "Part 2"
+  },
+  {
+   "finding": "Panel to set evaluation methodologies for frontier models",
+   "quote": "The Panel within the UN should establish standardized methodologies for evaluating fundamental AI systems, focusing on foundational architectures and frontier models that underpin more specialized applications.",
+   "locator": "Part 1"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K42",
+   "camp_id": "C16",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "The mandate of the Global Dialogue on AI Governance should support the consolidation of, and further discussion about, an international AI policy framework, recognizing that AI’s impact is a transnational issue. The Global Dialogue should serve as an overarching forum of universal character, aligned with WSIS or IGF.",
+   "locator": "",
+   "comment": "RIA is a third C16 member (after AU, UNDP) stating the stance. UNESCO preamble is weaker (endorses multilateralism, does not reject coalitions of leading states).",
+   "checked_by": "g-c16"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-c16"
+}

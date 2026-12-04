@@ -1,0 +1,92 @@
+{
+ "doc_id": "D_TECHNO_OPT",
+ "bibliographic": {
+  "title": "The Techno-Optimist Manifesto",
+  "authors": "Andreessen",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Declares accelerationism a creed: 'any deceleration of AI will cost lives'; names 'existential risk' and 'trust and safety' as the enemy",
+ "key_findings": [
+  {
+   "finding": "Deceleration equated with killing",
+   "quote": "We believe any deceleration of AI will cost lives. Deaths that were preventable by the AI that was prevented from existing is a form of murder.",
+   "locator": "Intelligence"
+  },
+  {
+   "finding": "Expects an intelligence takeoff",
+   "quote": "We believe we are poised for an intelligence takeoff that will expand our capabilities to unimagined heights.",
+   "locator": "Intelligence"
+  },
+  {
+   "finding": "Explicit accelerationism",
+   "quote": "We believe in accelerationism – the conscious and deliberate propulsion of technological development – to ensure the fulfillment of the Law of Accelerating Returns.",
+   "locator": "The Techno-Capital Machine"
+  },
+  {
+   "finding": "Existential-risk and trust-and-safety work cast as a demoralization campaign",
+   "quote": "under varying names like “existential risk”, “sustainability”, “ESG”, “Sustainable Development Goals”, “social responsibility”, “stakeholder capitalism”, “Precautionary Principle”, “trust and safety”, “tech ethics”, “risk management”, “de-growth”, “the limits of growth”.",
+   "locator": "The Enemy"
+  },
+  {
+   "finding": "Regulatory capture named as an enemy",
+   "quote": "Our enemy is corruption, regulatory capture, monopolies, cartels.",
+   "locator": "The Enemy"
+  },
+  {
+   "finding": "Rejects the precautionary principle",
+   "quote": "Our enemy is the Precautionary Principle, which would have prevented virtually all progress since man first harnessed fire.",
+   "locator": "The Enemy"
+  },
+  {
+   "finding": "Cites e/acc founders (@BasedBeffJezos, @bayeslord) first among its 'patron saints'",
+   "quote": "In lieu of detailed endnotes and citations, read the work of these people, and you too will become a Techno-Optimist.",
+   "locator": "Patron Saints of Techno-Optimism"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K02",
+   "camp_id": "C9",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "We believe we are poised for an intelligence takeoff that will expand our capabilities to unimagined heights.",
+   "locator": "",
+   "comment": "Belief in an imminent 'intelligence takeoff' only; no trend, horizon or input argument. The row note's 'extrapolates the trend to 2037' is Sequoia (D_SEQUOIA_AGI), not this manifesto.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K08",
+   "camp_id": "C9",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "We believe we are poised for an intelligence takeoff that will expand our capabilities to unimagined heights.",
+   "locator": "",
+   "comment": "'Poised for' suggests nearness but gives no timeframe.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C9",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "under varying names like \"existential risk\", \"sustainability\", \"ESG\", \"Sustainable Development Goals\", \"social responsibility\", \"stakeholder capitalism\", \"Precautionary Principle\", \"trust and safety\", \"tech ethics\", \"risk management\"",
+   "locator": "'The Enemy'",
+   "comment": "Only the rejecting half: names these as a 'demoralization campaign'; nothing on enforcing law against concrete misuse. Alone it disputes the claim.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K22",
+   "camp_id": "C9",
+   "current_stance": "supports",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "'The Enemy'",
+   "comment": "Lists 'regulatory capture, monopolies, cartels' among generic enemies; nothing links AI safety regulation to incumbent labs (the Baptists-and-Bootleggers frame is in D_SAVE_WORLD).",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-accel"
+}

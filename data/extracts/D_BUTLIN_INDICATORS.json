@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_BUTLIN_INDICATORS",
+ "bibliographic": {
+  "title": "Consciousness in Artificial Intelligence: Insights from the Science of Consciousness",
+  "authors": "Butlin; Long; Elmoznino; Bengio; Birch; Constant; Deane; Fleming; Frith; Ji; Kanai; Klein; Lindsay; Michel; Mudrik; Peters; Schwitzgebel; Simon; VanRullen",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Indicator-property method from neuroscientific theories (GWT, RPT, HOT, AST, PP): no current AI conscious, but 'no obvious technical barriers' to building systems that satisfy the indicators. Co-authored by Bengio (C1).",
+ "key_findings": [
+  {
+   "finding": "Headline verdict",
+   "quote": "Our analysis suggests that no current AI systems are conscious, but also suggests that there are no obvious technical barriers to building AI systems which satisfy these indicators.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Method rests on computational functionalism as a working hypothesis",
+   "quote": "First, we adopt computational functionalism, the thesis that performing computations of the right kind is necessary and sufficient for consciousness, as a working hypothesis.",
+   "locator": "Section 1, p. 4"
+  },
+  {
+   "finding": "Near-term feasibility conditional on functionalism",
+   "quote": "The evidence we consider suggests that, if computational functionalism is true, conscious AI systems could realistically be built in the near term.",
+   "locator": "Summary, p. 6"
+  },
+  {
+   "finding": "2023 verdict on LLMs and global workspace (contrast with Anthropic 2026)",
+   "quote": "There is only a relatively weak case that Transformer-based large language models possess any of the GWT-derived indicator properties.",
+   "locator": "Section 3.2, p. 59"
+  },
+  {
+   "finding": "Under-attribution risk",
+   "quote": "Failing to recognise conscious AI systems as such could lead us to cause unwarranted suffering to many conscious beings.",
+   "locator": "Section 4.1.1, p. 65"
+  },
+  {
+   "finding": "Over-attribution risk, already occurring",
+   "quote": "There is also a significant chance that we could over-attribute consciousness to AI systems—indeed, this already seems to be happening",
+   "locator": "Section 4.1.2, p. 65"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K39",
+   "camp_id": "C14",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "There is also a significant chance that we could over-attribute consciousness to AI systems-indeed, this already seems to be happening-and there are also risks associated with errors of this kind.",
+   "locator": "Sec. 4.1.2, p. 65",
+   "comment": "Over-attribution already happening, set beside an equal warning about under-attribution (4.1.1); no prescription on how developers should design systems.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-welfare"
+}

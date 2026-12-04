@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_AG_OPENAI_MSJ",
+ "bibliographic": {
+  "title": "Class Plaintiffs' Memorandum of Law in Support of Motion for Partial Summary Judgment, In re OpenAI, Inc. Copyright Infringement Litigation (S.D.N.Y. 25-md-3143, Dkt. 1982, public version)",
+  "authors": "Counsel for the class plaintiffs (The Authors Guild and book authors)",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Book authors' 2026 case against OpenAI and Microsoft. It alleges OpenAI torrented 'More Than 4 Million Books' from LibGen and that AI-generated books 'are already flooding the market'; 194 asserted works",
+ "key_findings": [
+  {
+   "finding": "Market-dilution thesis stated as present fact",
+   "quote": "OpenAI’s GPT models pose an existential threat to those who write and publish books. AI-generated books of all types are already flooding the market.",
+   "locator": "Introduction, brief p. 1 (ECF p. 7)"
+  },
+  {
+   "finding": "Piracy allegation",
+   "quote": "It is no exaggeration to say that OpenAI built the foundations of its business on mass piracy.",
+   "locator": "Introduction, brief p. 1 (ECF p. 7)"
+  },
+  {
+   "finding": "Scale of alleged LibGen downloading (section heading)",
+   "quote": "OpenAI Torrented More Than 4 Million Books From The Pirate Site LibGen.",
+   "locator": "Factual Background III.A, ECF p. 2 (table of contents)"
+  },
+  {
+   "finding": "Quotes a 2020 OpenAI policy director (Jack Clark, now an Anthropic co-founder) on substitution",
+   "quote": "“Our work on AI and Creativity is going to increasingly lead to us creating systems that substitute for the labor of [] people . . . The better we do on GPT-X, the more worried genre fiction authors will become about us substituting for them on Amazon.” OpenAI Policy Director Jack Clark, May 2020",
+   "locator": "Introduction epigraph, ECF p. 7"
+  },
+  {
+   "finding": "Builds on the Bartz piracy holding",
+   "quote": "“Such piracy of otherwise available copies is inherently, irredeemably infringing[.]” Bartz v. Anthropic PBC, 787 F. Supp. 3d 1007, 1025 (N.D. Cal. 2025).",
+   "locator": "Introduction, brief p. 2 (ECF p. 8)"
+  },
+  {
+   "finding": "Scope of the motion",
+   "quote": "This motion addresses 194 of Plaintiffs’ works (“Asserted Works”).",
+   "locator": "Factual Background I"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K25",
+   "camp_id": "C15",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "III. Defendants' Copying of Plaintiffs' Works to Train LLMs Was Not Fair Use.",
+   "locator": "Table of contents / Argument III, p. 3 (argued pp. 25-37)",
+   "comment": "Authors Guild plaintiffs' summary-judgment brief, Sept 2026.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-creators"
+}

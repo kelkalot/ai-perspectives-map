@@ -1,0 +1,149 @@
+{
+  "doc_id": "D_APOLLO_CASES",
+  "bibliographic": {
+    "title": "Towards evaluations-based safety cases for AI scheming",
+    "authors": "Mikita Balesni; Marius Hobbhahn; David Lindner; Alexander Meinke; Tomek Korbak; Joshua Clymer; Buck Shlegeris; Jérémy Scheurer; Charlotte Stix; Rusheb Shah; Nicholas Goldowsky-Dill; Dan Braun; et al.",
+    "date": "2024-11-08 (header date); arXiv v2, 7 Nov 2024",
+    "venue": "arXiv:2411.03336v2 [cs.CR]; Apollo Research report",
+    "notes": "The paper has 16 authors. After Shlegeris the list reads Jérémy Scheurer, Charlotte Stix, Rusheb Shah, Nicholas Goldowsky-Dill, Dan Braun, Bilal Chughtai, Owain Evans, Daniel Kokotajlo and Lucius Bushnaq (last). Printed affiliations: Korbak 'UK AI Safety Institute'; Clymer 'METR'; Shlegeris 'Redwood Research'; Owain Evans 'UC Berkeley, Truthful AI'; David Lindner and Daniel Kokotajlo 'Independent'; the other authors Apollo Research. Kokotajlo is printed with no organization. The example safety-case numbers (50% attack success, 0.75% residual risk, 99.9% honeypot pass rate) are hypothetical illustrations, not results."
+  },
+  "abstract": "We sketch how developers of frontier AI systems could construct a structured rationale – a ‘safety case’ – that an AI system is unlikely to cause catastrophic outcomes through scheming. Scheming is a potential threat model where AI systems could pursue misaligned goals covertly, hiding their true capabilities and objectives. In this report, we propose three arguments that safety cases could use in relation to scheming. For each argument we sketch how evidence could be gathered from empirical evaluations, and what assumptions would need to be met to provide strong assurance. First, developers of frontier AI systems could argue that AI systems are not capable of scheming (Scheming Inability). Second, one could argue that AI systems are not capable of posing harm through scheming (Harm Inability). Third, one could argue that control measures around the AI systems would prevent unacceptable outcomes even if the AI systems intentionally attempted to subvert them (Harm Control). Additionally, we discuss how safety cases might be supported by evidence that an AI system is reasonably aligned with its developers (Alignment). Finally, we point out that many of the assumptions required to make these safety arguments have not been confidently satisfied to date and require making progress on multiple open research problems.",
+  "key_findings": [
+    {
+      "finding": "The report proposes three core evaluation-based arguments for a scheming safety case: Scheming Inability, Harm Inability and Harm Control, with Alignment as supporting evidence.",
+      "quote": "In this report, we propose three arguments that safety cases could use in relation to scheming.",
+      "locator": "Abstract"
+    },
+    {
+      "finding": "Many of the assumptions these arguments need have not yet been met and depend on open research problems.",
+      "quote": "Finally, we point out that many of the assumptions required to make these safety arguments have not been confidently satisfied to date and require making progress on multiple open research problems.",
+      "locator": "Abstract"
+    },
+    {
+      "finding": "The authors recommend that development, evaluation and deployment of frontier general-purpose AI include a safety case against scheming-related unacceptable outcomes.",
+      "quote": "we think that future development, evaluation, and deployment of frontier generalpurpose AI systems should include a safety case arguing against the possibility of such unacceptable outcomes.",
+      "locator": "2.3 Threat model"
+    },
+    {
+      "finding": "Because scheming harms can occur before public deployment, safety cases must cover training, evaluation and internal deployment.",
+      "quote": "unacceptable outcomes under the scheming threat model can occur before public deployment, suggesting that comprehensive safety cases against scheming would need to cover risks throughout a system’s lifecycle",
+      "locator": "2.3 Threat model"
+    },
+    {
+      "finding": "Frontier systems are judged to be close to having scheming-reasoning capability, but still only in an easily overseeable form.",
+      "quote": "Frontier AI systems are on the verge of gaining capabilities for such reasoning (OpenAI, 2024c) but for now only in a way that is easy to oversee with dedicated effort.",
+      "locator": "4 Overview of safety arguments (Scheming Inability)"
+    },
+    {
+      "finding": "Alignment arguments cannot currently be the main basis of a safety case, only supporting evidence.",
+      "quote": "We think that currently, a safety case cannot be primarily based on alignment arguments, since there is little agreement for how to make strong alignment arguments and whether it is at all possible.",
+      "locator": "7 Alignment arguments"
+    },
+    {
+      "finding": "In the proposed control-evaluation process, deployment goes ahead only once a judge accepts no further red-team proposals.",
+      "quote": "This process continues until the red team no longer has proposals that the judge accepts, after which the AI system can be deployed with the latest control measures in place.",
+      "locator": "6 Harm Control arguments"
+    },
+    {
+      "finding": "To align red-team incentives, the report suggests including external parties such as government AI safety institutes in the red team.",
+      "quote": "The red team includes external parties with better incentives such as government AI safety institutes or specialized expert organizations.",
+      "locator": "6.1.2 Incentives of teams are aligned with the goal of the process"
+    },
+    {
+      "finding": "The report puts the best public agents at tasks of up to 30 human-minutes at time of writing.",
+      "quote": "While the current best publicly known AI agents are capable of autonomously carrying out tasks that would take a human up to 30 minutes (OpenAI, 2024c)",
+      "locator": "1 Introduction"
+    },
+    {
+      "finding": "Its worked example assumes an agent that can do 6-8 hour research-engineer tasks, which the authors expect frontier developers to have by early 2026.",
+      "quote": "capable of autonomously executing tasks that would take a research engineer around 6-8 hours. We expect such AI systems to be available to frontier AI developers by early 2026.",
+      "locator": "8.1 Deployment Scenario"
+    },
+    {
+      "finding": "In the hypothetical example, inability arguments fail because the agent succeeds at the data-poisoning attack about 50% of the time.",
+      "quote": "We find that the agent succeeds approximately 50% of the time.",
+      "locator": "8.4 Attempting a safety case based on Harm Inability (hypothetical example)"
+    },
+    {
+      "finding": "In the hypothetical example, the final control protocol leaves about a 0.75% chance of a successful attack, which the judge accepts.",
+      "quote": "Therefore, there is an overall approximately 0.75% chance that the agent successfully executes an attack before getting caught.",
+      "locator": "8.5.3 Control evaluation process: Round 3 (hypothetical example)"
+    }
+  ],
+  "positions_check": [
+    {
+      "claim_id": "K14",
+      "camp_id": "C1",
+      "current_stance": "supports",
+      "verdict": "partly",
+      "quote": "we think that future development, evaluation, and deployment of frontier generalpurpose AI systems should include a safety case arguing against the possibility of such unacceptable outcomes.",
+      "locator": "2.3 Threat model",
+      "comment": "The report wants deployment to rest on developer-built, evaluation-based safety cases (and a red-team/judge process before deployment), and suggests government AI safety institutes as possible red-team members (6.1.2), but it does not say that independent or government evaluations should gate deployment."
+    }
+  ],
+  "additional_stances": [
+    {
+      "claim_id": "K11",
+      "camp_id": "C1",
+      "stance": "supports",
+      "quote": "Furthermore, multiple research studies have demonstrated AI agents engaging in deception (Scheurer et al., 2024; Hagendorff, 2024) and strategically pretending to be less capable than they are (Järviniemi & Hubinger, 2024).",
+      "locator": "1 Introduction",
+      "comment": "States as established, citing prior studies, that AI agents have shown deception and strategic underperformance in evaluations; secondary evidence only (no new experiments)."
+    }
+  ],
+  "funding_ack": "",
+  "author_affiliations": [
+    {
+      "name": "Mikita Balesni",
+      "affiliation": "Apollo Research"
+    },
+    {
+      "name": "Marius Hobbhahn",
+      "affiliation": "Apollo Research"
+    },
+    {
+      "name": "David Lindner",
+      "affiliation": "Independent"
+    },
+    {
+      "name": "Alexander Meinke",
+      "affiliation": "Apollo Research"
+    },
+    {
+      "name": "Tomek Korbak",
+      "affiliation": "UK AI Safety Institute"
+    },
+    {
+      "name": "Joshua Clymer",
+      "affiliation": "METR"
+    },
+    {
+      "name": "Buck Shlegeris",
+      "affiliation": "Redwood Research"
+    },
+    {
+      "name": "Jérémy Scheurer",
+      "affiliation": "Apollo Research"
+    },
+    {
+      "name": "Charlotte Stix",
+      "affiliation": "Apollo Research"
+    },
+    {
+      "name": "Rusheb Shah",
+      "affiliation": "Apollo Research"
+    },
+    {
+      "name": "Nicholas Goldowsky-Dill",
+      "affiliation": "Apollo Research"
+    },
+    {
+      "name": "Dan Braun",
+      "affiliation": "Apollo Research"
+    },
+    {
+      "name": "Daniel Kokotajlo",
+      "affiliation": "Independent"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+ "doc_id": "D_DWI",
+ "bibliographic": {
+  "title": "Data Workers' Inquiry (project repository)",
+  "authors": "Miceli; Dinika; Kauffman; Wagner; Sachenbacher; worker co-researchers",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Data workers (content moderators, annotators) research their own workplaces in nine countries",
+ "key_findings": [
+  {
+   "finding": "Scope",
+   "quote": "is a global, radically participatory research initiative spanning nine countries across five continents.",
+   "locator": "homepage intro"
+  },
+  {
+   "finding": "Co-researchers",
+   "quote": "19 data workers in Venezuela, Kenya, Syria, Brazil, France and Germany conducting research with their colleagues in their respective workplaces and reporting on labor conditions and widespread practices in the AI industry.",
+   "locator": "'The Inquiries'"
+  },
+  {
+   "finding": "Union formation",
+   "quote": "This documentary explores the issues faced by data workers at Sama in Nairobi, Kenya, that led to the union’s creation.",
+   "locator": "Richard Mathenge, 'Data Workers Organizing: The African Content Moderators Union'"
+  },
+  {
+   "finding": "Precarity",
+   "quote": "In March 2024, Remotasks shut down thousands of accounts of data workers in African countries.",
+   "locator": "Mophat Okinyi inquiry"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K43",
+   "camp_id": "C5",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "a framework designed to turn hidden and precarious labor into a shared, politicized site for knowledge-making, public engagement, and tangible change.",
+   "locator": "landing page, introduction",
+   "comment": "Project landing page: blurbs describe hidden, precarious, low-paid data work in Kenya, Syria, Latin America and Europe ('meager wages', 'widespread exploitation'), but never state the industry's dependence on it, its scale or its concentration in the Global South.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

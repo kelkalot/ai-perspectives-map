@@ -1,0 +1,37 @@
+{
+ "doc_id": "D_CHT_EO_PREEMPT",
+ "bibliographic": {
+  "title": "CHT's Response to President Trump's Executive Order on State AI Preemption",
+  "authors": "Center for Humane Technology",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "CHT (12 Dec 2025): the preemption order leaves an accountability vacuum because it offers no national framework; states must keep regulating",
+ "key_findings": [
+  {
+   "finding": "Order threatens public safety and creates a vacuum without a national framework",
+   "quote": "since it does not provide a ready-to-enact national framework to replace state AI legislation, the Executive Order would create a vacuum for accountability around this risky, already-damaging new technology.",
+   "locator": "para 1"
+  },
+  {
+   "finding": "States must keep their authority while federal standards are developed",
+   "quote": "While federal policymakers develop national standards around AI, the White House must not interfere with states’ abilities to protect their constituents as they see fit.",
+   "locator": "para 6"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K23",
+   "camp_id": "C17",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "While federal policymakers develop national standards around AI, the White House must not interfere with states’ abilities to protect their constituents as they see fit.",
+   "locator": "Substack post, Dec 12, 2025",
+   "comment": "CHT opposes the December 2025 preemption order and defends state AI legislation.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-a"
+}

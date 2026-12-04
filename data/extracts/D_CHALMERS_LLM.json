@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_CHALMERS_LLM",
+ "bibliographic": {
+  "title": "Could a Large Language Model be Conscious?",
+  "authors": "Chalmers",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Under 10% credence for current LLM consciousness; 25% or more for conscious LLM+ systems within a decade.",
+ "key_findings": [
+  {
+   "finding": "Low credence for current LLMs",
+   "quote": "Taking all that into account might leave us with confidence somewhere under 10 percent in current LLM consciousness.",
+   "locator": "PDF p. 14"
+  },
+  {
+   "finding": "Significant credence within a decade",
+   "quote": "Those figures together would leave us with a credence of 25 percent or more.",
+   "locator": "PDF p. 15"
+  },
+  {
+   "finding": "Conclusion on the decade horizon",
+   "quote": "it’s reasonable to have a significant credence that we’ll have conscious LLM+s within a decade.",
+   "locator": "PDF p. 15"
+  },
+  {
+   "finding": "Rejects sensory grounding as a requirement for understanding (contra Bender & Koller)",
+   "quote": "I’m somewhat skeptical that senses and embodiment are required for consciousness and for understanding.",
+   "locator": "PDF p. 8"
+  },
+  {
+   "finding": "Evidence for world models in LLMs",
+   "quote": "interpretability research gives at least some evidence of robust world models.",
+   "locator": "PDF p. 10"
+  },
+  {
+   "finding": "Philosophers' 2020 survey baseline",
+   "quote": "around 3% accepted or leaned toward the view that current AI systems are conscious, with 82% rejecting or leaning against the view and 10% neutral.",
+   "locator": "PDF p. 15, note"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K37",
+   "camp_id": "C14",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Those figures together would leave us with a credence of 25 percent or more. Again, you shouldn't take the exact numbers too seriously, but this reasoning suggests that on mainstream assumptions, it's reasonable to have a significant credence that we'll have conscious LLM+s within a decade.",
+   "locator": "Sec. 4, p. 15",
+   "comment": "25% or more for conscious LLM+ within a decade, as the note says; current LLMs under 10%.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-welfare"
+}

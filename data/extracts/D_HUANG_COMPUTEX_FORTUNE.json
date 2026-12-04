@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_HUANG_COMPUTEX_FORTUNE",
+ "bibliographic": {
+  "title": "Jensen Huang blasts U.S. curbs on the sale of Nvidia chips to China: 'Export control was a failure' (Fortune report of Computex remarks)",
+  "authors": "Stuart Dyos (Fortune)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Huang at Computex (21 May 2025): controls spurred Chinese firms, 'the export control was a failure'; NVIDIA's China share fell from 95% to 50%; China has 50% of the world's AI researchers.",
+ "key_findings": [
+  {
+   "finding": "Export controls failed and spurred Chinese development",
+   "quote": "“The local companies are very, very talented and very determined, and the export control gave them the spirit, the energy, and the government support to accelerate their development,” Huang told the media during the Computex show in Taipei. “I think, all in all, the export control was a failure,” he said.",
+   "locator": "body"
+  },
+  {
+   "finding": "China will use its own chips",
+   "quote": "“AI researchers are still doing AI research in China. If they don’t have enough Nvidia, they will use their own,” Huang added.",
+   "locator": "body"
+  },
+  {
+   "finding": "Market share 95% to 50%",
+   "quote": "According to Huang, when former President Joe Biden took office, the chipmaker held a 95% share of the market. In the years since, it has declined to 50%.",
+   "locator": "body"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-b"
+}

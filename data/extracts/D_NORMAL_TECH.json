@@ -1,0 +1,241 @@
+{
+ "doc_id": "D_NORMAL_TECH",
+ "bibliographic": {
+  "title": "AI as Normal Technology",
+  "authors": "Arvind Narayanan, Sayash Kapoor",
+  "date": "Apr. 14, 2025",
+  "venue": "Knight First Amendment Institute, essay 25-09 ('Cite as: Arvind Narayanan and Sayash Kapoor, AI as Normal Technology, 25-09 Knight First Amend. Inst. (Apr. 14, 2025)'); part of its 'Artificial Intelligence and Democratic Freedoms' project",
+  "notes": "The publisher is the Knight First Amendment Institute (essay 25-09, Apr. 14, 2025); the essay was written for its workshop on AI and democratic freedoms. The printed affiliations are: Narayanan, professor of computer science at Princeton; Kapoor, PhD candidate at Princeton CITP, also Mozilla and Princeton Center for Human Values. The essay has no abstract; it says it states 'a worldview rather than defending a proposition'. It never mentions AI 2027 (published shortly before), although it opposes the superintelligence view in general."
+ },
+ "abstract": "SUMMARY: An essay stating a worldview in which AI is 'normal technology', a general-purpose technology like electricity or the internet, rather than a potentially superintelligent separate species. Part I argues that transformative economic and societal impacts will take decades because invention, application development and diffusion move at different speeds, and that benchmarks overstate real-world utility. Part II argues that 'superintelligence' is incoherent as usually conceptualized and that human work will increasingly consist of controlling and specifying AI. Part III treats accidents, arms races, misuse and misalignment as manageable mainly through downstream defenses and existing institutions, calls catastrophic misalignment the most speculative risk, and stresses systemic risks such as inequality and concentration of power. Part IV recommends reducing uncertainty and building resilience as policy goals and rejects nonproliferation.",
+ "key_findings": [
+  {
+   "finding": "Central prediction: transformative economic and societal impacts will unfold over decades.",
+   "quote": "In Part I, we explain why we think that transformative economic and societal impacts will be slow (on the timescale of decades)",
+   "locator": "Introduction"
+  },
+  {
+   "finding": "Citing an NBER adoption study, 40% of US adults used generative AI in August 2024, but this was only 0.5%-3.5% of work hours and a 0.125-0.875 point labor productivity increase.",
+   "quote": "But, because most people used it infrequently, this only translated to 0.5%-3.5% of work hours (and a 0.125-0.875 percentage point increase in labor productivity).",
+   "locator": "Part I: Diffusion is limited by the speed of human, organizational, and institutional change"
+  },
+  {
+   "finding": "In about 50 high-stakes predictive-optimization applications, decades-old statistical methods dominate: diffusion lags innovation by decades.",
+   "quote": "In other words, in this broad set of domains, AI diffusion lags decades behind innovation.",
+   "locator": "Part I: AI diffusion in safety-critical areas is slow"
+  },
+  {
+   "finding": "Epic's sepsis model, despite good internal validation, missed two thirds of sepsis cases in hospitals.",
+   "quote": "missing two thirds of sepsis cases and overwhelming physicians with false alerts",
+   "locator": "Part I: AI diffusion in safety-critical areas is slow"
+  },
+  {
+   "finding": "A recurring capability-reliability gap is a major barrier to useful AI agents.",
+   "quote": "This “capability-reliability gap” shows up over and over. It has been a major barrier to building useful AI “agents” that can automate real-world tasks.",
+   "locator": "Part I: The External world puts a speed limit on AI innovation"
+  },
+  {
+   "finding": "Reliance on capability benchmarks leads the AI community to overestimate real-world impact.",
+   "quote": "By focusing heavily on capability benchmarks to inform our understanding of AI progress, the AI community consistently overestimates the real-world impact of the technology.",
+   "locator": "Part I: Benchmarks do not measure real-world utility"
+  },
+  {
+   "finding": "Forecasters' 95% probability of 'human-machine intelligence parity' by 2040 reflects an exam-based definition with little construct validity.",
+   "quote": "it is not surprising that forecasters predict a 95% chance of achieving “human-machine intelligence parity” by 2040.",
+   "locator": "Part I: Benchmarks do not measure real-world utility"
+  },
+  {
+   "finding": "The authors consider superintelligent AI incoherent as usually conceptualized.",
+   "quote": "but not “superintelligent” AI, which we view as incoherent as usually conceptualized",
+   "locator": "Introduction"
+  },
+  {
+   "finding": "Testable prediction: AI will not meaningfully beat trained humans at forecasting geopolitical events (and, likewise, at persuading people against their self-interest).",
+   "quote": "We predict that AI will not be able to meaningfully outperform trained humans (particularly teams of humans and especially if augmented with simple automated tools) at forecasting geopolitical events (say elections).",
+   "locator": "Part II: Games provide misleading intuitions about the possibility of superintelligence"
+  },
+  {
+   "finding": "Model alignment cannot prevent misuse; defenses must sit downstream of models.",
+   "quote": "We argue that this limitation is inherent and is unlikely to be fixable; the primary defenses against misuse must thus reside elsewhere.",
+   "locator": "Part III: The primary defenses against misuse must be located downstream of models"
+  },
+  {
+   "finding": "Catastrophic misalignment is judged the most speculative of the risks discussed.",
+   "quote": "In the view of AI as normal technology, catastrophic misalignment is (by far) the most speculative of the risks that we discuss.",
+   "locator": "Part III: Catastrophic misalignment is a speculative risk"
+  },
+  {
+   "finding": "Policy: resilience over nonproliferation.",
+   "quote": "Policymakers should reject nonproliferation, which violates the principles we outline, and decreases resilience.",
+   "locator": "Part IV: Policy"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K01",
+   "camp_id": "C2",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "It is true that technical advances in AI have been rapid, but the picture is much less clear when we differentiate AI methods from applications.",
+   "locator": "Part I: The External world puts a speed limit on AI innovation",
+   "comment": "The essay does not discuss METR, task time horizons, or any exponential or doubling trend in capability (its only 'doubling' is the arXiv paper count, 'a doubling time under two years'). It concedes rapid methods progress in general (also: 'If we accept that capabilities are likely to increase indefinitely (we do)') and argues diffusion is what matters. That is a generic qualification, not evidence on the time-horizon claim."
+  },
+  {
+   "claim_id": "K02",
+   "camp_id": "C2",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Our argument for the slowness of AI impact is based on the innovation-diffusion feedback loop, and is applicable even if progress in AI methods can be arbitrarily sped up.",
+   "locator": "Part I: Speed limits to progress in AI methods",
+   "comment": "Matches the note. The essay takes no position on the trend through 2030 or on compute, data and power, and it also lists possible speed limits on methods progress itself (herding, 'ossification of canon', hardware and cost limits)."
+  },
+  {
+   "claim_id": "K04",
+   "camp_id": "C2",
+   "current_stance": "disputes",
+   "verdict": "partly",
+   "quote": "Another example is the gap between self-contained coding problems at which AI demonstrably excels, and real-world software engineering in which its impact is hard to measure but appears to be modest.",
+   "locator": "Part I: Benchmarks do not measure real-world utility",
+   "comment": "The essay disputes that benchmark gains (coding included) translate into real-world work (construct validity), but it does not address whether coding/ML gains transfer to other domains. 'Kang' does not appear in this essay; that part of the note comes from D_MITTR_GRAPH."
+  },
+  {
+   "claim_id": "K06",
+   "camp_id": "C2",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "But, because most people used it infrequently, this only translated to 0.5%-3.5% of work hours (and a 0.125-0.875 percentage point increase in labor productivity).",
+   "locator": "Part I: Diffusion is limited by the speed of human, organizational, and institutional change",
+   "comment": "Numbers are from a cited study (footnote 13: Bick, Blandin and Deming 2024, NBER) of August 2024 adoption. The essay also predicts productivity gains will take decades (electrification: 'nearly 40 years'). 'Over several years' in K06 is not in the essay."
+  },
+  {
+   "claim_id": "K07",
+   "camp_id": "C2",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "a small number of occupations such as copywriters and translators have seen substantial job losses",
+   "locator": "Part I: Benchmarks do not measure real-world utility",
+   "comment": "The essay does not mention entry-level hiring or young workers at all. The closest is this parenthetical on occupation-specific job losses, next to its point that uplift is 'typically modest and is more about augmentation than substitution'. The note 'consistent with gradual diffusion' is the seed's inference."
+  },
+  {
+   "claim_id": "K08",
+   "camp_id": "C2",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "In Part I, we explain why we think that transformative economic and societal impacts will be slow (on the timescale of decades)",
+   "locator": "Introduction",
+   "comment": "Disputes clearly (also: 'we reject “fast takeoff” scenarios'). The essay never calls superintelligence a 'category error': its only use of the phrase is about regulators classifying domains such as hiring as 'high-risk'. Its own words are that superintelligent AI is 'incoherent as usually conceptualized' and that the intelligence-spectrum picture has 'conceptual and logical flaws'."
+  },
+  {
+   "claim_id": "K11",
+   "camp_id": "C2",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "But, in the normal technology view, deception is a mere engineering problem, albeit an important one, to be addressed during development and throughout deployment.",
+   "locator": "Part III: Catastrophic misalignment is a speculative risk",
+   "comment": "The behaviour is acknowledged in hedged form: 'Some level of deceptive phenomena has already been observed in leading AI models' (footnote 73: Greenblatt et al. 2024, alignment faking). It discusses 'deceptive alignment', not 'scheming', and cites no incidents."
+  },
+  {
+   "claim_id": "K12",
+   "camp_id": "C2",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "In the view of AI as normal technology, catastrophic misalignment is (by far) the most speculative of the risks that we discuss.",
+   "locator": "Part III: Catastrophic misalignment is a speculative risk",
+   "comment": "Also: institutional controls 'create multiple layers of protection against catastrophic misalignment', and resilience is 'the overarching approach to catastrophic risks'. The essay does not call such risks zero (e.g. 'The risk of bioweapons is real', but not an AI-specific risk) and gives no 'this decade' timeframe."
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C2",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "If AI is normal technology, these risks become far more important than the catastrophic ones discussed above.",
+   "locator": "Part III: History suggests normal AI may introduce many kinds of systemic risks",
+   "comment": "'These risks' are the systemic risks listed just before: bias and discrimination, job losses in specific occupations, worsening labor conditions, inequality, concentration of power, erosion of social trust, information pollution, decline of the free press, democratic backsliding, mass surveillance, authoritarianism. Environmental harm is not in the list."
+  },
+  {
+   "claim_id": "K29",
+   "camp_id": "C2",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Sudden improvements in AI methods are certainly possible but do not directly translate to economic impacts, which require innovation (in the sense of application development) and diffusion.",
+   "locator": "Part I, 'Economic impacts are likely to be gradual'",
+   "comment": "Also: diffusion 'is inherently limited by the speed at which not only individuals, but also organizations and institutions, can adapt', with the electrification example; the row note ('joint statement') describes the Common Ground essay, not this document.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K40",
+   "camp_id": "C2",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "These include developing early warning systems, developing defenses against identified AI risks, incentivizing defenders (such as software developers in the context of cyberattacks) to adopt AI, legal protections for researchers, adverse event reporting requirements, and whistleblower protections.",
+   "locator": "Part IV, resilience interventions",
+   "comment": "Lists 'adverse event reporting requirements' among interventions without naming frontier developers, a public authority or a deadline; the extension to near misses such as the OpenAI-Hugging Face case is not in this April 2025 essay.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K46",
+   "camp_id": "C2",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "This is related to one definition of artificial general intelligence (AGI)-a unified system that is capable of performing all economically valuable tasks. According to the normal technology view, such sudden economic impacts are implausible.",
+   "locator": "Part I, 'Economic impacts are likely to be gradual'",
+   "comment": "States only the sceptical half (sudden economic impacts from AGI implausible, impacts over decades), no growth figure; the 'gradual, year-on-year' and 'if strong AGI is developed ... not normal at all' wording in the note comes from the Common Ground essay.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K36",
+   "camp_id": "C2",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "But, in the normal technology view, deception is a mere engineering problem, albeit an important one, to be addressed during development and throughout deployment.",
+   "locator": "Part III, 'Catastrophic misalignment is a speculative risk'",
+   "comment": "States the rejection half of the row: superintelligence 'incoherent as usually conceptualized', skepticism of model alignment, defences located downstream; it does not itself concede that alignment is unsolved (that half comes from D_COMMON_GROUND and D_NT_LOSS_CONTROL).",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [
+  {
+   "claim_id": "K03",
+   "camp_id": "C2",
+   "stance": "supports",
+   "quote": "This “capability-reliability gap” shows up over and over. It has been a major barrier to building useful AI “agents” that can automate real-world tasks.",
+   "locator": "Part I: The External world puts a speed limit on AI innovation",
+   "comment": "States the reliability-lags-capability point qualitatively, without the 80%/50% horizon numbers."
+  },
+  {
+   "claim_id": "K05",
+   "camp_id": "C2",
+   "stance": "qualifies",
+   "quote": "AI benchmarks are useful for measuring progress in methods; unfortunately, they have often been misunderstood as measuring progress in applications, and this confusion has been a driver of much hype about imminent economic transformation.",
+   "locator": "Part I: Benchmarks do not measure real-world utility",
+   "comment": "Construct-validity argument: benchmarks are meaningful for methods, not for real-world utility."
+  },
+  {
+   "claim_id": "K14",
+   "camp_id": "C2",
+   "stance": "disputes",
+   "quote": "Marchant and Stevens argued (and we agree) that ex ante approaches are poorly suited to AI because of the difficulty of ascertaining risks in advance of deployment.",
+   "locator": "Part IV: The case for resilience",
+   "comment": "Also: 'regulators’ emphasis on AI use over development is appropriate', and it is 'not clear that such decontextualized capability evaluations have any safety implications, yet they are typically misinterpreted as if they do'. It does back transparency requirements, auditing and adverse event reporting, so the dispute is with gating model release on capability evaluations, not with evaluation as such."
+  },
+  {
+   "claim_id": "K15",
+   "camp_id": "C2",
+   "stance": "supports",
+   "quote": "Resilience-promoting interventions that will help if AI is normal technology but which might make it harder to control a potential superintelligent AI , such as promoting competition, including through open model releases",
+   "locator": "Part IV: The case for resilience",
+   "comment": "Recommends policymakers 'cautiously pursue' these, and rejects nonproliferation, which it defines to include 'prohibiting open-weight AI models'. Support is explicit but hedged ('cautiously', 'readiness to change course')."
+  }
+ ],
+ "funding_ack": "",
+ "author_affiliations": [
+  {
+   "name": "Arvind Narayanan",
+   "affiliation": "professor of computer science at Princeton University and was the Knight Institute visiting senior research scientist, 2022-2023"
+  },
+  {
+   "name": "Sayash Kapoor",
+   "affiliation": "Senior Fellow at Mozilla, a Laurance S. Rockefeller Fellow in the Princeton University Center for Human Values, and a computer science Ph.D. candidate at Princeton University’s Center for Information Technology Policy"
+  }
+ ]
+}

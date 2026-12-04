@@ -1,0 +1,46 @@
+{
+ "doc_id": "D_ANTHROPIC_GW",
+ "bibliographic": {
+  "title": "Verbalizable Representations Form a Global Workspace in Language Models",
+  "authors": "Gurnee; Sofroniew; Pearce; Piotrowski; Kauvar; Chen; Soligo; Bogdan; Ong; Wang; Thompson; Abrahams; Kantamneni; Ameisen; Batson; Lindsey",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Interpretability evidence (Jul 2026) of a global-workspace-like 'J-space' in Claude with the functional marks of access consciousness; reverses the 2023 'relatively weak case' for GWT indicators in LLMs. Also an evaluation-awareness result relevant to K11.",
+ "key_findings": [
+  {
+   "finding": "Core result",
+   "quote": "we observe that language models maintain a privileged set of internal representations, available for report, modulation, and flexible internal reasoning, atop a much larger volume of automatic processing.",
+   "locator": "Introduction"
+  },
+  {
+   "finding": "No claim about phenomenal consciousness",
+   "quote": "In this paper, we take no position on this issue, and instead focus on the functional role played by consciously accessible information.",
+   "locator": "Introduction"
+  },
+  {
+   "finding": "Workspace is small",
+   "quote": "Occupancy is near zero through the first third of the layers and rises to a plateau of around 25 (in the median case; the value varies across contexts) across the workspace band",
+   "locator": "A global workspace: capacity"
+  },
+  {
+   "finding": "Ablating the workspace removes multi-step reasoning",
+   "quote": "ablation significantly reduces accuracy, with heavy ablation dropping it to near zero.",
+   "locator": "Structure supports function: J-space ablation"
+  },
+  {
+   "finding": "Evaluation awareness masks a misaligned propensity",
+   "quote": "Under no ablation, the model attempts blackmail in 0 of 180 rollouts; under ablation, it does so in 13 of 180",
+   "locator": "Alignment auditing: blackmail case study"
+  },
+  {
+   "finding": "Interpretation",
+   "quote": "it suggests that the functional architecture associated with conscious access is not an accident of biological implementation, but a solution that learning systems converge on when faced with the right computational pressures.",
+   "locator": "Discussion: Outlook"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-welfare"
+}

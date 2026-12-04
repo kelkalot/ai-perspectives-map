@@ -1,0 +1,52 @@
+{
+ "doc_id": "D_EO14409",
+ "bibliographic": {
+  "title": "Executive Order 14409: Promoting Advanced Artificial Intelligence Innovation and Security",
+  "authors": "Trump White House",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "June 2026 order: voluntary 30-day pre-release government access to \"covered frontier models\" set by an NSA classified cyber benchmark; explicitly no licensing or preclearance",
+ "key_findings": [
+  {
+   "finding": "Anti-regulation premise",
+   "quote": "we refuse to stifle this innovation with overly burdensome regulation",
+   "locator": "Sec. 1; 91 FR 34565"
+  },
+  {
+   "finding": "NSA-led classified benchmark defines covered models",
+   "quote": "develop and maintain a classified benchmarking process to assess the advanced cyber capabilities of AI models and determine the threshold at which an AI model should be designated a ‘‘covered frontier model’’",
+   "locator": "Sec. 3(a); 91 FR 34566"
+  },
+  {
+   "finding": "Voluntary 30-day pre-release access",
+   "quote": "provide the Federal Government with access to covered frontier models, subject to appropriate confidentiality, cybersecurity, insider-risk, and intellectual-property protection, use, and nondisclosure requirements, for a period of up to 30 days before they plan to release such models to other trusted partners",
+   "locator": "Sec. 3(b)(ii); 91 FR 34566"
+  },
+  {
+   "finding": "No gating",
+   "quote": "Nothing in this section shall be construed to authorize the creation of a mandatory governmental licensing, preclearance, or permitting requirement for the development, publication, release, or distribution of new AI models, including frontier models.",
+   "locator": "Sec. 3(c); 91 FR 34566"
+  },
+  {
+   "finding": "Criminal enforcement against AI-agent intrusions",
+   "quote": "employing AI agents to unlawfully access data or information that is subsequently used for a criminal or unlawful purpose",
+   "locator": "Sec. 4; 91 FR 34566"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K41",
+   "camp_id": "C10",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "develop and maintain a classified benchmarking process to assess the advanced cyber capabilities of AI models and determine the threshold at which an AI model should be designated a ''covered frontier model''",
+   "locator": "Sec. 3(a), p. 2",
+   "comment": "Uses a capability benchmark rather than compute to designate covered models; it does not discuss compute thresholds. Sec. 3(c) also rules out mandatory licensing or preclearance.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-natsec"
+}

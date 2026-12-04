@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_CASADO_EVIDENCE",
+ "bibliographic": {
+  "title": "Base AI Policy on Evidence, Not Existential Angst",
+  "authors": "Casado",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "The 'marginal risk' test: no new AI regime until risks beyond existing computer systems are shown; 'AI appears to be tremendously safe'",
+ "key_findings": [
+  {
+   "finding": "Proposes the marginal-risk standard",
+   "quote": "there actually is a reasonable policy position the United States can take: to focus on marginal risk and apply our regulatory energy there.",
+   "locator": "intro"
+  },
+  {
+   "finding": "No departure from existing regulation until marginal risk is understood",
+   "quote": "We should only depart from the existing regulatory regime, and carve new ground, once we understand the marginal risks of AI relative to existing computer systems.",
+   "locator": "AI policy based on reality"
+  },
+  {
+   "finding": "Marginal risks still hypothetical",
+   "quote": "Thus far, however, the discussion of marginal risks with AI is still very much based on research questions and hypotheticals.",
+   "locator": "AI policy based on reality"
+  },
+  {
+   "finding": "Past warnings (GPT-2) did not materialise",
+   "quote": "many decried OpenAI’s GPT-2 model as too dangerous to release, and yet we now have multiple models—many times more powerful—that have been in production for years with minimal effects on the threat landscape.",
+   "locator": "AI policy based on reality"
+  },
+  {
+   "finding": "AI judged safe so far",
+   "quote": "On the contrary, AI appears to be tremendously safe.",
+   "locator": "AI policy based on reality"
+  },
+  {
+   "finding": "Regulatory-capture concern",
+   "quote": "This can drown out legitimate concerns over AI policy overreach enabling regulatory capture and negatively affecting America’s economy, innovative spirit, and global competitiveness.",
+   "locator": "intro"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K12",
+   "camp_id": "C9",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "Thus far, however, the discussion of marginal risks with AI is still very much based on research questions and hypotheticals.",
+   "locator": "'AI policy based on reality'",
+   "comment": "Also 'AI appears to be tremendously safe'; existential-risk organisations described as one side of a 'proxy battle'.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-accel"
+}

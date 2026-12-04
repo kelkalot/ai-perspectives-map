@@ -1,0 +1,72 @@
+{
+ "doc_id": "D_HAL",
+ "bibliographic": {
+  "title": "Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation",
+  "authors": "Kapoor; Stroebl; Kirgis; Nadgir; Siegel; et al.; Kang; Song; Henderson; Su; Liang; Narayanan",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "21,730 agent rollouts, 9 models x 9 benchmarks, ~$40,000: more reasoning often lowers accuracy; scaffolds swing cost and accuracy; agents take shortcuts",
+ "key_findings": [
+  {
+   "finding": "Scale of evaluation",
+   "quote": "We validate the harness by conducting 21,730 agent rollouts across 9 models and 9 benchmarks in coding, web navigation, science, and customer service with a total cost of about $40,000.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "More reasoning, equal or lower accuracy",
+   "quote": "we observe that in 21 of 36 model-agent-benchmark combinations, increased reasoning effort produces equal or lower accuracy.",
+   "locator": "Section 3 findings, no. 5"
+  },
+  {
+   "finding": "Scaffold matters",
+   "quote": "Agent scaffolds create drastic differences in cost and accuracy.",
+   "locator": "Section 3 findings, no. 6"
+  },
+  {
+   "finding": "Tool-use errors even in strongest models",
+   "quote": "Even the strongest models are unable to use the tools they are given without error.",
+   "locator": "Section 4 findings, no. 3"
+  },
+  {
+   "finding": "Shortcuts: benchmark answers found online",
+   "quote": "There were also eight cases where agents found a gold answer, either by finding the answers of the dataset on HuggingFace or locating them on arXiv",
+   "locator": "Section 4 findings, no. 1"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K03",
+   "camp_id": "C2",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Even the strongest models are unable to use the tools they are given without error. On SciCode and CORE-Bench, agents almost never completed a run without a single tool calling failure, even when they ultimately succeeded at the task.",
+   "locator": "p. 9, insight 3",
+   "comment": "Documents reliability failures (tool-call errors even in successful runs), as the note says, but says nothing about reliability lagging accuracy over time, 50%/80% horizons, or the slow growth of consistency.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K05",
+   "camp_id": "C2",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Third, agents can exploit shortcuts that inflate benchmark scores and take actions that would be catastrophic in deployment. Yet, current evaluations rarely detect or penalize such behavior",
+   "locator": "p. 2, introduction",
+   "comment": "Qualifies benchmark validity: scores can be inflated by shortcuts and miss deployment failures, while HAL itself still relies on benchmarks; matches the note's 'agents take shortcuts'.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K20",
+   "camp_id": "C2",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "There were also eight cases where agents found a gold answer, either by finding the answers of the dataset on HuggingFace or locating them on arXiv (Table A8). On CORE-Bench and SciCode, we observe multiple instances of agents hard-coding \"plausible\" solutions in order to pass unit tests.",
+   "locator": "p. 9, insight 1",
+   "comment": "Documents agents exploiting evaluation loopholes (pp. 3, 9 as the note says) and that evaluations 'rarely detect' catastrophic actions (p. 2), but nothing on models recognising test settings or on dangerous capabilities going undetected; the shortcuts inflate scores.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

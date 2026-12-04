@@ -1,0 +1,62 @@
+{
+ "doc_id": "D_GOOGLE_OSTP_2025",
+ "bibliographic": {
+  "title": "Response to the NSF and OSTP Request for Information on the Development of an AI Action Plan (Google)",
+  "authors": "Google",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Google (13 Mar 2025) asks for federal legislation preempting state laws on frontier AI development, with AI applications handled under existing regulations",
+ "key_findings": [
+  {
+   "finding": "Asks for federal preemption of state laws on frontier models: a 'federal prerogative'",
+   "quote": "The Administration should ensure that the U.S. avoids a fragmented regulatory environment that would slow the development of AI, including by supporting federal preemption of state-level laws that affect frontier AI models. Such action is properly a federal prerogative and would ensure a unified national framework for frontier AI models focused on protecting national security while fostering an environment where American AI innovation can thrive.",
+   "locator": "p. 5"
+  },
+  {
+   "finding": "Heading of the recommendation",
+   "quote": "Support federal legislation that prevents a patchwork of laws at the state level, especially for frontier AI development.",
+   "locator": "p. 5"
+  },
+  {
+   "finding": "Applications to be governed risk-based under existing regulations; development to be preempted",
+   "quote": "advance a risk-based approach to AI applications based on existing regulations, and preempt a chaotic patchwork of state laws on frontier AI development.",
+   "locator": "pdf p. 2 (executive summary)"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K25",
+   "camp_id": "C7",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "These exceptions allow for the use of copyrighted, publicly available material for AI training without significantly impacting rightsholders and avoid often highly unpredictable, imbalanced, and lengthy negotiations with data holders during model development or scientific experimentation.",
+   "locator": "pdf p. 5",
+   "comment": "Google (Mar 2025 OSTP response): fair use and TDM exceptions should cover training; agrees with the row (OpenAI).",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K32",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Export controls can play an important role in supporting national security, but only if they are carefully crafted to support legitimate market access for U.S. businesses while targeting the most pertinent risks.",
+   "locator": "pdf p. 3",
+   "comment": "Google: conditional support; calls the AI Diffusion rule's impacts possibly 'counterproductive'. Differs from the row.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K23",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "including by supporting federal preemption of state-level laws that affect frontier AI models. Such action is properly a federal prerogative and would ensure a unified national framework for frontier AI models",
+   "locator": "p. 5, section 1.D(i) (also p. 2: 'preempt a chaotic patchwork of state laws on frontier AI development')",
+   "comment": "Google is the pro-preemption member of the split, as the note says.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-a"
+}

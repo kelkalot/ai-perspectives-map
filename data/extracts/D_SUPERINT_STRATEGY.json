@@ -1,0 +1,82 @@
+{
+ "doc_id": "D_SUPERINT_STRATEGY",
+ "bibliographic": {
+  "title": "Superintelligence Strategy: Expert Version",
+  "authors": "Dan Hendrycks; Eric Schmidt; Alexandr Wang",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "National-security x-risk doctrine (MAIM deterrence, nonproliferation, competitiveness) that explicitly rejects a moratorium: the main internal split with C8",
+ "key_findings": [
+  {
+   "finding": "MAIM",
+   "quote": "We introduce the concept of Mutual Assured AI Malfunction (MAIM): a deterrence regime resembling nuclear mutual assured destruction (MAD) where any state’s aggressive bid for unilateral AI dominance is met with preventive sabotage by rivals.",
+   "locator": "abstract"
+  },
+  {
+   "finding": "Rejects moratorium",
+   "quote": "renders the voluntary moratorium more an aspiration than a viable plan",
+   "locator": "§2 'Moratorium Strategy'"
+  },
+  {
+   "finding": "Open weights (K15)",
+   "quote": "it would be irresponsible to release the weights of AI models that are capable of creating weapons of mass destruction",
+   "locator": "FAQ 3, 'What should we do about open-weight AIs?'"
+  },
+  {
+   "finding": "Loss of control by a single actor",
+   "quote": "All it takes to cause a loss of control is for one individual to unleash a capable, unsafeguarded AI agent.",
+   "locator": "§3.3.2"
+  },
+  {
+   "finding": "Timelines framing",
+   "quote": "Superintelligence—AI vastly better than humans at nearly all cognitive tasks—is now anticipated by AI researchers.",
+   "locator": "abstract"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K31",
+   "camp_id": "C1",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "Similarly, in the context of AI, government involvement is necessary to thoroughly test AI safeguards, especially since much of the knowledge related to weapons of mass destruction is classified.",
+   "locator": "p. 25, 'Mandatory Government Safeguard Stress Testing'",
+   "comment": "Calls mandatory government safeguard testing necessary for WMD risks, narrower than the claim; it does not discuss unilateral lab commitments as such, and on licensing it says only that AI's pace 'could make traditional licensing more challenging' and proposes a liability framework instead ('Without Licensing'), softer than the note's 'reject licensing'.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K32",
+   "camp_id": "C1",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Export controls remain a sturdy backbone for curbing the spread of high-end AI chips, much as they do for dual-use inputs in the chemical or biological realm.",
+   "locator": "p. 21, §5.1.2",
+   "comment": "Backs export controls as a nonproliferation tool against rogue actors and smuggling, not as what preserves a lead over China; the 'decisive AI chip advantage' sentence (p. 28) ties the West's advantage to Taiwan's supply chain, not to controls.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K34",
+   "camp_id": "C1",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Superpower-Proof Information Security Is Implausible. We propose strengthening information security well enough to defend against well-resourced terrorist organizations and ideological insider threats, in contrast to defending against the world's most capable nation-states.",
+   "locator": "p. 22, §5.2",
+   "comment": "Matches the note (pdf p. 22); the text adds that closing espionage avenues at nation-state level 'could take years of extreme focus'.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K24",
+   "camp_id": "C1",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "Proponents of this strategy insist that the U.S. government impose no requirements-including testing for weaponization capabilities-on AI companies, lest it curtail innovation and allow China to win.",
+   "locator": "p. 14, §3 'Hands-off (YOLO) Strategy'",
+   "comment": "Hendrycks, Schmidt and Wang (CAIS) call this 'neither a credible nor a coherent strategy' and say a Manhattan Project bid for dominance risks escalation; this agrees with the row's 'disputes', but they also reject a voluntary moratorium as unworkable, so they do not endorse slowing either.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-xrisk"
+}

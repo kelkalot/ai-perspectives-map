@@ -1,0 +1,87 @@
+{
+ "doc_id": "D_MIRI_TREATY",
+ "bibliographic": {
+  "title": "An International Agreement to Prevent the Premature Creation of Artificial Superintelligence",
+  "authors": "Aaron Scher; David Abecassis; Peter Barnett; Brian Abeyta",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Draft treaty: US-China-led coalition, training above 10^24 FLOP prohibited, 10^22-10^24 monitored, chip tracking, research restrictions; halt 'potentially decades'",
+ "key_findings": [
+  {
+   "finding": "What the agreement does",
+   "quote": "The agreement halts dangerous AI capabilities advancement while preserving access to current, safe AI applications.",
+   "locator": "abstract, p. 1"
+  },
+  {
+   "finding": "Halt length",
+   "quote": "postpone the development of ASI until proper mitigation efforts are developed and implemented (i.e., potentially decades)",
+   "locator": "§1, p. 1"
+  },
+  {
+   "finding": "Only acceptable solution",
+   "quote": "We think the only acceptable solution is to prevent the creation of ASI until catastrophic risks are mitigated.",
+   "locator": "§3, p. 3"
+  },
+  {
+   "finding": "Existing misbehaviour as evidence (K11)",
+   "quote": "demonstrate that today’s training methods do not produce robustly aligned agents that could be trusted not to disempower humanity if they had the capacity",
+   "locator": "§2, p. 3"
+  },
+  {
+   "finding": "Chip-concentration cap; thresholds are 10^24 FLOP (prohibited) and 10^22 FLOP (monitored), shown as superscripts in the PDF",
+   "quote": "the coalition prohibits large concentrations of chips (i.e., greater than 16 H100-equivalents; 16 H100s cost approximately $500,000 USD in 2025) outside of monitored facilities",
+   "locator": "§4, p. 6"
+  },
+  {
+   "finding": "Why not rely on evaluations to pause later (K14)",
+   "quote": "The field of AI lacks reliable methods to predict when AI systems will develop dangerous capabilities.",
+   "locator": "§5, p. 7"
+  },
+  {
+   "finding": "Rejects reliance on AI control (Redwood) for automated alignment",
+   "quote": "Each of these conditions seems prima facie unlikely, and it seems difficult to obtain justifiable confidence in at least one of them working.",
+   "locator": "§5, p. 9"
+  },
+  {
+   "finding": "Accepts the cost of ceding the US lead (K24)",
+   "quote": "Despite these downsides, we believe this agreement is worth pursuing because the alternative of racing towards ASI poses even greater risks.",
+   "locator": "§1, p. 2"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K02",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "The field has seen enormous progress in just five years—from AIs that couldn't hold a conversation to \"reasoning models\" that solve hard exam questions [36] and that some major tech companies claim write a substantial fraction of their code [28, 68]. Another few years of such progress might well push capabilities well beyond human level in all or nearly all domains.",
+   "locator": "§2, p. 3",
+   "comment": "Conditional ('might well'); MIRI does not say compute, data or power allow the trend to continue to 2030; the '100-1000x' in the note is from D_MANAGING_RISKS.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C8",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "But while the above risks may lead to unprecedented catastrophes, humanity can probably survive them. A greater and more irreversible risk stems from AI systems that don't remain passive tools, but instead become capable enough to permanently disempower humanity.",
+   "locator": "§2, p. 2",
+   "comment": "MIRI's half of the split; the 'survivable' risks listed are future tool risks (economic destabilisation, war, misuse, surveillance), not present harms as such.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K41",
+   "camp_id": "C8",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "AI training runs above the Strict Threshold (i.e., 1024 FLOP) are prohibited. Training runs below this threshold but above the Monitored Threshold (i.e., 1022 FLOP) must be approved and monitored by coalition authorities.",
+   "locator": "§4, p. 5",
+   "comment": "10^24 and 10^22 as in the note (superscripts flattened in the archive); p. 8 lowers thresholds for algorithmic progress.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-xrisk"
+}

@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_AJJ",
+ "bibliographic": {
+  "title": "Artificial Intelligence and Economic Growth",
+  "authors": "Aghion; B. Jones; C. Jones",
+  "date": "2017",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Theoretical root of C13: task-based model where AI automation can drive growth explosions, but Baumol-style bottlenecks can hold growth down; published in Agrawal, Gans & Goldfarb (eds), The Economics of AI, 2019",
+ "key_findings": [
+  {
+   "finding": "AI modelled as the latest form of automation",
+   "quote": "We model A.I. as the latest form of automation, a broader process dating back more than 200 years.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Baumol bottleneck theme (the root of Jones's later 'weak links')",
+   "quote": "One theme that emerges is based on Baumol’s “cost disease” insight: growth may be constrained not by what we are good at but rather by what is essential and yet hard to improve.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Singularity question posed",
+   "quote": "In extreme versions, some observers have argued that A.I. can become rapidly self-improving, leading to “singularities” that feature unbounded machine intelligence and/or unbounded economic growth in finite time (Good (1965), Vinge (1993), Kurzweil (2005)).",
+   "locator": "Section 1 (PDF p. 3)"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

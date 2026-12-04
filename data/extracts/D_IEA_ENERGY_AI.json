@@ -1,0 +1,46 @@
+{
+ "doc_id": "D_IEA_ENERGY_AI",
+ "bibliographic": {
+  "title": "Energy and AI (World Energy Outlook Special Report)",
+  "authors": "International Energy Agency",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Data-centre electricity 415 TWh (2024) to ~945 TWh by 2030 in the Base Case; AI the main driver",
+ "key_findings": [
+  {
+   "finding": "Baseline 2024",
+   "quote": "Data centres accounted for around 1.5% of the world’s electricity consumption in 2024, or 415 terawatt-hours (TWh).",
+   "locator": "PDF p. 14; Executive summary"
+  },
+  {
+   "finding": "Doubling by 2030",
+   "quote": "Data centre electricity consumption is set to more than double to around 945 TWh by 2030. This is slightly more than Japan’s total electricity consumption today.",
+   "locator": "PDF p. 14; Executive summary"
+  },
+  {
+   "finding": "AI is the driver",
+   "quote": "AI is the most important driver of this growth, alongside growing demand for other digital services.",
+   "locator": "PDF p. 14; Executive summary"
+  },
+  {
+   "finding": "Share of global growth",
+   "quote": "Data centres still account for less than 10% of the growth in global electricity consumption to 2030.",
+   "locator": "PDF p. 49; ch. 2 summary"
+  },
+  {
+   "finding": "Emissions",
+   "quote": "CO2 emissions from electricity generation for data centres peak at around 320 Mt CO2 by 2030, before entering a shallow decline to around 300 Mt CO2 by 2035.",
+   "locator": "PDF p. 87; ch. 2"
+  },
+  {
+   "finding": "Accelerated servers",
+   "quote": "The total capacity of accelerated servers grows by almost five times, compared to an increase of 1.8 times for conventional servers.",
+   "locator": "PDF p. 62; ch. 2"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

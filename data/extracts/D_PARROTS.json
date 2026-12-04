@@ -1,0 +1,148 @@
+{
+ "doc_id": "D_PARROTS",
+ "bibliographic": {
+  "title": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?",
+  "authors": "Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, Shmargaret Shmitchell",
+  "date": "March 3–10, 2021 (FAccT ’21)",
+  "venue": "Conference on Fairness, Accountability, and Transparency (FAccT ’21), Virtual Event, Canada; ACM, pp. 610-623; doi 10.1145/3442188.3445922",
+  "notes": "The paper prints the author name 'Shmargaret Shmitchell' (affiliation 'The Aether'). The acknowledgments say 'This paper represents the work of seven authors, but some were required by their employer to remove their names.' The printed affiliations are University of Washington for Bender and McMillan-Major and 'Black in AI' for Gebru. The paper is a critique of scaling language models: environmental cost, unfathomable training data, form without meaning."
+ },
+ "abstract": "The past 3 years of work in NLP have been characterized by the development and deployment of ever larger language models, especially for English. BERT, its variants, GPT-2/3, and others, most recently Switch-C, have pushed the boundaries of the possible both through architectural innovations and through sheer size. Using these pretrained models and the methodology of fine-tuning them for specific tasks, researchers have extended the state of the art on a wide array of tasks as measured by leaderboards on specific benchmarks for English. In this paper, we take a step back and ask: How big is too big? What are the possible risks associated with this technology and what paths are available for mitigating those risks? We provide recommendations including weighing the environmental and financial costs first, investing resources into curating and carefully documenting datasets rather than ingesting everything on the web, carrying out pre-development exercises evaluating how the planned approach fits into research and development goals and supports stakeholder values, and encouraging research directions beyond ever larger language models.",
+ "key_findings": [
+  {
+   "finding": "By early 2021 GPT-3, GShard and Switch-C had pushed language models to 175B, 600B and 1.6T parameters.",
+   "quote": "OpenAI’s GPT-3 [25] and Google’s GShard [73] and Switch-C [43] have increased the definition of large LM by orders of magnitude in terms of parameters at 175B, 600B, and 1.6T parameters, respectively.",
+   "locator": "2 Background"
+  },
+  {
+   "finding": "Citing Strubell et al., training one Transformer (big) model with neural architecture search was estimated to emit 284 t of CO2, against about 5 t per person per year.",
+   "quote": "the authors trained a Transformer (big) model [136] with neural architecture search and estimated that the training procedure emitted 284t of 𝐶𝑂 2 .",
+   "locator": "3 Environmental and Financial Cost"
+  },
+  {
+   "finding": "A 0.1 BLEU gain on English-German translation via neural architecture search was estimated to cost $150,000 in compute plus the emissions.",
+   "quote": "they estimate that an increase in 0.1 BLEU score using neural architecture search for English to German translation results in an increase of $150,000 compute cost in addition to the carbon emissions.",
+   "locator": "3 Environmental and Financial Cost"
+  },
+  {
+   "finding": "Compute used to train the largest deep learning models rose 300,000x in six years, far faster than Moore's Law.",
+   "quote": "the amount of compute used to train the largest deep learning models (for NLP and other applications) has increased 300,000x in 6 years, increasing at a far higher pace than Moore’s Law.",
+   "locator": "3 Environmental and Financial Cost"
+  },
+  {
+   "finding": "The authors put environmental cost first among the considerations for models at this scale.",
+   "quote": "At the scale we are discussing (outlined in §2), the first consideration should be the environmental cost.",
+   "locator": "1 Introduction"
+  },
+  {
+   "finding": "Web training data over-represents some groups: 67% of US Reddit users are men and 64% are aged 18-29, and only 8.8-15% of Wikipedians are women or girls.",
+   "quote": "Pew Internet Research’s 2016 survey reveals 67% of Reddit users in the United States are men, and 64% between ages 18 and 29.13 Similarly, recent surveys of Wikipedians find that only 8.8–15% are women or girls [9].",
+   "locator": "4.1 Size Doesn't Guarantee Diversity"
+  },
+  {
+   "finding": "GPT-2's training data included 272K documents from unreliable news sites and 63K from banned subreddits.",
+   "quote": "Their investigation of GPT2’s training data17 also finds 272K documents from unreliable news sites and 63K from banned subreddits.",
+   "locator": "4.3 Encoding Bias"
+  },
+  {
+   "finding": "Large uncurated web datasets encode hegemonic viewpoints; treating them as representative of humanity entrenches power imbalances.",
+   "quote": "In accepting large amounts of web text as ‘representative’ of ‘all’ of humanity we risk perpetuating dominant viewpoints, increasing power imbalances, and further reifying inequality.",
+   "locator": "4.1 Size Doesn't Guarantee Diversity"
+  },
+  {
+   "finding": "The authors recommend budgeting for documentation and collecting only as much data as can be documented, to avoid 'documentation debt'.",
+   "quote": "documentation as part of the planned costs of dataset creation, and only collect as much data as can be thoroughly documented within that budget.",
+   "locator": "4.4 Curation, Documentation & Accountability"
+  },
+  {
+   "finding": "Language models do not perform natural language understanding; they succeed only on tasks solvable by manipulating linguistic form.",
+   "quote": "LMs are not performing natural language understanding (NLU), and only have success in tasks that can be approached by manipulating linguistic form [14].",
+   "locator": "1 Introduction"
+  },
+  {
+   "finding": "The paper's central image: an LM stitches together observed linguistic forms by probability, without reference to meaning, a 'stochastic parrot'.",
+   "quote": "an LM is a system for haphazardly stitching together sequences of linguistic forms it has observed in its vast training data, according to probabilistic information about how they combine, but without any reference to meaning: a stochastic parrot.",
+   "locator": "6.1 Coherence in the Eye of the Beholder"
+  },
+  {
+   "finding": "The paper calls applications that believably mimic humans a bright line in ethical AI development.",
+   "quote": "Work on synthetic human behavior is a bright line in ethical AI development, where downstream effects need to be understood and modeled in order to block foreseeable harm to society and different social groups.",
+   "locator": "8 Conclusion"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K10",
+   "camp_id": "C5",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "But the training data for LMs is only form; they do not have access to meaning. Therefore, claims about model abilities must be carefully characterized.",
+   "locator": "5 Down the Garden Path",
+   "comment": "States form-without-meaning directly (following Bender and Koller) and defines the 'stochastic parrot' in 6.1; the row's note matches."
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C5",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "At the scale we are discussing (outlined in §2), the first consideration should be the environmental cost.",
+   "locator": "1 Introduction",
+   "comment": "The paper puts present harms (environmental cost, encoded bias, extremist misuse, wrongful arrest) first, but it addresses NLP researchers' choices of research direction, not policy priorities, and never mentions speculative or existential risk, so the comparative 'primary policy concern' framing is not stated."
+  },
+  {
+   "claim_id": "K45",
+   "camp_id": "C5",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "these models do not address the inclusion problems raised by [65], who note that over 90% of the world's languages used by more than a billion people currently have little to no support in terms of language technology.",
+   "locator": "p. 3 (pdf), §3",
+   "comment": "Language exclusion stated (the 90% figure is cited from ref. 65); the paper also says benefits accrue to the privileged, but makes no comparison with frontier risk.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [
+  {
+   "claim_id": "K05",
+   "camp_id": "C5",
+   "stance": "qualifies",
+   "quote": "However, no actual language understanding is taking place in LM-driven approaches to these tasks, as can be shown by careful manipulation of the test data to remove spurious cues the systems are leveraging [21, 93].",
+   "locator": "5 Down the Garden Path",
+   "comment": "State-of-the-art scores on NLU benchmarks (GLUE, SQuAD, SWAG) are real but do not show understanding: models 'cheat' via spurious cues. Matches C5's existing qualifies stance."
+  },
+  {
+   "claim_id": "K44",
+   "camp_id": "C5",
+   "stance": "supports",
+   "quote": "We first consider environmental risks. Echoing a line of recent work outlining the environmental and financial costs of deep learning systems [129], we encourage the research community to prioritize these impacts.",
+   "locator": "1 Introduction",
+   "comment": "Treats training energy and emissions as a material cost borne by marginalized communities and asks for energy and carbon reporting; it does not claim industry disclosure obscures the cost, and it covers training emissions (2021), not water or materials."
+  },
+  {
+   "claim_id": "K39",
+   "camp_id": "C5",
+   "stance": "supports",
+   "quote": "the tendency of human interlocutors to impute meaning where there is none can mislead both NLP researchers and the general public into taking synthetic text as meaningful.",
+   "locator": "1 Introduction",
+   "comment": "Adjacent rather than exact: the paper says seeming meaning and communicative intent mislead users and calls believable human mimicry 'a bright line in ethical AI development' (8 Conclusion); it does not discuss consciousness as such."
+  }
+ ],
+ "funding_ack": "",
+ "author_affiliations": [
+  {
+   "name": "Emily M. Bender",
+   "affiliation": "University of Washington, Seattle, WA, USA"
+  },
+  {
+   "name": "Timnit Gebru",
+   "affiliation": "Black in AI, Palo Alto, CA, USA"
+  },
+  {
+   "name": "Angelina McMillan-Major",
+   "affiliation": "University of Washington, Seattle, WA, USA"
+  },
+  {
+   "name": "Shmargaret Shmitchell",
+   "affiliation": "The Aether"
+  }
+ ]
+}

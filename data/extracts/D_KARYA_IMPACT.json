@@ -1,0 +1,52 @@
+{
+ "doc_id": "D_KARYA_IMPACT",
+ "bibliographic": {
+  "title": "Karya: Our Impact",
+  "authors": "Karya",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Language-data work as paid livelihood: $100M wages in India and $1B globally targeted by 2030",
+ "key_findings": [
+  {
+   "finding": "Language gap",
+   "quote": "AI is becoming the gateway to opportunity. It's being built in too few languages.",
+   "locator": "impact page"
+  },
+  {
+   "finding": "Model",
+   "quote": "Karya turns AI's demand for data into dignified, paid work — closing the gap between who AI serves and who gets to build it.",
+   "locator": "impact page"
+  },
+  {
+   "finding": "Targets",
+   "quote": "$100M in wages distributed by 2030",
+   "locator": "impact page, India"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K43",
+   "camp_id": "C16",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Fair pay, worker dignity and community judgement become core to how the AI industry builds. More ethical and dignified frameworks are adopted by labs, buyers and policymakers beyond Karya's own delivery. The people who make AI possible share in the value it creates.",
+   "locator": "'Influence | AI Ecosystem'",
+   "comment": "Offers a fair-pay alternative and wants dignity norms adopted industry-wide, which implies current data work lacks them, but never describes data workers' conditions as low-paid or harmful.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K45",
+   "camp_id": "C16",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "AI is becoming the gateway to opportunity. It's being built in too few languages. These aren't small or endangered languages. Many are spoken by hundreds of millions of people — and they are still invisible to the AI systems being built today.",
+   "locator": "opening",
+   "comment": "States exclusion through language coverage as its central problem ('communities excluded from the AI economy across the Global Majority'); no comparison with frontier risk.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

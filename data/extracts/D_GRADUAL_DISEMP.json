@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_GRADUAL_DISEMP",
+ "bibliographic": {
+  "title": "Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development",
+  "authors": "Jan Kulveit; Raymond Douglas; Nora Ammann; Deger Turan; David Krueger; David Duvenaud",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "X-risk without takeover: incremental replacement of human labour and cognition erodes human influence; bridges C8 with C5's labour/power concerns",
+ "key_findings": [
+  {
+   "finding": "Thesis",
+   "quote": "even an incremental increase in AI capabilities, without any coordinated power-seeking, poses a substantial risk of eventual human disempowerment",
+   "locator": "executive summary, p. 1"
+  },
+  {
+   "finding": "Irreversibility",
+   "quote": "this dynamic could lead to an effectively irreversible loss of human influence over crucial societal systems, precipitating an existential catastrophe through the permanent disempowerment of humanity",
+   "locator": "abstract, p. 1"
+  },
+  {
+   "finding": "Alignment is not sufficient",
+   "quote": "no one has a concrete plausible plan for stopping gradual human disempowerment and methods of aligning individual AI systems with their designers’ intentions are not sufficient",
+   "locator": "executive summary, p. 2"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-xrisk"
+}

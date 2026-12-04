@@ -1,0 +1,41 @@
+{
+ "doc_id": "D_NSCAI_FINAL",
+ "bibliographic": {
+  "title": "Final Report, National Security Commission on Artificial Intelligence",
+  "authors": "Schmidt (chair); Work (vice chair); Catz; Horvitz; et al.",
+  "date": "2021",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Lineage: 756-page commission report that framed AI as a technology competition with China; \"stay at least two generations ahead of China\" in chips",
+ "key_findings": [
+  {
+   "finding": "Government not organised to compete",
+   "quote": "Today, the government is not organizing or investing to win the technology competition against a committed competitor, nor is it prepared to defend against AI-enabled threats and rapidly adopt AI applications for national security purposes.",
+   "locator": "Introduction; PDF p. 10"
+  },
+  {
+   "finding": "China framed as determined competitor",
+   "quote": "China is organized, resourced, and determined to win the technology competition.",
+   "locator": "Introduction; PDF p. 27"
+  },
+  {
+   "finding": "China AI plan with 2030 target",
+   "quote": "Beginning in 2017, China established AI goals, objectives, and strategies tied to specific timelines with resources backed by committed leadership to lead the world in AI by 2030.",
+   "locator": "Introduction; PDF p. 27"
+  },
+  {
+   "finding": "Chips as the hardware lever",
+   "quote": "The United States should commit to a strategy to stay at least two generations ahead of China in state-of-the-art microelectronics",
+   "locator": "Overview, Part II; PDF p. 14"
+  },
+  {
+   "finding": "Military AI deadline",
+   "quote": "By 2025, the Department of Defense and the Intelligence Community must be AI-ready.",
+   "locator": "Chair and vice chair letter / introduction; PDF p. 4"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-natsec"
+}

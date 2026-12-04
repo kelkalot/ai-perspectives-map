@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_JONES_TONETTI",
+ "bibliographic": {
+  "title": "Past Automation and Future AI: How Weak Links Tame the Growth Explosion",
+  "authors": "C. Jones; Tonetti",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Internal brake on C13: calibrated to history, growth reaches only 4.8% by 2075 and explodes around 2150; even 'Moore's Law everywhere' gives 7.6% by 2030, 16% by 2040",
+ "key_findings": [
+  {
+   "finding": "Historical accounting",
+   "quote": "We perform task-based growth accounting and show that capital task productivity has grown about 5 percentage points per year faster than labor task productivity in the U.S. economy.",
+   "locator": "Abstract (Version 1.0, Nov 2026)"
+  },
+  {
+   "finding": "Growth can explode but weak links slow it",
+   "quote": "Growth accelerates and can explode. However, the acceleration is slowed by “weak links,” tasks still performed by labor.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Historical calibration: slow",
+   "quote": "When AI is a continuation of broad historical patterns, growth rates reach only 4.8% by 2075. Growth eventually explodes — income becomes infinite in finite time — but not until around 2150.",
+   "locator": "p. 3 (PDF p. 4)"
+  },
+  {
+   "finding": "Aggressive calibration",
+   "quote": "Growth is already faster at the start of the simulation, at 4.5% per year rather than 2% (Figure 8b). Annual growth reaches 7.6% by 2030 and 16% by 2040.",
+   "locator": "Section 6 (PDF p. 48)"
+  },
+  {
+   "finding": "Early data cannot discriminate between paths",
+   "quote": "Another important finding in Figure 7b is that even though the growth paths are eventually very different, the paths are indistinguishable for the next 40 years.",
+   "locator": "Section 6 (PDF p. 48)"
+  },
+  {
+   "finding": "Released in personal capacity despite Anthropic affiliation",
+   "quote": "The authors are releasing this paper in their personal capacity. The views expressed are their own and do not necessarily reflect those of Anthropic.",
+   "locator": "Title page footnote"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K06",
+   "camp_id": "C13",
+   "current_stance": "qualifies",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "pdf p. 47-48",
+   "comment": "Historical automation accounting and model projections; 'indistinguishable for the next 40 years' compares modelled future automation paths, not AI's measured productivity effect so far. The 'decade or two' wording is in D_JONES_AI_FUTURE.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

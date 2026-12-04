@@ -1,0 +1,67 @@
+{
+ "doc_id": "D_XAI_RMF",
+ "bibliographic": {
+  "title": "xAI Risk Management Framework",
+  "authors": "xAI",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Aug 20, 2025: xAI treats loss-of-control scenarios as speculative; deployment threshold is a MASK dishonesty rate below 1 in 2; may not be the current version",
+ "key_findings": [
+  {
+   "finding": "Loss of control treated as speculative.",
+   "quote": "Exact scenarios of loss of control risks are speculative and difficult to precisely specify.",
+   "locator": "p. 2, Overall Approach"
+  },
+  {
+   "finding": "Says its models show low concerning propensities in real-world settings.",
+   "quote": "xAI has assessed its models’ propensities in real-world settings and the models do not exhibit high levels of concerning propensities in such settings.",
+   "locator": "p. 7, Addressing Risks of Loss of Control, 2"
+  },
+  {
+   "finding": "Deployment threshold.",
+   "quote": "Our risk acceptance criteria for system deployment is maintaining a dishonesty rate of less than 1 out of 2 on MASK.",
+   "locator": "p. 7, Addressing Risks of Loss of Control, 2"
+  },
+  {
+   "finding": "Catastrophic misuse threshold.",
+   "quote": "we particularly focus on requests that pose a foreseeable and non-trivial risk of more than one hundred deaths or over $1 billion in damages",
+   "locator": "p. 3, Addressing Risks of Malicious Use"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K05",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "However, planning and executing robust evaluations and mitigation measures remains challenging for xAI and its industry peers due to the difficulty of constructing sound, realistic evaluations.",
+   "locator": "pdf p. 6",
+   "comment": "xAI gates deployment on a benchmark threshold (<1 in 20 answers on restricted queries) and calls realistic evals hard; it reports no observed evaluation awareness, so the row note's 'pervasive evaluation awareness (GDM, xAI)' overstates xAI.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K20",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "For example, if the evaluation environment is recognizable as a testing environment to the AI system under test, the system may change its behavior",
+   "locator": "Loss of control",
+   "comment": "Hypothetical ('may'); no observation and no claim that this is increasing.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K34",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "xAI has implemented appropriate information security standards sufficient to prevent its critical model information from being stolen by a motivated non-state actor.",
+   "locator": "Information Security",
+   "comment": "Claims protection only against non-state actors; nation-states not mentioned.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-labs"
+}

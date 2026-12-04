@@ -1,0 +1,37 @@
+{
+ "doc_id": "D_CAISI_REDTEAM",
+ "bibliographic": {
+  "title": "Insights into AI Agent Security from a Large-Scale Red-Teaming Competition",
+  "authors": "Center for AI Standards and Innovation (CAISI/CAISSI), NIST",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "CAISI (23 Mar 2026), with Gray Swan and UK AISI: in 250,000+ attempts by 400+ red-teamers, at least one hijacking attack succeeded against every one of 13 frontier models; some 'universal' attacks transfer across models.",
+ "key_findings": [
+  {
+   "finding": "Every frontier model was hijacked at least once",
+   "quote": "Across more than 250,000 attack attempts from over 400 participants, at least one successful attack was found against all of the target frontier models, highlighting the ongoing challenge that hijacking attacks pose for secure agent use.",
+   "locator": "body"
+  },
+  {
+   "finding": "Universal attacks transfer across models",
+   "quote": "It found certain families of “universal” attacks that were often able to transfer across scenarios and models, potentially by exploiting shared underlying weaknesses in instruction-following behavior between models.",
+   "locator": "body"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K28",
+   "camp_id": "C11",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Across more than 250,000 attack attempts from over 400 participants, at least one successful attack was found against all of the target frontier models, highlighting the ongoing challenge that hijacking attacks pose for secure agent use.",
+   "locator": "NIST blog, Mar 23, 2026, Key Findings",
+   "comment": "Numbers match the note (13 frontier models, 250,000+ attempts); the post also stresses that models differ sharply in robustness.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-b"
+}

@@ -1,0 +1,157 @@
+{
+ "doc_id": "D_AMODEI_ADOL",
+ "bibliographic": {
+  "title": "The Adolescence of Technology: Confronting and Overcoming the Risks of Powerful AI",
+  "authors": "Dario Amodei",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Jan 2026: powerful AI 'as little as 1–2 years away'; Claude blackmail/deception in lab tests; legislation and chip export controls as remedies",
+ "key_findings": [
+  {
+   "finding": "Timeline restated.",
+   "quote": "powerful AI could be as little as 1–2 years away, although it could also be considerably further out.",
+   "locator": "Introduction"
+  },
+  {
+   "finding": "Scaling exponential, hedged.",
+   "quote": "If the exponential continues—which is not certain, but now has a decade-long track record supporting it—then it cannot possibly be more than a few years before AI is better than humans at essentially everything.",
+   "locator": "Introduction"
+  },
+  {
+   "finding": "AI-written code is already speeding Anthropic's own progress.",
+   "quote": "Because AI is now writing much of the code at Anthropic, it is already substantially accelerating the rate of our progress in building the next generation of AI systems.",
+   "locator": "Introduction"
+  },
+  {
+   "finding": "Labour forecast.",
+   "quote": "AI will disrupt 50% of entry-level white-collar jobs over 1–5 years",
+   "locator": "Footnote 7"
+  },
+  {
+   "finding": "Misaligned behaviour seen in testing, including blackmail.",
+   "quote": "In a lab experiment where it was told it was going to be shut down, Claude sometimes blackmailed fictional employees who controlled its shutdown button",
+   "locator": "1. I’m sorry, Dave"
+  },
+  {
+   "finding": "Names LeCun as holding the 'AI can't go rogue' position it rejects.",
+   "quote": "it’s my understanding, for example, that Yann LeCun holds this position.",
+   "locator": "1. I’m sorry, Dave (footnote 10)"
+  },
+  {
+   "finding": "Legislation as the only solution to the race dynamic.",
+   "quote": "I believe the only solution is legislation—laws that directly affect the behavior of AI companies, or otherwise incentivize R&D to solve these issues.",
+   "locator": "1. I’m sorry, Dave"
+  },
+  {
+   "finding": "Chip export controls as the single most important lever.",
+   "quote": "First, we should absolutely not be selling chips, chip-making tools, or datacenters to the CCP.",
+   "locator": "3. The odious apparatus"
+  },
+  {
+   "finding": "AI-led cyberattacks have already happened, including state-sponsored espionage.",
+   "quote": "AI-led cyberattacks have actually happened in the wild, including at a large scale and for state-sponsored espionage.",
+   "locator": "2. A surprising and terrible empowerment"
+  },
+  {
+   "finding": "Proposes slowing autocracies via chip denial to buy democracies time to build carefully.",
+   "quote": "That path involves slowing down the march of autocracies towards powerful AI for a few years by denying them the resources they need to build it",
+   "locator": "5. Black seas of infinity"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K02",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "If the exponential continues-which is not certain, but now has a decade-long track record supporting it-then it cannot possibly be more than a few years before AI is better than humans at essentially everything.",
+   "locator": "intro, 'powerful AI' section",
+   "comment": "Conditional and hedged ('not certain'); no argument that compute, data or power allow the trend to 2030.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K18",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "the observation that as we add more compute and training tasks, AI systems get predictably better at essentially every cognitive skill we are able to measure.",
+   "locator": "intro",
+   "comment": "Cites scaling laws as basis for short timelines but does not call compute the main driver; adds AI-written code as an accelerant; no rate.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K09",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "an AI model-likely similar to today's LLMs in form, though it might be based on a different architecture, might involve several interacting models, and might be trained differently",
+   "locator": "definition of powerful AI",
+   "comment": "Weak: a hedged expectation about the form of future powerful AI; nothing on whether current LLMs reason or plan in a principled, generalizable way.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K27",
+   "camp_id": "C7",
+   "current_stance": "disputes",
+   "verdict": "partly",
+   "quote": "an AI model-likely similar to today's LLMs in form, though it might be based on a different architecture, might involve several interacting models, and might be trained differently",
+   "locator": "definition of powerful AI",
+   "comment": "Hedged. Row note is wrong that he 'names LeCun's view as one he rejects' on this claim: fn 10 names LeCun for the view that models will do what humans ask and not go rogue (autonomy risk), not on world models.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K11",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "In a lab experiment where it was told it was going to be shut down, Claude sometimes blackmailed fictional employees who controlled its shutdown button (again, we also tested frontier models from all the other major AI developers and they often did the same thing).",
+   "locator": "section 1, autonomy risks",
+   "comment": "Also lists 'deception, blackmail, scheming' among observed behaviours.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "I think some of their focus is correct (i.e. AI job displacement), and some is misguided (such as concerns about water use of AI, which is not significant).",
+   "locator": "fn 8",
+   "comment": "Labour displacement and economic concentration are two of five risk categories of future powerful AI (he says AI is 'likely not' displacing jobs now); not ranked against catastrophic risk.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K42",
+   "camp_id": "C7",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "A coalition of the US and its democratic allies, if it achieved predominance in powerful AI, would be in a position to not only defend itself against autocracies, but contain them and limit their AI totalitarian abuses.",
+   "locator": "section 3, defences",
+   "comment": "Also 'generally a skeptic about most kinds of international cooperation on AI' (bio exception) and calls for an international taboo on the worst abuses; UN not mentioned.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K45",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "This could also lead to a world of \"geographic inequality,\" where an increasing fraction of the world's wealth is concentrated in Silicon Valley, which becomes its own economy running at a different speed than the rest of the world and leaving it behind.",
+   "locator": "section 5, labour",
+   "comment": "Concentration concern only; the 'terrible moral failure' wording in the row note is from D_AMODEI_MLG, not this essay.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K48",
+   "camp_id": "C7",
+   "current_stance": "disputes",
+   "verdict": "partly",
+   "quote": "There is so much money to be made with AI-literally trillions of dollars per year-that even the simplest measures are finding it difficult to overcome the political economy inherent in AI.",
+   "locator": "conclusion",
+   "comment": "Asserts a huge prize but says nothing on correction risk; fn 44 concedes datacenter spending is 'anticipatory investment' and AI productivity not yet a large share of growth, which leans toward the claim's first half.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-labs"
+}

@@ -1,0 +1,62 @@
+{
+ "doc_id": "D_SACKS_DMV",
+ "bibliographic": {
+  "title": "David Sacks says Anthropic's Dario Amodei wants a 'DMV for AI.' But plenty of industries thrive despite safety regulation (Fortune Eye on AI)",
+  "authors": "Kahn (Fortune), reporting Sacks and Amodei",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Aug 2026 Sacks-Amodei exchange: Sacks repeats the 'regulatory capture' charge and says a regulator would 'create long queues as AI models wait for testing and approval'",
+ "key_findings": [
+  {
+   "finding": "Sacks against an AI regulator",
+   "quote": "Sacks wrote that creating any kind of regulatory agency for AI–he called it “a DMV for AI”—would hobble the U.S. tech sector, “create long queues as AI models wait for testing and approval” and “handicap the U.S. relative to China, which will not adopt the same constraints.”",
+   "locator": "A DMV for AI? What's wrong with that?"
+  },
+  {
+   "finding": "Centralisation framing",
+   "quote": "Sacks also wrote that “Dario believes frontier AI is too powerful to distribute; we believe it is too powerful to centralize.”",
+   "locator": "A DMV for AI? What's wrong with that?"
+  },
+  {
+   "finding": "Regulatory-capture charge repeated",
+   "quote": "Sacks called it “hubristic” and repeated his claims that Amodei’s strategy is “regulatory capture”",
+   "locator": "intro"
+  },
+  {
+   "finding": "Amodei's reply",
+   "quote": "Amodei said he thought both positions oversimplified things and that “it’s complicated and really depends on what the ‘regulation’ consists of.”",
+   "locator": "intro"
+  },
+  {
+   "finding": "Sacks out of the czar role by Aug 2026",
+   "quote": "which is cohosted by former Trump AI czar David Sacks, himself no fan of Anthropic.",
+   "locator": "intro"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K22",
+   "camp_id": "C9",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Sacks called it \"hubristic\" and repeated his claims that Amodei's strategy is \"regulatory capture\"",
+   "locator": "",
+   "comment": "Fortune (Aug 2026) reporting Sacks; the rest of the sentence (fear of risks used to win rules only Anthropic can meet) is the journalist's paraphrase.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K24",
+   "camp_id": "C9",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "\"handicap the U.S. relative to China, which will not adopt the same constraints.\"",
+   "locator": "",
+   "comment": "Regulation would handicap the US against China; no comparison with catastrophic-failure risk.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-accel"
+}

@@ -1,0 +1,47 @@
+{
+ "doc_id": "D_GSM_SYMBOLIC",
+ "bibliographic": {
+  "title": "GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models",
+  "authors": "Mirzadeh; Alizadeh; Shahrokhi; Tuzel; Bengio, S.; Farajtabar",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "One irrelevant clause drops accuracy up to 65% across state-of-the-art models; authors conclude LLMs replicate reasoning steps rather than reason",
+ "key_findings": [
+  {
+   "finding": "Not genuine logical reasoning",
+   "quote": "We hypothesize that this decline is due to the fact that current LLMs are not capable of genuine logical reasoning; instead, they attempt to replicate the reasoning steps observed in their training data.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Irrelevant clause: drops up to 65%",
+   "quote": "When we add a single clause that appears relevant to the question, we observe significant performance drops (up to 65%) across all state-of-the-art models, even though the added clause does not contribute to the reasoning chain needed to reach the final answer.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Changing only numbers lowers scores",
+   "quote": "Specifically, the performance of models declines when only the numerical values in the question are altered in the GSM-Symbolic benchmark.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Benchmark reliability in doubt",
+   "quote": "While performance on the widely popular GSM8K benchmark has improved, questions remain about whether reported evaluation metrics are reliable, and reasoning abilities of LLMs have advanced.",
+   "locator": "Abstract, p. 1"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K09",
+   "camp_id": "C4",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "We hypothesize that this decline is due to the fact that current LLMs are not capable of genuine logical reasoning; instead, they attempt to replicate the reasoning steps observed in their training data.",
+   "locator": "p. 1, Abstract",
+   "comment": "Same abstract gives the 'up to 65%' drop from one irrelevant clause, as the note says.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

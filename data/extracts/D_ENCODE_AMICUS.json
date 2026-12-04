@@ -1,0 +1,62 @@
+{
+ "doc_id": "D_ENCODE_AMICUS",
+ "bibliographic": {
+  "title": "Proposed Brief of Encode as Amicus Curiae in Support of the Part of Plaintiffs' Motion for a Preliminary Injunction Seeking to Enjoin the Restructuring of OpenAI into a For-Profit Enterprise, Musk v. Altman, No. 4:24-cv-04722-YGR (N.D. Cal.), Dkt. 72 (Exhibit 1)",
+  "authors": "Raines Feldman Littrell LLP (Miles J. Feldman; Tyler G. Whitmer; Laith D. Mosely; Joshua C. Williams) for Encode",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Encode's case against OpenAI's for-profit conversion: control of AGI development is a charitable asset 'that should not be sold for any price'; a Delaware PBC would owe no duty to the public. Filed 27 Dec 2024 (Dkt. 72 = motion for leave with the proposed brief as Exhibit 1, pdf pp. 6-13)",
+ "key_findings": [
+  {
+   "finding": "Encode frames itself as working on present harms and on transformative AI",
+   "quote": "Encode works on the issues of today, like deepfakes, children’s safety online, and oversight of algorithmic weapons systems, while also preparing for emerging challenges, like the possibility of transformative AI.",
+   "locator": "pdf p. 7 (Interest of amicus curiae)"
+  },
+  {
+   "finding": "Encode co-sponsored California's SB 1047",
+   "quote": "the landmark Safe and Secure Innovation for Frontier Models Act (SB 1047) in California",
+   "locator": "pdf p. 7"
+  },
+  {
+   "finding": "Core argument: if AGI is near, a safety-bound charity should control it",
+   "quote": "If the world truly is at the cusp of a new age of artificial general intelligence (AGI), then the public has a profound interest in having that technology controlled by a public charity legally bound to prioritize safety and the public benefit rather than an organization focused on generating financial returns for a few privileged investors.",
+   "locator": "pdf p. 8"
+  },
+  {
+   "finding": "Safety is an immediate concern, not only a long-term one",
+   "quote": "Ensuring AI is safe and beneficial is a pressing, immediate concern.",
+   "locator": "pdf p. 9"
+  },
+  {
+   "finding": "A public benefit corporation would owe no duty to the public",
+   "quote": "OpenAI’s touted fiduciary duty to humanity would evaporate, as Delaware law is clear that the directors of a PBC owe no duty to the public at all.",
+   "locator": "pdf p. 11"
+  },
+  {
+   "finding": "Restructuring removes the board's power to cancel equity for safety",
+   "quote": "It goes without saying that it would be impossible for the nonprofit board to “cancel all equity if needed for safety” following the contemplated restructuring.",
+   "locator": "pdf p. 12"
+  },
+  {
+   "finding": "Conclusion: no enforceable commitment to safety after conversion",
+   "quote": "The public interest would be harmed by a safety-focused, mission-constrained nonprofit relinquishing control over something so transformative at any price to a for-profit enterprise with no enforceable commitment to safety.",
+   "locator": "pdf p. 13"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K13",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "Encode works on the issues of today, like deepfakes, children's safety online, and oversight of algorithmic weapons systems, while also preparing for emerging challenges, like the possibility of transformative AI.",
+   "locator": "p. 7 (Interest of amicus curiae; same sentence p. 2)",
+   "comment": "A self-description of Encode's portfolio (present issues plus transformative AI), not an argument about which should be the primary policy concern; the rest of the brief concerns OpenAI's restructuring and AI safety.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-missing-a"
+}

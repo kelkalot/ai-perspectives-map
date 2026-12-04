@@ -1,0 +1,52 @@
+{
+ "doc_id": "D_WILLISON_2025",
+ "bibliographic": {
+  "title": "2025: The year in LLMs",
+  "authors": "Willison",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Practitioner year-review: coding agents (Claude Code) the year's key event; reasoning's real unlock is tool use; doubts METR trend will hold; Chinese open-weight models lead",
+ "key_findings": [
+  {
+   "finding": "Agents are here (in a narrow sense)",
+   "quote": "But if you define agents as LLM systems that can perform useful work via tool calls over multiple steps then agents are here and they are proving to be extraordinarily useful.",
+   "locator": "The year of agents"
+  },
+  {
+   "finding": "Claude Code",
+   "quote": "The most impactful event of 2025 happened in February, with the quiet release of Claude Code.",
+   "locator": "The year of coding agents and Claude Code"
+  },
+  {
+   "finding": "Reasoning drives tools",
+   "quote": "It turned out that the real unlock of reasoning was in driving tools.",
+   "locator": "The year of “reasoning”"
+  },
+  {
+   "finding": "Skeptical of METR extrapolation",
+   "quote": "METR conclude that “the length of tasks AI can do is doubling every 7 months”. I’m not convinced that pattern will continue to hold, but it’s an eye-catching way of illustrating current trends in agent capabilities.",
+   "locator": "The year of long tasks"
+  },
+  {
+   "finding": "Chinese open-weight lead",
+   "quote": "GLM-4.7, Kimi K2 Thinking, MiMo-V2-Flash, DeepSeek V3.2, MiniMax-M2.1 are all Chinese open weight models.",
+   "locator": "The year of top-ranked Chinese open weight models"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K28",
+   "camp_id": "C6",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "So far the most detail I've seen on mitigating these concerns came from OpenAI's CISO Dane Stuckey, who talked about guardrails and red teaming and defense in depth but also correctly called prompt injection \"a frontier, unsolved security problem\".",
+   "locator": "The year of alarmingly AI-enabled browsers",
+   "comment": "Willison endorses 'unsolved'; the lethal-trifecta section follows.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

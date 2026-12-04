@@ -1,0 +1,47 @@
+{
+ "doc_id": "D_AUTOR_MIDDLE",
+ "bibliographic": {
+  "title": "Applying AI to Rebuild Middle Class Jobs",
+  "authors": "Autor",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Leading labour economist: AI can extend expertise to middle-skill workers; outcome depends on use, not technology",
+ "key_findings": [
+  {
+   "finding": "Thesis",
+   "quote": "My thesis is not a forecast but an argument about what is possible: AI, if used well, can assist with restoring the middle-skill, middle-class heart of the US labor market that has been hollowed out by automation and globalization.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Against redundancy of experts",
+   "quote": "While one may worry that AI will simply render expertise redundant and experts superfluous, history and economic logic suggest otherwise.",
+   "locator": "Introduction (PDF p. 3)"
+  },
+  {
+   "finding": "Labour scarcity",
+   "quote": "This is not a prediction, it’s a demographic fact.",
+   "locator": "PDF p. 3"
+  },
+  {
+   "finding": "Not technologically determined",
+   "quote": "AI will not decide how AI is used, and its constructive and destructive applications are boundless.",
+   "locator": "PDF p. 5"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K47",
+   "camp_id": "C3",
+   "current_stance": "qualifies",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "",
+   "comment": "Argues current AI can extend expertise rather than make it redundant and calls robots doing such jobs solo 'distant'; it says nothing about labour share or wages under near-full automation (as the note itself concedes).",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

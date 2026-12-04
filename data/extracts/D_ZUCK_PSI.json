@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_ZUCK_PSI",
+ "bibliographic": {
+  "title": "Personal Superintelligence",
+  "authors": "Mark Zuckerberg",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Jul 30, 2025: Meta says self-improvement glimpsed and superintelligence 'in sight'; will be 'careful about what we choose to open source'",
+ "key_findings": [
+  {
+   "finding": "Self-improvement observed; superintelligence in sight.",
+   "quote": "Over the last few months we have begun to see glimpses of our AI systems improving themselves. The improvement is slow for now, but undeniable. Developing superintelligence is now in sight.",
+   "locator": ""
+  },
+  {
+   "finding": "Openness hedged.",
+   "quote": "That said, superintelligence will raise novel safety concerns. We'll need to be rigorous about mitigating these risks and careful about what we choose to open source.",
+   "locator": ""
+  },
+  {
+   "finding": "Positions Meta against labs automating all work.",
+   "quote": "This is distinct from others in the industry who believe superintelligence should be directed centrally towards automating all valuable work, and then humanity will live on a dole of its output.",
+   "locator": ""
+  },
+  {
+   "finding": "This decade decisive.",
+   "quote": "The rest of this decade seems likely to be the decisive period for determining the path this technology will take",
+   "locator": ""
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K08",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Over the last few months we have begun to see glimpses of our AI systems improving themselves. The improvement is slow for now, but undeniable. Developing superintelligence is now in sight.",
+   "locator": "opening",
+   "comment": "No date; 'in sight', and later 'the rest of this decade seems likely to be the decisive period'.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K30",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Over the last few months we have begun to see glimpses of our AI systems improving themselves. The improvement is slow for now, but undeniable.",
+   "locator": "opening",
+   "comment": "'Glimpses' of self-improvement, 'slow for now'; not measured and not framed as accelerating frontier R&D.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-labs"
+}

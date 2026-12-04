@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_CONCORDIA_OWRMF",
+ "bibliographic": {
+  "title": "Frontier Open-Weight AI Risk Management Framework",
+  "authors": "Brian Tse; Oskar Galeev; Weibing Wang; Yuan Cheng; Liang Fang (Concordia AI); Wenbin Qiao; Xiaochen Wang; Chen Zhang (Z.AI)",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "A Chinese open-weight lab and safety NGO jointly accept that open release is irreversible and propose green/yellow/red release zones; GLM-5.3 was released in stages citing dual-use risk",
+ "key_findings": [
+  {
+   "finding": "Open weights as foundation of global AI",
+   "quote": "Open weights are becoming the foundation of global AI",
+   "locator": "PDF p. 2 (printed p. i), Executive Summary"
+  },
+  {
+   "finding": "Irreversibility",
+   "quote": "Yet openness carries distinct, irreversible risks.",
+   "locator": "PDF p. 2 (printed p. i), Executive Summary"
+  },
+  {
+   "finding": "Z.ai staged GLM-5.3",
+   "quote": "The GLM-5.3 release illustrates this in practice: citing dual-use risks, access was structured so that vetted security partners evaluated the model in controlled settings first, with broader access and API availability following, and full weights were published only once safety evaluations and release preparations were complete",
+   "locator": "PDF p. 18 (printed p. 14), Risk Evaluation"
+  },
+  {
+   "finding": "Release channel, not open vs closed",
+   "quote": "The relevant question is often which release channel is appropriate rather than whether to release at all.",
+   "locator": "PDF p. 18 (printed p. 14), Risk Evaluation"
+  },
+  {
+   "finding": "Red zone suspends release",
+   "quote": "Release is suspended or postponed whenever a model crosses domain-specific red lines",
+   "locator": "PDF p. 19 (printed p. 15), Risk Evaluation table"
+  },
+  {
+   "finding": "Safeguards removable by fine-tuning",
+   "quote": "Current methods for making models refuse harmful requests or forget dangerous knowledge can often be removed with a few steps of fine-tuning",
+   "locator": "PDF p. 18 (printed p. 14), Risk Evaluation"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K15",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Developers should consider a range of deployment options. Staged release, structured access for vetted researchers and auditors, and controlled download for approved users preserve many of the benefits of openness",
+   "locator": "p. 18, Risk Evaluation / Risk Mitigation",
+   "comment": "Concordia and Z.ai: open weights bring 'substantial benefits' yet 'distinct, irreversible risks'; release is staged, restricted, or 'suspended or postponed' when a model crosses red lines.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-china"
+}

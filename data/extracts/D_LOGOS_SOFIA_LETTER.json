@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_LOGOS_SOFIA_LETTER",
+ "bibliographic": {
+  "title": "Logos & Sofia coalition letter to congressional leaders opposing the federal moratorium on state AI regulation",
+  "authors": "Logos & Sofia Coalition; Walter Kim; Abdullah Antepli; Gabriel Salguero; Stephanie Summers",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Interfaith letter (23 June 2025; NAE, National Latino Evangelical Coalition, Center for Public Justice, an imam, Mormon Women for Ethical Government): a federal AI framework must 'strengthen—not supplant' the states",
+ "key_findings": [
+  {
+   "finding": "Accepts a strong federal framework but not one that displaces state authority",
+   "quote": "Logos & Sofia supports a strong federal framework that protects the American public—especially children, families, and the workforce—from the worst abuses of AI. But such a framework must be rooted in wisdom and designed to strengthen—not supplant—the ability of states to lead with integrity and care.",
+   "locator": "p. 2"
+  },
+  {
+   "finding": "Asks Congress to drop the moratorium and oppose future preemption efforts",
+   "quote": "We urge you to remove the federal moratorium on state AI regulation from the reconciliation bill and reject any attempts to condition broadband access on states’ silence and to oppose future efforts to tie state’s hands.",
+   "locator": "p. 2"
+  },
+  {
+   "finding": "Moral framing: AI governance is a human and moral question",
+   "quote": "The development of AI is not simply a question of markets and machines—it is both a human and moral question",
+   "locator": "p. 1"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-a"
+}

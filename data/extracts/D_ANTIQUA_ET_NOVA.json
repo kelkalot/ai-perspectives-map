@@ -1,0 +1,97 @@
+{
+ "doc_id": "D_ANTIQUA_ET_NOVA",
+ "bibliographic": {
+  "title": "Antiqua et Nova: Note on the Relationship Between Artificial Intelligence and Human Intelligence",
+  "authors": "Dicastery for the Doctrine of the Faith; Dicastery for Culture and Education",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Vatican doctrinal note: concentration of power, deskilling, energy and water; existential risk 'demands serious attention' but misuse is more pressing",
+ "key_findings": [
+  {
+   "finding": "Concentration of power",
+   "quote": "the concentration of the power over mainstream AI applications in the hands of a few powerful companies raises significant ethical concerns",
+   "locator": "para. 53"
+  },
+  {
+   "finding": "Deskilling",
+   "quote": "current approaches to the technology can paradoxically deskill workers, subject them to automated surveillance, and relegate them to rigid and repetitive tasks",
+   "locator": "para. 67"
+  },
+  {
+   "finding": "Job elimination",
+   "quote": "AI is currently eliminating the need for some jobs that were once performed by humans.",
+   "locator": "para. 68"
+  },
+  {
+   "finding": "Energy and water",
+   "quote": "current AI models and the hardware required to support them consume vast amounts of energy and water, significantly contributing to CO 2 emissions and straining resources.",
+   "locator": "para. 96"
+  },
+  {
+   "finding": "Existential risk taken seriously",
+   "quote": "This danger demands serious attention, reflecting the long-standing concern about technologies that grant war “an uncontrollable destructive power over great numbers of innocent civilians,”",
+   "locator": "para. 101"
+  },
+  {
+   "finding": "But misuse is more pressing",
+   "quote": "while the theoretical risks of AI deserve attention, the more immediate and pressing concern lies in how individuals with malicious intentions might misuse this technology.",
+   "locator": "para. 102"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K07",
+   "camp_id": "C17",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "68. AI is currently eliminating the need for some jobs that were once performed by humans.",
+   "locator": "para. 68",
+   "comment": "Says AI is eliminating some jobs now (as the note says), but nothing on entry-level hiring in exposed occupations or on economy-wide totals.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C17",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "At the same time, while the theoretical risks of AI deserve attention, the more immediate and pressing concern lies in how individuals with malicious intentions might misuse this technology.",
+   "locator": "para. 102",
+   "comment": "Ranks human misuse above 'theoretical risks' and treats concentration (para. 53), labour (paras. 64-68) and energy and water (para. 96) at length, but does not say those harms should be the primary policy concern, and calls existential risk a danger that 'demands serious attention' (para. 101).",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K37",
+   "camp_id": "C17",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "Between a machine and a human being, only the latter is truly a moral agent-a subject of moral responsibility who exercises freedom in his or her decisions and accepts their consequences.",
+   "locator": "para. 39",
+   "comment": "Denial in principle (AI is 'a tool, not a person', para. 59; 'no AI application can genuinely experience empathy', para. 61), not a near-term forecast, as the note says.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K39",
+   "camp_id": "C17",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "In light of the above, it is clear why misrepresenting AI as a person should always be avoided; doing so for fraudulent purposes is a grave ethical violation that could erode social trust.",
+   "locator": "para. 62",
+   "comment": "With para. 59 on practitioners' anthropomorphic language that 'blurs the line between human and machine'; matches the note.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K45",
+   "camp_id": "C17",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "In this sense, AI could be used to perpetuate marginalization and discrimination, create new forms of poverty, widen the \"digital divide,\" and worsen existing social inequalities.",
+   "locator": "para. 52",
+   "comment": "Accepts exclusion and concentration ('in the hands of a few powerful companies', para. 53) while calling existential risk a danger that 'demands serious attention' (para. 101), so it holds both without ranking, as the note says.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

@@ -1,0 +1,81 @@
+{
+ "doc_id": "D_WH_AI_FRAMEWORK",
+ "bibliographic": {
+  "title": "National Policy Framework for Artificial Intelligence: Legislative Recommendations",
+  "authors": "The White House",
+  "date": "March 2026 (file name dated 03.20.26)",
+  "venue": "whitehouse.gov, 4 pages",
+  "notes": "The cover reads 'Legislative Recommendations: National Policy Framework Artificial Intelligence, March 2026'; page 2 gives the title as 'A National Policy Framework for Artificial Intelligence'."
+ },
+ "abstract": "SUMMARY: Seven groups of recommendations to Congress: child protection, communities and energy costs, intellectual property, free speech, innovation, workforce, and a federal framework that preempts state AI laws. It asks for no new federal AI regulator, leaves the fair-use question to the courts, and would bar states from regulating AI development while keeping their general police powers.",
+ "key_findings": [
+  {
+   "finding": "States should not regulate AI development",
+   "quote": "States should not be permitted to regulate AI development, because it is an inherently interstate phenomenon with key foreign policy and national security implications.",
+   "locator": "pdf p. 4"
+  },
+  {
+   "finding": "Preemption of burdensome state AI laws",
+   "quote": "Congress should preempt state AI laws that impose undue burdens to ensure a minimally burdensome national standard consistent with these recommendations, not fifty discordant ones.",
+   "locator": "pdf p. 4"
+  },
+  {
+   "finding": "States keep general police powers",
+   "quote": "The traditional police powers retained by the states to enforce laws of general applicability against AI developers and users, including particular laws to protect children, prevent fraud, and protect consumers.",
+   "locator": "pdf p. 4"
+  },
+  {
+   "finding": "No liability for third-party misuse under state law",
+   "quote": "States should not be permitted to penalize AI developers for a third party’s unlawful conduct involving their models.",
+   "locator": "pdf p. 4"
+  },
+  {
+   "finding": "Training on copyrighted material: lawful in the Administration's view, left to the courts",
+   "quote": "Although the Administration believes that training of AI models on copyrighted material does not violate copyright laws, it acknowledges arguments to the contrary exist and therefore supports allowing the Courts to resolve this issue.",
+   "locator": "pdf p. 3"
+  },
+  {
+   "finding": "Collective licensing may be enabled, never required",
+   "quote": "Congress should consider enabling licensing frameworks or collective rights systems for rights holders to collectively negotiate compensation from AI providers, without incurring antitrust liability.",
+   "locator": "pdf p. 3"
+  },
+  {
+   "finding": "No new federal AI regulator",
+   "quote": "Congress should not create any new federal rulemaking body to regulate AI, and should instead support development and deployment of sector-specific AI applications through existing regulatory bodies with subject matter expertise and through industry-led standards.",
+   "locator": "pdf p. 3"
+  },
+  {
+   "finding": "National-security agencies should understand frontier model capabilities",
+   "quote": "Congress should ensure that the appropriate agencies within the national security enterprise possess sufficient technical capacity to understand frontier AI model capabilities and any associated national security considerations",
+   "locator": "pdf p. 2"
+  },
+  {
+   "finding": "Ratepayers should not pay for data centres",
+   "quote": "Congress should ensure that residential ratepayers do not experience increased electricity costs as a result of new AI data center construction and operation.",
+   "locator": "pdf p. 2"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K23",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "States should not be permitted to regulate AI development, because it is an inherently interstate phenomenon with key foreign policy and national security implications.",
+   "locator": "pdf p. 4",
+   "comment": "States the claim almost word for word: a national standard that preempts state rules on development, with states keeping laws of general applicability (children, fraud, consumers)."
+  }
+ ],
+ "additional_stances": [
+  {
+   "claim_id": "K25",
+   "camp_id": "C10",
+   "stance": "disputes",
+   "quote": "Although the Administration believes that training of AI models on copyrighted material does not violate copyright laws, it acknowledges arguments to the contrary exist and therefore supports allowing the Courts to resolve this issue.",
+   "locator": "pdf p. 3",
+   "comment": "The Administration's own view is that training does not violate copyright law; it asks Congress not to act on the fair-use question and to leave it to the courts."
+  }
+ ],
+ "funding_ack": "",
+ "author_affiliations": "Issued by the White House"
+}

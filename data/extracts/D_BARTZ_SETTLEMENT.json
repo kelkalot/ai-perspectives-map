@@ -1,0 +1,41 @@
+{
+ "doc_id": "D_BARTZ_SETTLEMENT",
+ "bibliographic": {
+  "title": "Order Granting Final Approval of Class Action Settlement; Granting in Part Motion for Attorney's Fees; Judgment, Bartz v. Anthropic PBC (N.D. Cal. Dkt. 680)",
+  "authors": "Judge Araceli Martínez-Olguín",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Final approval on 20 July 2026 of the $1.5 billion settlement: about $3,000 per work, 482,460 works, 91.3% claimed; past conduct only, no output claims released; pirated copies to be destroyed",
+ "key_findings": [
+  {
+   "finding": "Fund and per-work payment",
+   "quote": "The non-reversionary Settlement Fund of $1.5 billion provides meaningful relief to the Settlement Class given the reasonable range of Class Members’ possible recoveries, especially since further litigation would likely be complex, expensive, lengthy, and risky. The estimated per-work payment of approximately $3,000 is four times the minimum statutory damages amount for willful infringement.",
+   "locator": "ECF p. 4"
+  },
+  {
+   "finding": "Claims rate",
+   "quote": "As of April 16, 2026, 91.3 percent of the Works List had been claimed, for a total of 440,490 works of the 482,460 Works on the Works List.",
+   "locator": "ECF p. 4"
+  },
+  {
+   "finding": "Anthropic says the pirated datasets were not in released models' training corpus; copies destroyed",
+   "quote": "“Anthropic represents that neither the LibGen or PiLiMi datasets, nor any portions of those datasets, were in the training corpus of any of its commercially released large language models[,]”",
+   "locator": "ECF p. 11"
+  },
+  {
+   "finding": "Narrow release: past conduct only",
+   "quote": "The past-only release does not apply to any output claims, see Bartz, 2025 WL 2961371, at *3, narrowing it even further.",
+   "locator": "ECF p. 11"
+  },
+  {
+   "finding": "Fees",
+   "quote": "attorney’s fees to Class Counsel in the amount of $101,561,111, nearly 6.8% percent of the non-reversionary Settlement Fund",
+   "locator": "ECF p. 22"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-creators"
+}

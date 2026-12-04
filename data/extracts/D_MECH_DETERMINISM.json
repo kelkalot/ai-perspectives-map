@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_MECH_DETERMINISM",
+ "bibliographic": {
+  "title": "The future of AI is already written",
+  "authors": "Barnett; Besiroglu; Erdil",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Mechanize's founders: full automation of labour is inevitable and desirable; nations that hold back fall behind",
+ "key_findings": [
+  {
+   "finding": "Inevitability",
+   "quote": "Autonomous agents that fully substitute for human labor will inevitably be created because they will provide immense utility that mere AI tools cannot.",
+   "locator": "Opening section (6 Oct 2025)"
+  },
+  {
+   "finding": "Growth argument",
+   "quote": "The rapid economic growth that will likely result from the deployment of advanced AI means that any nation that chooses not to adopt AI will quickly fall far behind the rest of the world.",
+   "locator": "Section 'Full automation is inevitable'"
+  },
+  {
+   "finding": "Augmentation is short-run only",
+   "quote": "In the short-run, AIs will augment human labor due to their limited capabilities. But in the long-run, AIs that fully substitute for human labor will likely be far more competitive, making their creation inevitable.",
+   "locator": "Section 'Full automation is inevitable'"
+  },
+  {
+   "finding": "Normative conclusion",
+   "quote": "Little can stop the inexorable march towards the full automation of the economy. We should be glad.",
+   "locator": "Section 'Full automation is desirable'"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

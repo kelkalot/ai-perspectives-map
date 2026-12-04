@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_LUCKEY_TED",
+ "bibliographic": {
+  "title": "The AI Arsenal That Could Stop World War III (TED2025 talk, transcript)",
+  "authors": "Palmer Luckey",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Anduril's founder on AI-driven autonomous mass as deterrence against a Chinese invasion of Taiwan; 'If the United States doesn't lead in this space, authoritarian regimes will' (recorded 8 Apr 2025, published 24 Apr 2025)",
+ "key_findings": [
+  {
+   "finding": "Taiwan's chip production makes an invasion a global economic threat",
+   "quote": "Taiwan is the undisputed epicenter of the world's chip supply, producing over 90 percent of most advanced semiconductors",
+   "locator": ""
+  },
+  {
+   "finding": "China's numerical military advantage",
+   "quote": "Today, China has the world's largest navy, with 232 times the shipbuilding capacity of the United States",
+   "locator": ""
+  },
+  {
+   "finding": "Deterrence rationale",
+   "quote": "We deter conflict by making sure our adversaries know they can't compete.",
+   "locator": ""
+  },
+  {
+   "finding": "Ethics of AI warfare answered with the leadership argument",
+   "quote": "Now the ethical implications of AI in warfare are serious. But here's the truth. If the United States doesn't lead in this space, authoritarian regimes will. And they won't be concerned with our ethical norms.",
+   "locator": ""
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-missing-b"
+}

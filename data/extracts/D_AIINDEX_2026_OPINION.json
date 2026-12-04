@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_AIINDEX_2026_OPINION",
+ "bibliographic": {
+  "title": "AI Index Report 2026, Chapter 9: Public Opinion",
+  "authors": "Stanford HAI AI Index",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Optimism and nervousness both rising; US lowest trust in own government to regulate (31%)",
+ "key_findings": [
+  {
+   "finding": "Benefits vs nervousness",
+   "quote": "the share of respondents who say AI products and services offer more benefits than drawbacks rose from 55% in 2024 to 59% in 2025, even as the share saying these products make them nervous increased to 52%.",
+   "locator": "PDF p. 3; Highlight 1 (Ipsos)"
+  },
+  {
+   "finding": "India",
+   "quote": "India registered the sharpest rise in concern around AI usage (+14 percentage points) with only a modest increase in excitement (+2).",
+   "locator": "PDF p. 3; Highlight 3"
+  },
+  {
+   "finding": "US trust in government",
+   "quote": "The United States reported the lowest trust in its own government to regulate AI responsibly of any country surveyed, at 31%. The global average was 54%",
+   "locator": "PDF p. 3; Highlight 8"
+  },
+  {
+   "finding": "Regulation by state",
+   "quote": "Nationally, 41% of respondents said federal AI regulation will not go far enough, compared with 27% who said it will go too far",
+   "locator": "PDF p. 3; Highlight 9 (CHIP50, 2025)"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

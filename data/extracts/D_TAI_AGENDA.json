@@ -1,0 +1,41 @@
+{
+ "doc_id": "D_TAI_AGENDA",
+ "bibliographic": {
+  "title": "A Research Agenda for the Economics of Transformative AI",
+  "authors": "Brynjolfsson; Korinek; Agrawal",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Defines TAI as TFP growth 3-5x historical averages; nine Grand Challenges; co-signed by C3's Brynjolfsson (bridge between camps)",
+ "key_findings": [
+  {
+   "finding": "Definition of TAI",
+   "quote": "From an economic perspective, we define Transformative AI as artificial intelligence that enables a sustained increase in total factor productivity growth of at least 3 - 5x historical averages.",
+   "locator": "Section 2 (PDF p. 5)"
+  },
+  {
+   "finding": "Near-term expectation",
+   "quote": "As rapid as improvements in AI have been, from mastering Ph.D.-level exams to writing essays and creating art, there are reasons to believe bigger advances will occur within the next few years.",
+   "locator": "Section 1, Motivation"
+  },
+  {
+   "finding": "Forecasting-community timelines cited",
+   "quote": "As of this writing, the median prediction is 2033, while a quarter of participants expect it to be achieved by 2028 (Barnett, 2020).",
+   "locator": "Section 1, Motivation"
+  },
+  {
+   "finding": "Reply to Acemoglu and Narayanan & Kapoor",
+   "quote": "These perspectives are valuable but they may underestimate the potential for AI to transform innovation processes themselves and create feedback loops that accelerate capability development.",
+   "locator": "Footnote 2 (PDF p. 4)"
+  },
+  {
+   "finding": "Scenario planning even if unlikely",
+   "quote": "Moreover, even if the chances of AI fundamentally transforming the economy were small, the implications are large enough that it would still be wise to do scenario planning, just as we should be prepared for other important outcomes even if they are unlikely.",
+   "locator": "Footnote 2 (PDF p. 4)"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

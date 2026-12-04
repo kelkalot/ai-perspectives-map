@@ -1,0 +1,72 @@
+{
+ "doc_id": "D_ZUCK_OSS",
+ "bibliographic": {
+  "title": "Open Source AI is the Path Forward",
+  "authors": "Mark Zuckerberg",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Jul 2024: Meta's case that open-weights AI is safer than closed; released Llama 3.1 405B as 'first frontier-level open source AI model'",
+ "key_findings": [
+  {
+   "finding": "Open source AI is safer.",
+   "quote": "my view is that open source AI will be safer than the alternatives.",
+   "locator": ""
+  },
+  {
+   "finding": "Transparency argument for unintentional harm.",
+   "quote": "On this front, open source should be significantly safer since the systems are more transparent and can be widely scrutinized.",
+   "locator": ""
+  },
+  {
+   "finding": "Expected open models to lead the industry.",
+   "quote": "Starting next year, we expect future Llama models to become the most advanced in the industry.",
+   "locator": ""
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K15",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "There is an ongoing debate about the safety of open source AI models, and my view is that open source AI will be safer than the alternatives.",
+   "locator": "'Why Open Source AI Is Good for the World'",
+   "comment": "States the pro-open half of the split ('open source will be safer'); on its own this document supports the claim.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K21",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Today, several tech companies are developing leading closed models. But open source is quickly closing the gap. Last year, Llama 2 was only comparable to an older generation of models behind the frontier. This year, Llama 3 is competitive with the most advanced models and leading in some areas.",
+   "locator": "",
+   "comment": "July 2024; no lag in months given.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K34",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Our adversaries are great at espionage, stealing models that fit on a thumb drive is relatively easy, and most tech companies are far from operating in a way that would make this more difficult.",
+   "locator": "",
+   "comment": "Matches row note.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K45",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "Open source will ensure that more people around the world have access to the benefits and opportunities of AI, that power isn't concentrated in the hands of a small number of companies",
+   "locator": "'Why Open Source AI Is Good for the World'",
+   "comment": "Concentration and access matter (also 'countries that may not have the resources'); does not rank them against frontier risk.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-labs"
+}

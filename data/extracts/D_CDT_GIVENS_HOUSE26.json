@@ -1,0 +1,51 @@
+{
+ "doc_id": "D_CDT_GIVENS_HOUSE26",
+ "bibliographic": {
+  "title": "Testimony of Alexandra Reeve Givens, President & CEO, Center for Democracy & Technology, House Committee on Education and Workforce hearing 'Building an AI-Ready America'",
+  "authors": "Alexandra Reeve Givens",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "14 Jan 2026: AI hiring and bossware already discriminate and erode job quality; asks for job-relatedness limits, transparency, explanations and independent pre-deployment and ongoing impact audits; NYC Local Law 144 'ineffectual'. The posted PDF (8 pages) ends partway into the education section",
+ "key_findings": [
+  {
+   "finding": "CDT's self-description",
+   "quote": "a 30-year old nonprofit, nonpartisan organization that works to protect people’s civil rights, civil liberties and democratic values in the digital age.",
+   "locator": "p. 1"
+  },
+  {
+   "finding": "Risk without guardrails",
+   "quote": "But without clear guardrails, transparency, and accountability, AI systems risk reinforcing existing inequalities, eroding civil rights protections, and shifting power further away from students, workers, and families.",
+   "locator": "p. 1"
+  },
+  {
+   "finding": "Harms already observed",
+   "quote": "We are already seeing examples of these systems being used in ways that discriminate, decrease workers’ autonomy, erode job quality, and threaten workers’ health and safety.",
+   "locator": "p. 2"
+  },
+  {
+   "finding": "Employers plan automated rejection",
+   "quote": "In a 2024 survey of business leaders, the majority reported plans to use AI in hiring by 2025, and seven in ten said they would let AI systems reject candidates without human oversight, despite the risk of adverse outcomes.",
+   "locator": "p. 4"
+  },
+  {
+   "finding": "Independent audits before and after deployment",
+   "quote": "Mandating pre-deployment and ongoing impact assessments through independent auditors that examine the validity of an AI tool; risks to workers’ civil rights, privacy, and safety; and the availability and utility of alternative tools and accommodations.",
+   "locator": "p. 5"
+  },
+  {
+   "finding": "NYC Local Law 144 judged ineffectual",
+   "quote": "but is ineffectual because AI companies have substantial discretion to determine whether they need to comply.",
+   "locator": "p. 6"
+  },
+  {
+   "finding": "Worker voice is voluntary in CDT's ask",
+   "quote": "Companies can and should adopt these practices voluntarily. They can also lead by meaningfully incorporating worker voice",
+   "locator": "p. 7"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-missing-a"
+}

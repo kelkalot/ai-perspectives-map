@@ -1,0 +1,26 @@
+{
+ "doc_id": "D_KAMBHAMPATI_TOKENS",
+ "bibliographic": {
+  "title": "Position: Stop Anthropomorphizing Intermediate Tokens as Reasoning/Thinking Traces!",
+  "authors": "Kambhampati; Valmeekam; Bhambri; Palod; Saldyt; Stechly; Samineni; Kalwar; Biswas",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Reasoning-model 'thinking traces' are not evidence of reasoning; calling them that is dangerous and misleads research",
+ "key_findings": [
+  {
+   "finding": "Anthropomorphization is dangerous",
+   "quote": "In this position paper, we present evidence that this anthropomorphization isn’t a harmless metaphor, and instead is quite dangerous – it confuses the nature of these models and how to use them effectively, and leads to questionable research.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Wishful, little evidence",
+   "quote": "anthropomorphizing intermediate tokens as reasoning/thinking traces is (1) wishful (2) has little concrete supporting evidence",
+   "locator": "Introduction, p. 1"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

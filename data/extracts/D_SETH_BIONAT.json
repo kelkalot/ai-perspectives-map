@@ -1,0 +1,51 @@
+{
+ "doc_id": "D_SETH_BIONAT",
+ "bibliographic": {
+  "title": "Conscious artificial intelligence and biological naturalism",
+  "authors": "Seth",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Behavioral and Brain Sciences target article: consciousness tied to life; real AI consciousness unlikely on current trajectories, conscious-seeming AI 'almost certain'. Accepted manuscript (CC BY 4.0) from Sussex repository.",
+ "key_findings": [
+  {
+   "finding": "Main conclusion",
+   "quote": "concluding that real artificial consciousness is unlikely along current trajectories, but becomes more plausible as AI becomes more brain-like and/or life-like.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Biological naturalism",
+   "quote": "I’ll instead make the case that consciousness depends on our nature as living organisms – a form of biological naturalism.",
+   "locator": "Abstract, p. 1"
+  },
+  {
+   "finding": "Stakes if wrong",
+   "quote": "Real artificial consciousness may be very unlikely or impossible. However, if such systems were to emerge – whether by design or by accident – ethical catastrophe awaits.",
+   "locator": "Section 6.1, p. 30"
+  },
+  {
+   "finding": "Do not aim for conscious AI",
+   "quote": "The development of real artificial consciousness for its own sake should not be an explicit goal.",
+   "locator": "Section 6.1, p. 31"
+  },
+  {
+   "finding": "Conscious-seeming AI is near-certain",
+   "quote": "it is almost certain that AI systems will soon give us compelling impressions of being conscious.",
+   "locator": "Section 6.2, p. 32"
+  },
+  {
+   "finding": "Illusions may be impenetrable",
+   "quote": "Sufficiently advanced AI systems may give rise to cognitively impenetrable illusions of consciousness.",
+   "locator": "Section 6.2, p. 32"
+  },
+  {
+   "finding": "Cost of caring for non-conscious systems",
+   "quote": "If we decide to care about non-conscious systems then we distort the circle of human moral concern, diverting attention and resources from other things that legitimately deserve them – including other humans and non-human animals.",
+   "locator": "Section 6.2, p. 33"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-welfare"
+}

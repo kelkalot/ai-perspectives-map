@@ -1,0 +1,72 @@
+{
+ "doc_id": "D_RIA_AI_FUTURES",
+ "bibliographic": {
+  "title": "AI Futures: An African Agenda for the Global AI Governance Dialogue (special edition)",
+  "authors": "Research ICT Africa (contributors Pria Chetty; Kola Ijasan; Elizabeth Orembo; Sandra Makumbirofa; Elisabeth Achancho; Emmanuel Kpakpo Brown; Simbarashe Kaneunyenye; Shirley Genga; Chenai Chair)",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "RIA's agenda for the first UN Global Dialogue on AI Governance (Geneva, 6-7 July 2026): end 'extractive AI', justice over fairness, AU Continental AI Strategy as the regional baseline. Funded by IDRC and FCDO.",
+ "key_findings": [
+  {
+   "finding": "Burdens of the AI value chain are outsourced to the Global South (Chetty)",
+   "quote": "In an era of extractive AI, the underlying resource burdens – ranging from data harvesting to exploitative content moderation labour, and devastating ecological costs – are disproportionately outsourced to the Global South.",
+   "locator": "pdf p. 4 (Chetty, Rewriting the rules for an era of Just AI)"
+  },
+  {
+   "finding": "Dominant frameworks ignore structural inequality",
+   "quote": "dominant global frameworks fundamentally ignore the deeper structural inequalities inherent in the global AI value chain",
+   "locator": "pdf p. 4"
+  },
+  {
+   "finding": "Sovereign compute instead of external monopolies",
+   "quote": "Instead of tethering our digital future to external compute monopolies, Africa must invest in sovereign infrastructure.",
+   "locator": "pdf p. 5"
+  },
+  {
+   "finding": "Open source must not be a vehicle for digital colonialism; safety redefined",
+   "quote": "Just AI requires that open-source AI is not used as a vehicle for digital colonialism, and that AI safety is not defined by how secure a system is for a tech conglomerate, but by how fair and self-determined it is for those impacted.",
+   "locator": "pdf p. 6"
+  },
+  {
+   "finding": "Justice questions are the core of AI governance (Ijasan)",
+   "quote": "who develops the technology? Who owns the infrastructure? Who controls the data? Who captures the value? And who is excluded from participation? Those are not secondary issues. For Africans, they are the core of the AI governance challenge.",
+   "locator": "pdf p. 7 (Ijasan, Beyond fairness)"
+  },
+  {
+   "finding": "Frameworks from elsewhere miss development, access and power (Ijasan)",
+   "quote": "Governance frameworks developed elsewhere may address certain technical risks, but they may not adequately address structural questions of development, access, and power.",
+   "locator": "pdf p. 8"
+  },
+  {
+   "finding": "AU Continental AI Strategy as reference point at the UN Dialogue (Orembo)",
+   "quote": "without a binding common architecture that recognises the Continental AI Strategy as the regional baseline, African states will continue to negotiate individually with dominant regulatory blocs.",
+   "locator": "pdf p. 12 (Orembo, Understanding the AI Governance Dialogue)"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K45",
+   "camp_id": "C16",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Governance frameworks developed elsewhere may address certain technical risks, but they may not adequately address structural questions of development, access, and power.",
+   "locator": "",
+   "comment": "",
+   "checked_by": "g-c16"
+  },
+  {
+   "claim_id": "K43",
+   "camp_id": "C16",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "In an era of extractive AI, the underlying resource burdens - ranging from data harvesting to exploitative content moderation labour, and devastating ecological costs - are disproportionately outsourced to the Global South.",
+   "locator": "p. 4 (Chetty, 'Rewriting the rules for an era of Just AI')",
+   "comment": "Matches the note's quotation and attribution to Pria Chetty.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-c16"
+}

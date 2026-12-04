@@ -1,0 +1,52 @@
+{
+ "doc_id": "D_PARIS_STMT",
+ "bibliographic": {
+  "title": "Statement on Inclusive and Sustainable Artificial Intelligence for People and the Planet (AI Action Summit, Paris)",
+  "authors": "Signatory countries (58 states plus EU and African Union Commission)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Paris summit statement (11 Feb 2025); the United States and United Kingdom are absent from the signatory list; China and the EU signed",
+ "key_findings": [
+  {
+   "finding": "Recognises Bletchley and Seoul and safety cooperation",
+   "quote": "We commend the role of the Bletchley Park AI Safety Summit and Seoul Summits that have been essential in progressing international cooperation on AI safety",
+   "locator": "para. 5"
+  },
+  {
+   "finding": "Emphasis on open AI models",
+   "quote": "focusing on open AI models in compliance with countries frameworks",
+   "locator": "para. 1"
+  },
+  {
+   "finding": "Signatory list ends with the African Union Commission and EU and contains neither the US nor the UK",
+   "quote": "Uruguay Zimbabwe African Union Commission European Union",
+   "locator": "signatory list"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K42",
+   "camp_id": "C11",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "As outlined in the Global Digital Compact adopted by the UN General Assembly, participants also reaffirmed their commitment to initiate a Global Dialogue on AI governance and the Independent International Scientific Panel on AI and to align on-going governance efforts, ensuring complementarity and avoiding duplication.",
+   "locator": "para. 4",
+   "comment": "Backs inclusive multistakeholder dialogue and the UN Global Dialogue and Panel, but alongside OECD, G7, G20 and Council of Europe processes 'ensuring complementarity'; it does not put the UN at the centre or reject coalitions.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K45",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "stressing the need and urgency to narrow the inequalities and assist developing countries in artificial intelligence capacity-building so they can build AI capacities.",
+   "locator": "para. 2",
+   "comment": "Access and digital divides as priorities; it also commends the Bletchley and Seoul safety work (para. 5) and ranks neither above the other.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-governance"
+}

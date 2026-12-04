@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_GENDER_SHADES",
+ "bibliographic": {
+  "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification",
+  "authors": "Buolamwini; Gebru",
+  "date": "2018",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Commercial face classifiers: error up to 34.7% for darker-skinned women vs 0.8% for lighter-skinned men; founding audit of the AJL",
+ "key_findings": [
+  {
+   "finding": "Intersectional error gap",
+   "quote": "darker-skinned females are the most misclassified group (with error rates of up to 34.7%). The maximum error rate for lighter-skinned males is 0.8%.",
+   "locator": "PDF p. 1; abstract"
+  },
+  {
+   "finding": "Benchmarks skewed",
+   "quote": "(79.6% for IJB-A and 86.2% for Adience)",
+   "locator": "PDF p. 1; abstract: share of lighter-skinned subjects in the two benchmarks"
+  },
+  {
+   "finding": "Call to industry",
+   "quote": "require urgent attention if commercial companies are to build genuinely fair, transparent and accountable facial analysis algorithms",
+   "locator": "PDF p. 1; abstract"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

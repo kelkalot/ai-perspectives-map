@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_REUTERS_GENAI_2025",
+ "bibliographic": {
+  "title": "Generative AI and News Report 2025: How People Think About AI's Role in Journalism and Society",
+  "authors": "Simon; Nielsen; Fletcher (Reuters Institute)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Use up (ever-used 40% to 61%); 'comfort gap': 12% comfortable with fully AI-made news vs 62% human-made",
+ "key_findings": [
+  {
+   "finding": "Use",
+   "quote": "the proportion of people who say they have ever used any AI system rose from 40% (2024) to 61% (2025); weekly use nearly doubled from 18% to 34%.",
+   "locator": "PDF p. 5; Key findings"
+  },
+  {
+   "finding": "Comfort gap",
+   "quote": "only 12% of respondents comfortable with fully AI-generated news compared to 62% for entirely humanmade content",
+   "locator": "PDF p. 8; Key findings"
+  },
+  {
+   "finding": "Society",
+   "quote": "when it comes to society there are significantly more pessimists than optimists in three of the six countries, including the US.",
+   "locator": "PDF p. 8; Key findings"
+  },
+  {
+   "finding": "Sample",
+   "quote": "Sample sizes are approximately 2,000 in each country.",
+   "locator": "PDF p. 12; Methodology: YouGov online, 5 June-15 July 2025; Argentina, Denmark, France, Japan, UK, US"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

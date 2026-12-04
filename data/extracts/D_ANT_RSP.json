@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_ANT_RSP",
+ "bibliographic": {
+  "title": "Responsible Scaling Policy (Version 3.4)",
+  "authors": "Anthropic",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Effective Jul 8, 2026: v3 rewrite separates company plans from industry-wide recommendations because of a collective-action problem; Risk Reports with external review",
+ "key_findings": [
+  {
+   "finding": "v3 abandons unilateral absolute-risk commitments.",
+   "quote": "Our previous RSP committed to implementing mitigations that would reduce our models' absolute risk levels to acceptable levels, without regard to whether other frontier AI developers would do the same.",
+   "locator": "p. 3, Introduction"
+  },
+  {
+   "finding": "Rationale: the least careful developer sets the pace.",
+   "quote": "the developers with the weakest protections would set the pace, and responsible developers would lose their ability to do safety research and advance the public benefit.",
+   "locator": "p. 3, Introduction"
+  },
+  {
+   "finding": "Cannot commit to its own industry-wide recommendations unilaterally.",
+   "quote": "In particular, we cannot unilaterally and unconditionally commit to staying in line with the industry-wide recommendations in the right column.",
+   "locator": "p. 4, 1. Recommendations for Industry-Wide Safety"
+  },
+  {
+   "finding": "Preferred governance: third parties decide which safety arguments are adequate.",
+   "quote": "Ultimately, the best way for these recommendations to be implemented is likely via governance of all relevant frontier AI developers by third parties that determine which developers need to provide risk analyses and make arguments for the safety of their systems, and determine which such arguments are adequate",
+   "locator": "p. 5, 1. Recommendations for Industry-Wide Safety"
+  },
+  {
+   "finding": "Definition of catastrophic risk includes existential threats.",
+   "quote": "refers generally to risks of the most severe potential harms from advanced AI, such as existential threats or fundamental destabilization of global systems.",
+   "locator": "p. 4, footnote 1"
+  },
+  {
+   "finding": "Commits to delay development if Anthropic leads and risk is not contained.",
+   "quote": "We will delay AI development and deployment as needed to achieve this, until and unless we no longer believe we have a significant lead.",
+   "locator": "p. 17, Appendix A"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K12",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "This section outlines our recommendations for what it would take, at an industry-wide level, to keep catastrophic risks reliably low through a period of rapid advances in AI capabilities.",
+   "locator": "pdf p. 4",
+   "comment": "Plans around catastrophic risk (defined to include existential threats) but gives no probability or timeframe.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-labs"
+}

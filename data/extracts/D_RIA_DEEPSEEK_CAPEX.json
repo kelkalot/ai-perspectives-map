@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_RIA_DEEPSEEK_CAPEX",
+ "bibliographic": {
+  "title": "The Value of Plurality: DeepSeek, Emerging Markets and the Reassessment of AI Capital Expenditure (AI Insight)",
+  "authors": "Scott Timcke",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "RIA (Africa Just AI): DeepSeek shows competitive AI may not need 'prohibitively costly computing power'; highly valued AI firms lack paths to profitability and face corrections; a plural market would help emerging markets.",
+ "key_findings": [
+  {
+   "finding": "Valuations without paths to profit; correction risk",
+   "quote": "Given their lack of clear paths to profitability, many well-known, highly valued AI firms have no guarantee of long-term survival. Market corrections may hit speculative ventures particularly hard, while geopolitical trust issues add another layer of risk.",
+   "locator": "pdf p. 6"
+  },
+  {
+   "finding": "Compute cost may not decide success; a level field for the periphery",
+   "quote": "the success of AI development may not be predicated upon access to prohibitively costly computing power. A more level playing field would be welcome news for those in the developing world and global periphery.",
+   "locator": "pdf p. 5"
+  },
+  {
+   "finding": "Distributed rather than winner-takes-all market",
+   "quote": "The AI sector may ultimately resemble the mobile phone market more than the search engine market, with multiple successful players.",
+   "locator": "pdf p. 7"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-c16"
+}

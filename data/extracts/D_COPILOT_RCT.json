@@ -1,0 +1,26 @@
+{
+ "doc_id": "D_COPILOT_RCT",
+ "bibliographic": {
+  "title": "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot",
+  "authors": "Peng; Kalliamvakou; Cihon; Demirer",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Controlled experiment: Copilot users finished an HTTP-server task 55.8% faster (contrast METR's 2025 RCT, 19% slower)",
+ "key_findings": [
+  {
+   "finding": "Speed-up",
+   "quote": "The treatment group, with access to the AI pair programmer, completed the task 55.8% faster than the control group.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Task",
+   "quote": "Recruited software developers were asked to implement an HTTP server in JavaScript as quickly as possible.",
+   "locator": "Abstract"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

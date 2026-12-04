@@ -1,0 +1,200 @@
+{
+  "doc_id": "D_AINOW_2025",
+  "bibliographic": {
+    "title": "Artificial Power: 2025 Landscape Report",
+    "authors": "Kate Brennan, Amba Kak, Sarah Myers West",
+    "date": "June 3, 2025",
+    "venue": "AI Now Institute (https://ainowinstitute.org/2025-landscape)",
+    "notes": "The report names its authors: 'Authored by Kate Brennan, Amba Kak, and Dr. Sarah Myers West'. Its cite-as line reads: Kate Brennan, Amba Kak, and Sarah Myers West, 'Artificial Power: AI Now 2025 Landscape', AI Now Institute, June 3, 2025."
+  },
+  "abstract": "SUMMARY: The report argues that AI is fundamentally about the concentration of power in a few Big Tech firms and that the 'bigger-is-better' paradigm matches their control of compute, data and capital. Chapter 1 ('AI's False Gods') treats AGI claims, the infrastructure and capital push, the US-China 'arms race' and the framing of regulation as a barrier to innovation as narratives that advance industry dominance. Chapter 2 maps how cloud and data-centre control lets Big Tech win even if the AI boom fails, and calls the market a bubble. Chapter 3 ('Consulting the Record') argues from a decade of cases that AI's benefits are overstated and underproven, that it displaces grounded expertise, serves austerity (DOGE, NYC MyCity), benefits firms rather than workers, and is used coercively. Chapter 4 sets out a roadmap: worker organizing, a 'zero-trust' policy agenda with bright-line prohibitions and independent oversight, antitrust and data-centre oversight.",
+  "key_findings": [
+    {
+      "finding": "The report's central thesis is that AI is a concentration of power in Big Tech, and the key players have not changed since its 2023 report.",
+      "quote": "AI is fundamentally about concentration of power in the hands of Big Tech.",
+      "locator": "Executive Summary"
+    },
+    {
+      "finding": "Two years on, the leading AI market players are still Microsoft, Google, Meta, xAI, Microsoft-backed OpenAI and Amazon/Google-backed Anthropic.",
+      "quote": "it is clear that the bench of key players in this market hasn’t changed much: Microsoft, Google, Meta, Musk’s xAI, OpenAI (backed by Microsoft), and Anthropic (backed by Amazon and Google).",
+      "locator": "Executive Summary"
+    },
+    {
+      "finding": "AI labs lose money at high valuations: Anthropic burned $5.6 billion while valued at $61.5 billion, OpenAI lost $5 billion while valued at $300 billion, and the report says no profit-making use case exists (footnote markers 6-9 print inline in the archived text).",
+      "quote": "AI companies bleed money for every user they gain: Anthropic burned through $5.6 billion6 this year but was valued at $61.5 billion.7 OpenAI lost $5 billion8 but is valued at $300 billion.9 No profit-making use cases exist yet, or are even on the horizon.",
+      "locator": "Executive Summary: The Elephants in the AI Room"
+    },
+    {
+      "finding": "The report states flatly that the AI market is a bubble.",
+      "quote": "When will the AI bubble burst and who will be impacted by it? Because this is a bubble.",
+      "locator": "Executive Summary"
+    },
+    {
+      "finding": "The 'Magnificent Seven' stocks are more than 30 percent of the S&P 500, largely because of the AI boom, so the bubble's fate affects the whole market.",
+      "quote": "the “Magnificent Seven” stocks (Alphabet, Amazon, Apple, Meta, Microsoft, Nvidia, and Tesla) now represent more than 30 percent of the S&P 500, the largest sector of the index—in prominent part because of the AI boom.",
+      "locator": "1.2: Too Big to Fail"
+    },
+    {
+      "finding": "Big Tech spent more than $180 billion on data centres in 2024, and Google, Meta, Microsoft and Amazon expect to spend another $300 billion in 2025.",
+      "quote": "In 2024, Big Tech companies spent more than $180 billion on data center expansion and infrastructure.39 Just one year later, Google, Meta, Microsoft, and Amazon expect to spend an additional $300 billion on data center construction and infrastructure costs for AI.40",
+      "locator": "Chapter 2: AI Firms Benefit from the Data Center Boom"
+    },
+    {
+      "finding": "Citing an AAAI survey of nearly 500 researchers, 76 percent say scaling current approaches is unlikely or very unlikely to yield AGI.",
+      "quote": "A recent survey by the Association for the Advancement of AI (AAAI) of nearly five hundred AI researchers found that 76 percent of respondents assert that scaling up current approaches to yield AGI is unlikely or very unlikely to succeed.",
+      "locator": "1.1: The AGI Mythology: If AGI Were Here, How Would We Even Know?"
+    },
+    {
+      "finding": "The report holds that evidence of AI harms is robust while evidence for its asserted benefits is thin.",
+      "quote": "While the science that reveals AI harms is robust,18 the evidentiary base that supports its asserted benefits is decidedly thin.",
+      "locator": "Chapter 3: 1. AI's Benefits Are Overstated and Underproven"
+    },
+    {
+      "finding": "Data centres use 4.59 percent of US energy, double the 2018 share, and Goldman Sachs projects data-centre power demand to grow 160 percent by 2030.",
+      "quote": "Data centers already account for 4.59 percent of all energy used in the US. That number has doubled since 2018.23 Goldman Sachs estimates that data center power demand will grow 160 percent by 2030.24",
+      "locator": "1.2: The Abundance Agenda (box)"
+    },
+    {
+      "finding": "A Senate investigation found Amazon warehouse workers almost twice as likely to be injured, under algorithmic productivity quotas.",
+      "quote": "the report found that Amazon workers were almost twice as likely to be injured and that Amazon manipulated its workplace safety data to appear safer than it was.",
+      "locator": "Chapter 3: 4. The Productivity Myth"
+    },
+    {
+      "finding": "Klarna replaced customer-service staff with an OpenAI chatbot and cut headcount by 38 percent by 2025.",
+      "quote": "replacing its customer service teams with an OpenAI customer service chatbot that could “do the work of 700 humans.” 168 By 2025, the company had reduced its employee headcount by 38 percent.",
+      "locator": "Chapter 3: 4. The Productivity Myth"
+    },
+    {
+      "finding": "The policy agenda puts the burden of proof on companies to show their systems work and are not harmful.",
+      "quote": "At each phase of the AI system life cycle, the burden should be on companies—including end users—to prove that their systems work as claimed, and are not harmful.",
+      "locator": "Chapter 4: Enact a 'Zero-Trust' Policy Agenda for AI"
+    },
+    {
+      "finding": "At least 32 US states subsidise data centres; Good Jobs First tracked over $6 billion in data-centre subsidies to Amazon alone.",
+      "quote": "Good Jobs First has tracked over $6 billion in data center subsidies given to Amazon in the United States",
+      "locator": "Chapter 2: Big Tech Wins Even If the AI Boom Doesn't Pan Out"
+    }
+  ],
+  "positions_check": [
+    {
+      "claim_id": "K06",
+      "camp_id": "C5",
+      "current_stance": "supports",
+      "verdict": "partly",
+      "quote": "AI’s benefits are overstated and underproven, from cancer cures to hypothetical economic growth - while some of its flaws are real, immediate, and growing.",
+      "locator": "Executive Summary: Chapter Snapshot, Consulting the Record",
+      "comment": "The report gives no measured productivity, GDP or TFP figure anywhere; it says only that claimed growth benefits are unproven and their evidence 'decidedly thin' (Ch. 3) and that growth projections rest on 'unfounded assumptions' (Ch. 4), which is weaker than K06's measured-small-effect claim; the row's note 'Hype outruns realized value' fits K48 (bubble) better than K06."
+    },
+    {
+      "claim_id": "K07",
+      "camp_id": "C5",
+      "current_stance": "supports",
+      "verdict": "partly",
+      "quote": "fears about displacement by AI are justified: Companies use the logic of AI’s “productivity gains” to justify the fissuring, automation, and, in some cases, the elimination of work.",
+      "locator": "Chapter 3: 4. The Productivity Myth",
+      "comment": "The report says firms already use AI to cut jobs (one example: Klarna, headcount down 38 percent) and that displacement fears are justified 'regardless of the actual efficacy of AI technology', but it never mentions entry-level hiring or exposed occupations and says nothing about economy-wide employment, so K07's specific claim is not stated; the note 'Labor harms are present-tense' describes K13/K43 rather than K07, and this row cites no other document."
+    },
+    {
+      "claim_id": "K11",
+      "camp_id": "C5",
+      "current_stance": "qualifies",
+      "verdict": "not_stated",
+      "quote": "",
+      "locator": "",
+      "comment": "The report never discusses scheming or deceptive model behaviour in evaluations or incidents; 'sleeper agents' appears only as an adversarial attack vector (Ch. 3, Security), and Heidy Khlaaf appears only in the contributor list and endnotes, so the note's '(Khlaaf)' attribution has no basis in this document."
+    },
+    {
+      "claim_id": "K13",
+      "camp_id": "C5",
+      "current_stance": "supports",
+      "verdict": "stated",
+      "quote": "In policy fights these x-risk safety concerns have often eclipsed the long list of material harms arising from corporate AI control, often moving public and policy attention away from enacting policy and enforcing existing laws on the books to hold companies accountable.",
+      "locator": "1.4: Recasting Regulation as a Barrier to Innovation",
+      "comment": "States that present material harms of corporate AI control should take priority over x-risk concerns; the same line runs through the Executive Summary ('misplaced focus on ... the moral quandaries of hypothetical worlds') and Chapter 4 ('Make AI a fight about power, not progress')."
+    }
+  ],
+  "additional_stances": [
+    {
+      "claim_id": "K08",
+      "camp_id": "C5",
+      "stance": "disputes",
+      "quote": "As we discussed in Chapter 1.1, there is little evidence that AGI is “around the corner.”",
+      "locator": "Chapter 3: “Curing Cancer” as the End to Justify All Means (box)",
+      "comment": "Rejects near-term AGI; Chapter 1.1 treats AGI imminence as industry marketing and cites the AAAI survey (76 percent say scaling current approaches is unlikely to yield AGI)."
+    },
+    {
+      "claim_id": "K12",
+      "camp_id": "C5",
+      "stance": "disputes",
+      "quote": "Coincidentally, existential risk arguments often have the same effect: painting AI systems as all-powerful (when in reality they’re flawed) and feeding into the idea of an arms race in which the US must prevent China from getting access to these purportedly dangerous tools.",
+      "locator": "1.1: The AGI Mythology: AGI's Market-Boosting Function",
+      "comment": "Treats x-risk claims as overstating AI's power ('purportedly dangerous'); elsewhere calls them 'existential (“x-risk”) fearmongering' that props up the industry."
+    },
+    {
+      "claim_id": "K24",
+      "camp_id": "C5",
+      "stance": "disputes",
+      "quote": "Since the mid 2010s, the notion of a US-China AI arms race has been primarily deployed by industry-motivated actors to push back against regulatory friction.",
+      "locator": "1.3: AI Arms Race 2.0: From Deregulation to Industrial Policy",
+      "comment": "Treats the China-race argument as an industry tool to avoid regulation and says the resulting industrial policy 'will ultimately undermine, rather than strengthen, our national security' (1.2)."
+    },
+    {
+      "claim_id": "K48",
+      "camp_id": "C5",
+      "stance": "supports",
+      "quote": "The AI industry is on shakier ground than it may seem. Valuations are sky high, while the business model hinges on an intensely expensive technology that lacks a consistent revenue stream.",
+      "locator": "Executive Summary: The Elephants in the AI Room",
+      "comment": "States the spending-ahead-of-revenue claim and the correction risk outright ('Because this is a bubble'); gives Anthropic ($5.6bn burned, $61.5bn valuation) and OpenAI ($5bn lost, $300bn valuation) as evidence."
+    },
+    {
+      "claim_id": "K44",
+      "camp_id": "C5",
+      "stance": "supports",
+      "quote": "Despite billions of dollars of investment and government subsidies, much of the current data center development process operates in obscurity.97 Many data centers fail to report even basic information about their resource consumption, including power usage and water consumption.",
+      "locator": "Chapter 4: 6. Rigorous oversight for new data center development and operation",
+      "comment": "Names emissions, pollution, water draw and grid strain as present costs (Ch. 4, Data Centers) and the lack of disclosure; recommends quarterly public reporting of water and energy use."
+    },
+    {
+      "claim_id": "K05",
+      "camp_id": "C5",
+      "stance": "qualifies",
+      "quote": "industry labs are hinging claims to proximity to AGI on grandiosely named tests like “Humanity’s Last Exam”23 and “Frontier Math”24 that gauge only a very narrow ability to answer clear, closed-ended questions25—poor proxies for the promises these companies make",
+      "locator": "1.1: The AGI Mythology: If AGI Were Here, How Would We Even Know?",
+      "comment": "Benchmarks measure a narrow closed-question ability but are poor proxies for claimed real-world capability; the same section calls current metrics 'largely narrow, vague, and self-serving benchmarks'. Matches C5's existing qualifies stance."
+    },
+    {
+      "claim_id": "K14",
+      "camp_id": "C5",
+      "stance": "qualifies",
+      "quote": "Require pre-deployment testing and validation of AI applications that examines the safety and efficacy of particular uses.",
+      "locator": "Chapter 4: Enact a 'Zero-Trust' Policy Agenda for AI, 2. Regulate throughout the AI life cycle",
+      "comment": "Wants independent third-party testing and pre-deployment validation, and would bar foundation models from safety-critical uses until proven safe, but gates uses rather than frontier capability, and prefers bright-line prohibitions to audit and risk-assessment regimes that it says 'tended to further empower industry leaders'."
+    },
+    {
+      "claim_id": "K22",
+      "camp_id": "C5",
+      "stance": "qualifies",
+      "quote": "Unlike other regulatory conversations, the broad philanthropic and government interest in addressing x-risk safety concerns eventually served to further cement government relationships with the tech industry.",
+      "locator": "1.4: Recasting Regulation as a Barrier to Innovation",
+      "comment": "Split: the x-risk safety agenda was voluntary, industry-led and cemented industry ties to government, but when binding rules came (SB 1047) industry 'pushed against even this narrow regulatory intervention with all their might', and its 2023 'pro-regulation' stance proved superficial."
+    },
+    {
+      "claim_id": "K31",
+      "camp_id": "C5",
+      "stance": "qualifies",
+      "quote": "Companies cannot be responsible for their own self-evaluation, and are poorly incentivized to uphold any promises they make absent the foundation of enforceable law",
+      "locator": "Chapter 4: 3. The AI industry shouldn't be grading its own homework",
+      "comment": "Agrees that voluntary lab commitments (the 2023 White House commitments) fail and enforceable law is needed, but rejects the catastrophic-risk framing: the commitments' focus on 'domains like bioweapons' ignored 'the wider universe of harms'."
+    },
+    {
+      "claim_id": "K26",
+      "camp_id": "C5",
+      "stance": "supports",
+      "quote": "where AI ensures that workers have the control to decide how new technology affecting their careers is deployed",
+      "locator": "Executive Summary: Good Jobs",
+      "comment": "Calls for worker control over AI deployment and (Ch. 4, guest section by Andrea Dehlendorf) holds up union bargaining over AI implementation (National Nurses United, SEIU Local 668 in Pennsylvania, WGA/SAG-AFTRA) as the model; it does not specify a statutory right."
+    }
+  ],
+  "funding_ack": "",
+  "author_affiliations": []
+}

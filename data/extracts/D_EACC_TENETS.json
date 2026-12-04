@@ -1,0 +1,67 @@
+{
+ "doc_id": "D_EACC_TENETS",
+ "bibliographic": {
+  "title": "Notes on e/acc principles and tenets",
+  "authors": "Beff Jezos (Verdon); bayeslord",
+  "date": "2022",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "The movement's founding statement: acceleration as thermodynamic destiny; regulation 'suppresses variance'; no allegiance to the biological substrate",
+ "key_findings": [
+  {
+   "finding": "Goal is to accelerate, not decelerate, the adaptive process",
+   "quote": "One goal of e/acc is to not only acknowledge the existence of this underlying mutli-scale adaptive principle, but also help its acceleration rather than attempt to decelerate it",
+   "locator": "point-form notes"
+  },
+  {
+   "finding": "Regulation framed as slowing civilisation, against EA's anti-AGI wing",
+   "quote": "over-regulating technologies suppresses variance and hence slows down progress towards higher utility technologies and advancement of civilization, a contrast to anti-AGI factions of EA",
+   "locator": "point-form notes"
+  },
+  {
+   "finding": "Markets over fear",
+   "quote": "letting the free market find how to extract utility from this said technology would be the best way to proceed, much better than fear-mongering",
+   "locator": "point-form notes"
+  },
+  {
+   "finding": "Post-humanist stance",
+   "quote": "e/acc has no particular allegiance to the biological substrate for intelligence and life, in contrast to transhumanism",
+   "locator": "point-form notes"
+  },
+  {
+   "finding": "Stasis, not AI, is the catastrophic risk",
+   "quote": "saying that we should seek to maintain humanity and civilization in our current state in a static equilibrium is a recipe for catastrophic failure",
+   "locator": "counter-points against proponents of deceleration"
+  },
+  {
+   "finding": "Slogan",
+   "quote": "Stop fighting the thermodynamic will of the universe",
+   "locator": "Effective accelerationism (e/acc) in a nutshell"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K12",
+   "camp_id": "C9",
+   "current_stance": "disputes",
+   "verdict": "partly",
+   "quote": "No need to worry about creating \"zombie\" forms of higher intelligence, as these will be at a thermodynamic/evolutionary disadvantage compared to conscious/higher-level forms of intelligence",
+   "locator": "counter-points against AGI alarmists",
+   "comment": "Rejects 'AGI alarmists' and deceleration, but is post-humanist ('no particular allegiance to the biological substrate'), so it does not argue that the risk to humanity is low.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K37",
+   "camp_id": "C9",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "Consciousness is posited as a natural limit of intelligence beyond a certain threshold of scale/hierarchies of meta-optimization of cognition; a simple phase transition achievable by more scale and more optimization/evolution",
+   "locator": "",
+   "comment": "States the e/acc side of the split, but about intelligence generally, with no timeframe and nothing on moral significance.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-accel"
+}

@@ -1,0 +1,42 @@
+{
+ "doc_id": "D_MSRC_PI",
+ "bibliographic": {
+  "title": "How Microsoft defends against indirect prompt injection attacks",
+  "authors": "Microsoft Security Response Center (MSRC)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Microsoft (Jul 2025): indirect prompt injection is 'an inherent risk' of LLMs and some injections will evade detection, so Microsoft designs systems (permissions, deterministic exfiltration blocks, user consent) so that successful injections do not cause security impact.",
+ "key_findings": [
+  {
+   "finding": "Inherent risk of LLMs",
+   "quote": "Indirect prompt injection is an inherent risk that arises from the probabilistic language modelling, stochastic generation, and linguistic flexibility of modern LLMs",
+   "locator": "How does Microsoft defend against indirect prompt injection?"
+  },
+  {
+   "finding": "Detection is an open research problem",
+   "quote": "deterministically detecting indirect prompt injection is still an open research challenge",
+   "locator": "same section"
+  },
+  {
+   "finding": "Some injections evade defences; Microsoft relies on limiting impact",
+   "quote": "Even with the state-of-the-art mechanisms above, it is still possible that some injections might evade these defenses. Microsoft’s approach therefore does not rely on our ability to block all prompt injections. Instead, we design systems such that even if some prompt injections are successful, this will not lead to security impacts for customers.",
+   "locator": "Impact mitigation"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K28",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Even with the state-of-the-art mechanisms above, it is still possible that some injections might evade these defenses. Microsoft's approach therefore does not rely on our ability to block all prompt injections.",
+   "locator": "blog, 'Preventing the impact'",
+   "comment": "Concedes that injections cannot all be blocked, but says systems are designed so successful injections 'will not lead to security impacts', i.e. it claims the agent can be defended at the system level (the note records this).",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-b"
+}

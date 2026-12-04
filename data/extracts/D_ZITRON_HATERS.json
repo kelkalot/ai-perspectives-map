@@ -1,0 +1,52 @@
+{
+ "doc_id": "D_ZITRON_HATERS",
+ "bibliographic": {
+  "title": "The Hater's Guide To The AI Bubble",
+  "authors": "Zitron",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Journalistic pole: big-tech AI capex of $560bn (2024-25) against ~$35bn of AI revenue; 'the entirety of the AI trade' is a bubble",
+ "key_findings": [
+  {
+   "finding": "Thesis",
+   "quote": "In short, I believe the AI bubble is deeply unstable, built on vibes and blind faith, and when I say \"the AI bubble,\" I mean the entirety of the AI trade.",
+   "locator": "Introduction (21 Jul 2025)"
+  },
+  {
+   "finding": "Capex vs revenue",
+   "quote": "If they keep their promises, by the end of 2025, Meta, Amazon, Microsoft, Google and Tesla will have spent over $560 billion in capital expenditures on AI in the last two years, all to make around $35 billion.",
+   "locator": "Section 'The Magnificent 7's AI Story Is Flawed'"
+  },
+  {
+   "finding": "Customer concentration",
+   "quote": "42% of NVIDIA's revenue comes from Microsoft, Amazon, Meta, Alphabet and Tesla continuing to buy more GPUs.",
+   "locator": "Section 'The Magnificent 7's Weakpoint: NVIDIA'"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K11",
+   "camp_id": "C6",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "The use of stories about models \"lying, cheating and stealing to reach goals\" or \"stop themselves being turned off\" are intentionally deceptive, as these models can (and clearly are) being prompted to take these actions.",
+   "locator": "\"AI Is Predominantly Marketed Based On Lies\" section",
+   "comment": "Zitron (Jul 2025) calls reports of scheming manipulative because the behaviour is prompted: a different stance from Hugging Face's row (qualifies), so the C6 row becomes a split.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K48",
+   "camp_id": "C6",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "If they keep their promises, by the end of 2025, Meta, Amazon, Microsoft, Google and Tesla will have spent over $560 billion in capital expenditures on AI in the last two years, all to make around $35 billion.",
+   "locator": "section 'The Hollow \"AI Trade\"'",
+   "comment": "Zitron is the bubble member of the split; the note's '$560 Billion of Capex between 2024 and 2025' and '$35 billion of Revenue' are from the section heading, and the essay calls the bubble 'deeply unstable' and 'the entirety of the AI trade'.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

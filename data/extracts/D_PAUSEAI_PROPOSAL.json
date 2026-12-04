@@ -1,0 +1,72 @@
+{
+ "doc_id": "D_PAUSEAI_PROPOSAL",
+ "bibliographic": {
+  "title": "PauseAI Proposal (version April 5th, 2026)",
+  "authors": "PauseAI",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Grassroots wing's treaty design: global pause, IAEA-style AI Safety Agency approving training runs (with evals), long-run limits on algorithms and hardware",
+ "key_findings": [
+  {
+   "finding": "Core ask",
+   "quote": "Implement a temporary pause on the training of the most powerful general AI systems, until we know how to build them safely and keep them under democratic control.",
+   "locator": "top"
+  },
+  {
+   "finding": "Evals used inside the agency, not as the gate itself (K14)",
+   "quote": "Granting approval for major deployments and training runs of AIs that are judged not to pose a threat to humanity. This will include red-teaming and model evaluations.",
+   "locator": "Treaty Measures"
+  },
+  {
+   "finding": "Possibly long pause",
+   "quote": "In that case, the treaty would prevent the creation of superhuman AI for a long time.",
+   "locator": "Effects of a treaty"
+  },
+  {
+   "finding": "Copyright as a brake (K25)",
+   "quote": "Ban training of AI systems on copyrighted material. This helps with copyright issues, slows growing inequality and slows down progress towards superhuman AI.",
+   "locator": "Other measures"
+  },
+  {
+   "finding": "Algorithm publication limits",
+   "quote": "Limit publication of training algorithms / runtime improvements.",
+   "locator": "Long term policy"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K14",
+   "camp_id": "C8",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Granting approval for major deployments and training runs of AIs that are judged not to pose a threat to humanity. This will include red-teaming and model evaluations.",
+   "locator": "Treaty Measures",
+   "comment": "The international agency would use evaluations to approve both training runs and deployments.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K35",
+   "camp_id": "C8",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Implement a temporary pause on the training of the most powerful general AI systems, until we know how to build them safely and keep them under democratic control.",
+   "locator": "opening",
+   "comment": "Global pause by treaty with verification (GPU tracking, inspections); the condition is 'until we know how to build them safely', not scientific consensus.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K42",
+   "camp_id": "C8",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Set up an international AI Safety Agency (AISA). Inspired by the International Atomic Energy Agency (IAEA), this agency will be responsible for",
+   "locator": "Treaty Measures",
+   "comment": "IAEA-style agency by treaty out of the AI summits, needing US and China involvement and backing; the UN is not named as the venue.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-xrisk"
+}

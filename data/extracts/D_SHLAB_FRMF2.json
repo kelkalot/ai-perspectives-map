@@ -1,0 +1,102 @@
+{
+ "doc_id": "D_SHLAB_FRMF2",
+ "bibliographic": {
+  "title": "Frontier AI Risk Management Framework 2.0",
+  "authors": "Shanghai AI Laboratory; Concordia AI (v1.0 lead authors Brian Tse, Fang Liang, Xu Jia, Duan Yawen, Shao Jing; scientific director Zhou Bowen)",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "State-backed lab's red-line framework (July 2026): observed precursors of loss of control, commit not to train or deploy above red lines, independent third-party review; mapped to TC260 2.0 and EU Code of Practice",
+ "key_findings": [
+  {
+   "finding": "Safety as public good",
+   "quote": "we firmly believe that AI safety is a global public good",
+   "locator": "PDF p. 3 (printed p. ii), Executive Summary"
+  },
+  {
+   "finding": "Precursors of loss of control observed",
+   "quote": "As of Framework 2.0, we have observed capabilities and behaviors in real models that could be precursors to these scenarios, though not at a level sufficient to produce actual loss of control.",
+   "locator": "PDF p. 17 (printed p. 9), §1.4"
+  },
+  {
+   "finding": "Precautionary stance despite uncertainty",
+   "quote": "Therefore, despite the fact that the likelihood of loss of control is uncertain, technical safety research and governance capacity must be established proactively, well in advance of definite proof of imminent danger, as the consequences could be catastrophic.",
+   "locator": "PDF p. 18 (printed p. 10), §1.4"
+  },
+  {
+   "finding": "Red-line commitment",
+   "quote": "developers should commit not to train and not to deploy any model whose risk cannot be brought back below the Red Line",
+   "locator": "PDF p. 22 (printed p. 14), §2.1"
+  },
+  {
+   "finding": "Third-party gate",
+   "quote": "Conduct and pass an independent third-party safety review before resuming operations.",
+   "locator": "PDF p. 23 (printed p. 15), §2.1"
+  },
+  {
+   "finding": "Red lines not yet consensus",
+   "quote": "they do not yet reflect a settled consensus among domain experts or across the international community.",
+   "locator": "PDF p. 22 (printed p. 14), §2.1"
+  },
+  {
+   "finding": "Internal deployment risk",
+   "quote": "At equal capability, internal deployment with elevated privileges more readily opens a path to intolerable harm.",
+   "locator": "PDF p. 18 (printed p. 10), §1.4"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K11",
+   "camp_id": "C12",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "The scenarios below were until recently treated as largely hypothetical. As of Framework 2.0, we have observed capabilities and behaviors in real models that could be precursors to these scenarios, though not at a level sufficient to produce actual loss of control.",
+   "locator": "p. 17, §1 Risk Identification",
+   "comment": "Reports observed 'precursors' in real models to loss-of-control scenarios, which include strategic deception and evaluation gaming, without describing a deception case; deception otherwise appears as a risk category and red-line scenario.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K12",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "While the precise timelines and specific triggers for these loss of control scenarios remain subject to scientific debate, they could be irreversible if they come to pass, so a precautionary governance approach is needed.",
+   "locator": "p. 18",
+   "comment": "A precautionary stance with timelines left open and likelihood called 'uncertain', which fits 'qualifies' better than the note's grouping of SHLab with the supporters.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K14",
+   "camp_id": "C12",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Because the consequences would be irreversible, however, developers should commit not to train and not to deploy any model whose risk cannot be brought back below the Red Line, and should give effect to that commitment through the controls set out in Sections 4 to 6 and through independent third-party review.",
+   "locator": "p. 22",
+   "comment": "Red-line breaches suspend deployment until an 'independent third-party safety review' is passed; the gate is a voluntary developer commitment, with a government role only where regulation exists.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K20",
+   "camp_id": "C12",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Model developers should employ state-of-the-art model elicitation protocols [119] to reduce the risk that dangerous capabilities and harmful propensities are measured inaccurately due to under-elicitation or model deception during model evaluations (e.g., sandbagging [63]).",
+   "locator": "p. 38, §3.2.3",
+   "comment": "Treats evaluation gaming and sandbagging as a risk that can hide dangerous capabilities and recommends evaluation-awareness probing, but does not say models increasingly do this (only 'precursors' observed, p. 17).",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K40",
+   "camp_id": "C12",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Notify relevant law enforcement and regulatory authorities as required by applicable regulations",
+   "locator": "p. 63, emergency response mechanism",
+   "comment": "A voluntary framework that defers to whatever regulation requires, plus internal tracking of near misses and a published post-incident report; it does not call for a legal reporting duty or a deadline.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-china"
+}

@@ -1,0 +1,26 @@
+{
+ "doc_id": "D_PROWORKER_AI_2026",
+ "bibliographic": {
+  "title": "Building pro-worker artificial intelligence (Hamilton Project paper; also NBER WP 34854)",
+  "authors": "Daron Acemoglu; David Autor; Simon Johnson",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Nine policy levers to steer AI toward augmenting rather than automating expertise; workers 'lack meaningful voice' in AI deployment and need institutional mechanisms for input",
+ "key_findings": [
+  {
+   "finding": "Workers lack a say in AI deployment; proposes institutional mechanisms for worker input, with unions as advocates (not a bargaining right)",
+   "quote": "AI will profoundly affect all workers, yet workers as a group currently lack meaningful voice in shaping AI’s development and deployment. Establishing institutional mechanisms for worker input could prove valuable. Civil society organizations, including labor unions, can help advance this goal by articulating workers’ needs and advocating for protective frameworks at local, state, and federal levels.",
+   "locator": "p. 20 (section G, 'Harnessing worker voice')"
+  },
+  {
+   "finding": "Automation can be used against unions: managers may adopt it to weaken or decertify them",
+   "quote": "In unionized firms, especially where firm-union relations are conflictual, managers may wish to adopt automation technologies to reduce their dependence on unionized labor, strengthen their bargaining hand, and perhaps ultimately weaken or decertify unions.",
+   "locator": "p. 17"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-a"
+}

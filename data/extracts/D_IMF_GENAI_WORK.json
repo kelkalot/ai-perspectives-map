@@ -1,0 +1,42 @@
+{
+ "doc_id": "D_IMF_GENAI_WORK",
+ "bibliographic": {
+  "title": "Gen-AI: Artificial Intelligence and the Future of Work",
+  "authors": "Cazzaniga; Jaumotte; Li; Melina; Panton; Pizzinelli; Rockall; Tavares",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Advanced economies more exposed; AI may raise labour-income and wealth inequality (the widely quoted '40% of global employment exposed' figure was NOT verified: PDF unreachable)",
+ "key_findings": [
+  {
+   "finding": "Advanced economies first",
+   "quote": "Advanced economies will experience the benefits and pitfalls of AI sooner than emerging market and developing economies, largely due to their employment structure focused on cognitive-intensive roles.",
+   "locator": "Abstract (eLibrary page; imf.org 403, PDF download returned empty)"
+  },
+  {
+   "finding": "Inequality",
+   "quote": "Labor income inequality may increase if the complementarity between AI and high-income workers is strong, while capital returns will increase wealth inequality.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Upside condition",
+   "quote": "However, if productivity gains are sufficiently large, income levels could surge for most workers.",
+   "locator": "Abstract"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K47",
+   "camp_id": "C3",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "Labor income inequality may increase if the complementarity between AI and high-income workers is strong, while capital returns will increase wealth inequality. However, if productivity gains are sufficiently large, income levels could surge for most workers.",
+   "locator": "abstract",
+   "comment": "Matches the note's 'distribution, not collapse', but about AI in general, not near-full automation; the archived text is only the abstract page.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

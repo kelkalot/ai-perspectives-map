@@ -1,0 +1,72 @@
+{
+ "doc_id": "D_HUMLUM",
+ "bibliographic": {
+  "title": "Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI (previously 'Large Language Models, Small Labor Market Effects')",
+  "authors": "Humlum; Vestergaard",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Danish admin data: precise null effects of chatbots on earnings and hours, ruling out effects >2% two years after ChatGPT",
+ "key_findings": [
+  {
+   "finding": "Null effects",
+   "quote": "using difference-in-differences, we estimate precise null effects on earnings and recorded hours at both the worker and workplace levels, ruling out effects larger than 2% two years after the launch of ChatGPT.",
+   "locator": "Abstract (hyphenation at line break restored)"
+  },
+  {
+   "finding": "Adoption is widespread",
+   "quote": "We document rapid currents: most employers in exposed occupations have adopted chatbot initiatives, workers report productivity benefits, and new AI-related tasks are widespread.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Organization drives benefits",
+   "quote": "93% of workers in such settings report having used AI chatbots at work, 28% use them daily, and 19% report saving more than one hour per day",
+   "locator": "Introduction (PDF p. 4)"
+  },
+  {
+   "finding": "Time savings reallocated",
+   "quote": "most chatbot users (85%) report reallocating time savings from AI chatbots to other job tasks",
+   "locator": "Introduction (PDF p. 4)"
+  },
+  {
+   "finding": "Title change",
+   "quote": "This paper was previously circulated under the title “Large Language Models, Small Labor Market Effects.”",
+   "locator": "Title-page footnote"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K06",
+   "camp_id": "C3",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Yet these currents have not broken the surface: using difference-indifferences, we estimate precise null effects on earnings and recorded hours at both the worker and workplace levels, ruling out effects larger than 2% two years after the launch of ChatGPT.",
+   "locator": "p. 2, abstract",
+   "comment": "Precise null effects on earnings and hours in Denmark (and a productivity 'J-curve' trough, p. 8), not a measure of macro productivity; workers themselves report productivity benefits.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K07",
+   "camp_id": "C3",
+   "current_stance": "supports",
+   "verdict": "contradicted",
+   "quote": "While we replicate the pattern of declining early-career employment in exposed occupations in Denmark, our difference-in-differences analysis reveals that the declines are not driven by firms adopting AI chatbots. Our estimates are sufficiently precise to rule out even modest changes.",
+   "locator": "p. 6, introduction",
+   "comment": "Agrees there is no economy-wide effect but rejects the entry-level half: workplaces that adopt chatbots show no differential change in hires or separations 'including among early-career workers' (Denmark), so the document argues against the claim's main point.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K29",
+   "camp_id": "C3",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "This pattern is consistent with the productivity J-curves observed at the onset of prior general-purpose technologies, where substantial organizational investments precede measurable changes in economic outcomes",
+   "locator": "p. 34, section 3",
+   "comment": "Ties reported benefits to employer initiatives (encouragement, enterprise tools, training) and to organizational investment, as the note says, but makes no comparison with model quality.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

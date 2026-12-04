@@ -1,0 +1,67 @@
+{
+ "doc_id": "D_CHILSON_FRAMEWORK",
+ "bibliographic": {
+  "title": "Four Pages That Could Reshape American AI Policy",
+  "authors": "Chilson",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Abundance Institute defence of the March 2026 White House framework: 'The point of preemption isn't immunity, it is consistency'",
+ "key_findings": [
+  {
+   "finding": "Framework as Trump's 'term sheet' for Congress",
+   "quote": "This framework is President Donald Trump’s term sheet.",
+   "locator": "para. 2"
+  },
+  {
+   "finding": "Credits deregulation with investment",
+   "quote": "At the start of his second, he rejected the Biden administration’s fear-driven approach, replacing it with an AI Action Plan and launching the Genesis Mission. The result: nearly $3 trillion in AI and related tech investment and continued American dominance in AI model development.",
+   "locator": "para. 3"
+  },
+  {
+   "finding": "Preemption argued as consistency",
+   "quote": "The point of preemption isn’t immunity, it is consistency. AI model development is inherently interstate.",
+   "locator": "body"
+  },
+  {
+   "finding": "Most restrictive state would set the national rule",
+   "quote": "If California, Colorado, and North Carolina each impose different obligations on frontier developers, the most restrictive state’s rules could become the de facto national standard.",
+   "locator": "body"
+  },
+  {
+   "finding": "States keep generally applicable law",
+   "quote": "on preemption itself, the framework carves out significant room for states—preserving their authority to enforce generally applicable laws, control zoning for AI infrastructure, and govern their own use of AI for public services.",
+   "locator": "body"
+  },
+  {
+   "finding": "Coalition letter",
+   "quote": "A coalition of more than thirty organizations—spanning consumer groups, small-business advocates, taxpayer organizations, and technology policy centers—sent a letter to Congress endorsing the framework.",
+   "locator": "body"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K23",
+   "camp_id": "C9",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "AI model development is inherently interstate. A model trained in one state is deployed in all of them.",
+   "locator": "",
+   "comment": "Backs the framework's preemption while preserving state enforcement of 'generally applicable laws'.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C9",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "The framework endorses strong protections for children and empowering parents. It calls for safeguarding communities from AI-enabled fraud and protecting ratepayers from data center energy costs.",
+   "locator": "",
+   "comment": "Abundance Institute (Chilson): concrete-harm agenda (children, fraud, energy costs) set against the 'fear-driven approach'; agrees with the row.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-accel"
+}

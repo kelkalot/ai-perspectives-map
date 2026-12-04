@@ -1,0 +1,72 @@
+{
+ "doc_id": "D_SACKS_GOLDILOCKS",
+ "bibliographic": {
+  "title": "Trump's AI czar plants flag in 'doomer' debate (Fortune report on David Sacks' X post 'The Doomer narratives were wrong')",
+  "authors": "Lichtenberg (Fortune), reporting Sacks",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Sacks, then White House AI czar: rapid-takeoff 'doomer narratives were wrong'; job-loss predictions 'as overhyped as AGI itself' (X post, 9 Aug 2025; the post itself is on X and was not fetched)",
+ "key_findings": [
+  {
+   "finding": "Declares doomer narratives wrong",
+   "quote": "Sacks declared: “The Doomer narratives were wrong,” taking a stance in the yearslong AI debate.",
+   "locator": "para. 3"
+  },
+  {
+   "finding": "'Goldilocks' assessment",
+   "quote": "Sacks assures his audience that “right now the current situation is Goldilocks.”",
+   "locator": "para. 3"
+  },
+  {
+   "finding": "Frontier models converging, not running away",
+   "quote": "Top models are “clustering around similar performance benchmarks,” and companies are “leapfrogging each other” with each new version released.",
+   "locator": "body"
+  },
+  {
+   "finding": "Open-source cost argument",
+   "quote": "Sacks is passionate about the potential of open-source AI, saying these models offer “80%–90% of the capability at 10%–20% of the cost,”",
+   "locator": "body"
+  },
+  {
+   "finding": "Job-loss and AGI both overhyped",
+   "quote": "adding that “apocalyptic predictions of job loss are as overhyped as AGI itself.”",
+   "locator": "body"
+  },
+  {
+   "finding": "Models cannot set their own goals",
+   "quote": "When it comes to setting their own objective functions, he adds, “AI models are still at zero.”",
+   "locator": "body"
+  },
+  {
+   "finding": "Fortune's counter-evidence",
+   "quote": "One survey from employment consultant Challenger, Gray & Christmas showed a 140% layoff spike in July 2025, nearly half connected to AI and “technological updates.”",
+   "locator": "body"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K08",
+   "camp_id": "C9",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "adding that \"apocalyptic predictions of job loss are as overhyped as AGI itself.\"",
+   "locator": "",
+   "comment": "Fortune report of Sacks's X post: AGI 'overhyped', the doomer 'takeoff' has not happened, AI 'middle-to-middle'; skeptical but says nothing explicit about a five-year window.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K15",
+   "camp_id": "C9",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Sacks is passionate about the potential of open-source AI, saying these models offer \"80%-90% of the capability at 10%-20% of the cost,\" making high-quality AI accessible and customizable for a wide range of users.",
+   "locator": "point 2",
+   "comment": "Benefits only, largely in Fortune's paraphrase; nothing on restricting open weights.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-accel"
+}

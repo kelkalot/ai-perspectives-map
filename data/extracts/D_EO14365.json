@@ -1,0 +1,41 @@
+{
+ "doc_id": "D_EO14365",
+ "bibliographic": {
+  "title": "Executive Order 14365: Ensuring a National Policy Framework for Artificial Intelligence",
+  "authors": "Trump White House",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Dec 2025: frames state AI laws as a handicap in the \"race with adversaries\"; AI Litigation Task Force, funding conditions, and a legislative recommendation to preempt conflicting state laws",
+ "key_findings": [
+  {
+   "finding": "Race framing",
+   "quote": "But we remain in the earliest days of this technological revolution and are in a race with adversaries for supremacy within it.",
+   "locator": "Sec. 1; 90 FR 58499"
+  },
+  {
+   "finding": "One national standard",
+   "quote": "My Administration must act with the Congress to ensure that there is a minimally burdensome national standard—not 50 discordant State ones.",
+   "locator": "Sec. 1; 90 FR 58499"
+  },
+  {
+   "finding": "Policy statement",
+   "quote": "It is the policy of the United States to sustain and enhance the United States’ global AI dominance through a minimally burdensome national policy framework for AI.",
+   "locator": "Sec. 2; 90 FR 58499"
+  },
+  {
+   "finding": "Preemption legislation, with carve-outs",
+   "quote": "shall jointly prepare a legislative recommendation establishing a uniform Federal policy framework for AI that preempts State AI laws that conflict with the policy set forth in this order.",
+   "locator": "Sec. 8(a); 90 FR 58501"
+  },
+  {
+   "finding": "Carve-out for child safety and compute infrastructure",
+   "quote": "shall not propose preempting otherwise lawful State AI laws relating to: (i) child safety protections; (ii) AI compute and data center infrastructure, other than generally applicable permitting reforms",
+   "locator": "Sec. 8(b); 90 FR 58501"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-natsec"
+}

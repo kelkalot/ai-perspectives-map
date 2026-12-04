@@ -1,0 +1,102 @@
+{
+ "doc_id": "D_WANG_EC_TESTIMONY",
+ "bibliographic": {
+  "title": "Statement by Alexandr Wang, Founder and Chief Executive Officer, Scale AI, before the House Committee on Energy and Commerce ('Converting Energy into Intelligence: The Future of AI Technology, Human Discovery, and American Global Competitiveness')",
+  "authors": "Alexandr Wang",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Scale AI's fullest policy statement (9 Apr 2025): a 'neck-and-neck race' with China; export controls have held the compute lead only 'for the time being'; one single federal AI standard; use-based regulation; a National AI Data Reserve",
+ "key_findings": [
+  {
+   "finding": "Scale supplies frontier training data to the leading labs",
+   "quote": "Today, we provide advanced, expert-level frontier data to leading AI labs like Google DeepMind, Meta, OpenAI, and xAI.",
+   "locator": "p. 3"
+  },
+  {
+   "finding": "Scale's contributor marketplace payout",
+   "quote": "The marketplace paid out nearly $500 million globally in 2024.",
+   "locator": "p. 3"
+  },
+  {
+   "finding": "The US-China race is neck-and-neck: China leads on data, the US on compute",
+   "quote": "From Scale’s perspective, today, China leads on data, the United States leads on compute, and the two are tied on algorithmic development. It’s a neck-and-neck race, which is why the policies this Congress promotes will likely determine the outcome.",
+   "locator": "p. 5"
+  },
+  {
+   "finding": "Export controls have held the compute lead only for now; Chinese chips are closing the gap",
+   "quote": "While export controls have helped – for the time being – maintain the United States lead on compute, China’s homegrown chips from companies like Huawei and SMIC are quickly closing the “capability” gap with their foreign competition.",
+   "locator": "p. 6"
+  },
+  {
+   "finding": "Chinese open-source models rival leading US models",
+   "quote": "Since the launch of Deepseek, China has also released or announced multiple additional open-source models like Baidu’s Earnie series13, Moonshot’s Kimi14, 01.ai’s Yi15 and Alibaba’s Qwen16 each rivaling leading United States tech companies’ top models.",
+   "locator": "p. 7"
+  },
+  {
+   "finding": "Wants one federal AI standard in place of the state patchwork",
+   "quote": "Clarify one single federal AI governance standard: In 2024, there were more than 700 different AI bills introduced across nearly every state",
+   "locator": "p. 12"
+  },
+  {
+   "finding": "Regulate uses and outputs, not the technology",
+   "quote": "This approach rightly governs the outputs and mirrors how we have always governed technology.",
+   "locator": "p. 12"
+  },
+  {
+   "finding": "Proposes a National AI Data Reserve",
+   "quote": "Establish a National AI Data Reserve: The National AI Data Reserve would serve as a centralized data hub for all of the government's AI programs to leverage and should include all relevant government data.",
+   "locator": "p. 9"
+  },
+  {
+   "finding": "Global AI standards through the US-chaired AISI network, with China kept out",
+   "quote": "This is a ready-made entity to export our measurement science and position it as the global standard. To date, China has not been allowed entry into the body and the United States needs to make sure that remains the case.",
+   "locator": "p. 14"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K21",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Since the launch of Deepseek, China has also released or announced multiple additional open-source models like Baidu’s Earnie series13, Moonshot’s Kimi14, 01.ai’s Yi15 and Alibaba’s Qwen16 each rivaling leading United States tech companies’ top models.",
+   "locator": "",
+   "comment": "Footnote numbers 13-16 are attached to the model names in the PDF text ('series13'); the quote keeps them verbatim. Wang compares Chinese open models with US closed ones, which is how C10 measures K21.",
+   "checked_by": "g-missing-b"
+  },
+  {
+   "claim_id": "K42",
+   "camp_id": "C10",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "This is a ready-made entity to export our measurement science and position it as the global standard. To date, China has not been allowed entry into the body and the United States needs to make sure that remains the case.",
+   "locator": "",
+   "comment": "Wang does not mention the UN; the stance is the positive choice of a coalition of leading states as global standard-setter.",
+   "checked_by": "g-missing-b"
+  },
+  {
+   "claim_id": "K23",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Clarify one single federal AI governance standard: In 2024, there were more than 700 different AI bills introduced across nearly every state",
+   "locator": "",
+   "comment": "Row is scope single (White House only). Scale is a second organization stating it; scope could become camp.",
+   "checked_by": "g-missing-b"
+  },
+  {
+   "claim_id": "K32",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "While export controls have helped – for the time being – maintain the United States lead on compute, China’s homegrown chips from companies like Huawei and SMIC are quickly closing the “capability” gap with their foreign competition.",
+   "locator": "",
+   "comment": "Not a reversal: Scale accepts the controls are holding the compute lead now but says it is eroding fast. Palantir supports without caveat.",
+   "checked_by": "g-missing-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-missing-b"
+}

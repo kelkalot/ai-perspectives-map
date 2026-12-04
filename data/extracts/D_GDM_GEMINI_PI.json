@@ -1,0 +1,42 @@
+{
+ "doc_id": "D_GDM_GEMINI_PI",
+ "bibliographic": {
+  "title": "Lessons from Defending Gemini Against Indirect Prompt Injections",
+  "authors": "Chongyang Shi; Sharon Lin; Shuang Song; Jamie Hayes; Ilia Shumailov; Itay Yona; Juliette Pluto; Aneesh Pappu; Christopher A. Choquette-Choo; Milad Nasr; Chawin Sitawarin; Gena Gibson; Andreas Terzis; John Flynn",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Google DeepMind (May 2025): adaptive attacks defeat static defences; adversarial training makes Gemini 2.5 more resilient but 'will not render the model immune'; no single defence gives complete immunity.",
+ "key_findings": [
+  {
+   "finding": "Vulnerability not solvable by training alone",
+   "quote": "Importantly, current academic consensus is that this vulnerability is not fully solvable by improving the model through training alone",
+   "locator": "p. 3 (pdf), Introduction"
+  },
+  {
+   "finding": "Adversarial training does not give immunity",
+   "quote": "However, such adversarial training will not render the model immune to indirect prompt injection and successful attacks remain possible, particularly with increased adversarial effort, novel techniques, or highly tailored exploits.",
+   "locator": "pdf p. 22, section 9.2"
+  },
+  {
+   "finding": "No single solution",
+   "quote": "However, no single solution, including adversarial training, offers complete immunity.",
+   "locator": "pdf p. 26, conclusion"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K28",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "However, such adversarial training will not render the model immune to indirect prompt injection and successful attacks remain possible, particularly with increased adversarial effort, novel techniques, or highly tailored exploits.",
+   "locator": "p. 22, section 9.2",
+   "comment": "Also p. 4: enumerating all attacks is intractable, 'so it is not possible to claim that the model is truly robust'.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-b"
+}

@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_PEARL_SEVEN",
+ "bibliographic": {
+  "title": "The Seven Tools of Causal Inference, with Reflections on Machine Learning",
+  "authors": "Pearl",
+  "date": "2018",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Ladder of causation: purely statistical learners cannot answer interventional or counterfactual questions regardless of data size (pre-LLM)",
+ "key_findings": [
+  {
+   "finding": "Statistical learners cannot answer what-if questions",
+   "quote": "Such questions cannot be articulated, let alone answered by systems that operate in purely statistical mode, as do most learning machines today.",
+   "locator": "p. 1, col. 1"
+  },
+  {
+   "finding": "Data size does not help",
+   "quote": "Interventional expressions cannot be inferred from passive observations alone, regardless of how big the data.",
+   "locator": "p. 2, col. 1"
+  },
+  {
+   "finding": "Causal models needed",
+   "quote": "I postulate that all three obstacles mentioned above require equipping machines with causal modeling tools, in particular, causal diagrams and their associated logic.",
+   "locator": "p. 1, col. 1"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

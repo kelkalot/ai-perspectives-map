@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_NY_RAISE",
+ "bibliographic": {
+  "title": "Governor Hochul Signs Nation-Leading Legislation to Require AI Frameworks for AI Frontier Models (RAISE Act signing release)",
+  "authors": "Office of the Governor of New York",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "New York follows California: safety frameworks, 72-hour incident reporting, DFS oversight office; framed explicitly against federal inaction and the preemption executive order",
+ "key_findings": [
+  {
+   "finding": "Developers must report incidents within 72 hours",
+   "quote": "report incidents to the State within 72 hours of determining that an incident occurred",
+   "locator": "press release body"
+  },
+  {
+   "finding": "Builds on California; justified by federal inaction",
+   "quote": "This law builds on California's recently adopted framework, creating a unified benchmark among the country's leading tech states as the federal government lags behind, failing to implement common-sense regulations that protect the public.",
+   "locator": "Gov. Hochul quote"
+  },
+  {
+   "finding": "Penalties up to $1M first violation, $3M after",
+   "quote": "Penalties are up to $1 million for the first violation and up to $3 million for subsequent violations.",
+   "locator": "press release body"
+  },
+  {
+   "finding": "Sponsor frames the law as defeating federal executive action",
+   "quote": "And we defeated Trump's",
+   "locator": "Assemblymember Bores quote"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K23",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "This law builds on California's recently adopted framework, creating a unified benchmark among the country's leading tech states as the federal government lags behind, failing to implement common-sense regulations that protect the public.",
+   "locator": "Governor's statement",
+   "comment": "State-side of the split; Bores adds that New York 'defeated Trump's ... attempt to stop RAISE through executive action'.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K40",
+   "camp_id": "C11",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "report incidents to the State within 72 hours of determining that an incident occurred",
+   "locator": "press release, para. 1",
+   "comment": "72 hours, as the note says.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-governance"
+}

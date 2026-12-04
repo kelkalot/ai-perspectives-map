@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_FRI_LEAP_W8",
+ "bibliographic": {
+  "title": "Experts and Superforecasters Update Their AI Timelines (LEAP Wave 8)",
+  "authors": "Forecasting Research Institute",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "April-May 2026 panel: median expert AGI year 2050 (superforecasters 2047), 80% probability before 2100; far from C8's 1-5-year view",
+ "key_findings": [
+  {
+   "finding": "AGI median (K08)",
+   "quote": "Conditional on this occurring, experts give a median forecast of this occurring in 2050, with a 25% probability by 2039 and a 75% probability by 2065.",
+   "locator": "Insight 2"
+  },
+  {
+   "finding": "Superforecasters",
+   "quote": "Superforecasters give a similar median probability (80%) and a slightly earlier median year of occurrence (2047).",
+   "locator": "Insight 2"
+  },
+  {
+   "finding": "METR 8-hour horizon (K01)",
+   "quote": "the median expert gives a 50% probability of 2030 or earlier",
+   "locator": "Insight 3"
+  },
+  {
+   "finding": "Impact expectations rising",
+   "quote": "Experts and superforecasters have updated their expectations of AI’s impact upward in the last nine months",
+   "locator": "Insight 1"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-xrisk"
+}

@@ -1,0 +1,92 @@
+{
+ "doc_id": "D_COMMON_GROUND",
+ "bibliographic": {
+  "title": "Common Ground between AI 2027 & AI as Normal Technology",
+  "authors": "Kapoor; Narayanan; Kokotajlo; Lifland; Larsen (draft by Carlini)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Joint statement by the AI 2027 and AI as Normal Technology authors: no strong AGI before 2029 expected by all; disagree on benchmark validity; agree on transparency",
+ "key_findings": [
+  {
+   "finding": "Strong AGI probably not before 2029",
+   "quote": "We all expect that strong AGI will probably not arrive before 2029, and in early 2029 the world will probably still look basically like it does today.",
+   "locator": "section 4"
+  },
+  {
+   "finding": "N&K: no strong AGI anytime soon",
+   "quote": "Arvind and Sayash agree with this because they do not expect “strong AGI” to arrive anytime soon.",
+   "locator": "section 4"
+  },
+  {
+   "finding": "AI 2027 authors' medians",
+   "quote": "The median timelines of Daniel, Eli, and Thomas for when we will develop strong AGI are 2030, 2035, and 2033, respectively.",
+   "locator": "section 4"
+  },
+  {
+   "finding": "Benchmarks saturate; construct validity disputed",
+   "quote": "Arvind and Sayash believe that these benchmarks have poor construct validity, and as a result, that saturation does not mean that the underlying task will be easy to automate.",
+   "locator": "section 3"
+  },
+  {
+   "finding": "Gradual diffusion before strong AGI",
+   "quote": "The diffusion of AI throughout the economy will continue to be fairly gradual, with industries slowly handing over tasks to AIs as they become convinced that the AIs are reliable enough and as they build the necessary infrastructure, interfaces, and new workflows.",
+   "locator": "section 1"
+  },
+  {
+   "finding": "Independent audits",
+   "quote": "Independent auditors should regularly evaluate the safety of the AI systems as they are trained and at the end of training.",
+   "locator": "section 8"
+  },
+  {
+   "finding": "Alignment unsolved",
+   "quote": "We all agree that “AI Alignment”— that is, the problem of training AIs to behave in a way that aligns with our values and expectations — has not been solved when it comes to current AI systems.",
+   "locator": "section 6"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K14",
+   "camp_id": "C2",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "Developers of frontier AIs should be required to be transparent about the safety measures put in place. Independent auditors should regularly evaluate the safety of the AI systems as they are trained and at the end of training.",
+   "locator": "section 8, 'Transparency, auditing, and reporting are beneficial'",
+   "comment": "Wants independent auditors to evaluate during and after training (and a government role in evaluating national-security domains) but says nothing about evaluations gating deployment; note: this essay is dated Nov 12, 2025, so it is not the 'Sept 2026 essay' the note describes.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K22",
+   "camp_id": "C2",
+   "current_stance": "qualifies",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "",
+   "comment": "No mention of regulatory capture, incumbents or market concentration; the joint essay only agrees on transparency, auditing, whistleblower protections and safe harbors.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K30",
+   "camp_id": "C2",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "For example, when some part of the AI research process is automated, the overall process will be bottlenecked by something else. As a result, total research progress will accelerate, but not dramatically so.",
+   "locator": "section 1, 'Before strong AGI, AI will be a normal technology'",
+   "comment": "A forecast of modest acceleration once parts of research are automated, not a statement that AI is already measurably accelerating R&D; the 'already relies heavily on AI' wording in the note is not in this essay.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K27",
+   "camp_id": "C2",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "They think strong AGI won't be developed in the lab (say, by scaling LLMs). Rather, building strong AGI will require a feedback loop with the real world that would set limits to the pace of progress.",
+   "locator": "section 2",
+   "comment": "Narayanan & Kapoor's view as reported in the joint essay: strong AGI needs a real-world feedback loop, not scaled LLMs. Framed as experience and feedback rather than world models; agrees with the row (Farrell et al.).",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

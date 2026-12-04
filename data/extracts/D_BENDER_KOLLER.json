@@ -1,0 +1,124 @@
+{
+ "doc_id": "D_BENDER_KOLLER",
+ "bibliographic": {
+  "title": "Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data",
+  "authors": "Emily M. Bender, Alexander Koller",
+  "date": "July 5 - 10, 2020 (ACL 2020 conference dates as printed)",
+  "venue": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, pages 5185–5198",
+  "notes": "The paper appeared in the ACL 2020 proceedings, pp. 5185–5198. Koller's printed affiliation is Saarland University, Dept. of Language Science and Technology; the paper gives no rank. The paper is about BERT/GPT-2-era models. Its core argument is in principle ('a priori'), so it applies to any system trained only on form, but its section 9 concedes that signals such as unit tests or explicit task cues give 'partial grounding', which matters when applying it to 2025-era models trained with feedback."
+ },
+ "abstract": "The success of the large neural language models on many NLP tasks is exciting. However, we find that these successes sometimes lead to hype in which these models are being described as “understanding” language or capturing “meaning”. In this position paper, we argue that a system trained only on form has a priori no way to learn meaning. In keeping with the ACL 2020 theme of “Taking Stock of Where We’ve Been and Where We’re Going”, we argue that a clear understanding of the distinction between form and meaning will help guide the field towards better science around natural language understanding.",
+ "key_findings": [
+  {
+   "finding": "The authors argue that a system trained only on linguistic form has a priori no way to learn meaning.",
+   "quote": "In this position paper, we argue that a system trained only on form has a priori no way to learn meaning.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Meaning is defined as the relation between linguistic form and communicative intent, which lies outside language.",
+   "quote": "We take (linguistic) meaning to be the relation between a linguistic form and communicative intent.",
+   "locator": "1 Introduction"
+  },
+  {
+   "finding": "Describing models as 'understanding' or 'comprehending' is called a gross overclaim if meant in the human sense.",
+   "quote": "If the highlighted terms are meant to describe human-analogous understanding, comprehension, or recall of factual knowledge, then these are gross overclaims.",
+   "locator": "2 Large LMs: Hype and analysis"
+  },
+  {
+   "finding": "In the octopus test, a statistical eavesdropper that sees only form fails once a task needs grounding in the world.",
+   "quote": "Having only form available as training data, O did not learn meaning.",
+   "locator": "4 The octopus test"
+  },
+  {
+   "finding": "The same holds for code: a model trained only on Java source, without inputs and outputs, cannot learn what programs do.",
+   "quote": "a system trained only on the form of Java or English has no way learn their respective meaning relations.",
+   "locator": "5 More constrained thought experiments"
+  },
+  {
+   "finding": "BERT's apparent reasoning on an argument-reasoning task falls to chance under adversarial rewording (Niven and Kao).",
+   "quote": "Niven and Kao (2019) find that BERT’s unreasonably good performance on the English Argument Reasoning Comprehension Task (Habernal et al., 2018) falls back to chance if the dataset is modified by adding adversarial examples",
+   "locator": "2 Large LMs: Hype and analysis"
+  },
+  {
+   "finding": "On a dataset built to defeat lexical-overlap heuristics, BERT falls well below chance (McCoy et al.).",
+   "quote": "In a dataset carefully designed to frustrate such heuristics, BERT’s performance falls to significantly below chance.",
+   "locator": "2 Large LMs: Hype and analysis"
+  },
+  {
+   "finding": "More data does not change the argument: the amount of form observed is irrelevant.",
+   "quote": "How much form can be observed is not relevant to our point; the octopus can observe A and B for as long as he wants",
+   "locator": "9 Some possible counterarguments"
+  },
+  {
+   "finding": "The authors concede that unit tests in code give a learner partial grounding beyond form.",
+   "quote": "This learner thus has access to partial grounding in addition to the form.",
+   "locator": "9 Some possible counterarguments"
+  },
+  {
+   "finding": "Beating inter-annotator agreement on a crowdsourced task is taken as a sign of statistical artifacts.",
+   "quote": "If a system does better on such a task than the inter-annotator agreement,9 the task probably has statistical artifacts that do not represent meaning.",
+   "locator": "8.2 Hillclimbing diagnostics (the '9' is a footnote marker)"
+  },
+  {
+   "finding": "Large LMs learn a useful reflection of meaning in form, not meaning itself.",
+   "quote": "This means that even large language models such as BERT do not learn “meaning”; they learn some reflection of meaning into the linguistic form which is very useful in applications.",
+   "locator": "10 Conclusion"
+  },
+  {
+   "finding": "Large LMs may become components of a full solution but are not nearly-there solutions to human-analogous NLU.",
+   "quote": "While large neural LMs may well end up being important components of an eventual full-scale solution to human-analogous NLU, they are not nearly-there solutions to this grand challenge.",
+   "locator": "1 Introduction"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K09",
+   "camp_id": "C5",
+   "current_stance": "disputes",
+   "verdict": "partly",
+   "quote": "In this brief overview of BERTology papers we have highlighted both the extent to which there is evidence that large LMs can learn aspects of linguistic formal structure (e.g. agreement, dependency structure), and how their apparent ability to “reason” is sometimes a mirage built on leveraging artifacts in the training data (i.e. form, not meaning).",
+   "locator": "2 Large LMs: Hype and analysis",
+   "comment": "Narrower than the claim: apparent reasoning is 'sometimes' a mirage on 2019 benchmark artifacts (BERT); planning is not discussed, and the in-principle argument is about meaning, not reasoning, so it is not direct evidence about 2025-era LLM reasoning."
+  },
+  {
+   "claim_id": "K10",
+   "camp_id": "C4",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "In this paper, we have argued that in contrast to some current hype, meaning cannot be learned from form alone. This means that even large language models such as BERT do not learn “meaning”; they learn some reflection of meaning into the linguistic form which is very useful in applications.",
+   "locator": "10 Conclusion",
+   "comment": "Stated as an in-principle argument (the octopus test), so it covers any LM trained only on string prediction regardless of scale; whether it covers 2025 models trained with feedback, tools or images is open, since section 9 concedes such signals give 'partial grounding'."
+  },
+  {
+   "claim_id": "K39",
+   "camp_id": "C4",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "One important consequence of imprudent use of terminology in our academic discourse is that it feeds AI hype in the popular press. As NLP gains public exposure and is more widely used in applied contexts, it is increasingly important that the actual capabilities of our systems be accurately represented.",
+   "locator": "§2, p. 2",
+   "comment": "Bender and Koller (2020): calling LMs 'understanding' is a misleading overclaim and systems must be described accurately. Same direction as Shanahan, but about understanding and meaning, not consciousness.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [
+  {
+   "claim_id": "K05",
+   "camp_id": "C4",
+   "stance": "qualifies",
+   "quote": "Second, be aware of the limitations of tasks: Artificial tasks like bAbI (Weston et al., 2016) can help get a field of research off the ground, but there is no reason to assume that the distribution of language in the test data remotely resembles the distribution of real natural language; thus evaluation results on such tasks must be interpreted very carefully.",
+   "locator": "8.2 Hillclimbing diagnostics",
+   "comment": "Benchmark results (bAbI, SQuAD, SNLI) are said to be shaped by artifacts and to need careful interpretation; the paper also endorses better benchmarks (DROP, SuperGLUE), so it qualifies rather than disputes."
+  }
+ ],
+ "funding_ack": "",
+ "author_affiliations": [
+  {
+   "name": "Emily M. Bender",
+   "affiliation": "University of Washington, Department of Linguistics"
+  },
+  {
+   "name": "Alexander Koller",
+   "affiliation": "Saarland University, Dept. of Language Science and Technology"
+  }
+ ]
+}

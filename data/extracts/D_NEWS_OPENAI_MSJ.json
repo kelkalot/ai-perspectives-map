@@ -1,0 +1,52 @@
+{
+ "doc_id": "D_NEWS_OPENAI_MSJ",
+ "bibliographic": {
+  "title": "News Plaintiffs' Combined Summary Judgment Brief, In re OpenAI, Inc. Copyright Infringement Litigation (S.D.N.Y. 25-md-3143, Dkt. 1977-1, redacted)",
+  "authors": "Counsel for The New York Times Company, the Daily News plaintiffs, Ziff Davis and the Center for Investigative Reporting",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "The news publishers' 2026 summary-judgment case. It quotes OpenAI's Head of ChatGPT saying the products 'are largely substitutive, period' and a Microsoft executive calling the training 'an astonishing theft of unprecedented proportions'",
+ "key_findings": [
+  {
+   "finding": "Opening frame, quoting a Microsoft executive",
+   "quote": "This case is about, as Microsoft’s Director of Applied Science put it, “an astonishing theft of unprecedented proportions”; SF1437, perhaps the “largest theft of labor in human history.”",
+   "locator": "Introduction, brief p. 1 (ECF p. 9)"
+  },
+  {
+   "finding": "Alleged admission of substitution by OpenAI (plaintiffs' characterisation of record evidence)",
+   "quote": "OpenAI’s Head of ChatGPT wrote that “[p]ublishers” face an “existential threat” from those products, SF1466, which, he said, “are largely substitutive, period” and “will get more and more substitutive as they get better.”",
+   "locator": "Introduction, brief p. 1 (ECF p. 9)"
+  },
+  {
+   "finding": "Core allegation",
+   "quote": "Defendants repeatedly copied millions of Plaintiffs’ copyrighted articles in their entirety without permission to produce substitutive commercial AI products.",
+   "locator": "Introduction, brief p. 1 (ECF p. 9)"
+  },
+  {
+   "finding": "Relies on Kadrey's dicta that news publishers have stronger cases",
+   "quote": "To the contrary, in Kadrey v. Meta, Judge Chhabria concluded that plaintiffs “will often win” when their works are used for substitutive AI products, with cases involving news publishers “present[ing] even stronger arguments against fair use” than many.",
+   "locator": "Introduction, brief p. 1 (ECF p. 9)"
+  },
+  {
+   "finding": "Who the news plaintiffs are",
+   "quote": "The New York Times Company (“The Times”) is a global media organization with a staff of 6,000, including over 3,000 newsroom employees, that has produced high-quality news since 1851 and has won 149 Pulitzer Prizes.",
+   "locator": "Section II.A, ECF p. 12"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K25",
+   "camp_id": "C15",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Training: Copying Plaintiffs' articles to train models was not fair use because doing so was admittedly unnecessary to realize any general capabilities but was done instead to serve commercially valuable news-seeking use cases that substitute for those articles.",
+   "locator": "brief p. 74 (pdf p. 83)",
+   "comment": "News plaintiffs' summary-judgment brief, Sept 2026.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-creators"
+}

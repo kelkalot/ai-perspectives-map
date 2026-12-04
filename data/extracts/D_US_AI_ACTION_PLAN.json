@@ -1,0 +1,142 @@
+{
+ "doc_id": "D_US_AI_ACTION_PLAN",
+ "bibliographic": {
+  "title": "Winning the Race: America's AI Action Plan",
+  "authors": "Kratsios; Sacks; Rubio (White House)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Trump administration plan: \"a race to achieve global dominance\"; export the full US AI stack; open weights have \"geostrategic value\"; tighter chip-control enforcement",
+ "key_findings": [
+  {
+   "finding": "Race framing",
+   "quote": "The United States is in a race to achieve global dominance in artificial intelligence (AI).",
+   "locator": "Introduction; PDF p. 4"
+  },
+  {
+   "finding": "Open weights as soft power",
+   "quote": "Open-source and open-weight models could become global standards in some areas of business and in academic research worldwide. For that reason, they also have geostrategic value.",
+   "locator": "Pillar I, Encourage Open-Source and Open-Weight AI; PDF p. 7"
+  },
+  {
+   "finding": "Export the American AI stack",
+   "quote": "The United States must meet global demand for AI by exporting its full AI technology stack—hardware, models, software, applications, and standards—to all countries willing to join America’s AI alliance.",
+   "locator": "Pillar III; PDF p. 23"
+  },
+  {
+   "finding": "Adoption is the bottleneck",
+   "quote": "Today, the bottleneck to harnessing AI’s full potential is not necessarily the availability of models, tools, or applications. Rather, it is the limited and slow adoption of AI, particularly within large, established organizations.",
+   "locator": "Pillar I, Enable AI Adoption; PDF p. 8"
+  },
+  {
+   "finding": "State laws: funding lever, not full preemption",
+   "quote": "The Federal government should not allow AI-related Federal funding to be directed toward states with burdensome AI regulations that waste these funds, but should also not interfere with states’ rights to pass prudent laws that are not unduly restrictive to innovation.",
+   "locator": "Pillar I, Remove Red Tape; PDF p. 6"
+  },
+  {
+   "finding": "Compute denial as security",
+   "quote": "Denying our foreign adversaries access to this resource, then, is a matter of both geostrategic competition and national security.",
+   "locator": "Pillar III, Strengthen AI Compute Export Control Enforcement; PDF p. 24"
+  },
+  {
+   "finding": "Chip location verification",
+   "quote": "explore leveraging new and existing location verification features on advanced AI compute to ensure that the chips are not in countries of concern.",
+   "locator": "Pillar III; PDF p. 24"
+  },
+  {
+   "finding": "Near-term national-security risks from frontier models",
+   "quote": "The most powerful AI systems may pose novel national security risks in the near future in areas such as cyberattacks and the development of chemical, biological, radiological, nuclear, or explosives (CBRNE) weapons, as well as novel security vulnerabilities.",
+   "locator": "Pillar III, Evaluating National Security Risks; PDF p. 25"
+  },
+  {
+   "finding": "CAISI to evaluate frontier models with developers",
+   "quote": "Evaluate frontier AI systems for national security risks in partnership with frontier AI developers, led by CAISI at DOC in collaboration with other agencies with relevant expertise in CBRNE and cyber risks.",
+   "locator": "Pillar III; PDF p. 25"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K14",
+   "camp_id": "C10",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Evaluate frontier AI systems for national security risks in partnership with frontier AI developers, led by CAISI at DOC in collaboration with other agencies with relevant expertise in CBRNE and cyber risks.",
+   "locator": "Pillar III, 'Ensure that the U.S. Government is at the Forefront of Evaluating National Security Risks', pdf p. 25",
+   "comment": "Government evaluation in partnership with developers, with no release gate: matches 'testing yes, gating no'.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K15",
+   "camp_id": "C10",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Opensource and open-weight models could become global standards in some areas of business and in academic research worldwide. For that reason, they also have geostrategic value. While the decision of whether and how to release an open or closed model is fundamentally up to the developer, the Federal government should create a supportive environment for open models.",
+   "locator": "Pillar I, 'Encourage Open-Source and Open-Weight AI', pdf p. 7",
+   "comment": "States the Action Plan side of the split (open weights as geostrategic value, government should support them).",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K23",
+   "camp_id": "C10",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "The Federal government should not allow AI-related Federal funding to be directed toward states with burdensome AI regulations that waste these funds, but should also not interfere with states' rights to pass prudent laws that are not unduly restrictive to innovation.",
+   "locator": "Pillar I, 'Remove Red Tape and Onerous Regulation', pdf p. 6",
+   "comment": "Funding lever against burdensome state rules but explicit respect for states' right to pass prudent laws; no federal preemptive standard, as the note says ('softer').",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K33",
+   "camp_id": "C10",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Today, the bottleneck to harnessing AI's full potential is not necessarily the availability of models, tools, or applications. Rather, it is the limited and slow adoption of AI, particularly within large, established organizations.",
+   "locator": "Pillar I, 'Enable AI Adoption', pdf p. 8",
+   "comment": "Adoption is the bottleneck, while the plan also says the US must 'remain the leading pioneer of such breakthroughs' (p. 12): it wants both, as the note says, and ranks neither.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "revise the NIST AI Risk Management Framework to eliminate references to misinformation, Diversity, Equity, and Inclusion, and climate change.",
+   "locator": "Pillar I, pdf p. 7",
+   "comment": "States the counter-position the note attributes to the US plan (removing present-harm categories from NIST guidance); the plan does include worker-retraining actions.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K14",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Evaluate frontier AI systems for national security risks in partnership with frontier AI developers, led by CAISI at DOC in collaboration with other agencies with relevant expertise in CBRNE and cyber risks.",
+   "locator": "Pillar III, pdf p. 25",
+   "comment": "CAISI evaluation in partnership with developers, no gate; matches 'voluntary partnership'.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K15",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Opensource and open-weight models could become global standards in some areas of business and in academic research worldwide. For that reason, they also have geostrategic value. While the decision of whether and how to release an open or closed model is fundamentally up to the developer, the Federal government should create a supportive environment for open models.",
+   "locator": "Pillar I, pdf p. 7",
+   "comment": "States the 'US federal plan supports open models' part of the note.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K19",
+   "camp_id": "C11",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "As AI systems advance in coding and software engineering capabilities, their utility as tools of both cyber offense and defense will expand.",
+   "locator": "Pillar II, 'Bolster Critical Infrastructure Cybersecurity', pdf p. 21",
+   "comment": "Forward-looking: AI cyber offence will grow and frontier models 'may pose novel national security risks in the near future'; it does not state that criminal or state attackers already use AI.",
+   "checked_by": "x-evidence-d"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-natsec"
+}

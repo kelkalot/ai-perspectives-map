@@ -1,0 +1,82 @@
+{
+ "doc_id": "D_IDAIS_BEIJING",
+ "bibliographic": {
+  "title": "IDAIS-Beijing Consensus Statement on Red Lines in Artificial Intelligence",
+  "authors": "Geoffrey Hinton; Andrew Yao; Yoshua Bengio; Ya-Qin Zhang; Fu Ying; Stuart Russell; Xue Lan; Gillian K. Hadfield; HongJiang Zhang; Huang Tiejun; Zeng Yi; Robert Trager; Dawn Song; Zhongyuan Wang; Dylan Hadfield-Menell; Yaodong Yang; Zhang Peng; Toby Ord; Fynn Heide; Adam Gleave; et al.",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "March 2024 red lines (autonomous replication or improvement, power seeking, WMD assistance, cyberattacks, deception) with an enforcement roadmap: immediate registration above compute or capability thresholds, market access conditioned on internationally audited standards, onus of proof on developers, one third of AI R&D budgets for safety. Convened by SAIF; BAAI's chairman, founding chairman and director signed",
+ "key_findings": [
+  {
+   "finding": "Catastrophic or existential risk within our lifetimes",
+   "quote": "Unsafe development, deployment, or use of AI systems may pose catastrophic or even existential risks to humanity within our lifetimes.",
+   "locator": "preamble"
+  },
+  {
+   "finding": "Red line: autonomous replication or improvement",
+   "quote": "No AI system should be able to copy or improve itself without explicit human approval and assistance.",
+   "locator": "Red lines"
+  },
+  {
+   "finding": "Registration above compute or capability thresholds",
+   "quote": "We should immediately implement domestic registration for AI models and training runs above certain compute or capability thresholds.",
+   "locator": "Governance"
+  },
+  {
+   "finding": "Market access conditioned on internationally audited standards",
+   "quote": "Access to global markets should be conditioned on domestic regulations meeting these global standards as determined by an international audit, effectively preventing development and deployment of systems that breach red lines.",
+   "locator": "Governance"
+  },
+  {
+   "finding": "Multilateral institutions with enforcement",
+   "quote": "To achieve this we should establish multilateral institutions and agreements to govern AGI development safely and inclusively with enforcement mechanisms to ensure red lines are not crossed and benefits are shared broadly.",
+   "locator": "Governance"
+  },
+  {
+   "finding": "Burden of proof on developers",
+   "quote": "The onus should be on developers to convincingly demonstrate that red lines will not be crossed such as through rigorous empirical evaluations, quantitative guarantees or mathematical proofs.",
+   "locator": "Measurement and Evaluation"
+  },
+  {
+   "finding": "One third of AI R&D budgets for safety",
+   "quote": "we call for AI developers and government funders to invest at least one third of their AI R&D budget in safety.",
+   "locator": "Technical Collaboration"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K14",
+   "camp_id": "C12",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Access to global markets should be conditioned on domestic regulations meeting these global standards as determined by an international audit, effectively preventing development and deployment of systems that breach red lines.",
+   "locator": "",
+   "comment": "Row is already camp scope; extra IDAIS evidence only.",
+   "checked_by": "g-missing-a"
+  },
+  {
+   "claim_id": "K41",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "We should immediately implement domestic registration for AI models and training runs above certain compute or capability thresholds.",
+   "locator": "",
+   "comment": "Second source for a 'single' row: IDAIS is a different organization from SHLab. Set scope to camp. Same stance (compute as one trigger beside capability).",
+   "checked_by": "g-missing-a"
+  },
+  {
+   "claim_id": "K35",
+   "camp_id": "C12",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "To achieve this we should establish multilateral institutions and agreements to govern AGI development safely and inclusively with enforcement mechanisms to ensure red lines are not crossed and benefits are shared broadly.",
+   "locator": "",
+   "comment": "Same organization (IDAIS), so scope stays single. Adds the earlier statement only.",
+   "checked_by": "g-missing-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-missing-a"
+}

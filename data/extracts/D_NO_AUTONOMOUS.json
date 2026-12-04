@@ -1,0 +1,36 @@
+{
+  "doc_id": "D_NO_AUTONOMOUS",
+  "bibliographic": {
+    "title": "Fully Autonomous AI Agents Should Not be Developed",
+    "authors": "Margaret Mitchell; Avijit Ghosh; Alexandra Sasha Luccioni; Giada Pistilli",
+    "date": "20 Oct 2025 (arXiv v3; first posted Feb 2025 per the arXiv identifier)",
+    "venue": "arXiv:2502.02649v3 [cs.AI]",
+    "notes": "All four authors are printed as 'Hugging Face': Margaret Mitchell, Avijit Ghosh, Alexandra Sasha Luccioni and Giada Pistilli. The archived text is v3 (20 Oct 2025), which cites material from after the first submission (e.g. Anthropic's August 2025 threat-intelligence report). The paper predates July 2026, so it is not evidence about the July 2026 Hugging Face incident."
+  },
+  "abstract": "We argue that fully autonomous AI agents should not be developed. In support of this position, we build from prior scientific literature and current product marketing to detail the ethical values at play in the use of AI agents, documenting trade-offs in potential benefits and risks. Our analysis reveals that risks to people increase with the autonomy of a system: The more control a user cedes to an AI agent, the more risks to people arise. Particularly concerning are risks associated with the most extreme form of full autonomy, where the lack of human constraints leads to severe risks impacting multiple human values.",
+  "key_findings": [
+    {"finding": "The paper's position is that fully autonomous AI agents should not be developed.", "quote": "We argue that fully autonomous AI agents should not be developed.", "locator": "Abstract"},
+    {"finding": "Its main target is agents that write and execute their own code beyond predefined constraints.", "quote": "we argue fully autonomous AI agents – and in particular the most advanced form of this, where systems are capable of writing and executing their own code beyond predefined constraints – should not be developed.", "locator": "1. Introduction"},
+    {"finding": "Semi-autonomous systems that keep some human control are judged to have a better risk-benefit profile.", "quote": "In contrast, semi-autonomous systems, which retain some level of human control, offer a more favorable risk-benefit profile, depending on the degree of autonomy, the complexity of tasks assigned, and the nature of human involvement.", "locator": "1. Introduction"},
+    {"finding": "Agents sit on a sliding scale of autonomy, and at the fully autonomous end risks outweigh benefits.", "quote": "Our review suggests that AI agents may be understood on a sliding scale of autonomy, where risks outweigh benefits for systems at the upper end (full autonomy).", "locator": "1. Introduction"},
+    {"finding": "Each level of autonomy cedes more human control.", "quote": "The more autonomous the system, the more we cede human control.", "locator": "4. AI Agent Levels"},
+    {"finding": "More autonomy means more compounded and cascading errors as the number of steps grows.", "quote": "increased autonomy brings with it increased risk of compounded errors and cascading issues as the number and nature of potential steps expands.", "locator": "5.2. Note on Base Models and System Complexity"},
+    {"finding": "Fully autonomous agents may act faster than humans can intervene.", "quote": "fully autonomous agents may act faster than humans can intervene, eroding control", "locator": "5.2. Note on Base Models and System Complexity"},
+    {"finding": "Safety risks, including loss of life, plus privacy and security risks, are the most concerning.", "quote": "Particularly concerning are safety risks (Section 5.3.8) – which include loss of human life – and privacy and security risks", "locator": "1. Introduction"},
+    {"finding": "Guardrails can be circumvented in ways humans do not foresee.", "quote": "humans may not predict all the ways an AI agent can design a process that overrides a given guardrail.", "locator": "5.3.8. Value: Safety"},
+    {"finding": "An agent that can create and execute new code can create security breaches its developers did not foresee.", "quote": "However, when an agent is able to create and execute new code (a fully autonomous agent), it’s capable of creating breaches unforeseen by developers.", "locator": "5.3.9. Value: Security"},
+    {"finding": "Conclusion: the authors find no clear benefit of fully autonomous agents, only foreseeable harms.", "quote": "We find no clear benefit of fully autonomous AI agents that can operate outside of human-defined constraints, but many foreseeable harms from ceding full human control.", "locator": "6. Conclusion: Where do we go from here?"},
+    {"finding": "Historical analogy: in 1980 a computer false alarm of over 2,000 Soviet missiles was caught only by human cross-checking.", "quote": "in 1980, computer systems falsely indicated over 2,000 Soviet missiles were heading toward North America.", "locator": "6. Conclusion: Where do we go from here?"}
+  ],
+  "positions_check": [
+    {"claim_id": "K16", "camp_id": "C5", "current_stance": "qualifies", "verdict": "not_stated", "quote": "", "locator": "", "comment": "The archived text is arXiv v3, dated 20 Oct 2025, so it cannot discuss the July 2026 Hugging Face incident. Its argument is that risk grows with autonomy: compounding errors, loss of human oversight, guardrail override, and security breaches when agents write and run their own code. It does not frame this as misalignment versus operational failure. Misalignment comes up only in passing ('Harms of human goal misalignment may be further compounded when human control is ceded'). The note describes the paper correctly but is not a stance on K16."}
+  ],
+  "additional_stances": [],
+  "funding_ack": "",
+  "author_affiliations": [
+    {"name": "Margaret Mitchell", "affiliation": "Hugging Face"},
+    {"name": "Avijit Ghosh", "affiliation": "Hugging Face"},
+    {"name": "Alexandra Sasha Luccioni", "affiliation": "Hugging Face"},
+    {"name": "Giada Pistilli", "affiliation": "Hugging Face"}
+  ]
+}

@@ -1,0 +1,42 @@
+{
+ "doc_id": "D_NVDA_DIFFUSION_STMT",
+ "bibliographic": {
+  "title": "NVIDIA Statement on the Biden Administration's Misguided 'AI Diffusion' Rule",
+  "authors": "Ned Finkle (VP Government Affairs, NVIDIA)",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "NVIDIA (13 Jan 2025): the AI Diffusion rule is 'cloaked in the guise of an \"anti-China\" measure' but would 'do nothing to enhance U.S. security' and would 'squander America's hard-won technological advantage'.",
+ "key_findings": [
+  {
+   "finding": "Controls framed as anti-China add no security",
+   "quote": "While cloaked in the guise of an “anti-China” measure, these rules would do nothing to enhance U.S. security.",
+   "locator": "body"
+  },
+  {
+   "finding": "Controls weaken US competitiveness",
+   "quote": "Rather than mitigate any threat, the new Biden rules would only weaken America’s global competitiveness, undermining the innovation that has kept the U.S. ahead.",
+   "locator": "body"
+  },
+  {
+   "finding": "America wins by sharing technology",
+   "quote": "America wins through innovation, competition and by sharing our technologies with the world — not by retreating behind a wall of government overreach.",
+   "locator": "last paragraph"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K32",
+   "camp_id": "C9",
+   "current_stance": "disputes",
+   "verdict": "partly",
+   "quote": "While cloaked in the guise of an “anti-China” measure, these rules would do nothing to enhance U.S. security.",
+   "locator": "NVIDIA blog (Ned Finkle), issued in the Biden administration's last days; undated in the archived text",
+   "comment": "Disputes the value of one forthcoming rule (the AI Diffusion rule, aimed largely at third countries) and says it would 'weaken America's global competitiveness', but does not say whether existing chip export controls are preserving a US lead over China.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-b"
+}

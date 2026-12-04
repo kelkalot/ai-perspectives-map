@@ -1,0 +1,47 @@
+{
+ "doc_id": "D_MSFT_WINNING_RACE",
+ "bibliographic": {
+  "title": "Winning the AI race: Strengthening U.S. capabilities in computing and innovation (written testimony of Brad Smith, Senate Commerce Committee, 8 May 2025)",
+  "authors": "Brad Smith",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Microsoft's president: the countries that benefit most from a general-purpose technology are where it is diffused fastest, not where it is invented; the US must win the 'AI diffusion race' at home and the export race abroad; criticises the Diffusion rule's caps on allies.",
+ "key_findings": [
+  {
+   "finding": "Diffusion, not invention, decides who benefits most",
+   "quote": "Without question, being a global leader in advancing a general purpose technology gives a country a major edge. But one lesson of history is that the countries that benefit the most and advance the fastest are not necessarily the countries where the technology is invented. Rather, it’s where the technology is diffused – or adopted – the most quickly and broadly.",
+   "locator": "Introduction"
+  },
+  {
+   "finding": "Race needs both innovation and diffusion",
+   "quote": "The AI race involves both technology and economics. It requires both innovation and diffusion.",
+   "locator": "Introduction"
+  },
+  {
+   "finding": "Export race won by fastest first mover",
+   "quote": "Given the nature of technology markets and their potential network effects, this race between the United States and China for international influence likely will be won by the fastest first mover.",
+   "locator": "Exporting American AI"
+  },
+  {
+   "finding": "Diffusion rule caps push allies to China",
+   "quote": "Customers in these countries now fear restricted access to American AI technology – potentially benefitting China’s AI sector by turning to alternatives.",
+   "locator": "Exporting American AI"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K32",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "While the U.S. government rightly has focused on protecting sensitive AI components in secure datacenters through export controls, an even more important element of AI competition will involve a race between the United States and China to spread their respective technologies to other countries.",
+   "locator": "",
+   "comment": "Microsoft (Brad Smith): endorses controls but says diffusion matters more; does not say controls preserve a lead.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-b"
+}

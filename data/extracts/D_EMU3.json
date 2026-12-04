@@ -1,0 +1,36 @@
+{
+ "doc_id": "D_EMU3",
+ "bibliographic": {
+  "title": "Emu3: Next-Token Prediction is All You Need",
+  "authors": "Xinlong Wang; Xiaosong Zhang; Zhengxiong Luo; Quan Sun; Yufeng Cui; Jinsheng Wang; Fan Zhang; Yueze Wang; Zhen Li; Qiying Yu; Yingli Zhao; Yulong Ao; Xuebin Min; Tao Li; Boya Wu; Bo Zhao; Bowen Zhang; Liangdong Wang; Guang Liu; Zheqi He; Xi Yang; Jingjing Liu; Yonghua Lin; Tiejun Huang; Zhongyuan Wang",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "BAAI's flagship technical thesis: one transformer trained only with next-token prediction on image, video and text tokens beats task-specific models (SDXL, LLaVA-1.6), so next-token prediction is a route to general multimodal intelligence 'beyond language'; models open-sourced",
+ "key_findings": [
+  {
+   "finding": "Motivation",
+   "quote": "While next-token prediction is considered a promising path towards artificial general intelligence, it has struggled to excel in multimodal tasks",
+   "locator": "abstract, p. 1"
+  },
+  {
+   "finding": "Video generation by next-token prediction",
+   "quote": "Emu3 is also capable of generating high-fidelity video via predicting the next token in a video sequence.",
+   "locator": "abstract, p. 1"
+  },
+  {
+   "finding": "Thesis",
+   "quote": "Our results demonstrate that next-token prediction is a promising path towards building general multimodal intelligence beyond language.",
+   "locator": "abstract, p. 1"
+  },
+  {
+   "finding": "Conclusion: closer to AGI",
+   "quote": "We believe that next-token prediction is not only viable but also advantageous in the quest for general multimodal intelligence, bringing us closer to the realization of artificial general intelligence.",
+   "locator": "Conclusion"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-missing-a"
+}

@@ -1,0 +1,67 @@
+{
+  "doc_id": "D_METR_SCAFFOLD",
+  "bibliographic": {
+    "title": "Measuring Time Horizon using Claude Code and Codex",
+    "authors": "Nikola Jurkovic",
+    "date": "February 13, 2026",
+    "venue": "METR website, Research note (https://metr.org/notes/2026-02-13-measuring-time-horizon-using-claude-code-and-codex/)",
+    "notes": "It is a 'Research note' titled 'Measuring Time Horizon using Claude Code and Codex', with a single named author, Nikola Jurkovic. It finds that vendor harnesses did not beat METR's ReAct/Triframe scaffolds, for two models only (Opus 4.5 with Claude Code vs ReAct; GPT-5 with Codex vs Triframe), and neither difference is statistically significant. Per the page, notes 'do not necessarily reflect the views of METR as a whole'."
+  },
+  "abstract": "SUMMARY: A METR research note that tests whether vendor coding harnesses elicit more capability than METR's default scaffolds (ReAct and Triframe). The author measured Claude Opus 4.5 with Claude Code against ReAct, and GPT-5 with Codex against Triframe, on METR's new task suite. Neither vendor harness produced a statistically significant gain in time horizon. Earlier informal tests with Claude Code and Codex also showed no major improvement. Listed limitations include token budgets, using GPT-5 rather than GPT-5-Codex, and rough wrappers; the author thinks moderately better performance is possible with prompting changes.",
+  "key_findings": [
+    {
+      "finding": "Neither Claude Code nor Codex beat METR's default scaffolds when measuring the time horizon of Opus 4.5 and GPT-5.",
+      "quote": "To summarize my new findings: it seems that neither Claude Code nor Codex outperform the default scaffolds METR uses, at least when measuring the time horizon of Opus 4.5 and GPT-5.",
+      "locator": "Introduction"
+    },
+    {
+      "finding": "Neither difference is statistically significant: Claude Code beats ReAct in 50.7% of bootstrap samples (Opus 4.5) and Codex beats Triframe in 14.5% (GPT-5).",
+      "quote": "For Opus 4.5, Claude Code beats ReAct in 50.7% of bootstrap samples. For GPT-5, Codex beats Triframe in 14.5% of bootstrap samples.",
+      "locator": "Results"
+    },
+    {
+      "finding": "Raising Claude Code's token budget four-fold, to 32 million tokens, barely changed the preliminary time horizon.",
+      "quote": "I decided to run another time horizon measurement with a four times higher token budget of 32 million tokens. The preliminary time horizon measurement barely changed",
+      "locator": "Limitations"
+    },
+    {
+      "finding": "The author doubts that GPT-5-Codex in place of GPT-5 would more than double the time horizon.",
+      "quote": "However, I doubt that using the GPT-5-Codex model would result in a more than 2x improvement in time horizon compared to the non-“Codex” version of the model.",
+      "locator": "Limitations"
+    },
+    {
+      "finding": "Earlier tests (Claude Code with Sonnet 3.7 and Opus 4, Codex for the GPT-5.1-Codex Max report) also showed no major improvement over METR's scaffolds.",
+      "quote": "We didn’t see major improvements over our scaffolds in any of these experiments.",
+      "locator": "Footnote 2"
+    },
+    {
+      "finding": "The author expects that minor prompting changes could make the vendor harnesses perform moderately better.",
+      "quote": "I think that with some minor changes to Claude Code and Codex, such as additional prompting that encourages the agents not to give up early on the task, agents could perform moderately better.",
+      "locator": "Limitations"
+    },
+    {
+      "finding": "The author concludes the scaffold choice probably makes little difference for other recent models too, and plans to keep re-checking.",
+      "quote": "Combined with our results for other models in the past, this makes me think that the difference probably isn’t huge for other recent models either.",
+      "locator": "Conclusion"
+    },
+    {
+      "finding": "Preliminary measurements suggest Opus 4.5 does better with ReAct and GPT-5 with Triframe.",
+      "quote": "It seems that Opus 4.5 does better with ReAct and GPT-5 does better with Triframe.",
+      "locator": "Footnote 4"
+    }
+  ],
+  "positions_check": [
+    {
+      "claim_id": "K17",
+      "camp_id": "C1",
+      "current_stance": "disputes",
+      "verdict": "stated",
+      "quote": "From these results, I conclude that, for GPT-5 and Opus 4.5, using Codex and Claude Code doesn’t make a huge difference for the time horizon of the model.",
+      "locator": "Conclusion",
+      "comment": "The note's claim is right, with a correction to the pairing. Claude Code was compared with ReAct (Opus 4.5, 50.7% of bootstrap samples) and Codex with Triframe (GPT-5, 14.5%); neither result is significant. The evidence covers only two models and only vendor harnesses as the alternative, and the author expects prompting tweaks could add 'moderately better' performance."
+    }
+  ],
+  "additional_stances": [],
+  "funding_ack": "",
+  "author_affiliations": []
+}

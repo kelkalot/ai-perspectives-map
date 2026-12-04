@@ -1,0 +1,37 @@
+{
+ "doc_id": "D_ANT_BROWSER_PI",
+ "bibliographic": {
+  "title": "Mitigating the risk of prompt injections in browser use",
+  "authors": "Anthropic",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Anthropic (24 Nov 2025): Claude Opus 4.5 cuts browser-agent attack success to about 1% against an adaptive attacker, but 'prompt injection is far from a solved problem' and 'no browser agent is immune'.",
+ "key_findings": [
+  {
+   "finding": "Far from solved",
+   "quote": "But prompt injection is far from a solved problem, particularly as models take more real-world actions.",
+   "locator": "intro"
+  },
+  {
+   "finding": "1% attack success is still meaningful risk",
+   "quote": "A 1% attack success rate—while a significant improvement—still represents meaningful risk. No browser agent is immune to prompt injection, and we share these findings to demonstrate progress, not to claim the problem is solved.",
+   "locator": "Claude's progress on browser use robustness"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K28",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "A 1% attack success rate—while a significant improvement—still represents meaningful risk. No browser agent is immune to prompt injection, and we share these findings to demonstrate progress, not to claim the problem is solved.",
+   "locator": "web page, 'Claude's progress on browser use robustness'",
+   "comment": "Also: 'prompt injection is far from a solved problem', matching the note.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-b"
+}

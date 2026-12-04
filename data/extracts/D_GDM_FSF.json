@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_GDM_FSF",
+ "bibliographic": {
+  "title": "Frontier Safety Framework (Version 3.1)",
+  "authors": "Google DeepMind",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Apr 17, 2026: adds Tracked Capability Levels, merges misalignment into ML R&D domain, Stealth and Situational Awareness TCL; mitigations work only if industry-wide",
+ "key_findings": [
+  {
+   "finding": "Mitigations are only effective if adopted industry-wide.",
+   "quote": "These mitigations are most effective when adopted by industry as a whole: our adoption of them would result in effective risk mitigation for society only if all relevant organizations provide similar levels of protection.",
+   "locator": "p. 2, Overview"
+  },
+  {
+   "finding": "Misalignment threshold defined by stealth and situational awareness.",
+   "quote": "Stealth and Situational Awareness TCL: The instrumental reasoning abilities of the model enable enough situational awareness (ability to discover and use relevant details of its deployment setting) and stealth (ability to circumvent basic oversight mechanisms) such that, absent additional mitigations, we cannot rule out the model significantly undermining human control.",
+   "locator": "p. 14, 3.2.1"
+  },
+  {
+   "finding": "Disclosure to governments when a CCL poses unmitigated risk.",
+   "quote": "If we assess that a model has reached a CCL that poses an unmitigated and material risk to overall public safety, we aim to share relevant information with appropriate government authorities where it will facilitate safety of frontier AI.",
+   "locator": "p. 17, 5.2 Disclosures"
+  },
+  {
+   "finding": "Security Level 2+ for CBRN, cyber and manipulation CCLs.",
+   "quote": "Outlined enhanced level of security for CBRN, Cyber and Harmful Manipulation CCLs to Security Level 2+ to protect against non-state actors and insider threats.",
+   "locator": "p. 17, 5.3 Past Updates"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K31",
+   "camp_id": "C7",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "These mitigations are most effective when adopted by industry as a whole: our adoption of them would result in effective risk mitigation for society only if all relevant organizations provide similar levels of protection.",
+   "locator": "introduction",
+   "comment": "Matches row note ('mitigations work only industry-wide').",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C7",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "The Framework complements Google's suite of AI responsibility and safety practices, which address other risks in addition to the severe risks in scope of the Framework in accordance with our AI Principles.",
+   "locator": "pdf p. 4",
+   "comment": "Google DeepMind FSF: other risks handled by separate practices; agrees with the row.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-labs"
+}

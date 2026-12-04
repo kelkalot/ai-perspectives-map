@@ -1,0 +1,118 @@
+{
+ "doc_id": "D_JONES_AI_FUTURE",
+ "bibliographic": {
+  "title": "AI and Our Economic Future",
+  "authors": "Charles I. Jones",
+  "date": "Summer 2026",
+  "venue": "Journal of Economic Perspectives 40(3), pp. 3-22",
+  "notes": "The archived copy is the published Journal of Economic Perspectives article. The NBER working paper w34779 ('A.I. and Our Economic Future') differs from it in places: the working paper's abstract sentence 'it is distinctly possible that automating intelligence leads economic growth rates to accelerate' is not in the journal text, and the journal writes 'artificial intelligence' and 'percent' where the working paper has 'AI' and '%'. All quotes below are from the journal text; locators give the PDF page and the printed page."
+ },
+ "abstract": "SUMMARY: Jones sets two scenarios side by side, 'AI accelerates economic growth' and 'AI as business as usual', and reconciles them with a weak-links model: output is held back by the tasks that are hardest to automate, so gains could be modest for a decade or two, yet growth accelerates sharply once nearly all weak links are automated (rates 'potentially exceeding 5 percent per year'). He then discusses labour markets briefly, and existential risk at length: how much risk agents would accept for 10 percent growth, how much to spend on mitigation, and the race between labs.",
+ "key_findings": [
+  {
+   "finding": "Thesis: if AI automates away nearly all weak links, growth could exceed 5 percent per year",
+   "quote": "Nevertheless, if AI eventually automates away nearly all the weak links in the economy, economic growth could accelerate significantly, with rates potentially exceeding 5 percent per year (Jones and Tonetti 2026).",
+   "locator": "pdf p. 2 (JEP p. 4)"
+  },
+  {
+   "finding": "Full automation is not guaranteed in the next several decades, though some observers expect it",
+   "quote": "While this outcome is by no means guaranteed in the next several decades, a number of observers expect that it will occur (Amodei 2024; Aschenbrenner 2024; Brynjolfsson, Korinek, and Agrawal 2025; Kokotajlo et al. 2025).",
+   "locator": "pdf p. 1 (JEP p. 3)"
+  },
+  {
+   "finding": "In standard growth models the accelerating scenario can give growth above 10 percent per year",
+   "quote": "in some cases, this acceleration could lead to growth rates exceeding 10 percent per year or more (Aghion, Jones, and Jones 2019; Jones and Tonetti 2026).",
+   "locator": "pdf p. 4 (JEP p. 6)"
+  },
+  {
+   "finding": "Weak links: infinite software would raise GDP by around 2 percent",
+   "quote": "In other words, having access to infinite amounts of the tasks that software performs today would only raise GDP by around 2 percent.",
+   "locator": "pdf p. 8 (JEP p. 10)"
+  },
+  {
+   "finding": "Effects could be modest for the next decade or two",
+   "quote": "On the one hand, weak links slow the economic gains from artificial intelligence and automation; the consequences could easily be modest for the next decade or two.",
+   "locator": "pdf p. 10 (JEP p. 12)"
+  },
+  {
+   "finding": "Places Nordhaus at the sceptical end",
+   "quote": "Nordhaus (2021) asks whether an economic “singularity” of extraordinarily rapid growth is near and concludes that it is not.",
+   "locator": "pdf p. 11 (JEP p. 13)"
+  },
+  {
+   "finding": "Reports Acemoglu's estimate: under 0.1 percentage points of TFP growth per year",
+   "quote": "Acemoglu (2025) suggests that the macroeconomic impacts of AI may be quite modest over the next decade, raising growth in total factor productivity by less than 0.1 percentage points per year.",
+   "locator": "pdf p. 11 (JEP p. 13)"
+  },
+  {
+   "finding": "Business as usual for a decade or two, acceleration in the long run",
+   "quote": "Jones and Tonetti (2026) suggest that the “business as usual” scenario may be most relevant for the next decade or two but that it is likely that AI does indeed ultimately accelerate economic growth in the long run.",
+   "locator": "pdf p. 11 (JEP p. 13)"
+  },
+  {
+   "finding": "Acceptable existential risk falls to 2.5 percent when marginal utility falls with the square of consumption",
+   "quote": "agents are only willing to accept a 2.5 percent existential risk in exchange for growth.",
+   "locator": "pdf p. 14 (JEP p. 16)"
+  },
+  {
+   "finding": "Mitigation spending of 5-10 percent of income could be appropriate",
+   "quote": "If the existential risk is realized in the next 10 to 20 years, an annual investment of 5–10 percent of income could be appropriate, at least if it would completely eliminate the risk.",
+   "locator": "pdf p. 16 (JEP p. 18)"
+  },
+  {
+   "finding": "Labs are in a race that may leave all worse off",
+   "quote": "The equilibrium is that everyone races, even though everyone may be better off if all slowed.",
+   "locator": "pdf p. 16 (JEP p. 18)"
+  },
+  {
+   "finding": "Small effects so far do not show the long-run effect is small",
+   "quote": "Just because the effects have been modest for the past decade does not mean that the cumulative effect over half a century will be small.",
+   "locator": "pdf p. 17 (JEP p. 19)"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K08",
+   "camp_id": "C13",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "While this outcome is by no means guaranteed in the next several decades, a number of observers expect that it will occur",
+   "locator": "pdf p. 1",
+   "comment": "Jones's side of the split; also says 'business as usual' may be most relevant 'for the next decade or two'.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K12",
+   "camp_id": "C13",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "More speculatively, transformative AI enables potentially catastrophic risks, for example through cyberattacks, biological vectors, and autonomous weapons. As the leading AI labs have emphasized, these possibilities deserve serious consideration.",
+   "locator": "pdf p. 2",
+   "comment": "Jones's side of the split; the 'Catastrophic Risk' section places bad-actor bio risk 'in the next five to ten years' and works through a 10%-growth versus extinction-risk trade-off.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K08",
+   "camp_id": "C13",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "the weak links framework described in the previous section suggests that this may take decades to occur rather than happening in the next few years.",
+   "locator": "p. 12 (also p. 1: 'by no means guaranteed in the next several decades')",
+   "comment": "Jones is the disputing member the split note names; the 'business as usual for a decade or two' line is attributed in the text to Jones and Tonetti (2026), p. 11, not stated as Jones's own forecast here.",
+   "checked_by": "x-evidence-e"
+  },
+  {
+   "claim_id": "K12",
+   "camp_id": "C13",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "But powerful AI could do enormous damage to the economy by hacking the electricity grid or the financial system or helping a bad actor to engineer a deadly pandemic. Because of weak links, the benefits from AI may arrive gradually but some risks may arrive quickly.",
+   "locator": "p. 17 (Concluding Thoughts); 'Catastrophic Risk' section pp. 13-16",
+   "comment": "Jones's half of the split as the note gives it: misuse risk via weak links (bad actors with models 'in the next five to ten years', p. 13) and existential risk priced against growth (pp. 14-16); the 'admittedly made-up probabilities' wording is not in this document.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "funding_ack": "",
+ "author_affiliations": "Charles I. Jones: Stanford Graduate School of Business (as printed in the article's author note)"
+}

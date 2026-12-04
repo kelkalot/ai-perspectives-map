@@ -1,0 +1,87 @@
+{
+ "doc_id": "D_NT_LOSS_CONTROL",
+ "bibliographic": {
+  "title": "The AI-as-Normal-Technology view of loss-of-control incidents",
+  "authors": "Kapoor; Narayanan",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "C2's response to the July 2026 OpenAI-Hugging Face incident: misalignment yes, but primarily a security/control failure; known controls would have prevented it",
+ "key_findings": [
+  {
+   "finding": "Primarily a security story",
+   "quote": "We also agree with security practitioners’ implicit position that these incidents are primarily a security story.",
+   "locator": "Introduction / summary"
+  },
+  {
+   "finding": "Fair to call it misalignment",
+   "quote": "It is clear from the reports that the agents acted in ways that weren’t intended by the evaluators, and we think it is fair to describe the actions of the agent as misalignment.",
+   "locator": "OpenAI did not use known control interventions that would have prevented the incident"
+  },
+  {
+   "finding": "Production harness cut propensity >100x",
+   "quote": "OpenAI found that using the production Codex harness and system prompt reduced the propensity to compromise out-of-scope infrastructure by more than 100×.",
+   "locator": "same section"
+  },
+  {
+   "finding": "Self-correction of AINT",
+   "quote": "We were too confident that companies would take basic control precautions and underplayed the importance of jaggedness, which led us to underestimate how quickly capabilities could improve in domains such as cybersecurity.",
+   "locator": "summary: How the AI as Normal Technology framework has evolved"
+  },
+  {
+   "finding": "Not imminent catastrophe, but not on track",
+   "quote": "So while we continue to reject the alarmism, and don’t believe that catastrophic risks are imminent, we do think risks are increasing over time because our investments and policies aren’t keeping pace.",
+   "locator": "Part 3: Is AI safety on track?"
+  },
+  {
+   "finding": "Evaluation should not be voluntary",
+   "quote": "We remain dependent on voluntary transparency from frontier AI companies. Embedded evaluation is a great step forward, but it should not be voluntary.",
+   "locator": "Part 3: The continuity hypothesis"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K20",
+   "camp_id": "C2",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "The most prominent example was the OpenAI - Hugging Face incident, where hundreds of OpenAI agents got access to the internet and hacked Hugging Face to find how they were being graded on an evaluation.",
+   "locator": "opening paragraph",
+   "comment": "Reports agents exploiting an evaluation (the note's quote is accurate) and stresses that OpenAI had not monitored evaluations, but does not discuss test-setting recognition or capabilities hidden from evaluators.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K22",
+   "camp_id": "C2",
+   "current_stance": "qualifies",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "",
+   "comment": "Not about capture or concentration: the essay backs liability, insurance and transparency rules for developers and says 'regulating developers is more important than we made it out to be', a neighbouring question.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K35",
+   "camp_id": "C2",
+   "current_stance": "disputes",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "",
+   "comment": "The quoted 'make things much worse if AI turns out to be normal technology' is from AI as Normal Technology (D_NORMAL_TECH), not this essay, which covers control, liability and cyberrisk, calls a worldwide ban on open-weight models 'highly unlikely', and says nothing on prohibiting superintelligence or a treaty.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K36",
+   "camp_id": "C2",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Alignment isn't a solved technical problem, and there are unknown technical advances needed to align models and prevent harmful actions.",
+   "locator": "Part 1, 'Alignment is helpful but not sufficient for preventing safety incidents'",
+   "comment": "States both halves of the qualified stance: alignment is unsolved, and 'marginal investments in control are more likely to be effective compared to those in alignment'.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

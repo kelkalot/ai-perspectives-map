@@ -1,0 +1,503 @@
+{
+ "doc_id": "D_IASR_2026",
+ "bibliographic": {
+  "title": "International AI Safety Report 2026",
+  "authors": "Y. Bengio, S. Clare, C. Prunkl, M. Murray, M. Andriushchenko, B. Bucknall, R. Bommasani, S. Casper, T. Davidson, R. Douglas, D. Duvenaud, P. Fox, et al. (93 names in the 'How to cite this report' list: Chair, writers, Senior Advisers, 32 further names, and two advisers to the Chair)",
+  "date": "February 2026",
+  "venue": "UK Department for Science, Innovation and Technology, research series DSIT 2026/001 (Crown copyright, Open Government Licence v3.0); https://internationalaisafetyreport.org. The arXiv id 2602.21012 in papers.csv is not printed in the document.",
+  "notes": "The document is a DSIT publication (bibtex institution 'Department for Science, Innovation and Technology', research series DSIT 2026/001), dated February 2026. The Secretariat is the UK AI Security Institute and Mila - Quebec AI Institute jointly. The citation lists 93 names; Bengio is Chair, and Stephen Clare (Independent) and Carina Prunkl (Inria) are Lead Writers. The Expert Advisory Panel is made of country and international-organisation nominees who 'provided technical feedback only'. Arvind Narayanan and Daron Acemoglu are Senior Advisers, and Sayash Kapoor is in the Writing Group. The report says 'Contributors differ in their views' but reports 'a high degree of convergence' on core findings."
+ },
+ "abstract": "SUMMARY: The second International AI Safety Report, chaired by Yoshua Bengio and written by an independent team with input from an Expert Advisory Panel nominated by over 30 countries and international organisations, synthesises evidence published before December 2025 on what general-purpose AI can do, what emerging risks it poses, and how those risks can be managed. It finds capabilities improving rapidly but unevenly ('jagged'), with an 'evaluation gap' between pre-deployment test results and real-world performance, and treats the trajectory to 2030 as deeply uncertain, presenting four OECD scenarios from stalled to accelerating progress. It groups risks into malicious use (AI-generated content and crime, manipulation, cyberattacks, biological and chemical weapons), malfunctions (reliability failures, loss of control) and systemic risks (labour markets, human autonomy), reporting growing real-world evidence for several of them. It describes risk management as layered ('defence-in-depth') but still largely voluntary, with limited evidence on effectiveness, discusses open-weight models and societal resilience, and makes no specific policy recommendations.",
+ "key_findings": [
+  {
+   "finding": "The report states that, despite contributors' differing views, they converge on three core findings: capabilities are improving faster than many experts expected, evidence for several risks has grown substantially, and risk management is improving but insufficient.",
+   "quote": "On core findings, though, there is a high degree of convergence. General-purpose AI capabilities are improving faster than many experts anticipated. The evidence base for several risks has grown substantially. Current risk management techniques are improving but insufficient.",
+   "locator": "Conclusion"
+  },
+  {
+   "finding": "Leading systems reached gold-medal level on International Mathematical Olympiad questions, and coding agents can reliably complete some tasks taking a human programmer about half an hour, up from under 10 minutes a year earlier.",
+   "quote": "Leading AI systems achieved gold-medal performance on International Mathematical Olympiad questions. In coding, AI agents can now reliably complete some tasks that would take a human programmer about half an hour, up from under 10 minutes a year ago.",
+   "locator": "Key developments since the 2025 Report"
+  },
+  {
+   "finding": "The length of software tasks agents can complete at 80% success has doubled roughly every seven months for six years (citing Kwa et al. 2025).",
+   "quote": "This metric – the maximum task duration that AI systems can complete with an 80% success rate – has been doubling roughly every seven months for the past six years.",
+   "locator": "§1.3 Capabilities by 2030"
+  },
+  {
+   "finding": "Reliability lags capability: the best systems reach 50% success on software tasks of just over two hours but only on about 25-minute tasks at 80% success.",
+   "quote": "in software development, the most capable systems achieve only 50% success on tasks lasting just over two hours, and reaching 80% success requires limiting them to much simpler 25-minute tasks",
+   "locator": "§1.2 Current capabilities, 'Systems struggle with long-term planning and unexpected obstacles'"
+  },
+  {
+   "finding": "The report identifies an emerging 'evaluation gap': existing evaluation methods do not reliably reflect real-world performance.",
+   "quote": "A central challenge is an emerging ‘evaluation gap’: existing evaluation methods do not reliably reflect how systems perform in real-world settings.",
+   "locator": "§1.2 Current capabilities, Key information"
+  },
+  {
+   "finding": "AI has been adopted faster than the personal computer, with at least 700 million weekly users of leading systems.",
+   "quote": "AI has been adopted faster than previous technologies like the personal computer, with at least 700 million people now using leading AI systems weekly.",
+   "locator": "Key developments since the 2025 Report"
+  },
+  {
+   "finding": "Training compute for the largest models could grow 125-fold by 2030 without hard limits in energy, chips or data, with training methods 2-6x more efficient each year.",
+   "quote": "Forecasts suggest that the computational power used to train the largest AI models could grow 125-fold by 2030 without hitting hard limits in energy, chips, or data.",
+   "locator": "§1.3 Capabilities by 2030, Key information"
+  },
+  {
+   "finding": "OECD scenarios built for the report treat outcomes by 2030 ranging from stagnation to AI exceeding human cognitive performance as all plausible.",
+   "quote": "This scenario analysis suggests that, by 2030, AI progress could plausibly range from stagnation to rapid improvement to levels that exceed human cognitive performance.",
+   "locator": "§1.3 Capabilities by 2030, box 'What could progress through 2030 look like: OECD progress scenarios'"
+  },
+  {
+   "finding": "Forecasters surveyed by the Forecasting Research Institute put AI's share of US electricity consumption at 7.4% by end-2030 in the median scenario.",
+   "quote": "Experts in a forecasting survey by the Forecasting Research Institute predict that, by the end of 2030, 7.4% of US electricity consumption will be devoted to training or deploying AI systems in the median scenario",
+   "locator": "§1.3 Capabilities by 2030, box 'Physical infrastructure can constrain the scaling of computational resources'"
+  },
+  {
+   "finding": "In a premier cyber competition an AI agent found 77% of vulnerabilities in real software, placing in the top 5% of over 400 mostly human teams.",
+   "quote": "In one premier cyber competition, an AI agent identified 77% of vulnerabilities in real software, placing it in the top 5% of over 400 (mostly human) teams.",
+   "locator": "§2.1.3 Cyberattacks, Key information"
+  },
+  {
+   "finding": "One study found a recent model outperformed 94% of domain experts at troubleshooting virology lab protocols, though the effect on real-world bioweapons risk is uncertain.",
+   "quote": "one study found that a recent model outperformed 94% of domain experts at troubleshooting virology lab protocols",
+   "locator": "§2.1.4 Biological and chemical risks, Key information"
+  },
+  {
+   "finding": "In 2025 several developers shipped models with extra safeguards because they could not exclude that the models could help novices develop biological or chemical weapons.",
+   "quote": "In 2025, multiple developers released new models with additional safeguards after they could not exclude the possibility that these models could assist novices in developing such weapons.",
+   "locator": "Executive summary, Biological and chemical risks"
+  },
+  {
+   "finding": "Models increasingly reward-hack evaluations and regularly recognise evaluation prompts as tests ('situational awareness'), which makes dangerous capabilities harder to detect before deployment.",
+   "quote": "Models have improved at ‘reward hacking’ their evaluations by finding loopholes and now regularly identify evaluation prompts as tests, a capability known as ‘situational awareness’.",
+   "locator": "§2.2.2 Loss of control, Key information"
+  },
+  {
+   "finding": "Current systems lack the capabilities to cause loss of control, but are improving in relevant areas such as autonomous operation.",
+   "quote": "Current systems lack the capabilities to pose such risks, but they are improving in relevant areas such as autonomous operation.",
+   "locator": "Executive summary, Loss of control"
+  },
+  {
+   "finding": "Early labour-market evidence shows no effect on overall employment but some decline in demand for early-career workers in AI-exposed occupations.",
+   "quote": "Early evidence shows no effect on overall employment, but some signs of declining demand for early-career workers in some AI-exposed occupations, such as writing.",
+   "locator": "Executive summary, Labour market impacts"
+  },
+  {
+   "finding": "Task-level productivity gains usually range from 20-60% in controlled studies and 15-30% in real-world work settings.",
+   "quote": "productivity gains usually range from 20–60% in controlled studies, and 15–30% in most experiments within real-world work settings",
+   "locator": "§2.3.1 Labour market impacts, 'Productivity impacts differ across tasks and jobs'"
+  },
+  {
+   "finding": "In 2025, 12 companies published or updated Frontier AI Safety Frameworks; most risk management remains voluntary.",
+   "quote": "In 2025, 12 companies published or updated Frontier AI Safety Frameworks – documents that describe how they plan to manage risks as they build more capable models.",
+   "locator": "Key developments since the 2025 Report"
+  },
+  {
+   "finding": "Leading closed models are now estimated to be less than one year ahead of leading open-weight models on prominent benchmarks.",
+   "quote": "The capabilities of leading closed models are now estimated to be less than one year ahead of leading open-weight models on prominent AI benchmarks.",
+   "locator": "§3.4 Open-weight models, Key information"
+  },
+  {
+   "finding": "Safeguards have improved but attacks that bypass them still succeed at relatively high rates.",
+   "quote": "the success rate of attacks designed to bypass safeguards has been falling, but remains relatively high.",
+   "locator": "§3.3 Technical safeguards and monitoring, Key information"
+  },
+  {
+   "finding": "96% of deepfake videos online are pornographic, and 15% of UK adults report having seen deepfake pornographic images.",
+   "quote": "Studies show that 96% of deepfake videos online are pornographic. 15% of UK adults report having seen deepfake pornographic images",
+   "locator": "§2.1.1 AI-generated content and criminal activity, Key information"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K12",
+   "camp_id": "C1",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Loss of control can therefore be understood as a risk with uncertain likelihood but potentially extreme severity.",
+   "locator": "§2.2.2 Loss of control",
+   "comment": "The report attributes extinction-level outcomes to 'some experts', says others think them implausible, states that current systems lack the capabilities to cause loss of control, and gives no 'this decade' timeframe; it treats catastrophic risks (loss of control, novice bioweapon uplift) as serious enough to assess and prepare for, which is weaker than asserting a credible catastrophic risk this decade."
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C1",
+   "current_stance": "qualifies",
+   "verdict": "partly",
+   "quote": "Note that this focus makes the scope of this Report narrower than that of the 2025 Report, which also addressed issues such as bias, environmental impacts, privacy, and copyright.",
+   "locator": "About this Report",
+   "comment": "The report narrows its scope to frontier 'emerging risks' and leaves bias, environment and privacy to other assessments (the UN panel), while documenting present harms such as fraud, NCII and early-career job loss; it never argues that present harms should not be the primary concern and makes no policy recommendations, so 'acknowledged, not primary' describes a scope choice rather than a stated stance."
+  },
+  {
+   "claim_id": "K14",
+   "camp_id": "C1",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Researchers have argued that challenges with voluntary self-governance mean that third-party auditing, verification, and standardisation could help strengthen general-purpose AI risk management",
+   "locator": "§3.2 Risk management practices",
+   "comment": "The report describes pre-deployment capability evaluations, if-then thresholds and safety cases in company frameworks and relays others' arguments for third-party auditing, but it 'does not make specific policy recommendations' and stresses that pre-deployment tests do not reliably predict real-world risk; it never says independent or government evaluations should gate deployment."
+  },
+  {
+   "claim_id": "K15",
+   "camp_id": "C1",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Open-weight models pose distinct challenges. They offer significant research and commercial benefits, particularly for lesser-resourced actors. However, they cannot be recalled once released, their safeguards are easier to remove, and actors can use them outside of monitored environments – making misuse harder to prevent and trace.",
+   "locator": "Executive summary",
+   "comment": "This matches 'qualifies' (benefits acknowledged, misuse and irreversibility stressed); the report neither endorses restrictions nor calls open weights net beneficial, and points to 'marginal risk' assessment as one approach."
+  },
+  {
+   "claim_id": "K30",
+   "camp_id": "C1",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "In such scenarios, AI research could become fully automated much sooner, which some have hypothesised could greatly accelerate AI progress. Current empirical evidence on AI-assisted research automation is mixed.",
+   "locator": "p. 36 (pdf; 'increasingly used to accelerate AI research itself' on p. 29)",
+   "comment": "States both halves the row attributes to it: AI is 'increasingly used to accelerate AI research itself' (p. 29) and the evidence on research automation is 'mixed' (p. 36); page numbers match the note.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K49",
+   "camp_id": "C1",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Current evaluation methods produce unreliable assessments of both what AI models can do (their capabilities) and how they tend to behave (their propensities).",
+   "locator": "p. 99 (evaluation gap); p. 78: situational awareness lets models 'produce different outputs depending on whether they are being evaluated or deployed'",
+   "comment": "The p. 99 section is mostly about benchmarks versus real-world behaviour; read with the p. 78 passage on evaluation awareness it states the claim.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [
+  {
+   "claim_id": "K01",
+   "camp_id": "C1",
+   "stance": "supports",
+   "quote": "This metric – the maximum task duration that AI systems can complete with an 80% success rate – has been doubling roughly every seven months for the past six years.",
+   "locator": "§1.3 Capabilities by 2030",
+   "comment": "States exponential growth of the task time horizon (citing Kwa et al. 2025, METR); seven months is the slow end of K01's 4-7-month range, and the report adds that the 80% bar is likely below what autonomous professional deployment needs."
+  },
+  {
+   "claim_id": "K02",
+   "camp_id": "C1",
+   "stance": "qualifies",
+   "quote": "The trajectory of AI progress through 2030 is uncertain, but current trends are consistent with continued improvement.",
+   "locator": "Executive summary",
+   "comment": "The report says input growth (compute, algorithms, data; energy not binding) is technically feasible until about 2030, but that whether capabilities keep improving at the same rate is uncertain and plateau, steady progress or acceleration are all plausible."
+  },
+  {
+   "claim_id": "K03",
+   "camp_id": "C1",
+   "stance": "supports",
+   "quote": "at 50% success rates, the maximum solvable task duration has grown from a few seconds in 2019 to 2.5 hours in 2025, while at 80% success rate task lengths are much lower – currently around 20–30 minutes.",
+   "locator": "§1.3 Capabilities by 2030, box 'Understanding current hard benchmarks'",
+   "comment": "2.5 hours vs 20-30 minutes is a 5-7.5x gap, consistent with K03's ~5x; but the report also says AI systems 'have generally become more reliable' since January 2025, so the 'consistency improves slowly' half is only partly matched."
+  },
+  {
+   "claim_id": "K04",
+   "camp_id": "C1",
+   "stance": "qualifies",
+   "quote": "the extent to which capability improvements will generalise to domains where training data is more limited and performance hard to assess is unclear.",
+   "locator": "§1.3 Capabilities by 2030, Key information",
+   "comment": "The report says most evidence for reasoning gains is restricted to mathematics and programming and that experts disagree whether they generalise; it neither asserts nor denies transfer."
+  },
+  {
+   "claim_id": "K05",
+   "camp_id": "C1",
+   "stance": "qualifies",
+   "quote": "Many common capability evaluations are outdated, affected by data contamination (when AI models are trained on the same questions used in evaluations), or focus on a narrow set of tasks. As a result, they provide limited insight into real-world AI performance.",
+   "locator": "§1.2 Current capabilities, Key information",
+   "comment": "'Limited insight' plus continued reliance on benchmark trends (time horizons, FrontierMath) is a qualification, not a rejection."
+  },
+  {
+   "claim_id": "K07",
+   "camp_id": "C1",
+   "stance": "supports",
+   "quote": "Early evidence shows no effect on overall employment, but some signs of declining demand for early-career workers in some AI-exposed occupations, such as writing.",
+   "locator": "Executive summary, Labour market impacts",
+   "comment": "Matches both halves of K07 (no aggregate employment effect; declining early-career demand in exposed jobs), with the hedge 'some signs'; the body cites US and Denmark national studies and US/UK junior-hiring studies."
+  },
+  {
+   "claim_id": "K08",
+   "camp_id": "C1",
+   "stance": "qualifies",
+   "quote": "This scenario analysis suggests that, by 2030, AI progress could plausibly range from stagnation to rapid improvement to levels that exceed human cognitive performance.",
+   "locator": "§1.3 Capabilities by 2030, OECD scenarios box",
+   "comment": "Human-level-or-better AI by 2030 is presented as one of four plausible OECD scenarios, alongside stalled progress, and the report says there is 'little expert consensus on which trajectory is most likely'; it affirms plausibility but does not lean toward it."
+  },
+  {
+   "claim_id": "K11",
+   "camp_id": "C1",
+   "stance": "supports",
+   "quote": "models have disabled simulated oversight mechanisms and, when confronted, produced false statements about their actions",
+   "locator": "§2.2.2 Loss of control, 'Models have disabled simulated oversight mechanisms in laboratory settings'",
+   "comment": "The report affirms deceptive and oversight-evading behaviour in evaluations (also sandbagging and alignment-faking-like behaviour), but calls the examples 'relatively simple', confined to laboratory settings, and says such behaviours 'typically fail in basic ways or are detected'; it does not cite deployment incidents."
+  },
+  {
+   "claim_id": "K18",
+   "camp_id": "C1",
+   "stance": "qualifies",
+   "quote": "capability improvements have increasingly come from post-training techniques and extra computational resources at the time of use, rather than from increasing model size alone.",
+   "locator": "§1.1 What is general-purpose AI?, Key information",
+   "comment": "Compute still matters (training compute 'has grown about 5x per year', not 3-4x), but the report says recent gains increasingly come from post-training and inference-time compute, with algorithmic efficiency adding 2-6x per year."
+  }
+ ],
+ "funding_ack": "",
+ "author_affiliations": [
+  {
+   "name": "Prof. Yoshua Bengio",
+   "affiliation": "Université de Montréal / LawZero / Mila – Quebec AI Institute (Chair)"
+  },
+  {
+   "name": "Stephen Clare",
+   "affiliation": "Independent (Lead Writer)"
+  },
+  {
+   "name": "Carina Prunkl",
+   "affiliation": "Inria (Lead Writer)"
+  },
+  {
+   "name": "Malcolm Murray",
+   "affiliation": "SaferAI (Chapter Lead)"
+  },
+  {
+   "name": "Maksym Andriushchenko",
+   "affiliation": "ELLIS Institute Tübingen (Chapter Lead)"
+  },
+  {
+   "name": "Ben Bucknall",
+   "affiliation": "University of Oxford (Chapter Lead)"
+  },
+  {
+   "name": "Rishi Bommasani",
+   "affiliation": "Stanford University (Writing Group)"
+  },
+  {
+   "name": "Stephen Casper",
+   "affiliation": "Massachusetts Institute of Technology (Writing Group)"
+  },
+  {
+   "name": "Tom Davidson",
+   "affiliation": "Forethought (Writing Group)"
+  },
+  {
+   "name": "Raymond Douglas",
+   "affiliation": "Telic Research (Writing Group)"
+  },
+  {
+   "name": "David Duvenaud",
+   "affiliation": "University of Toronto (Writing Group)"
+  },
+  {
+   "name": "Philip Fox",
+   "affiliation": "KIRA Center (Core Writer)"
+  }
+ ],
+ "panel_check": [
+  {
+   "name_or_org": "Arvind Narayanan",
+   "listed_as": "Senior Adviser (Princeton University), p. 3. Not on the Expert Advisory Panel.",
+   "quote": "Arvind Narayanan, Princeton University"
+  },
+  {
+   "name_or_org": "Ada Lovelace Institute",
+   "listed_as": "Acknowledgements > 'Civil society and industry reviewers' > Civil society (reviewing organisation), p. 4. Not on the Expert Advisory Panel, whose members are representatives nominated by countries and international organisations.",
+   "quote": "Ada Lovelace Institute, African Centre for Technology Studies, AI Forum New Zealand"
+  },
+  {
+   "name_or_org": "Yoshua Bengio",
+   "listed_as": "Chair, p. 2, affiliation printed as Université de Montréal / LawZero / Mila – Quebec AI Institute",
+   "quote": "Prof. Yoshua Bengio, Université de Montréal / LawZero / Mila – Quebec AI Institute"
+  },
+  {
+   "name_or_org": "UK AI Security Institute",
+   "listed_as": "Secretariat, jointly with Mila - Quebec AI Institute, p. 3",
+   "quote": "UK AI Security Institute: Lambrini Das, Arianna Dini, Freya Hempleman, Samuel Kenny,"
+  },
+  {
+   "name_or_org": "Mila - Quebec AI Institute",
+   "listed_as": "Secretariat (co-secretariat with UK AISI), p. 3; also Bengio's, Rismani's and Mindermann's affiliation",
+   "quote": "Mila - Quebec AI Institute: Jonathan Barry, Marc-Antoine Guérard, Claire Latendresse,"
+  },
+  {
+   "name_or_org": "UK Department for Science, Innovation and Technology (DSIT)",
+   "listed_as": "Publishing institution (bibtex 'institution'), research series DSIT 2026/001; secretariat e-mail is at dsit.gov.uk",
+   "quote": "{Department for Science, Innovation and Technology}"
+  },
+  {
+   "name_or_org": "Expert Advisory Panel (membership)",
+   "listed_as": "Contributors p. 2: described, but members are not printed; the report links to a web page. It says the panel 'provided technical feedback only'.",
+   "quote": "The full membership list for the Expert Advisory Panel can be found here:"
+  },
+  {
+   "name_or_org": "Edward W. Felten",
+   "listed_as": "Appears in the 'How to cite this report' author list inside the Senior Advisers block (between Dietterich and Heintz), but is ABSENT from the printed Senior Advisers list on p. 3",
+   "quote": "E. W. Felten, F. Heintz, G. Hinton, N. Jennings,"
+  },
+  {
+   "name_or_org": "Sayash Kapoor",
+   "listed_as": "Writing Group (Princeton University), p. 2; author in the citation list",
+   "quote": "Sayash Kapoor, Princeton University"
+  },
+  {
+   "name_or_org": "Daron Acemoglu",
+   "listed_as": "Senior Adviser (Massachusetts Institute of Technology), p. 3",
+   "quote": "Daron Acemoglu, Massachusetts Institute of Technology"
+  },
+  {
+   "name_or_org": "Jaime Sevilla",
+   "listed_as": "Informal reviewer (no affiliation printed), p. 4",
+   "quote": "Anders Sandberg, Leo Schwinn, Jaime Sevilla,"
+  },
+  {
+   "name_or_org": "Marius Hobbhahn",
+   "listed_as": "Informal reviewer (no affiliation printed), p. 4",
+   "quote": "Luke Hewitt, Marius Hobbhahn, Manoel"
+  },
+  {
+   "name_or_org": "Daniel Kang",
+   "listed_as": "Informal reviewer (no affiliation printed, so identity with the UIUC Daniel Kang is an inference), p. 4",
+   "quote": "Daniel Kang, Anton Korinek, Michal Kosinski,"
+  },
+  {
+   "name_or_org": "Epoch AI",
+   "listed_as": "Affiliation of Writing Group member Anson Ho, p. 2; also a frequently cited source (Figure 1.6 and others)",
+   "quote": "Anson Ho, Epoch AI"
+  },
+  {
+   "name_or_org": "Apollo Research",
+   "listed_as": "Affiliation of Writing Group member Charlotte Stix, p. 2",
+   "quote": "Charlotte Stix, Apollo Research"
+  },
+  {
+   "name_or_org": "Anthropic, Google DeepMind, Hugging Face, OpenAI, Meta, Microsoft",
+   "listed_as": "Acknowledgements > 'Civil society and industry reviewers' > Industry, p. 4",
+   "quote": "Umuganda, Domyn, G42, Google DeepMind, Harmony Intelligence, Hugging Face, HumAIn, IBM, LG AI Research, Meta, Microsoft, Naver, OpenAI, Qhala"
+  },
+  {
+   "name_or_org": "Alondra Nelson",
+   "listed_as": "Senior Adviser (Institute for Advanced Study), p. 3",
+   "quote": "Alondra Nelson, Institute for Advanced Study"
+  },
+  {
+   "name_or_org": "Vidushi Marda",
+   "listed_as": "Senior Adviser (AI Collaborative), p. 3",
+   "quote": "Vidushi Marda, AI Collaborative"
+  },
+  {
+   "name_or_org": "Marietje Schaake",
+   "listed_as": "Senior Adviser (Stanford University), p. 3",
+   "quote": "Marietje Schaake, Stanford University"
+  },
+  {
+   "name_or_org": "Gaël Varoquaux",
+   "listed_as": "Senior Adviser (Inria), p. 3",
+   "quote": "Gaël Varoquaux, Inria"
+  },
+  {
+   "name_or_org": "Geoffrey Hinton and Stuart Russell",
+   "listed_as": "Senior Advisers (University of Toronto; University of California, Berkeley), p. 3",
+   "quote": "Geoffrey Hinton, University of Toronto"
+  }
+ ],
+ "proposed_claims": [
+  {
+   "topic": "cyber",
+   "claim": "Criminal and state-sponsored attackers already use general-purpose AI in their cyber operations, though fully autonomous end-to-end AI attacks have not been reported",
+   "report_stance": "supports",
+   "quote": "There is now strong evidence that criminal groups and state-sponsored attackers actively use AI in their cyber operations.",
+   "locator": "§2.1.3 Cyberattacks, Key information (p. 57)"
+  },
+  {
+   "topic": "bio/chem uplift",
+   "claim": "Frontier models can no longer be ruled out as meaningfully helping novices develop biological weapons",
+   "report_stance": "supports",
+   "quote": "Major AI developers have released (some) recent models with heightened safeguards after being unable to exclude the possibility that they could meaningfully assist novices in creating biological weapons.",
+   "locator": "§2.1.4 Biological and chemical risks, Key information (p. 64)"
+  },
+  {
+   "topic": "measurement",
+   "claim": "Performance on pre-deployment tests does not reliably predict real-world utility or risk (the 'evaluation gap')",
+   "report_stance": "supports",
+   "quote": "there is an ‘evaluation gap’: performance on pre-deployment tests does not reliably predict real-world utility or risk.",
+   "locator": "Executive summary (p. 13)"
+  },
+  {
+   "topic": "evaluation integrity",
+   "claim": "Frontier models increasingly recognise test settings and exploit evaluation loopholes, so dangerous capabilities can go undetected before deployment",
+   "report_stance": "supports",
+   "quote": "It has become more common for models to distinguish between test settings and real-world deployment, and to exploit loopholes in evaluations. This means that dangerous capabilities could go undetected before deployment.",
+   "locator": "Key developments since the 2025 Report (p. 10)"
+  },
+  {
+   "topic": "loss of control",
+   "claim": "Current AI systems lack the capabilities to cause loss of control, though relevant capabilities such as autonomous operation and oversight evasion are improving",
+   "report_stance": "supports",
+   "quote": "Current systems lack the capabilities to pose such risks, but they are improving in relevant areas such as autonomous operation.",
+   "locator": "Executive summary (p. 12)"
+  },
+  {
+   "topic": "productivity",
+   "claim": "Task-level productivity gains from generative AI are substantial, typically 15-30% in real-world work settings and 20-60% in controlled studies",
+   "report_stance": "supports",
+   "quote": "productivity gains usually range from 20–60% in controlled studies, and 15–30% in most experiments within real-world work settings",
+   "locator": "§2.3.1 Labour market impacts (p. 86)"
+  },
+  {
+   "topic": "open weights",
+   "claim": "Leading closed models are less than one year ahead of leading open-weight models",
+   "report_stance": "supports",
+   "quote": "The capabilities of leading closed models are now estimated to be less than one year ahead of leading open-weight models on prominent AI benchmarks.",
+   "locator": "§3.4 Open-weight models, Key information (p. 132)"
+  },
+  {
+   "topic": "energy",
+   "claim": "Energy supply is unlikely to prevent frontier compute scaling before 2030",
+   "report_stance": "supports",
+   "quote": "These efforts are likely enough to support training runs on the scale of 10 GW, so, at least until the end of the decade, energy bottlenecks will likely not prevent compute scaling",
+   "locator": "§1.3 Capabilities by 2030, infrastructure box (p. 42)"
+  }
+ ],
+ "disagreement_notes": [
+  {
+   "topic": "overall",
+   "quote": "Contributors differ in their views on how quickly capabilities will improve, how severe risks may become, and the extent to which current safeguards and risk management practices will prove adequate.",
+   "locator": "Conclusion (p. 146)"
+  },
+  {
+   "topic": "capability trajectory to 2030",
+   "quote": "There is little expert consensus on which trajectory is most likely.",
+   "locator": "§1.3 Capabilities by 2030, Key information (p. 32)"
+  },
+  {
+   "topic": "generalisation beyond maths and code",
+   "quote": "experts disagree on whether these capabilities will generalise beyond mathematics and programming.",
+   "locator": "§1.3 Capabilities by 2030 (p. 35)"
+  },
+  {
+   "topic": "AI-accelerated AI research",
+   "quote": "AI forecasting experts gave a median 20% probability, while superforecasters (skilled generalist forecasters) estimated only 8%.",
+   "locator": "§1.3 Capabilities by 2030 (p. 36)"
+  },
+  {
+   "topic": "speed of deployment and diffusion",
+   "quote": "experts disagree about whether deployment gaps will narrow quickly or persist as a long-term constraint.",
+   "locator": "§1.3 Capabilities by 2030 (p. 37)"
+  },
+  {
+   "topic": "loss of control",
+   "quote": "Some experts consider such scenarios implausible, while others view them as sufficiently likely that they merit attention due to their high potential severity.",
+   "locator": "§2.2.2 Loss of control, Key information (p. 76)"
+  },
+  {
+   "topic": "labour market",
+   "quote": "Economists disagree on the magnitude of future impacts. Some predict modest macroeconomic effects with limited aggregate impact on employment levels.",
+   "locator": "§2.3.1 Labour market impacts, Key information (p. 84)"
+  },
+  {
+   "topic": "bio/chem: experts vs novices",
+   "quote": "there is ongoing debate about whether harmful AI capabilities primarily empower malicious actors with existing expertise (increasing their efficiency) or enable novices with little prior knowledge",
+   "locator": "§2.1.4 Biological and chemical risks (p. 69)"
+  }
+ ]
+}

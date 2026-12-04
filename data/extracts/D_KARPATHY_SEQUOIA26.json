@@ -1,0 +1,47 @@
+{
+ "doc_id": "D_KARPATHY_SEQUOIA26",
+ "bibliographic": {
+  "title": "Sequoia Ascent 2026 summary (fireside chat; summary and edited transcript)",
+  "authors": "Karpathy; Zhan",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Karpathy's 2026 statement: December 2025 was an 'agentic inflection'; vibe coding vs agentic engineering; jaggedness tied to verifiability keeps humans in the loop",
+ "key_findings": [
+  {
+   "finding": "December 2025 transition",
+   "quote": "I do think it was a stark transition.",
+   "locator": "Edited transcript: The December 2025 Agentic Inflection"
+  },
+  {
+   "finding": "Jagged by verifiability",
+   "quote": "They peak in capability in verifiable domains like math, code, and adjacent areas, and they stagnate or remain rough around the edges where things are not in that space.",
+   "locator": "Edited transcript: Verifiability and Jagged Intelligence"
+  },
+  {
+   "finding": "Humans in the loop",
+   "quote": "To the extent models remain jagged, it means you need to be in the loop.",
+   "locator": "Edited transcript: Verifiability and Jagged Intelligence"
+  },
+  {
+   "finding": "Agentic engineering",
+   "quote": "Agentic engineering is about preserving the quality bar of professional software.",
+   "locator": "Edited transcript: Vibe Coding vs. Agentic Engineering"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K03",
+   "camp_id": "C6",
+   "current_stance": "supports",
+   "verdict": "contradicted",
+   "quote": "I started to notice that with the latest models, the chunks just came out fine. Then I kept asking for more and they still came out fine. I couldn't remember the last time I corrected it. I started trusting the system more and more.",
+   "locator": "transcript, December 2025 inflection",
+   "comment": "Karpathy reports a 'stark transition' in December 2025 to agents reliable enough that he stopped correcting them, against 'consistency improves slowly'; he also calls models jagged ('brilliant in one moment and bizarrely dumb in the next') and 'like interns', but that is unevenness across tasks, not reliability lagging accuracy.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

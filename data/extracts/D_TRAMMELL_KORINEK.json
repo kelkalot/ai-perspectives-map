@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_TRAMMELL_KORINEK",
+ "bibliographic": {
+  "title": "Economic Growth under Transformative AI",
+  "authors": "Trammell; Korinek",
+  "date": "2023",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Survey: full automation of production robustly raises growth and cuts the labour share, breaking the Kaldor facts",
+ "key_findings": [
+  {
+   "finding": "Automating production breaks the Kaldor facts",
+   "quote": "Robustly, fully automating production alone (so that machines can self-replicate) would dramatically raise the growth rate and lower the labor share, breaking the Kaldor Facts that have long characterized frontier growth.",
+   "locator": "Abstract (revised April 2026)"
+  },
+  {
+   "finding": "R&D automation alone may not suffice",
+   "quote": "Automating R&D (so that machines can self-improve) would accelerate the transformation, but may not produce it in isolation.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Wages ambiguous",
+   "quote": "Wages—the product of exploding output and a plummeting labor share—may rise or fall, depending on the returns to scale, the importance of natural resources, and the direction of technical change.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Frames AGI as an Industrial-Revolution-scale event",
+   "quote": "Recent advances in artificial intelligence have raised the possibility of an economic transformation as profound as the Industrial Revolution.",
+   "locator": "Section 1, Introduction, first sentence"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K46",
+   "camp_id": "C13",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Under a land share of 5%, automation raises the capital share from 33% to 95% and the steady-state growth rate by more than an order of magnitude.",
+   "locator": "pdf p. 13",
+   "comment": "Abstract: fully automating production 'would dramatically raise the growth rate'.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K47",
+   "camp_id": "C13",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "Wages-the product of exploding output and a plummeting labor share-may rise or fall, depending on the returns to scale, the importance of natural resources, and the direction of technical change.",
+   "locator": "abstract",
+   "comment": "Labour share plummets; wages ambiguous ('may rise or fall'), consistent with 'could stagnate or fall'.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

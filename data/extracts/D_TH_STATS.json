@@ -1,0 +1,31 @@
+{
+ "doc_id": "D_TH_STATS",
+ "bibliographic": {
+  "title": "On the estimation and validity of AI time horizons - a statistical look at the METR plot",
+  "authors": "Nguyen, D. T.; Fithian",
+  "date": "2026",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "UC Berkeley statisticians refit METR data (228 tasks, 26 AIs) with splines/IRT: human time maps non-linearly to AI difficulty, so equal multipliers are not equal progress",
+ "key_findings": [
+  {
+   "finding": "Reanalysis",
+   "quote": "On 228 tasks and 26 AIs, we recompute the time horizons using splines and item-response theory to relax the assumption that the AI difficulty of a task depends linearly on the log of human time.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Flat region 2-30 min",
+   "quote": "Our fitted spline can be interpreted as a function that converts human time to AI difficulty; it is nearly flat in a region from 2–30 min but close to linear elsewhere.",
+   "locator": "Abstract"
+  },
+  {
+   "finding": "Equal multipliers are not equal difficulty",
+   "quote": "Hence, a time-horizon jump from 3 min to 30 min is much easier than one from 30 min to 5 hours despite the same multiplier of 10×.",
+   "locator": "Abstract"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

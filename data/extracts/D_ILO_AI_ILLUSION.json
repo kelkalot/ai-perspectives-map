@@ -1,0 +1,41 @@
+{
+ "doc_id": "D_ILO_AI_ILLUSION",
+ "bibliographic": {
+  "title": "The Artificial Intelligence illusion: How invisible workers fuel the \"automated\" economy",
+  "authors": "Uma Rani; Rishabh Kumar Dhir",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "ILO (10 Dec 2024): AI 'hinges on an invisible workforce performing low-paid, precarious tasks'; median earnings of crowdworkers in developing countries about US$2 an hour",
+ "key_findings": [
+  {
+   "finding": "AI depends on an invisible, low-paid, precarious workforce",
+   "quote": "While AI is celebrated as a driver of automation, its success hinges on an invisible workforce performing low-paid, precarious tasks under challenging conditions.",
+   "locator": "standfirst"
+  },
+  {
+   "finding": "ILO survey: median earnings about US$2 per hour in developing countries, little social protection, automated rejections",
+   "quote": "The survey also found that the median earnings of these workers in developing countries are about US$2 per hour, and they have limited social protection and a high risk of work rejection due to automated decisions that occur, without clear justification or a communication channel to address these issues or any worker grievances.",
+   "locator": "section 'Global Digital Labour'"
+  },
+  {
+   "finding": "Exposure to disturbing content harms moderators' and trainers' mental health",
+   "quote": "As a result, workers are routinely exposed to graphic violence, hate speech, child exploitation and other objectionable material. Such constant exposure can take a toll on their mental health and trigger post-traumatic stress disorder, depression, and reduced ability to feel empathy.",
+   "locator": "section 'Invisible labour'"
+  },
+  {
+   "finding": "Acknowledges the work is a crucial income source for people facing barriers to other jobs",
+   "quote": "This can be a crucial source of income especially for those facing barriers to traditional labour markets.",
+   "locator": "section 'Global Digital Labour'"
+  },
+  {
+   "finding": "Calls for social dialogue in the AI supply chain",
+   "quote": "Social dialogue, where workers are visible and in conversation with employers and governments, must be at the heart of such processes if we are to ensure that the benefits of AI are shared equitably, and risks are mitigated.",
+   "locator": "last paragraph"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "x-narrow-a"
+}

@@ -1,0 +1,92 @@
+{
+ "doc_id": "D_LECUN_LEX",
+ "bibliographic": {
+  "title": "Yann LeCun: Meta AI, Open Source, Limits of LLMs, AGI & the Future of AI (Lex Fridman Podcast #416, transcript)",
+  "authors": "LeCun; Fridman",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "LeCun's fullest spoken statement: LLMs lack world understanding, memory, reasoning, planning; AGI 'at least a decade'; doomer assumptions 'mostly false'; open source vs concentration of power",
+ "key_findings": [
+  {
+   "finding": "Four missing capabilities",
+   "quote": "LLMs can do none of those or they can only do them in a very primitive way and they don’t really understand the physical world. They don’t really have persistent memory. They can’t really reason and they certainly can’t plan.",
+   "locator": "(00:02:47) Limits of LLMs"
+  },
+  {
+   "finding": "Not a path to human-level intelligence",
+   "quote": "but as a pass towards human-level intelligence, they’re missing essential components.",
+   "locator": "(00:02:47)"
+  },
+  {
+   "finding": "Constant compute per token means primitive reasoning",
+   "quote": "The type of reasoning that takes place in LLM is very, very primitive, and the reason you can tell is primitive is because the amount of computation that is spent per token produced is constant.",
+   "locator": "(01:11:31) Reasoning in AI"
+  },
+  {
+   "finding": "Timeline: at least a decade",
+   "quote": "all of this is going to take at least a decade and probably much more because there are a lot of problems that we’re not seeing right now that we have not encountered",
+   "locator": "(02:05:37) AGI"
+  },
+  {
+   "finding": "Doomer scenarios rest on false assumptions",
+   "quote": "AI doomers imagine all kinds of catastrophe scenarios of how AI could escape or control and basically kill us all, and that relies on a whole bunch of assumptions that are mostly false.",
+   "locator": "(02:08:59) AI doomers"
+  },
+  {
+   "finding": "Concentration of power is the bigger danger",
+   "quote": "I see the danger of this concentration of power through proprietary AI systems as a much bigger danger than everything else.",
+   "locator": "(00:00:00) Introduction"
+  },
+  {
+   "finding": "Open source as the direction of history",
+   "quote": "So the direction of inevitable direction of history is that the vast majority of AI systems will be built on top of open source platforms.",
+   "locator": "Open source section"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K08",
+   "camp_id": "C4",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "all of this is going to take at least a decade and probably much more because there are a lot of problems that we're not seeing right now that we have not encountered, so we don't know if there is an easy solution within this framework.",
+   "locator": "AGI section, 02:05:37",
+   "comment": "Matches the note's 'at least a decade and probably much more'.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K09",
+   "camp_id": "C4",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "LLMs can do none of those or they can only do them in a very primitive way and they don't really understand the physical world. They don't really have persistent memory. They can't really reason and they certainly can't plan.",
+   "locator": "Limits of LLMs, 00:02:47",
+   "comment": "Direct statement that LLMs cannot really reason or plan.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K15",
+   "camp_id": "C4",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "What works against this is people who think that for reasons of security, we should keep AI systems under lock and key because it's too dangerous to put it in the hands of everybody. That would lead to a very bad future in which all of our information diet is controlled by a small number of companies who proprietary systems.",
+   "locator": "Introduction, 00:00:00",
+   "comment": "Opposes locking models away for security reasons; the Open source section (01:43) adds that most AI systems should be built on open platforms.",
+   "checked_by": "x-evidence-b"
+  },
+  {
+   "claim_id": "K27",
+   "camp_id": "C4",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "What that tells you is that through sensory input, we see a lot more information than we do through language, and that despite our intuition, most of what we learn and most of our knowledge is through our observation and interaction with the real world, not through language.",
+   "locator": "Limits of LLMs, 00:05:12",
+   "comment": "Same section: as a path to human-level intelligence LLMs are 'missing essential components'.",
+   "checked_by": "x-evidence-b"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-tech"
+}

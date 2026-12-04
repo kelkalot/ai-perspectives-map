@@ -1,0 +1,57 @@
+{
+ "doc_id": "D_YALE_AI_LABOR",
+ "bibliographic": {
+  "title": "Evaluating the Impact of AI on the Labor Market: Current State of Affairs",
+  "authors": "Gimbel; Kinder; Kendall; Lee",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "No discernible economy-wide labour disruption 33 months after ChatGPT; exposure measures unrelated to employment changes",
+ "key_findings": [
+  {
+   "finding": "No link between exposure and employment",
+   "quote": "Currently, measures of exposure, automation, and augmentation show no sign of being related to changes in employment or unemployment.",
+   "locator": "Key Takeaways, p. 1 (published 1 Oct 2025)"
+  },
+  {
+   "finding": "No discernible disruption",
+   "quote": "Overall, our metrics indicate that the broader labor market has not experienced a discernible disruption since ChatGPT’s release 33 months ago, undercutting fears that AI automation is currently eroding the demand for cognitive labor across the economy.",
+   "locator": "p. 2"
+  },
+  {
+   "finding": "Historical pace",
+   "quote": "Historically, widespread technological disruption in workplaces tends to occur over decades, rather than months or years.",
+   "locator": "p. 2"
+  },
+  {
+   "finding": "Occupational mix changing a bit faster",
+   "quote": "The job mix for AI appears to be changing faster than it has in the past, although not markedly so.",
+   "locator": "p. 3"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K07",
+   "camp_id": "C3",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Overall, our metrics indicate that the broader labor market has not experienced a discernible disruption since ChatGPT's release 33 months ago, undercutting fears that AI automation is currently eroding the demand for cognitive labor across the economy.",
+   "locator": "p. 2",
+   "comment": "States only the 'no economy-wide job loss' half; on young graduates it says a slight rise in dissimilarity 'could be consistent with' Brynjolfsson et al. but 'could also simply reflect a slowing labor market', with trends that predate ChatGPT and small samples.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K29",
+   "camp_id": "C3",
+   "current_stance": "qualifies",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "",
+   "comment": "About employment and occupational churn, not productivity; its only related passage says workplace disruption historically takes decades (computers transforming office workflows), which concerns the timing of labour-market effects.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-econ"
+}

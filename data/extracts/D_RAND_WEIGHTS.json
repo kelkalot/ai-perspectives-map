@@ -1,0 +1,46 @@
+{
+ "doc_id": "D_RAND_WEIGHTS",
+ "bibliographic": {
+  "title": "Securing AI Model Weights: Preventing Theft and Misuse of Frontier Models",
+  "authors": "Nevo; Lahav; Karpur; Bar-On; Bradley; Alstott",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "38 attack vectors, five security levels; SL5 (top nation-state operations) \"currently not possible\"",
+ "key_findings": [
+  {
+   "finding": "Attack surface",
+   "quote": "We identify approximately 38 meaningfully distinct attack vectors.",
+   "locator": "Ch. 1, Figure 1.1; PDF p. 5"
+  },
+  {
+   "finding": "State actors are the hard case",
+   "quote": "About a dozen attack vectors are likely infeasible for nonstate actors, but they are feasible for state actors, highlighting the need for significantly more-capable security systems to defend against state actors.",
+   "locator": "Ch. 1, Figure 1.1; PDF p. 5"
+  },
+  {
+   "finding": "SL5 not achievable today",
+   "quote": "Achieving SL5 is currently not possible. Realizing all SL5 measures will likely require assistance from the national security community.",
+   "locator": "SL5 benchmark, Bottom Lines; PDF p. 42"
+  },
+  {
+   "finding": "Internet-facing models cannot be protected from top actors",
+   "quote": "protecting models that are interacting with the internet against the most capable threat actors is currently not feasible.",
+   "locator": "Summary, Recommendations; PDF p. 6"
+  },
+  {
+   "finding": "Near-term recommendations not yet implemented",
+   "quote": "most are feasible to achieve within about a year given prioritization, and they are not yet comprehensively implemented in frontier AI organizations",
+   "locator": "Summary, Recommendations; PDF p. 6"
+  },
+  {
+   "finding": "Open-sourcing decision should turn on risk",
+   "quote": "The decision of whether to “open-source” future models should be informed by whether their risks justify controlling access to them.",
+   "locator": "Ch. 2, Scope; PDF p. 14"
+  }
+ ],
+ "positions_check": [],
+ "additional_stances": [],
+ "extracted_by": "g-natsec"
+}

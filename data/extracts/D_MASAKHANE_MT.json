@@ -1,0 +1,42 @@
+{
+ "doc_id": "D_MASAKHANE_MT",
+ "bibliographic": {
+  "title": "Participatory Research for Low-resourced Machine Translation: A Case Study in African Languages",
+  "authors": "Nekoto; Marivate; Matsila; et al. (Masakhane)",
+  "date": "2020",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Participatory, community-built MT benchmarks for 30+ African languages",
+ "key_findings": [
+  {
+   "finding": "Geographic gap",
+   "quote": "Research in NLP lacks geographic diversity, and the question of how NLP can be scaled to low-resourced languages has not yet been adequately solved.",
+   "locator": "PDF p. 1; abstract"
+  },
+  {
+   "finding": "Low-resourced is social",
+   "quote": "“Lowresourced”-ness is a complex problem going beyond data availability and reflects systemic problems in society.",
+   "locator": "PDF p. 1; abstract"
+  },
+  {
+   "finding": "Output",
+   "quote": "MT benchmarks for over 30 languages, with human evaluations for a third of them",
+   "locator": "PDF p. 1; abstract"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K45",
+   "camp_id": "C16",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "Despite immense improvements in MT over the past decade, MT is centered around a few highresourced languages.",
+   "locator": "p. 1, abstract",
+   "comment": "A 2020 NLP paper on language-coverage exclusion in machine translation and NLP's 'diversity crisis'; it says nothing on compute or on frontier risk.",
+   "checked_by": "x-evidence-a"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-gaps-society"
+}

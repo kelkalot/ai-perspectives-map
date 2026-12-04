@@ -1,0 +1,102 @@
+{
+ "doc_id": "D_UNDP_HDR2025",
+ "bibliographic": {
+  "title": "Human Development Report 2025. A matter of choice: People and possibilities in the age of AI",
+  "authors": "United Nations Development Programme",
+  "date": "2025",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "Development / Global South view: HDI progress at its weakest in 35 years; AI policy should look beyond races and risks to people's choices and complementarity",
+ "key_findings": [
+  {
+   "finding": "Races and risks are real but not the whole story",
+   "quote": "Headlines fixate on arms races, policymaking on risks. These are real. But they are not-and should not be-the whole story.",
+   "locator": "p. 17, Overview"
+  },
+  {
+   "finding": "Smallest HDI gain since records began",
+   "quote": "the increase would be the lowest since records began 35 years ago",
+   "locator": "p. 19, Overview"
+  },
+  {
+   "finding": "Gap between very high and low HDI countries widening",
+   "quote": "Gaps between very high and low HDI countries, which for decades had been shrinking, have been widening over the past four years",
+   "locator": "p. 19, Overview"
+  },
+  {
+   "finding": "Asks what choices make AI work for people instead of predicting",
+   "quote": "Rather than try to answer these questions by predicting what will happen, this Report asks what choices can make AI work for people.",
+   "locator": "p. 31, ch. 1"
+  },
+  {
+   "finding": "Productivity gains have historically depended on complementary changes",
+   "quote": "historically the impact of technological innovation on improving productivity and increasing living standards has depended on complementary changes",
+   "locator": "p. 31, ch. 1"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K12",
+   "camp_id": "C16",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Estimates range from a mere bump in the road to global catastrophe-from modest improvements to a brave new world-with most falling somewhere in between. Yet predicting downstream consequences rests on a narrative that technology is something that happens to humanity.",
+   "locator": "p. 64, chapter 2",
+   "comment": "Declines to forecast, as the note says; an endnote records 'wide disagreement' among experts on existential risk, and a guest spotlight (p. 52) says surveillance and automated warfare pose 'potentially existential risks' that should not be underestimated.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K42",
+   "camp_id": "C16",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "agreed by the United Nations General Assembly in late 2024, is unique and exceedingly important, as elaborated further below, for helping different jurisdictions shape the supply of AI according to the universal principles of the United Nations Charter and the Universal Declaration of Human Rights.",
+   "locator": "p. 158, chapter 5",
+   "comment": "Calls the UN Global Digital Compact 'unique and exceedingly important' (and its importance is 'put in sharp relief', p. 166, as the note says), but alongside other fora and without arguing that governance should run through UN institutions rather than coalitions of leading states.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K45",
+   "camp_id": "C16",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "The disparity in AI resources, expertise and infrastructure between high-income and low- to middleincome countries-directly affects who benefits from AI and who is left behind.",
+   "locator": "p. 191, chapter 6",
+   "comment": "Documents the resource gap between rich and poorer countries and market concentration (chapter 5), as one theme among many; no claim that exclusion is the main problem rather than frontier risk.",
+   "checked_by": "x-evidence-a"
+  },
+  {
+   "claim_id": "K13",
+   "camp_id": "C11",
+   "current_stance": "qualifies",
+   "verdict": "stated",
+   "quote": "Supplementing these crucial considerations, the main focus here is on the demand side of AI, its use across society, examining how it can either enhance or subvert human agency (chapter 2),9 how it is already changing people at different life stages, often in harmful ways (chapter 3), and how succumbing to AI hype can exacerbate exclusion (chapter 4).",
+   "locator": "Ch. 1, p. 31",
+   "comment": "Puts present harms and exclusion at the centre while calling supply-side safety and accident concerns 'crucial considerations': alongside, not instead, as the note says.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K29",
+   "camp_id": "C11",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "The key reason to consider the user side of AI is that historically the impact of technological innovation on improving productivity and increasing living standards has depended on complementary changes in the organization of economic activity, not simply replacing older technologies with newer ones.",
+   "locator": "Ch. 1, p. 31",
+   "comment": "Complementarity and organizational change as the condition for productivity gains.",
+   "checked_by": "x-evidence-d"
+  },
+  {
+   "claim_id": "K44",
+   "camp_id": "C16",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "But there are few guarantees that this will occur without active policy steps to reign in the ecological consequences of AI and harness its potential benefits. Indeed, AI seems to have reversed or stalled some companies' pledges to reduce their environmental impacts.",
+   "locator": "p. 73 (also p. 161: data centres have 'voracious appetites for energy and water')",
+   "comment": "Both phrases the note attributes are in the text at the pages it gives.",
+   "checked_by": "x-evidence-e"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-governance"
+}

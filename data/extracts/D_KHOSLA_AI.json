@@ -1,0 +1,112 @@
+{
+ "doc_id": "D_KHOSLA_AI",
+ "bibliographic": {
+  "title": "AI: Dystopia or Utopia?",
+  "authors": "Khosla",
+  "date": "2024",
+  "venue": "",
+  "notes": ""
+ },
+ "abstract": "The camp's internal dissenter: doomer fears 'mostly unfounded' and China the bigger risk, yet sentient-AI risk 'one we must take seriously' and '80% of 80% of all jobs' automatable in 25 years",
+ "key_findings": [
+  {
+   "finding": "Doomers focus on the wrong risk",
+   "quote": "In the present debate, the doomers are focusing on the small “bad sentient AI” risk, and not the most obvious one – losing the AI race to nefarious “nation states,” or other bad actors, making AI dangerous for the west.",
+   "locator": "2. Dystopian view of AI"
+  },
+  {
+   "finding": "But takes sentient-AI risk seriously",
+   "quote": "The risk of a \"sentient, independent, malevolent AI\" is probably the most significant threat AI poses, and it's one we must take seriously.",
+   "locator": "2.E AI autonomy, existential risk, and supremacy & China"
+  },
+  {
+   "finding": "Wants safety research and off switches",
+   "quote": "Features like “off switches” should be required after appropriate research and testing.",
+   "locator": "2.E"
+  },
+  {
+   "finding": "Slowing down is the greater risk",
+   "quote": "Slowing down the development of AI could be disastrous for democracies and the greatest risk we could possibly take.",
+   "locator": "2.E"
+  },
+  {
+   "finding": "Large-scale job automation expected",
+   "quote": "I estimate that over the next 25 years, possibly 80% of 80% of all jobs, can be done by an AI",
+   "locator": "3.A Increased efficiency and productivity"
+  },
+  {
+   "finding": "Rejects the 'new jobs always appear' argument",
+   "quote": "We cannot simply extrapolate past economic history, which preaches that in each technology revolution, new job opportunities have outpaced the losses.",
+   "locator": "4.B Wage compression and job disruptions"
+  },
+  {
+   "finding": "Regulation eventually, not yet",
+   "quote": "there is need for regulation but no regulation before its time.",
+   "locator": "5. We can build the future we want"
+  }
+ ],
+ "positions_check": [
+  {
+   "claim_id": "K07",
+   "camp_id": "C9",
+   "current_stance": "qualifies",
+   "verdict": "not_stated",
+   "quote": "",
+   "locator": "",
+   "comment": "Long-run forecast ('80% of 80% of all jobs' doable by AI over 25 years; new jobs possible over 5-20 years); nothing on present hiring or entry-level effects.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K12",
+   "camp_id": "C9",
+   "current_stance": "disputes",
+   "verdict": "partly",
+   "quote": "In the present debate, the doomers are focusing on the small \"bad sentient AI\" risk, and not the most obvious one - losing the AI race to nefarious \"nation states,\" or other bad actors, making AI dangerous for the west.",
+   "locator": "section 2",
+   "comment": "Mixed, as the row's dissent note says: also 'probably the most significant threat AI poses, and it's one we must take seriously', 'real but manageable'.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K24",
+   "camp_id": "C9",
+   "current_stance": "supports",
+   "verdict": "stated",
+   "quote": "In my view, the risk of falling behind in AI technology to China and other adversaries is a far greater risk than sentient AI risk. Slowing down the development of AI could be disastrous for democracies and the greatest risk we could possibly take.",
+   "locator": "section 2E",
+   "comment": "Matches row note.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K46",
+   "camp_id": "C9",
+   "current_stance": "supports",
+   "verdict": "partly",
+   "quote": "a potential for annual GDP growth to increase from 2 to potentially 4-6% (or much higher) over the next 50 years",
+   "locator": "section 4",
+   "comment": "Central figure 4-6%, well below 10%; only '(or much higher)' leaves room, as the row note says.",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K35",
+   "camp_id": "C9",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "I would argue that international treaties are pointless here given the use of AI is not verifiable (unlike with bio or nuclear weapons where their use is obvious).",
+   "locator": "section 2E",
+   "comment": "Khosla: rejects binding international treaties on AI development as unverifiable; also 'Slowing down the development of AI could be disastrous'. Agrees with the row (Andreessen).",
+   "checked_by": "x-evidence-c"
+  },
+  {
+   "claim_id": "K45",
+   "camp_id": "C9",
+   "current_stance": "disputes",
+   "verdict": "stated",
+   "quote": "The fear of AI power consolidating into the hands of a few is unlikely given how accessible and user-friendly AI tools have become.",
+   "locator": "",
+   "comment": "Khosla: AI development 'becoming more democratized'; disputes the concentration premise, as Andreessen does.",
+   "checked_by": "x-evidence-c"
+  }
+ ],
+ "additional_stances": [],
+ "extracted_by": "g-accel"
+}
