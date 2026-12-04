@@ -15,8 +15,8 @@ quote against an archived copy of its document. A human reviewed the result, and
 The snapshot is from 2026-12-04. `python scripts/validate.py` prints the counts:
 
 ```
-905 entities: 17 camps, 228 orgs, 271 people, 339 documents, 50 claims; 2542 edges, 418 career stints, 354 positions
-verified: orgs 219/228, people 265/271, careers 405/418, edges 2508/2542, positions 354/354
+905 entities: 17 camps, 228 orgs, 271 people, 339 documents, 50 claims; 2541 edges, 418 career stints, 354 positions
+verified: orgs 219/228, people 265/271, careers 405/418, edges 2507/2541, positions 354/354
 0 errors, 0 warnings
 ```
 
@@ -46,7 +46,7 @@ map cites.
 | C1 | Measurement and safety ecosystem | 14 | 51 | 22 | 29 | 4 |
 | C2 | AI as normal technology | 5 | 10 | 13 | 31 | 16 |
 | C3 | Economists | 11 | 14 | 27 | 8 | 1 |
-| C4 | Technical dissenters on the paradigm | 4 | 13 | 21 | 19 | 8 |
+| C4 | Technical dissenters on the paradigm | 4 | 13 | 21 | 19 | 9 |
 | C5 | Critical and sociotechnical | 13 | 23 | 22 | 20 | 0 |
 | C6 | Practitioners and independent observers | 4 | 6 | 15 | 21 | 11 |
 | C7 | Frontier labs and builders | 10 | 13 | 33 | 38 | 4 |
@@ -88,10 +88,10 @@ prints it under the stance.
 
 | scope | meaning | in the matrix | rows |
 |---|---|---|---|
-| `camp` | documents from more than one member, or a statement many of them signed | no mark | 217 |
+| `camp` | documents from more than one member, or a statement many of them signed | no mark | 216 |
 | `split` | members state different stances; the stance is `qualifies` and the note says who says what | *camp split* | 33 |
 | `dissent` | the stance is the camp's main line and the note names a member who dissents | *with dissent* | 5 |
-| `single` | all evidence comes from one organization or one author team; the rest of the camp is silent | *one source* | 99 |
+| `single` | all evidence comes from one organization or one author team; the rest of the camp is silent | *one source* | 100 |
 
 ### Claim status
 
@@ -156,7 +156,7 @@ script that applies the rules below, and decided the cases the rules do not sett
   whitespace, typographic quotes, line-break hyphens, margin line numbers in court filings, numbered citation
   marks, ligatures a PDF font drops, and one page header or footnote in the middle of a quote.
 - **Quotations inside notes.** Every phrase in quotation marks in a position note is found in a document the
-  row cites, or in a document of the same camp that the note uses as context (`check_note_quotes.py`: 448
+  row cites, or in a document of the same camp that the note uses as context (`check_note_quotes.py`: 449
   phrases, 0 not found). Notes that quote a Chinese source in English say that the quotation is translated,
   and those are not checked.
 - **Status and confidence are computed.** Nobody types a claim's status or a position's confidence.
@@ -172,7 +172,7 @@ not guaranteed by any script:
 - how a claim is worded, and when a claim is split in two;
 - whether a quoted passage amounts to `supports`, `qualifies` or `disputes`;
 - whether each further cited document states the same stance. `data/position_checks.csv` holds 675 such
-  readings of a document against a claim: 411 `stated`, 222 `partly`, 40 `not_stated`, 2 `contradicted`.
+  readings of a document against a claim: 410 `stated`, 222 `partly`, 41 `not_stated`, 2 `contradicted`.
   Documents judged `not_stated` were taken out of the row's evidence; the two `contradicted` ones are kept
   and named in the note as dissent inside the camp. Five citations are to books, which are recorded but not
   archived, so nothing checks them;
@@ -204,7 +204,7 @@ The review was a reading of the data. It was not an audit: no person has compare
 - **Coverage is uneven.** C1 has 51 people and C14 has 8. C3, C14 and C15 have eight positions each.
   Most sources are from the US and the UK. Four Chinese-language documents are quoted in Chinese, and a
   note that gives such a passage in English says that it is a translation.
-- **A third of the positions have one source.** 99 of 354 positions rest on one organization or author team
+- **A third of the positions have one source.** 100 of 354 positions rest on one organization or author team
   and are marked *one source*. For C2 it is 16 of 31, because Narayanan and Kapoor write most of that camp's
   documents.
 - **The matrix counts camps.** It does not measure how many people hold a view, and a camp with four

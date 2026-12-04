@@ -1105,13 +1105,13 @@ D_NMA_AI_WHITEPAPER,K09,evidences,C15 disputes,verified,https://www.newsmediaall
 C2,K10,qualifies,"Split: Mitchell treats understanding as an open question; Farrell, Gopnik, Shalizi & Evans: no conception of truth, not agents",verified,https://alisongopnik.com/Papers_Alison/science.adt9819.pdf
 D_CULTURAL_TECH,K10,evidences,C2 qualifies,verified,https://alisongopnik.com/Papers_Alison/science.adt9819.pdf
 D_MITCHELL_PNAS,K10,evidences,C2 qualifies,verified,https://par.nsf.gov/servlets/purl/10486508
-C4,K10,disputes,"Word-distribution learners, not knowers (Brooks); anthropomorphic vocabulary a 'serious mistake' (Shanahan); 'wordsmiths in the dark' (Li)",verified,https://rodneybrooks.com/predictions-scorecard-2026-january-01/
+C4,K10,disputes,"Word-distribution learners, not knowers (Brooks); anthropomorphic vocabulary a 'serious mistake' (Shanahan); 'wordsmiths in the dark' (Li); 'meaning cannot be learned from form alone' (Koller, writing with Bender, who is in C5)",verified,https://rodneybrooks.com/predictions-scorecard-2026-january-01/
 D_BROOKS_2026,K10,evidences,C4 disputes,verified,https://rodneybrooks.com/predictions-scorecard-2026-january-01/
 D_SHANAHAN_TALKING,K10,evidences,C4 disputes,verified,https://arxiv.org/pdf/2212.03551
 D_LI_WORLDS,K10,evidences,C4 disputes,verified,https://drfeifei.substack.com/p/from-words-to-worlds-spatial-intelligence
 D_MARCUS_WALL,K10,evidences,C4 disputes,verified,https://nautil.us/deep-learning-is-hitting-a-wall-238440/
 D_BENDER_KOLLER,K10,evidences,C4 disputes,verified,https://aclanthology.org/2020.acl-main.463.pdf
-C5,K10,disputes,Form without meaning: a system trained only on form cannot learn meaning (Bender and Koller); 'stochastic parrots',verified,https://aclanthology.org/2020.acl-main.463.pdf
+C5,K10,disputes,"Form without meaning: a system trained only on form cannot learn meaning (Bender, writing with Koller, who is in C4); 'stochastic parrots'",verified,https://aclanthology.org/2020.acl-main.463.pdf
 D_PARROTS,K10,evidences,C5 disputes,verified,https://dl.acm.org/doi/pdf/10.1145/3442188.3445922
 D_BENDER_KOLLER,K10,evidences,C5 disputes,verified,https://aclanthology.org/2020.acl-main.463.pdf
 C8,K10,qualifies,"Russell only (Jul 2023): evidence that ChatGPT is 'not consulting a coherent, internal world model' (p. 6), but the evidence is 'anecdotal' and 'we do not know where they lie on the spectrum between pieces of paper and intelligent humans' (p. 12)",verified,https://www.judiciary.senate.gov/download/2023-07-26-testimony-russell
@@ -1838,9 +1838,8 @@ D_PREP_IE,K38,evidences,C13 qualifies,verified,https://arxiv.org/pdf/2506.14863
 C14,K38,supports,"Acknowledge, assess, prepare; Eleos/CMEP want research to draw on experts independent of the developers",verified,https://arxiv.org/pdf/2411.00986
 D_AI_WELFARE,K38,evidences,C14 supports,verified,https://arxiv.org/pdf/2411.00986
 D_STUDYING_WELFARE,K38,evidences,C14 supports,verified,https://nonhumanminds.org/wp-content/uploads/2026/07/Studying-AI-Welfare-Empirically.pdf
-C4,K39,supports,"Shanahan: growing vulnerability to anthropomorphism as LLMs improve; developers should avoid 'consciousness' talk; Bender & Koller (2020) ask that 'the actual capabilities of our systems' be accurately represented; their target is talk of understanding, not of consciousness",verified,https://arxiv.org/pdf/2212.03551
+C4,K39,supports,"Shanahan only: growing vulnerability to anthropomorphism as LLMs improve; developers should avoid 'consciousness' talk. Koller, writing with Bender (D_BENDER_KOLLER), asks that 'the actual capabilities of our systems' be accurately represented, but about talk of understanding; that paper does not discuss consciousness",verified,https://arxiv.org/pdf/2212.03551
 D_SHANAHAN_TALKING,K39,evidences,C4 supports,verified,https://arxiv.org/pdf/2212.03551
-D_BENDER_KOLLER,K39,evidences,C4 supports,verified,https://aclanthology.org/2020.acl-main.463.pdf
 C5,K39,supports,"Calling systems 'sentient' is anthropomorphising that misleads the public and helps builders evade accountability (harm framed as accountability, not user psychology); Data & Society: data workers are 'purposely made invisible in order to make systems appear more autonomous, even sentient'",verified,https://firstmonday.org/ojs/index.php/fm/article/download/13636/11599
 D_TESCREAL,K39,evidences,C5 supports,verified,https://firstmonday.org/ojs/index.php/fm/article/download/13636/11599
 D_DS_GENAI_LABOR,K39,evidences,C5 supports,verified,https://datasociety.net/wp-content/uploads/2024/12/DS_Generative-AI-and-Labor-Primer_Final.pdf

@@ -93,10 +93,10 @@
    "claim_id": "K39",
    "camp_id": "C4",
    "current_stance": "supports",
-   "verdict": "stated",
+   "verdict": "not_stated",
    "quote": "One important consequence of imprudent use of terminology in our academic discourse is that it feeds AI hype in the popular press. As NLP gains public exposure and is more widely used in applied contexts, it is increasingly important that the actual capabilities of our systems be accurately represented.",
    "locator": "§2, p. 2",
-   "comment": "Bender and Koller (2020): calling LMs 'understanding' is a misleading overclaim and systems must be described accurately. Same direction as Shanahan, but about understanding and meaning, not consciousness.",
+   "comment": "The paper calls it a misleading overclaim to say that language models 'understand', and asks that systems be described accurately. That is the same norm as Shanahan's, applied to understanding and meaning. The paper does not discuss consciousness or systems that seem conscious.",
    "checked_by": "x-evidence-b"
   }
  ],

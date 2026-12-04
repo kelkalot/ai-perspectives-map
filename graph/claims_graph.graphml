@@ -821,7 +821,7 @@
 </edge>
 <edge source="C4" target="K10">
   <data key="d4">disputes</data>
-  <data key="d5">Word-distribution learners, not knowers (Brooks); anthropomorphic vocabulary a 'serious mistake' (Shanahan); 'wordsmiths in the dark' (Li)</data>
+  <data key="d5">Word-distribution learners, not knowers (Brooks); anthropomorphic vocabulary a 'serious mistake' (Shanahan); 'wordsmiths in the dark' (Li); 'meaning cannot be learned from form alone' (Koller, writing with Bender, who is in C5)</data>
   <data key="d6">D_BROOKS_2026;D_SHANAHAN_TALKING;D_LI_WORLDS;D_MARCUS_WALL;D_BENDER_KOLLER</data>
   <data key="d7">verified</data>
 </edge>
@@ -887,8 +887,8 @@
 </edge>
 <edge source="C4" target="K39">
   <data key="d4">supports</data>
-  <data key="d5">Shanahan: growing vulnerability to anthropomorphism as LLMs improve; developers should avoid 'consciousness' talk; Bender &amp; Koller (2020) ask that 'the actual capabilities of our systems' be accurately represented; their target is talk of understanding, not of consciousness</data>
-  <data key="d6">D_SHANAHAN_TALKING;D_BENDER_KOLLER</data>
+  <data key="d5">Shanahan only: growing vulnerability to anthropomorphism as LLMs improve; developers should avoid 'consciousness' talk. Koller, writing with Bender (D_BENDER_KOLLER), asks that 'the actual capabilities of our systems' be accurately represented, but about talk of understanding; that paper does not discuss consciousness</data>
+  <data key="d6">D_SHANAHAN_TALKING</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C4" target="K45">
@@ -911,7 +911,7 @@
 </edge>
 <edge source="C5" target="K10">
   <data key="d4">disputes</data>
-  <data key="d5">Form without meaning: a system trained only on form cannot learn meaning (Bender and Koller); 'stochastic parrots'</data>
+  <data key="d5">Form without meaning: a system trained only on form cannot learn meaning (Bender, writing with Koller, who is in C4); 'stochastic parrots'</data>
   <data key="d6">D_PARROTS;D_BENDER_KOLLER</data>
   <data key="d7">verified</data>
 </edge>

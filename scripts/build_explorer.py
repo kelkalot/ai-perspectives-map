@@ -231,6 +231,20 @@ function h(tag, attrs, ...kids) {
 }
 const go = id => { location.hash = id; };
 const link = (text, id) => h("button", { class: "lnk", onclick: () => go(id) }, text);
+// A note names a document its row does not cite by the document's ID, and other rows by claim or camp ID.
+// Show a document as its title and year, and make every ID a link to its view.
+function rich(text) {
+  const out = []; let last = 0;
+  for (const m of (text || "").matchAll(/\b(D_[A-Z0-9_]+|K\d\d|C\d{1,2})\b/g)) {
+    const id = m[1], d = D.docs[id];
+    if (!(d || claim[id] || camp[id])) continue;
+    const paren = text[m.index - 1] === "(";
+    const label = !d ? id : !d.y ? d.t : paren ? `${d.t}, ${d.y}` : `${d.t} (${d.y})`;
+    out.push(text.slice(last, m.index), link(label, id)); last = m.index + id.length;
+  }
+  out.push((text || "").slice(last)); return out;
+}
+const richText = text => rich(text).map(x => typeof x === "string" ? x : x.textContent).join("");
 const tally = k => { const s = D.camps.map(c => pos[k + "/" + c.id]).filter(Boolean).map(p => p.s);
   return ["supports", "qualifies", "disputes"].map(w => [s.filter(x => x === w).length, w]).filter(x => x[0]).map(x => x[0] + " " + x[1]).join(", "); };
 const swatch = c => h("span", { class: "sw", style: `background:${c.sw.bg};border:${c.sw.fill === "solid" ? "1px solid " : c.sw.fill === "outlined" ? "3px solid " : "3px dotted "}${c.sw.hue}` });
@@ -282,7 +296,7 @@ function drawMatrix() {
   mark();
 }
 function tip(el, cp, p) {
-  const t = $("tip"); const note = p.note.length > 230 ? p.note.slice(0, 228) + "…" : p.note;
+  const t = $("tip"); const full = richText(p.note); const note = full.length > 230 ? full.slice(0, 228) + "…" : full;
   t.replaceChildren(h("b", {}, `${cp.id} ${cp.name}: ${p.s}` + (p.scope === "camp" ? "" : ` (${D.scope_mark[p.scope]})`)), note, h("span", {}, "  Click for the quote."));
   t.hidden = false;
   const r = el.getBoundingClientRect(), w = t.offsetWidth, ht = t.offsetHeight;
@@ -306,14 +320,14 @@ function checkItem(x, withDoc, shown) {
   return h("div", { class: "item" }, withDoc ? h("div", {}, docLine(x.d)) : null,
     h("div", {}, h("span", { class: "tag", title: D.verdict_gloss[x.v] || "" }, x.v.replace("_", " ")), h("span", { class: "muted" }, D.verdict_gloss[x.v] || "")),
     x.q && x.q !== shown ? h("blockquote", {}, "“" + x.q + "”", x.loc ? h("footer", {}, x.loc) : null) : null,
-    x.com ? h("p", { class: "muted" }, x.com) : null);
+    x.com ? h("p", { class: "muted" }, rich(x.com)) : null);
 }
 function viewPosition(k, c) {
   const p = pos[k + "/" + c], cp = camp[c], cl = claim[k]; const out = [];
   out.push(h("h2", {}, link(cp.id + " " + cp.name, c)));
   out.push(h("p", {}, stanceTag(p.s), scopeText(p), p.scope === "camp" ? null : h("span", { class: "muted" }, D.scope_gloss[p.scope])));
   out.push(h("p", {}, h("b", {}, link(cl.id, k)), " ", cl.claim));
-  out.push(h("h3", {}, "The camp's position"), h("p", {}, p.note));
+  out.push(h("h3", {}, "The camp's position"), h("p", {}, rich(p.note)));
   if (p.q) out.push(quoteBlock(p.q, p.qd, p.loc));
   out.push(h("p", { class: "muted" }, p.conf === "verified" ? "The quote was found by a script in the archived text of its source. Whether it amounts to “" + p.s + "” is an AI agent's reading."
     : "This position has not been checked against the text of its source."));
@@ -340,7 +354,7 @@ function viewClaim(k) {
   for (const w of ["supports", "qualifies", "disputes"]) {
     const g = ps.filter(p => p.s === w); if (!g.length) continue;
     out.push(h("h3", {}, `${w} (${g.length})`));
-    for (const p of g) out.push(h("div", { class: "item" }, h("div", {}, link(p.c + " " + camp[p.c].name, k + "/" + p.c), " ", scopeText(p)), h("p", {}, p.note)));
+    for (const p of g) out.push(h("div", { class: "item" }, h("div", {}, link(p.c + " " + camp[p.c].name, k + "/" + p.c), " ", scopeText(p)), h("p", {}, rich(p.note))));
   }
   return out;
 }
@@ -361,7 +375,7 @@ function viewDoc(id) {
   out.push(h("p", {}, d.url ? h("a", { href: d.url, target: "_blank", rel: "noopener noreferrer" }, "Open the source") : null, d.ref ? h("span", { class: "muted" }, "  " + d.ref) : null));
   if (d.why) out.push(h("p", {}, d.why));
   out.push(h("p", { class: "muted" }, d.archived ? "The quotes below were checked against an archived copy of this document." : "This document is recorded but not archived (a book, or a page that could not be fetched), so nothing here was checked against its text."));
-  if (d.note) out.push(h("h3", {}, "About the archived copy"), h("p", { class: "muted" }, d.note));
+  if (d.note) out.push(h("h3", {}, "About the archived copy"), h("p", { class: "muted" }, rich(d.note)));
   const cites = D.positions.filter(p => p.docs.includes(id));
   if (cites.length) out.push(h("h3", {}, `Positions that cite it (${cites.length})`),
     h("ul", {}, cites.map(p => h("li", {}, stanceTag(p.s), link(p.k + " · " + p.c, p.k + "/" + p.c), " ", claim[p.k].claim))));

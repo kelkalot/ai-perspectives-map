@@ -10,7 +10,7 @@ computed by seed_claims.py). Outputs (graph/):
   claims_graph.graphml   for Gephi / Cytoscape
   findings_summary.md    the same as a markdown table plus per-claim detail with quotes
 """
-import csv, json, os
+import csv, json, os, re
 import networkx as nx
 import matplotlib
 matplotlib.use("Agg")
@@ -47,6 +47,24 @@ def wrap(s_, n=24):
 
 def esc(s):
     return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+DOC_ID = re.compile(r"\(?\bD_[A-Z0-9_]+\b")
+
+
+def readable(note, papers, html=False):
+    """A note names a document that its row does not cite by the document's ID, which the quote check needs.
+    For readers, print the title and year instead. In the tables the ID stays."""
+    def sub(m):
+        token = m.group(0); paren = token.startswith("("); d = token.lstrip("(")
+        if d not in papers:
+            return token
+        title = f"<i>{esc(papers[d]['title'])}</i>" if html else f"*{papers[d]['title']}*"
+        year = papers[d]["year"]
+        if paren:
+            return f"({title}, {year}" if year else f"({title}"
+        return f"{title} ({year})" if year else title
+    return DOC_ID.sub(sub, note)
 
 
 def tally(c):
@@ -144,7 +162,7 @@ for c in claims:
 for p in positions:
     quote = f"<br><i>“{esc(p['quote'][:400])}”</i><br>— {esc(papers[p['quote_doc']]['title'][:70]) if p.get('quote_doc') in papers else ''} {esc(p.get('locator', ''))}" if p.get("quote") else ""
     links.append({"from": p["camp_id"], "to": p["claim_id"], "color": {"color": STANCE_COLOR[p["stance"]], "opacity": 0.8}, "width": 3 if p["stance"] != "qualifies" else 1.5,
-                  "dashes": p["stance"] == "qualifies", "title": f"{p['camp_id']} {p['stance']}: {esc(p['note'])} ({p.get('confidence', '')}){quote}"})
+                  "dashes": p["stance"] == "qualifies", "title": f"{p['camp_id']} {p['stance']}: {readable(esc(p['note']), papers, html=True)} ({p.get('confidence', '')}){quote}"})
 html = f"""<!doctype html><html><head><meta charset='utf-8'><title>Claims and stances</title>
 <script src='vendor/vis-network.min.js'></script>{VIS_RETRY}{KEEP_QUERY}
 <style>body{{font-family:system-ui,sans-serif;margin:0;color:{INK}}}#net{{width:100vw;height:90vh}}#bar{{padding:8px 12px;font-size:13px}}</style></head>
@@ -177,7 +195,9 @@ for c in order:
             docs = ", ".join(papers[d]["title"] if d in papers else d for d in p["evidence_doc_ids"].split(";") if d)
             mark = " ✓" if p.get("confidence") == "verified" else ""
             scope = {"split": " (camp split)", "dissent": " (with dissent)", "single": " (one source)"}.get(p.get("scope", ""), "")
-            lines.append(f"- **{cp} {camp_names[cp]}** — {p['stance']}{scope}{mark}: {p['note']}. _Evidence: {docs}_")
+            note = readable(p["note"], papers)
+            stop = "" if re.search(r"[.!?][\"'”’)\]]*$", note) else "."      # a note may end its own sentence
+            lines.append(f"- **{cp} {camp_names[cp]}** — {p['stance']}{scope}{mark}: {note}{stop} _Evidence: {docs}_")
             if p.get("quote"):
                 src = papers[p["quote_doc"]]["title"] if p.get("quote_doc") in papers else p.get("quote_doc", "")
                 lines.append(f"  > “{p['quote']}” — {src}{(', ' + p['locator']) if p.get('locator') else ''}")
