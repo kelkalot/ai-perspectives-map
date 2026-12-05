@@ -1,0 +1,2 @@
+claim_id,camp_id,what,change,quote_doc,quote,why
+K49,C1,correction,relead,D_IASR_2026,"Models can underperform during evaluations compared to other contexts, a pattern termed ‘sandbagging’ that has been observed in experiments (722, 726, 727). Second, benchmark performance alone does not reliably predict real-world behaviour",its quote is not in the archived text by the repository's matcher; the row stays as coded

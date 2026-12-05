@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Check that every phrase quoted inside a position note is in an archived document.
 
-A note may quote (in '...' or "...") the documents its row cites. It may also quote, as context, a document
+A note may quote (in '...' or "...") the documents its row cites, including those the independent check keeps
+apart from the evidence (partial_doc_ids, dissent_doc_ids). It may also quote, as context, a document
 of the same camp that the row does not cite, or a document it names by ID; those are counted separately.
 Anything else is reported: a paraphrase in quotation marks, a source that is not archived, or a misquote.
 Notes that say their quotations are translated are skipped, since a translation cannot match the source text.
@@ -71,7 +72,8 @@ def check():
     for p in rd("positions.csv"):
         if re.search(r"translat", p["note"], re.I):
             continue
-        cited = [d for d in p["evidence_doc_ids"].split(";") if d]
+        # the documents the row lists: its evidence, and those the independent check keeps apart from it
+        cited = [d for col in ("evidence_doc_ids", "partial_doc_ids", "dissent_doc_ids") for d in (p.get(col) or "").split(";") if d]
         for q in phrases(p["note"]):
             n += 1
             if all(any(has(d, x) for d in cited) for x in parts(q)):

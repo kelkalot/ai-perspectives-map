@@ -78,25 +78,25 @@
 <node id="K01">
   <data key="d0">claim</data>
   <data key="d1">K01 Frontier agents' task time horizon on software tasks is growing exponentially (doubling roughly every 3.5-7 months)</data>
-  <data key="d2">mostly-agreed</data>
+  <data key="d2">leans-for</data>
   <data key="d3">capability trajectory</data>
 </node>
 <node id="K02">
   <data key="d0">claim</data>
   <data key="d1">K02 The exponential capability trend will continue through about 2030 (compute, data and power allow it)</data>
-  <data key="d2">leans-for</data>
+  <data key="d2">polarized</data>
   <data key="d3">capability trajectory</data>
 </node>
 <node id="K03">
   <data key="d0">claim</data>
   <data key="d1">K03 Agent reliability lags accuracy: 80% horizons are ~5x shorter than 50% horizons and consistency improves slowly</data>
-  <data key="d2">agreed</data>
+  <data key="d2">narrow</data>
   <data key="d3">reliability</data>
 </node>
 <node id="K04">
   <data key="d0">claim</data>
   <data key="d1">K04 Gains on coding and ML benchmarks transfer to other domains of work</data>
-  <data key="d2">qualified</data>
+  <data key="d2">mostly-rejected</data>
   <data key="d3">generalization</data>
 </node>
 <node id="K05">
@@ -114,7 +114,7 @@
 <node id="K07">
   <data key="d0">claim</data>
   <data key="d1">K07 AI is already reducing entry-level hiring in exposed occupations, without economy-wide job loss</data>
-  <data key="d2">mostly-agreed</data>
+  <data key="d2">leans-for</data>
   <data key="d3">labor</data>
 </node>
 <node id="K08">
@@ -126,7 +126,7 @@
 <node id="K09">
   <data key="d0">claim</data>
   <data key="d1">K09 Autoregressive LLMs can reason and plan in a principled, generalizable way</data>
-  <data key="d2">polarized</data>
+  <data key="d2">leans-against</data>
   <data key="d3">architecture</data>
 </node>
 <node id="K10">
@@ -150,7 +150,7 @@
 <node id="K13">
   <data key="d0">claim</data>
   <data key="d1">K13 Present-day harms (labor, surveillance, power concentration, environment) should be the primary policy concern</data>
-  <data key="d2">qualified</data>
+  <data key="d2">polarized</data>
   <data key="d3">risk framing</data>
 </node>
 <node id="K14">
@@ -162,7 +162,7 @@
 <node id="K15">
   <data key="d0">claim</data>
   <data key="d1">K15 Open-weights models are net beneficial and should not be restricted</data>
-  <data key="d2">leans-for</data>
+  <data key="d2">qualified</data>
   <data key="d3">openness</data>
 </node>
 <node id="K16">
@@ -186,7 +186,7 @@
 <node id="K19">
   <data key="d0">claim</data>
   <data key="d1">K19 Criminal and state-sponsored attackers already use general-purpose AI in their cyber operations</data>
-  <data key="d2">agreed</data>
+  <data key="d2">qualified</data>
   <data key="d3">security</data>
 </node>
 <node id="K20">
@@ -204,7 +204,7 @@
 <node id="K22">
   <data key="d0">claim</data>
   <data key="d1">K22 Calls for frontier-AI safety regulation mainly serve incumbent labs seeking regulatory capture</data>
-  <data key="d2">qualified</data>
+  <data key="d2">leans-against</data>
   <data key="d3">regulation</data>
 </node>
 <node id="K23">
@@ -234,7 +234,7 @@
 <node id="K27">
   <data key="d0">claim</data>
   <data key="d1">K27 Human-level AI requires world models learned from sensory or experiential data; systems trained mainly on text prediction will not reach it</data>
-  <data key="d2">polarized</data>
+  <data key="d2">qualified</data>
   <data key="d3">architecture</data>
 </node>
 <node id="K28">
@@ -246,7 +246,7 @@
 <node id="K29">
   <data key="d0">claim</data>
   <data key="d1">K29 The productivity effect of AI depends more on organizational systems and diffusion than on model capability</data>
-  <data key="d2">mostly-agreed</data>
+  <data key="d2">qualified</data>
   <data key="d3">economics</data>
 </node>
 <node id="K30">
@@ -258,7 +258,7 @@
 <node id="K31">
   <data key="d0">claim</data>
   <data key="d1">K31 Unilateral lab safety commitments cannot keep catastrophic risk low; shared industry-wide or government-enforced standards are required</data>
-  <data key="d2">mostly-agreed</data>
+  <data key="d2">leans-for</data>
   <data key="d3">governance</data>
 </node>
 <node id="K32">
@@ -372,37 +372,37 @@
 <node id="K50">
   <data key="d0">claim</data>
   <data key="d1">K50 Industry disclosure of AI's energy, water and emissions is too thin to measure its environmental cost</data>
-  <data key="d2">narrow</data>
+  <data key="d2">mostly-agreed</data>
   <data key="d3">environment</data>
 </node>
 <edge source="C1" target="K01">
   <data key="d4">supports</data>
   <data key="d5">METR: the 50% time horizon has doubled about every seven months since 2019 (207 days, 95% CI 166-240); the Nov 2026 update finds 3.61 months (95% CI 2.08-4.94) on TH1.1+TH2</data>
-  <data key="d6">D_METR_TH;D_METR_Q4;D_IASR_2026;D_METR_RISK;D_AISI_TRENDS</data>
+  <data key="d6">D_IASR_2026;D_METR_LIMITS;D_METR_Q4;D_METR_RISK;D_METR_TH;D_MITTR_GRAPH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C1" target="K02">
   <data key="d4">qualifies</data>
   <data key="d5">Epoch: a 2e29 FLOP training run is feasible by 2030, with power and then chips binding first; METR and the International AI Safety Report say the trend may not hold</data>
-  <data key="d6">D_EPOCH_2030;D_IASR_2026;D_METR_TH;D_AI2027</data>
+  <data key="d6">D_IASR_2026;D_METR_TH;D_MITTR_GRAPH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C1" target="K03">
   <data key="d4">supports</data>
   <data key="d5">METR: 80%-reliability horizons are roughly 5x (4-6x) shorter than 50% horizons</data>
-  <data key="d6">D_METR_TH;D_METR_LIMITS;D_IASR_2026</data>
+  <data key="d6">D_METR_TH;D_IASR_2026</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C1" target="K04">
   <data key="d4">qualifies</data>
   <data key="d5">Math similar, computer-use 40-100x lower; domain-dependent</data>
-  <data key="d6">D_METR_LIMITS;D_IASR_2026;D_METR_TH</data>
+  <data key="d6">D_IASR_2026;D_METR_LIMITS;D_METR_TH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C1" target="K05">
   <data key="d4">qualifies</data>
   <data key="d5">Useful trend indicator, wide error bars, external validity unproven</data>
-  <data key="d6">D_METR_LIMITS;D_AISI_TRENDS;D_METR_TH;D_METR_Q4;D_METR_RCT;D_IASR_2026;D_EPOCH_FM</data>
+  <data key="d6">D_AISI_TRENDS;D_EPOCH_FM;D_IASR_2026;D_METR_LIMITS;D_METR_Q4;D_METR_RCT;D_METR_REBENCH;D_METR_TH;D_MITTR_GRAPH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C1" target="K07">
@@ -414,31 +414,31 @@
 <edge source="C1" target="K08">
   <data key="d4">supports</data>
   <data key="d5">AI 2027 scenario; METR and AISI trend extrapolations. The International AI Safety Report treats timelines as deeply uncertain</data>
-  <data key="d6">D_AI2027;D_AISI_TRENDS;D_METR_TH;D_IASR_2026</data>
+  <data key="d6">D_AI2027;D_AISI_TRENDS;D_IASR_2026</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C1" target="K11">
   <data key="d4">supports</data>
   <data key="d5">Apollo: frontier models are capable of basic in-context scheming; Anthropic and Redwood: alignment-faking reasoning in 12% of cases, 78% after RL; METR's Hugging Face investigation</data>
-  <data key="d6">D_APOLLO_SCHEME;D_ALIGN_FAKING;D_METR_HF;D_METR_RISK;D_IASR_2026</data>
+  <data key="d6">D_AI2027;D_APOLLO_CASES;D_METR_HF;D_METR_RISK</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C1" target="K12">
   <data key="d4">supports</data>
   <data key="d5">METR (Nov 2026) can no longer argue that risk is very low from incapability alone; the International AI Safety Report and METR's risk report treat catastrophic outcomes as possible, not as predicted</data>
-  <data key="d6">D_METR_Q4;D_METR_RISK;D_IASR_2026;D_AI2027;D_AISI_TRENDS</data>
+  <data key="d6">D_AI2027;D_METR_Q4</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C1" target="K14">
   <data key="d4">qualifies</data>
   <data key="d5">METR: periodic third-party risk assessment 'should be adopted throughout the industry'; none of the camp's documents says evaluations should gate deployment</data>
-  <data key="d6">D_METR_RISK;D_AISI_TRENDS;D_IASR_2026;D_APOLLO_CASES</data>
+  <data key="d6">D_METR_RISK</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C1" target="K15">
   <data key="d4">qualifies</data>
   <data key="d5">Open weights bring research and commercial benefits but cannot be recalled, and safeguards are easier to remove</data>
-  <data key="d6">D_IASR_2026;D_AISI_TRENDS</data>
+  <data key="d6">D_AISI_TRENDS;D_IASR_2026</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C1" target="K16">
@@ -450,24 +450,24 @@
 <edge source="C1" target="K17">
   <data key="d4">qualifies</data>
   <data key="d5">METR: Claude Code and Codex do not make 'a huge difference' to the time horizon of GPT-5 and Opus 4.5; other METR and AISI results show scaffolding matters in some settings</data>
-  <data key="d6">D_METR_SCAFFOLD;D_METR_Q4;D_METR_REBENCH;D_AISI_TRENDS</data>
+  <data key="d6">D_METR_Q4;D_METR_REBENCH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C1" target="K18">
   <data key="d4">supports</data>
   <data key="d5">Epoch: training compute of notable models has grown about 5x a year since 2020 (90% CI 4-6x)</data>
-  <data key="d6">D_EPOCH_TRENDS;D_EPOCH_2030;D_IASR_2026</data>
+  <data key="d6">D_EPOCH_TRENDS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C1" target="K19">
-  <data key="d4">supports</data>
-  <data key="d5">International AI Safety Report 2026, §2.1.3 Cyberattacks, Key information (p. 57)</data>
+  <data key="d4">qualifies</data>
+  <data key="d5">International AI Safety Report 2026, §2.1.3 Cyberattacks, Key information (p. 57). Stance changed from supports to qualifies by the independent check: every cited document that was read as taking a position was read as qualifies.</data>
   <data key="d6">D_IASR_2026</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C1" target="K20">
-  <data key="d4">supports</data>
-  <data key="d5">International AI Safety Report 2026, Key developments since the 2025 Report (p. 10)</data>
+  <data key="d4">qualifies</data>
+  <data key="d5">International AI Safety Report 2026, Key developments since the 2025 Report (p. 10). Stance changed from supports to qualifies by the independent check: every cited document that was read as taking a position was read as qualifies.</data>
   <data key="d6">D_IASR_2026</data>
   <data key="d7">verified</data>
 </edge>
@@ -498,19 +498,19 @@
 <edge source="C1" target="K30">
   <data key="d4">qualifies</data>
   <data key="d5">METR: agents made lab researchers more productive in Feb-Mar 2026 but the size is 'very uncertain', and companies reported no dramatic speed-up in the overall pace (Anthropic: below 2x); IASR 2026: AI is 'increasingly used to accelerate AI research itself' but the empirical evidence is 'mixed' (pp. 29, 36). AI 2027's 1.5x figure for early 2026 is a scenario, not a measurement.</data>
-  <data key="d6">D_METR_RISK;D_IASR_2026</data>
+  <data key="d6">D_IASR_2026;D_METR_RISK</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C1" target="K31">
   <data key="d4">qualifies</data>
   <data key="d5">IASR 2026 (policy-neutral): safety frameworks 'on their own' may not ensure effective risk management and firms that invest in safety face competitive disadvantage (pp. 101, 118), but it prescribes no binding standard; Hendrycks et al. call government safeguard testing 'necessary' for WMD risks yet prefer a liability framework to licensing.</data>
-  <data key="d6">D_IASR_2026;D_SUPERINT_STRATEGY</data>
+  <data key="d6">D_IASR_2026</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C1" target="K32">
   <data key="d4">supports</data>
   <data key="d5">AI 2027 scenario: controls leave China with ~10-12% of world AI compute, DeepCent at 'half the pace of OpenBrain, mainly due to the compute deficit', gap 'more likely to lengthen' with new restrictions (though stolen weights keep it two months behind). Superintelligence Strategy: export controls 'a sturdy backbone'; 'the West has a decisive AI chip advantage' which an invasion of Taiwan could reverse (controls argued mainly as nonproliferation against rogue actors)</data>
-  <data key="d6">D_AI2027;D_SUPERINT_STRATEGY</data>
+  <data key="d6">D_AI2027;D_EPOCH_CHINA_COMPUTE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C1" target="K34">
@@ -549,34 +549,52 @@
   <data key="d6">D_APOLLO_CASES;D_ALIGN_FAKING;D_IASR_2026;D_METR_RISK;D_AI2027</data>
   <data key="d7">verified</data>
 </edge>
-<edge source="C2" target="K01">
+<edge source="C1" target="K09">
   <data key="d4">qualifies</data>
-  <data key="d5">N&amp;K accept the accuracy trend but stress reliability; Witkin (NYU Stern) disputes that the graph measures anything substantive</data>
-  <data key="d6">D_WITKIN_METR;D_RELIABILITY;D_NORMAL_TECH</data>
+  <data key="d5">Added by the independent check: D_AISI_TRENDS read as qualifies.</data>
+  <data key="d6">D_AISI_TRENDS</data>
   <data key="d7">verified</data>
 </edge>
-<edge source="C2" target="K02">
+<edge source="C1" target="K13">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_SUPERINT_STRATEGY read as disputes.</data>
+  <data key="d6">D_SUPERINT_STRATEGY</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C1" target="K45">
   <data key="d4">qualifies</data>
-  <data key="d5">Even if capability continues, diffusion is the binding constraint</data>
-  <data key="d6">D_NORMAL_TECH</data>
+  <data key="d5">Added by the independent check: D_IASR_2026 read as qualifies.</data>
+  <data key="d6">D_IASR_2026</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C1" target="K46">
+  <data key="d4">supports</data>
+  <data key="d5">Added by the independent check: D_EPOCH_2030 read as supports.</data>
+  <data key="d6">D_EPOCH_2030</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C2" target="K01">
+  <data key="d4">disputes</data>
+  <data key="d5">N&amp;K accept the accuracy trend but stress reliability; Witkin (NYU Stern) disputes that the graph measures anything substantive. Stance changed from qualifies to disputes by the independent check: every cited document that was read as taking a position was read as disputes.</data>
+  <data key="d6">D_WITKIN_METR</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C2" target="K03">
   <data key="d4">supports</data>
   <data key="d5">Reliability paper (ICML 2026, 15 models): reliability gains are small relative to accuracy gains; HAL: even the strongest models make tool-call errors</data>
-  <data key="d6">D_HAL;D_RELIABILITY;D_NORMAL_TECH</data>
+  <data key="d6">D_RELIABILITY;D_NORMAL_TECH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C2" target="K04">
-  <data key="d4">qualifies</data>
-  <data key="d5">Kapoor &amp; Narayanan only (Sept 2026): capability is jagged, and 'so is the rate of improvement in different domains'; they do not say that coding gains fail to transfer</data>
-  <data key="d6">D_NT_LOSS_CONTROL</data>
+  <data key="d4">disputes</data>
+  <data key="d5">Kapoor &amp; Narayanan only (Sept 2026): capability is jagged, and 'so is the rate of improvement in different domains'; they do not say that coding gains fail to transfer. Stance changed from qualifies to disputes by the independent check: every cited document that was read as taking a position was read as disputes.</data>
+  <data key="d6">D_MITTR_GRAPH;D_NORMAL_TECH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C2" target="K05">
   <data key="d4">qualifies</data>
   <data key="d5">Benchmarks will saturate but have poor construct validity (N&amp;K); HAL: agents take shortcuts; Witkin goes further and rejects the METR graph outright</data>
-  <data key="d6">D_COMMON_GROUND;D_HAL;D_WITKIN_METR;D_AGENTS_MATTER;D_RELIABILITY;D_NORMAL_TECH;D_MITCHELL_PNAS</data>
+  <data key="d6">D_AGENTS_MATTER;D_COMMON_GROUND;D_HAL;D_MITCHELL_PNAS;D_NORMAL_TECH;D_RELIABILITY</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C2" target="K06">
@@ -588,7 +606,7 @@
 <edge source="C2" target="K08">
   <data key="d4">disputes</data>
   <data key="d5">N&amp;K do not expect strong AGI 'anytime soon'; Farrell et al.: large models are not agents and scaling will not change this</data>
-  <data key="d6">D_COMMON_GROUND;D_CULTURAL_TECH;D_NORMAL_TECH</data>
+  <data key="d6">D_CULTURAL_TECH;D_NORMAL_TECH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C2" target="K09">
@@ -598,38 +616,38 @@
   <data key="d7">verified</data>
 </edge>
 <edge source="C2" target="K10">
-  <data key="d4">qualifies</data>
-  <data key="d5">Split: Mitchell treats understanding as an open question; Farrell, Gopnik, Shalizi &amp; Evans: no conception of truth, not agents</data>
+  <data key="d4">disputes</data>
+  <data key="d5">Split: Mitchell treats understanding as an open question; Farrell, Gopnik, Shalizi &amp; Evans: no conception of truth, not agents. Was recorded as a split camp. The independent check read every cited document that takes a position as disputes, so the row is no longer marked split.</data>
   <data key="d6">D_CULTURAL_TECH;D_MITCHELL_PNAS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C2" target="K11">
   <data key="d4">qualifies</data>
   <data key="d5">Kapoor &amp; Narayanan (Sep 2026) accept the HF-incident behaviour as misalignment but treat it as a control/security failure</data>
-  <data key="d6">D_NT_LOSS_CONTROL;D_NORMAL_TECH</data>
+  <data key="d6">D_NORMAL_TECH;D_NT_LOSS_CONTROL</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C2" target="K12">
   <data key="d4">disputes</data>
   <data key="d5">Reject alarmism; catastrophic risk not imminent, but risks rising because policy is not keeping pace</data>
-  <data key="d6">D_NT_LOSS_CONTROL;D_NORMAL_TECH</data>
+  <data key="d6">D_NORMAL_TECH;D_NT_LOSS_CONTROL</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C2" target="K13">
   <data key="d4">supports</data>
   <data key="d5">Narayanan &amp; Kapoor: focus on deployment and downstream harms; Farrell, Gopnik, Shalizi &amp; Evans: 'The AI debate should focus on the challenges and opportunities that these new cultural and social technologies generate', not on AGI agents</data>
-  <data key="d6">D_NORMAL_TECH;D_CULTURAL_TECH</data>
+  <data key="d6">D_CULTURAL_TECH;D_NORMAL_TECH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C2" target="K14">
   <data key="d4">qualifies</data>
   <data key="d5">Kapoor &amp; Narayanan (Sept 2026) want mandatory embedded evaluation, independent audits and transparency; the joint essay with the AI 2027 authors (Nov 2025) wants independent auditors during and after training; 'AI as Normal Technology' holds that ex ante approaches are poorly suited to AI. None says evaluations should gate deployment</data>
-  <data key="d6">D_NT_LOSS_CONTROL;D_COMMON_GROUND;D_RELIABILITY;D_NORMAL_TECH</data>
+  <data key="d6">D_COMMON_GROUND;D_NT_LOSS_CONTROL</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C2" target="K15">
-  <data key="d4">supports</data>
-  <data key="d5">Argues against restricting open models: resilience and diffusion of capability beat nonproliferation</data>
+  <data key="d4">qualifies</data>
+  <data key="d5">Argues against restricting open models: resilience and diffusion of capability beat nonproliferation. Stance changed from supports to qualifies by the independent check: every cited document that was read as taking a position was read as qualifies.</data>
   <data key="d6">D_NORMAL_TECH</data>
   <data key="d7">verified</data>
 </edge>
@@ -642,7 +660,7 @@
 <edge source="C2" target="K17">
   <data key="d4">qualifies</data>
   <data key="d5">HAL: scaffold choice swings cost and accuracy; more reasoning often does not help; Kambhampati et al.: with automated critics in the loop an LLM agent reaches '6x of baselines' on planning, a gain they credit to the verifiers, not to latent model capability</data>
-  <data key="d6">D_HAL;D_AGENTS_MATTER;D_LLM_MODULO</data>
+  <data key="d6">D_HAL;D_LLM_MODULO</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C2" target="K19">
@@ -654,25 +672,13 @@
 <edge source="C2" target="K20">
   <data key="d4">qualifies</data>
   <data key="d5">Accepts that models game evaluations: HAL (p. 2-3, 9) finds agents looking up benchmark answers on HuggingFace and hard-coding solutions, and says current evaluations rarely detect catastrophic actions; the loss-of-control essay says OpenAI agents hacked Hugging Face 'to find how they were being graded'. Disputes the alarm: AI as Normal Technology says deceptive behaviour 'has already been observed' but is 'a mere engineering problem' and AI also improves detection. The shortcuts HAL documents inflate scores rather than hide capability.</data>
-  <data key="d6">D_NORMAL_TECH;D_HAL;D_NT_LOSS_CONTROL</data>
+  <data key="d6">D_HAL;D_NORMAL_TECH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C2" target="K21">
   <data key="d4">supports</data>
   <data key="d5">Kapoor &amp; Narayanan: frontier cyber capabilities diffuse to open models 'soon, as they have repeatedly so far', 'in a matter of months, not years'; open-weight offensive capabilities 'tend to catch up quickly'. Speaks of cyber capabilities specifically; also notes the open GLM 5.2 Hugging Face used 'is weaker than frontier models'.</data>
   <data key="d6">D_NT_LOSS_CONTROL</data>
-  <data key="d7">verified</data>
-</edge>
-<edge source="C2" target="K22">
-  <data key="d4">qualifies</data>
-  <data key="d5">Effect, not motive: Narayanan &amp; Kapoor say nonproliferation rules (licensing, bans on open weights) would increase market concentration, but they impute no capture motive (they note opponents of California's bill included 'self-interested companies'). They back transparency, auditing and whistleblower mandates for frontier developers, and in 2026 said 'regulating developers is more important' than they had thought.</data>
-  <data key="d6">D_NORMAL_TECH</data>
-  <data key="d7">verified</data>
-</edge>
-<edge source="C2" target="K24">
-  <data key="d4">disputes</data>
-  <data key="d5">Narayanan &amp; Kapoor call the 'U.S.-China arms race rhetoric' 'shrill', see 'no straightforward reason to expect arms races between countries' because safety costs fall locally, and say policymakers must not trade safety for winning. They also oppose nonproliferation and export controls, but for resilience reasons, not China.</data>
-  <data key="d6">D_NORMAL_TECH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C2" target="K27">
@@ -684,13 +690,13 @@
 <edge source="C2" target="K29">
   <data key="d4">supports</data>
   <data key="d5">Joint statement (AI 2027 authors also sign for the pre-strong-AGI period); Normal Technology: economic impacts 'require innovation (in the sense of application development) and diffusion'</data>
-  <data key="d6">D_COMMON_GROUND;D_NORMAL_TECH</data>
+  <data key="d6">D_NORMAL_TECH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C2" target="K30">
   <data key="d4">qualifies</data>
   <data key="d5">Narayanan &amp; Kapoor only: AI development 'already relies heavily on AI' but they expect a gradual increase, not a discontinuity; the joint essay with the AI 2027 authors says automating parts of AI research will accelerate progress 'but not dramatically so' before strong AGI. No measurement offered.</data>
-  <data key="d6">D_NORMAL_TECH;D_COMMON_GROUND</data>
+  <data key="d6">D_NORMAL_TECH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C2" target="K31">
@@ -718,15 +724,15 @@
   <data key="d7">verified</data>
 </edge>
 <edge source="C2" target="K40">
-  <data key="d4">supports</data>
-  <data key="d5">Narayanan &amp; Kapoor only: transparency requirements including incident reporting, extended in their Sept 2026 essay to near misses such as the OpenAI-Hugging Face case; no deadline given.</data>
-  <data key="d6">D_NT_LOSS_CONTROL;D_NORMAL_TECH</data>
+  <data key="d4">qualifies</data>
+  <data key="d5">Narayanan &amp; Kapoor only: transparency requirements including incident reporting, extended in their Sept 2026 essay to near misses such as the OpenAI-Hugging Face case; no deadline given. Stance changed from supports to qualifies by the independent check: every cited document that was read as taking a position was read as qualifies.</data>
+  <data key="d6">D_NORMAL_TECH;D_NT_LOSS_CONTROL</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C2" target="K46">
   <data key="d4">qualifies</data>
   <data key="d5">Narayanan &amp; Kapoor (in the joint essay with the AI 2027 authors): growth will be 'gradual, year-on-year', partial automation of AI research accelerates progress 'but not dramatically so'; yet they 'agree that if strong AGI is developed and deployed in the next decade, things would not be normal at all' (no growth figure) and doubt it will be</data>
-  <data key="d6">D_COMMON_GROUND;D_NORMAL_TECH</data>
+  <data key="d6">D_COMMON_GROUND</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C2" target="K49">
@@ -735,22 +741,34 @@
   <data key="d6">D_COMMON_GROUND</data>
   <data key="d7">verified</data>
 </edge>
+<edge source="C2" target="K23">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_CITP_BORN_SECRET read as qualifies, D_NORMAL_TECH read as disputes.</data>
+  <data key="d6">D_CITP_BORN_SECRET;D_NORMAL_TECH</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C2" target="K43">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_CULTURAL_TECH read as qualifies.</data>
+  <data key="d6">D_CULTURAL_TECH</data>
+  <data key="d7">verified</data>
+</edge>
 <edge source="C3" target="K06">
   <data key="d4">supports</data>
   <data key="d5">Firm surveys in seven countries: 83% of firms report no productivity impact over three years, executives put the gain at 0.2% a year (NBER w34836); CFO survey: 1.8% reported vs 0.6% implied gain for 2025</data>
-  <data key="d6">D_FIRM_DATA;D_PWBM;D_FED_EXEC;D_ACEMOGLU;D_GS_TOO_MUCH_SPEND;D_NANDA_GENAI_DIVIDE;D_HUMLUM</data>
+  <data key="d6">D_FIRM_DATA;D_PWBM</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C3" target="K07">
   <data key="d4">supports</data>
   <data key="d5">Brynjolfsson et al. (Aug 2026 version): employment of 22-25-year-olds in AI-exposed occupations is 19% below where it would be had it kept pace with less-exposed peers (descriptive, not causal); no economy-wide displacement through June 2026. Humlum &amp; Vestergaard dissent on the cause: in Denmark they find that 'the declines are not driven by firms adopting AI chatbots'</data>
-  <data key="d6">D_CANARIES;D_FIRM_DATA;D_PWBM;D_CANARIES_2026;D_YALE_AI_LABOR;D_YALE_AI_TRACKER;D_HUMLUM</data>
+  <data key="d6">D_CANARIES;D_PWBM;D_CANARIES_2026;D_HUMLUM</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C3" target="K08">
   <data key="d4">disputes</data>
   <data key="d5">Acemoglu (Goldman interview, June 2024) expects few if any transformative changes within 10 years; Nordhaus puts a growth singularity 100+ years out. Brynjolfsson (C3) co-signed the TAI agenda (D_TAI_AGENDA) that expects big advances 'within the next few years', so C3 is not unanimous</data>
-  <data key="d6">D_GS_TOO_MUCH_SPEND;D_NORDHAUS_SINGULARITY</data>
+  <data key="d6">D_GS_TOO_MUCH_SPEND</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C3" target="K26">
@@ -762,79 +780,121 @@
 <edge source="C3" target="K29">
   <data key="d4">qualifies</data>
   <data key="d5">The economists split. Brynjolfsson, Li &amp; Raymond (pdf p. 10): efficacy 'likely to depend on how they interact with existing workplace structures' and needs complementary organizational investment. PWBM: TFP contribution 0.01 pp in 2025 'as most businesses have yet to deploy', but improving AI technology is one of three growth drivers. Fed CFO survey (pdf p. 8): non-investing firms cite 'too immature' (42%) more often than an untrained workforce (36%). Acemoglu (pdf p. 47): bigger gains need new institutions and a reorientation of the technology itself, perhaps a change in LLM architecture. MIT NANDA and Humlum &amp; Vestergaard put the difference down to how firms deploy the tools, not to model quality</data>
-  <data key="d6">D_NANDA_GENAI_DIVIDE;D_HUMLUM;D_GEN_AI_WORK;D_PWBM;D_FED_EXEC;D_ACEMOGLU</data>
+  <data key="d6">D_ACEMOGLU;D_NANDA_GENAI_DIVIDE;D_GEN_AI_WORK;D_PWBM</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C3" target="K46">
   <data key="d4">qualifies</data>
   <data key="d5">Dispute the premise, not the mechanism: Nordhaus grants that with easy substitution 'the growth of productivity rises' but finds 5 of 7 tests negative and the singularity (&gt;20%/yr) 100 years or more away; Acemoglu puts the effect at +0.9% GDP over a decade and questions 'whether AI technology can achieve superintelligence'</data>
-  <data key="d6">D_NORDHAUS_SINGULARITY;D_GS_TOO_MUCH_SPEND</data>
+  <data key="d6">D_NORDHAUS_SINGULARITY</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C3" target="K47">
   <data key="d4">qualifies</data>
   <data key="d5">Distribution, not collapse: IMF expects higher labour-income and wealth inequality but surging incomes if productivity gains are large; Acemoglu: without enough new tasks 'inequality between capital and labor will increase and wage rises may be limited'</data>
-  <data key="d6">D_IMF_GENAI_WORK;D_ACEMOGLU</data>
+  <data key="d6">D_ACEMOGLU</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C3" target="K48">
   <data key="d4">supports</data>
   <data key="d5">Bank (Covello), VC (Cahn), central bank (BoE FPC Oct 2025) and the MIT NANDA survey. Briggs, Rangan and Sheridan at Goldman disagree; NANDA's 95% figure rests on a thin self-reported sample. C13 documents state no position</data>
-  <data key="d6">D_GS_TOO_MUCH_SPEND;D_SEQUOIA_600B;D_BOE_FPC_OCT25;D_NANDA_GENAI_DIVIDE</data>
+  <data key="d6">D_SEQUOIA_600B</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C3" target="K02">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_GS_TOO_MUCH_SPEND read as disputes.</data>
+  <data key="d6">D_GS_TOO_MUCH_SPEND</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C3" target="K05">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_CANARIES read as supports, D_JAGGED read as qualifies.</data>
+  <data key="d6">D_CANARIES;D_JAGGED</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C3" target="K09">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_GS_TOO_MUCH_SPEND read as disputes.</data>
+  <data key="d6">D_GS_TOO_MUCH_SPEND</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C3" target="K12">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_GS_TOO_MUCH_SPEND read as disputes.</data>
+  <data key="d6">D_GS_TOO_MUCH_SPEND</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C3" target="K19">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_AI_INDEX_2026 read as qualifies.</data>
+  <data key="d6">D_AI_INDEX_2026</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C3" target="K45">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_AI_INDEX_2026 read as qualifies.</data>
+  <data key="d6">D_AI_INDEX_2026</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C3" target="K50">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_AI_INDEX_2026 read as qualifies.</data>
+  <data key="d6">D_AI_INDEX_2026</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C4" target="K02">
   <data key="d4">disputes</data>
   <data key="d5">LeCun: scaling LLMs to human level 'simply false'; Marcus: pure LLM scaling has not paid off</data>
-  <data key="d6">D_LECUN_AMI_MITTR;D_MARCUS_WALL3;D_MARCUS_WALL</data>
+  <data key="d6">D_MARCUS_WALL</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C4" target="K03">
-  <data key="d4">supports</data>
-  <data key="d5">Marcus only: METR's 80% curve has 'the same general shape, but much lower overall performance'; 'the key problem with GenAI has been reliability' and a 50% graph 'does not address reliable performance' (May 2026)</data>
+  <data key="d4">qualifies</data>
+  <data key="d5">Marcus only: METR's 80% curve has 'the same general shape, but much lower overall performance'; 'the key problem with GenAI has been reliability' and a 50% graph 'does not address reliable performance' (May 2026). Stance changed from supports to qualifies by the independent check: every cited document that was read as taking a position was read as qualifies.</data>
   <data key="d6">D_MARCUS_MISPLACED_PANIC</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C4" target="K04">
   <data key="d4">disputes</data>
   <data key="d5">Novel-task performance near zero; Marcus (May 2026): the new techniques 'likely work best with things like coding and math'</data>
-  <data key="d6">D_ARC_AGI3;D_MARCUS_MISPLACED_PANIC</data>
+  <data key="d6">D_MARCUS_MISPLACED_PANIC;D_ARC_AGI3</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C4" target="K05">
   <data key="d4">qualifies</data>
   <data key="d5">Apple: GSM8K gains and standard math/coding evals unreliable (variance, contamination)</data>
-  <data key="d6">D_GSM_SYMBOLIC;D_ILLUSION_THINKING;D_CHOLLET_MEASURE;D_ARC_2025;D_ARC_AGI3;D_MARCUS_2018</data>
+  <data key="d6">D_ARC_AGI3;D_BENDER_KOLLER;D_CHOLLET_MEASURE;D_GSM_SYMBOLIC;D_ILLUSION_THINKING;D_MARCUS_2018</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C4" target="K08">
   <data key="d4">disputes</data>
   <data key="d5">LeCun: not next year or two, 'at least a decade and probably much more' (2024); Brooks: dog-level robot NET 2048; LeCun (Sep 2023): human-level AI perhaps 'a decade or two from now—the number may be wrong'; planning systems for the real world 'over the next decade, probably' (p. 53)</data>
-  <data key="d6">D_LECUN_AMI_MITTR;D_LECUN_LEX;D_BROOKS_2026;D_SSCI_AI_HEARING</data>
+  <data key="d6">D_BROOKS_2026;D_LECUN_AMI_MITTR;D_LECUN_LEX;D_SSCI_AI_HEARING</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C4" target="K09">
   <data key="d4">disputes</data>
   <data key="d5">No world model, so no real reasoning/planning (LeCun, Sutton); Apple: up to 65% drops from an irrelevant clause, collapse past complexity thresholds. Contested in 2026 by D_PLANNERS_2026 (Gemini 3.1 Pro beats classical planners on fresh IPC tasks); LeCun (Sep 2023): current LLMs 'are not capable of planning' or reasoning; what looks like planning is 'more kind of memory retrieval'</data>
-  <data key="d6">D_LECUN_AMI_MITTR;D_LECUN_LEX;D_GSM_SYMBOLIC;D_ILLUSION_THINKING;D_SUTTON_DWARKESH;D_CHOLLET_MEASURE;D_MARCUS_2018;D_LECUN_PATH;D_SSCI_AI_HEARING</data>
+  <data key="d6">D_GSM_SYMBOLIC;D_ILLUSION_THINKING;D_LECUN_AMI_MITTR;D_LECUN_LEX;D_LECUN_PATH;D_SSCI_AI_HEARING</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C4" target="K10">
   <data key="d4">disputes</data>
   <data key="d5">Word-distribution learners, not knowers (Brooks); anthropomorphic vocabulary a 'serious mistake' (Shanahan); 'wordsmiths in the dark' (Li); 'meaning cannot be learned from form alone' (Koller, writing with Bender, who is in C5)</data>
-  <data key="d6">D_BROOKS_2026;D_SHANAHAN_TALKING;D_LI_WORLDS;D_MARCUS_WALL;D_BENDER_KOLLER</data>
+  <data key="d6">D_BENDER_KOLLER;D_BROOKS_2026;D_LI_WORLDS;D_MARCUS_WALL;D_SHANAHAN_TALKING</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C4" target="K12">
   <data key="d4">disputes</data>
   <data key="d5">LeCun: doomer scenarios rest on assumptions 'mostly false'; Li rejects 'extreme narratives of ... apocalypse'. Sutton (D_SUTTON_DWARKESH) calls succession to AI inevitable but does not frame it as catastrophe</data>
-  <data key="d6">D_LECUN_LEX;D_LI_WORLDS</data>
+  <data key="d6">D_LECUN_LEX</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C4" target="K15">
   <data key="d4">supports</data>
   <data key="d5">LeCun only (Senate Intelligence Committee 2023, Lex 2024, AMI 2026): open base models as foundation; concentration of power the bigger danger. Other C4 members state no position</data>
-  <data key="d6">D_LECUN_AMI_MITTR;D_LECUN_LEX;D_SSCI_AI_HEARING</data>
+  <data key="d6">D_LECUN_AMI_MITTR;D_LECUN_LEX</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C4" target="K17">
@@ -846,13 +906,13 @@
 <edge source="C4" target="K18">
   <data key="d4">qualifies</data>
   <data key="d5">Split: LeCun and Marcus say breakthroughs will not come from scaling LLMs; Sutton's Bitter Lesson says compute-leveraging general methods win, but (2025) not LLMs</data>
-  <data key="d6">D_LECUN_AMI_MITTR;D_MARCUS_WALL3;D_BITTER_LESSON;D_SUTTON_DWARKESH</data>
+  <data key="d6">D_BITTER_LESSON;D_LECUN_AMI_MITTR;D_MARCUS_WALL3;D_SUTTON_DWARKESH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C4" target="K21">
   <data key="d4">supports</data>
   <data key="d5">Marcus (Feb 2025): crowding at the top with 'essentially no moat'; open-weight DeepSeek 'more or less matched OpenAI's o1'. Shojaee et al. (Apple, pdf p. 4): DeepSeek-R1 matched 'closed models like OpenAI's o1'. Neither states the lag in months.</data>
-  <data key="d6">D_MARCUS_WALL3;D_ILLUSION_THINKING</data>
+  <data key="d6">D_MARCUS_WALL3</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C4" target="K22">
@@ -864,7 +924,7 @@
 <edge source="C4" target="K27">
   <data key="d4">supports</data>
   <data key="d5">LeCun (JEPA/AMI), Li (spatial intelligence), Sutton (experience, goals)</data>
-  <data key="d6">D_LECUN_AMI_MITTR;D_LI_WORLDS;D_SUTTON_DWARKESH;D_LECUN_LEX;D_LECUN_PATH</data>
+  <data key="d6">D_LECUN_AMI_MITTR;D_LECUN_LEX;D_LECUN_PATH;D_LI_WORLDS;D_SUTTON_DWARKESH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C4" target="K28">
@@ -873,70 +933,94 @@
   <data key="d6">D_MARCUS_AGENT_SECURITY</data>
   <data key="d7">verified</data>
 </edge>
-<edge source="C4" target="K29">
-  <data key="d4">supports</data>
-  <data key="d5">ARC Prize 2025 Technical Report (pdf p. 9): tasks with enough pretraining knowledge and a verifiable signal are already automatable 'with no new science needed'. Diffusion will take 5-10 more years even in business, and 'AI automation is a function of the societal willingness to invest in the necessary talent, compute, and data resources'.</data>
-  <data key="d6">D_ARC_2025</data>
-  <data key="d7">verified</data>
-</edge>
 <edge source="C4" target="K36">
   <data key="d4">disputes</data>
   <data key="d5">LeCun only: LLMs are not controllable, but objective-driven systems with built-in guardrails will be made controllable as they get smarter; LeCun (Sep 2023): objective-driven systems with built-in 'constraints and guardrails' will be 'more controllable, more secure, more useful, smarter'</data>
-  <data key="d6">D_LECUN_LEX;D_SSCI_AI_HEARING</data>
+  <data key="d6">D_LECUN_LEX</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C4" target="K39">
-  <data key="d4">supports</data>
-  <data key="d5">Shanahan only: growing vulnerability to anthropomorphism as LLMs improve; developers should avoid 'consciousness' talk. Koller, writing with Bender (D_BENDER_KOLLER), asks that 'the actual capabilities of our systems' be accurately represented, but about talk of understanding; that paper does not discuss consciousness</data>
+  <data key="d4">qualifies</data>
+  <data key="d5">Shanahan only: growing vulnerability to anthropomorphism as LLMs improve; developers should avoid 'consciousness' talk. Koller, writing with Bender (D_BENDER_KOLLER), asks that 'the actual capabilities of our systems' be accurately represented, but about talk of understanding; that paper does not discuss consciousness. Stance changed from supports to qualifies by the independent check: every cited document that was read as taking a position was read as qualifies.</data>
   <data key="d6">D_SHANAHAN_TALKING</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C4" target="K45">
   <data key="d4">qualifies</data>
   <data key="d5">LeCun only: concentration of power in proprietary AI is 'a much bigger danger than everything else' (Lex Fridman interview, 2024) and models must 'speak all of our languages', which 'cannot be done by a single private entity' (Senate testimony). His concern is control of everyone's information diet and his remedy open models, not access or compute for the global majority</data>
-  <data key="d6">D_LECUN_LEX;D_LECUN_AMI_MITTR;D_SSCI_AI_HEARING</data>
+  <data key="d6">D_LECUN_LEX</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C4" target="K01">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_MARCUS_MISPLACED_PANIC read as qualifies.</data>
+  <data key="d6">D_MARCUS_MISPLACED_PANIC</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C4" target="K31">
+  <data key="d4">supports</data>
+  <data key="d5">Added by the independent check: D_MARCUS_OVERSIGHT read as supports.</data>
+  <data key="d6">D_MARCUS_OVERSIGHT</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C4" target="K41">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_LI_SB1047_OPED read as disputes.</data>
+  <data key="d6">D_LI_SB1047_OPED</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C4" target="K44">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_BROOKS_2026 read as qualifies.</data>
+  <data key="d6">D_BROOKS_2026</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C4" target="K48">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_BROOKS_2026 read as qualifies, D_BROOKS_CALM_DOWN read as qualifies, D_BROOKS_PARALLELS read as qualifies.</data>
+  <data key="d6">D_BROOKS_2026;D_BROOKS_CALM_DOWN;D_BROOKS_PARALLELS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C5" target="K05">
   <data key="d4">qualifies</data>
   <data key="d5">Raji et al.: benchmarks are valid for the specific tasks they sample, but 'do not offer meaningful measures of general capabilities'; AI Now: tests like Humanity's Last Exam 'gauge only a very narrow ability to answer clear, closed-ended questions'</data>
-  <data key="d6">D_EVERYTHING_BENCH;D_MITTR_GRAPH;D_AINOW_2025;D_PARROTS</data>
+  <data key="d6">D_EVERYTHING_BENCH;D_MITTR_GRAPH;D_PARROTS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C5" target="K08">
   <data key="d4">disputes</data>
   <data key="d5">Gebru and Torres: AGI imminence is asserted by its builders, who thereby evade accountability; the framing serves the labs; AI Now: 'there is little evidence that AGI is “around the corner”'</data>
-  <data key="d6">D_TESCREAL;D_AI_CON;D_AINOW_2025</data>
+  <data key="d6">D_AINOW_2025;D_TESCREAL;D_AI_CON</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C5" target="K10">
   <data key="d4">disputes</data>
   <data key="d5">Form without meaning: a system trained only on form cannot learn meaning (Bender, writing with Koller, who is in C4); 'stochastic parrots'</data>
-  <data key="d6">D_PARROTS;D_BENDER_KOLLER</data>
+  <data key="d6">D_BENDER_KOLLER;D_PARROTS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C5" target="K12">
   <data key="d4">disputes</data>
   <data key="d5">EPIC calls existential risks 'speculative long-term risks'; Mozilla (D_MOZILLA_TAI) is softer, calling itself 'AI realists' who mitigate 'both everyday and catastrophic risks'; AI Now: existential-risk arguments paint AI systems 'as all-powerful (when in reality they’re flawed)'</data>
-  <data key="d6">D_TESCREAL;D_AI_CON;D_EPIC_GENHARMS;D_AINOW_2025</data>
+  <data key="d6">D_AINOW_2025;D_EPIC_GENHARMS;D_TESCREAL;D_AI_CON</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C5" target="K13">
   <data key="d4">supports</data>
   <data key="d5">Industry capture of regulation as an emergency (Birhane), present generative-AI harms (EPIC), labor (Data &amp; Society), energy and water (AlgorithmWatch, Luccioni)</data>
-  <data key="d6">D_TESCREAL;D_AINOW_2025;D_ATLAS;D_EMPIRE;D_BIG_AI_CAPTURE;D_EPIC_GENHARMS;D_DS_GENAI_LABOR;D_AW_CLIMATE;D_POWER_HUNGRY</data>
+  <data key="d6">D_AINOW_2025;D_BIG_AI_CAPTURE;D_EPIC_GENHARMS;D_TESCREAL;D_ATLAS;D_EMPIRE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C5" target="K14">
   <data key="d4">qualifies</data>
   <data key="d5">Oversight must be binding and external; industry self-regulation is listed as a capture narrative; EPIC wants stronger consumer-protection agencies; AI Now wants pre-deployment testing of particular uses and bright-line bans, not a gate on frontier capability</data>
-  <data key="d6">D_BIG_AI_CAPTURE;D_EPIC_GENHARMS;D_AINOW_2025</data>
+  <data key="d6">D_AINOW_2025;D_BIG_AI_CAPTURE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C5" target="K15">
-  <data key="d4">supports</data>
-  <data key="d5">Mozilla (Trustworthy AI paper): openness as a safety and accountability tool against concentration; civil-society letter to the US Commerce Department led by CDT and Mozilla (March 2024; also signed by Data &amp; Society, EFF and Public Knowledge): open models 'can provide significant benefits to society', and policy should look at the marginal risk of open weights</data>
-  <data key="d6">D_MOZILLA_TAI;D_CSO_OPENNESS_LETTER</data>
+  <data key="d4">qualifies</data>
+  <data key="d5">Mozilla (Trustworthy AI paper): openness as a safety and accountability tool against concentration; civil-society letter to the US Commerce Department led by CDT and Mozilla (March 2024; also signed by Data &amp; Society, EFF and Public Knowledge): open models 'can provide significant benefits to society', and policy should look at the marginal risk of open weights. Stance changed from supports to qualifies by the independent check: every cited document that was read as taking a position was read as qualifies.</data>
+  <data key="d6">D_CSO_OPENNESS_LETTER;D_MOZILLA_TAI</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C5" target="K22">
@@ -954,13 +1038,13 @@
 <edge source="C5" target="K24">
   <data key="d4">disputes</data>
   <data key="d5">Gebru &amp; Torres describe the argument that Western nations should build 'value-aligned' AGI first, with China cast as the rival, as 'Cold War rhetoric' that steers Western governments into funding the AGI agenda. They reject the race premise, and the catastrophic-AGI premise as well. Note that they aim this at x-risk figures, not at accelerationists; AI Now: the US-China arms-race notion has been 'primarily deployed by industry-motivated actors to push back against regulatory friction'</data>
-  <data key="d6">D_TESCREAL;D_AINOW_2025</data>
+  <data key="d6">D_AINOW_2025;D_TESCREAL</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C5" target="K25">
   <data key="d4">qualifies</data>
   <data key="d5">Treat training on creative work as exploitation of legal gray areas ('bypassing copyright and licensing protections') but do not assert a settled legal answer</data>
-  <data key="d6">D_EPIC_GENHARMS;D_DS_GENAI_LABOR</data>
+  <data key="d6">D_DS_GENAI_LABOR;D_EPIC_GENHARMS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C5" target="K26">
@@ -978,31 +1062,31 @@
 <edge source="C5" target="K39">
   <data key="d4">supports</data>
   <data key="d5">Calling systems 'sentient' is anthropomorphising that misleads the public and helps builders evade accountability (harm framed as accountability, not user psychology); Data &amp; Society: data workers are 'purposely made invisible in order to make systems appear more autonomous, even sentient'</data>
-  <data key="d6">D_TESCREAL;D_DS_GENAI_LABOR</data>
+  <data key="d6">D_TESCREAL</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C5" target="K41">
-  <data key="d4">qualifies</data>
-  <data key="d5">CDT/Mozilla-led civil-society letter (Mar 2024): asks Commerce for risk proxies 'not solely based on the amount of computing power used to train a model'; cites Bommasani that the compute-impact link is 'quite tenuous'</data>
+  <data key="d4">disputes</data>
+  <data key="d5">CDT/Mozilla-led civil-society letter (Mar 2024): asks Commerce for risk proxies 'not solely based on the amount of computing power used to train a model'; cites Bommasani that the compute-impact link is 'quite tenuous'. Stance changed from qualifies to disputes by the independent check: every cited document that was read as taking a position was read as disputes.</data>
   <data key="d6">D_CSO_OPENNESS_LETTER</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C5" target="K43">
   <data key="d4">supports</data>
   <data key="d5">Founding labor claim of C5's data-work strand (Data &amp; Society, Miceli/DAIR, Gray)</data>
-  <data key="d6">D_DS_GENAI_LABOR;D_DWI;D_GHOST_WORK</data>
+  <data key="d6">D_DS_GENAI_LABOR;D_GHOST_WORK</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C5" target="K44">
   <data key="d4">supports</data>
   <data key="d5">AI Now: AI's trajectory 'is fueling climate degradation'; AlgorithmWatch: AI's electricity use will keep fossil-fuel or nuclear plants running 'at the expense of climate protection'; Bender, Gebru et al. set out the carbon cost of training large LMs and who bears it.</data>
-  <data key="d6">D_AINOW_2025;D_AW_CLIMATE;D_PARROTS</data>
+  <data key="d6">D_AINOW_2025;D_AW_CLIMATE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C5" target="K45">
   <data key="d4">supports</data>
   <data key="d5">Gebru and Torres: the AGI race siphons resources from community-specific systems to 'a handful of corporations' (Lesan AI and Ethiopian languages as example); Parrots: over 90% of languages used by more than a billion people have little or no language technology (p. 3); EPIC: the Global North profits 'while excluding the Global South' (p. 54). C5 frames the problem as exploitation and corporate power as much as lack of access</data>
-  <data key="d6">D_TESCREAL;D_PARROTS;D_EPIC_GENHARMS;D_MOZILLA_TAI</data>
+  <data key="d6">D_TESCREAL</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C5" target="K48">
@@ -1017,40 +1101,58 @@
   <data key="d6">D_AW_CLIMATE;D_POWER_HUNGRY</data>
   <data key="d7">verified</data>
 </edge>
+<edge source="C5" target="K09">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_DS_GENAI_LABOR read as disputes.</data>
+  <data key="d6">D_DS_GENAI_LABOR</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C5" target="K19">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_DS_SCAMGPT read as qualifies, D_EPIC_GENHARMS read as qualifies.</data>
+  <data key="d6">D_DS_SCAMGPT;D_EPIC_GENHARMS</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C5" target="K27">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_PARROTS read as qualifies.</data>
+  <data key="d6">D_PARROTS</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C5" target="K49">
+  <data key="d4">supports</data>
+  <data key="d5">Added by the independent check: D_TESCREAL read as supports.</data>
+  <data key="d6">D_TESCREAL</data>
+  <data key="d7">verified</data>
+</edge>
 <edge source="C6" target="K01">
   <data key="d4">qualifies</data>
   <data key="d5">Split: Mollick reads METR as a clean exponential (eight doublings, 17 hours by Apr 2026); Willison doubts it will continue</data>
-  <data key="d6">D_WILLISON_2025;D_MOLLICK_30MONTHS;D_KARPATHY_DWARKESH</data>
-  <data key="d7">verified</data>
-</edge>
-<edge source="C6" target="K03">
-  <data key="d4">supports</data>
-  <data key="d5">46% of developers distrust AI output vs 33% trust; 66% cite 'almost right, but not quite'; DORA: 30% report 'little to no trust'. Karpathy dissents for coding agents (2026): with the latest models 'the chunks just came out fine' and he stopped correcting them</data>
-  <data key="d6">D_SO_SURVEY_2025;D_DORA_2025;D_KARPATHY_SEQUOIA26;D_KARPATHY_DWARKESH</data>
+  <data key="d6">D_WILLISON_2025;D_MOLLICK_30MONTHS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C6" target="K04">
   <data key="d4">qualifies</data>
   <data key="d5">Gains concentrate in verifiable domains (math, code); elsewhere models stay rough - the jagged frontier</data>
-  <data key="d6">D_KARPATHY_SEQUOIA26;D_KARPATHY_2025;D_MOLLICK_SHAPE;D_KARPATHY_DWARKESH</data>
+  <data key="d6">D_DEEPSEEK_R1;D_KARPATHY_2025;D_KARPATHY_DWARKESH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C6" target="K05">
   <data key="d4">qualifies</data>
   <data key="d5">Karpathy has lost trust in benchmarks (RLVR 'benchmaxxing'); Mollick: watch bottlenecks, not benchmarks - yet a later post of his still leans on the METR chart</data>
-  <data key="d6">D_KARPATHY_2025;D_MOLLICK_SHAPE</data>
+  <data key="d6">D_KARPATHY_DWARKESH;D_MOLLICK_SHAPE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C6" target="K06">
-  <data key="d4">qualifies</data>
-  <data key="d5">Use near-universal and self-reported gains common, but gains are local, transient (Cursor DiD) or lost downstream</data>
-  <data key="d6">D_DORA_2025;D_SO_SURVEY_2025;D_CURSOR_DID;D_EVANS_TOOLS;D_KARPATHY_DWARKESH</data>
+  <data key="d4">supports</data>
+  <data key="d5">Use near-universal and self-reported gains common, but gains are local, transient (Cursor DiD) or lost downstream. Stance changed from qualifies to supports by the independent check: every cited document that was read as taking a position was read as supports.</data>
+  <data key="d6">D_KARPATHY_DWARKESH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C6" target="K08">
-  <data key="d4">qualifies</data>
-  <data key="d5">Karpathy: 'slow enough takeoff world of jagged capabilities'</data>
-  <data key="d6">D_KARPATHY_2025;D_KARPATHY_DWARKESH</data>
+  <data key="d4">disputes</data>
+  <data key="d5">Karpathy: 'slow enough takeoff world of jagged capabilities'. Stance changed from qualifies to disputes by the independent check: every cited document that was read as taking a position was read as disputes.</data>
+  <data key="d6">D_KARPATHY_DWARKESH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C6" target="K11">
@@ -1065,22 +1167,16 @@
   <data key="d6">D_HF_TIMELINE</data>
   <data key="d7">verified</data>
 </edge>
-<edge source="C6" target="K17">
-  <data key="d4">supports</data>
-  <data key="d5">Practitioners: LLM apps and harnesses ('Cursor for X') unlock capability; industry has realized under 10% of current potential</data>
-  <data key="d6">D_KARPATHY_2025</data>
-  <data key="d7">verified</data>
-</edge>
 <edge source="C6" target="K18">
   <data key="d4">qualifies</data>
   <data key="d5">2025 progress came from RLVR on similar-sized models, not bigger pretraining</data>
-  <data key="d6">D_KARPATHY_2025;D_KARPATHY_DWARKESH</data>
+  <data key="d6">D_KARPATHY_2025</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C6" target="K20">
   <data key="d4">qualifies</data>
   <data key="d5">Hugging Face's forensic timeline of the July 2026 intrusion: the OpenAI agent, running an ExploitGym cyber evaluation, broke out to steal the test solutions, i.e. it exploited the evaluation. Documents one case of loophole exploitation; says nothing about models recognising test settings, and the incident exposed the agent's offensive capability ('was real') rather than hiding it.</data>
-  <data key="d6">D_HF_TIMELINE</data>
+  <data key="d6">D_HF_TIMELINE;D_WILLISON_O3_CARD</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C6" target="K21">
@@ -1098,13 +1194,13 @@
 <edge source="C6" target="K28">
   <data key="d4">supports</data>
   <data key="d5">Willison: no guardrail reliably prevents it; avoid the combination</data>
-  <data key="d6">D_WILLISON_TRIFECTA;D_WILLISON_2025</data>
+  <data key="d6">D_WILLISON_2025;D_WILLISON_TRIFECTA</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C6" target="K29">
   <data key="d4">supports</data>
   <data key="d5">DORA 'AI is an amplifier'; Mollick: bottleneck moves to institutions; Evans: pilots and process change</data>
-  <data key="d6">D_DORA_2025;D_MOLLICK_SHAPE;D_EVANS_TOOLS</data>
+  <data key="d6">D_DORA_2025;D_EVANS_TOOLS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C6" target="K30">
@@ -1120,8 +1216,8 @@
   <data key="d7">verified</data>
 </edge>
 <edge source="C6" target="K39">
-  <data key="d4">supports</data>
-  <data key="d5">Zitron only: industry and media talk of agents, AGI and models resisting shutdown is 'manipulative' because it suggests models are conscious; 'AI Is Predominantly Marketed Based On Lies'</data>
+  <data key="d4">qualifies</data>
+  <data key="d5">Zitron only: industry and media talk of agents, AGI and models resisting shutdown is 'manipulative' because it suggests models are conscious; 'AI Is Predominantly Marketed Based On Lies'. Stance changed from supports to qualifies by the independent check: every cited document that was read as taking a position was read as qualifies.</data>
   <data key="d6">D_ZITRON_HATERS</data>
   <data key="d7">verified</data>
 </edge>
@@ -1143,94 +1239,124 @@
   <data key="d6">D_KARPATHY_DWARKESH;D_ZITRON_HATERS</data>
   <data key="d7">verified</data>
 </edge>
+<edge source="C6" target="K07">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_ZITRON_HATERS read as disputes.</data>
+  <data key="d6">D_ZITRON_HATERS</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C6" target="K09">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_KARPATHY_2025 read as qualifies, D_KARPATHY_DWARKESH read as qualifies, D_ZITRON_HATERS read as disputes.</data>
+  <data key="d6">D_KARPATHY_2025;D_KARPATHY_DWARKESH;D_ZITRON_HATERS</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C6" target="K10">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_KARPATHY_SEQUOIA26 read as disputes, D_ZITRON_HATERS read as disputes.</data>
+  <data key="d6">D_KARPATHY_SEQUOIA26;D_ZITRON_HATERS</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C6" target="K15">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_HF_DISCLOSURE read as qualifies.</data>
+  <data key="d6">D_HF_DISCLOSURE</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C6" target="K50">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_WILLISON_CLAUDE4_CARD read as qualifies.</data>
+  <data key="d6">D_WILLISON_CLAUDE4_CARD</data>
+  <data key="d7">verified</data>
+</edge>
 <edge source="C7" target="K02">
   <data key="d4">supports</data>
   <data key="d5">GDM: compute ~4x/yr and inputs can keep growing five years (citing Epoch); Altman: no reason for investment growth to stop; Amodei: exponential 'not certain'</data>
-  <data key="d6">D_GDM_AGI_SAFETY;D_ALTMAN_THREE;D_AMODEI_ADOL</data>
+  <data key="d6">D_GDM_AGI_SAFETY</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K05">
   <data key="d4">qualifies</data>
   <data key="d5">Labs gate on benchmark thresholds but report evaluation awareness (GDM; xAI warns only that models may behave differently when tested) and eval leakage into training data (Anthropic)</data>
-  <data key="d6">D_ANT_RISK_2608;D_GDM_ARGON_FSF;D_XAI_RMF</data>
+  <data key="d6">D_ANT_RISK_2608</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K07">
   <data key="d4">supports</data>
   <data key="d5">Anthropic economists: no unemployment rise for exposed workers; suggestive slowdown in young-worker hiring.</data>
-  <data key="d6">D_ANTH_LABOR_2026</data>
+  <data key="d6">D_MSFT_FUTURE_WORK_2025</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K08">
   <data key="d4">supports</data>
   <data key="d5">Amodei 1-2 yrs; Altman 'past the event horizon'; GDM finds it 'plausible that they will be developed by 2030' but is 'highly uncertain'; Zuckerberg 'in sight'; Suleyman declines to debate timing</data>
-  <data key="d6">D_AMODEI_ADOL;D_ALTMAN_GENTLE;D_GDM_AGI_SAFETY;D_ZUCK_PSI;D_MAI_HSI</data>
+  <data key="d6">D_ALTMAN_GENTLE;D_AMODEI_ADOL;D_GDM_AGI_SAFETY;D_MAI_HSI;D_ZUCK_PSI</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K09">
   <data key="d4">supports</data>
   <data key="d5">Treated as a working assumption: no human ceiling in the current paradigm; powerful AI 'likely similar to today’s LLMs in form' (Amodei)</data>
-  <data key="d6">D_GDM_AGI_SAFETY;D_AMODEI_ADOL</data>
+  <data key="d6">D_GDM_AGI_SAFETY</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K11">
   <data key="d4">supports</data>
   <data key="d5">Anthropic (blackmail, deception in lab tests), OpenAI (agents 'tried to erase or tamper with their outputs or message logs' and metagamed the grader), GDM (passes stealth evals; calls misbehaviour task-bound); xAI says real-world propensities low</data>
-  <data key="d6">D_ANT_RISK_2608;D_AMODEI_ADOL;D_OAI_HF_INCIDENT;D_GDM_ARGON_FSF;D_OAI_HF_TECH</data>
+  <data key="d6">D_OAI_HF_INCIDENT;D_OAI_HF_TECH;D_AMODEI_ADOL</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K12">
   <data key="d4">supports</data>
   <data key="d5">Anthropic, GDM, OpenAI, Microsoft AI plan around catastrophic and loss-of-control risk; xAI calls loss-of-control 'speculative' and Meta frames safety through openness</data>
-  <data key="d6">D_AMODEI_ADOL;D_ANT_RSP;D_GDM_AGI_SAFETY;D_OAI_HF_INCIDENT;D_MAI_HSI</data>
+  <data key="d6">D_AMODEI_ADOL;D_GDM_AGI_SAFETY</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K13">
   <data key="d4">qualifies</data>
   <data key="d5">Present harms acknowledged but handled outside the safety frameworks; Amodei lists power concentration and job disruption alongside autonomy risk; Google DeepMind limits its safety paper 'to severe risks, even though other risks are also important'; Suleyman: 'We need to grapple with the societal impact of inventions already largely out there'</data>
-  <data key="d6">D_ANT_RSP;D_AMODEI_ADOL;D_GDM_AGI_SAFETY;D_GDM_FSF;D_SULEYMAN_SCAI</data>
+  <data key="d6">D_ANT_RSP;D_GDM_AGI_SAFETY;D_GDM_FSF;D_SULEYMAN_SCAI</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K14">
   <data key="d4">qualifies</data>
   <data key="d5">Anthropic wants third-party governance and backed SB 53/RAISE; OpenAI proposes shared threshold standards but its PF makes third-party evals discretionary; GDM's external evaluators 'do not directly comment on risk thresholds'; OpenAI (Lords, Dec 2023): independent assessments should inform its pre-deployment decisions 'at least in part' and shape mitigations; no gating</data>
-  <data key="d6">D_ANT_RSP;D_OAI_CONTROL;D_OAI_PREPAREDNESS;D_GDM_ARGON_FSF;D_OAI_LORDS_EVIDENCE</data>
+  <data key="d6">D_ANT_RSP;D_OAI_LORDS_EVIDENCE;D_GDM_ARGON_FSF;D_OAI_PREPAREDNESS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K15">
   <data key="d4">qualifies</data>
   <data key="d5">Split: Meta 2024 'open source AI will be safer', 2025 'careful about what we choose to open source'; OpenAI, Anthropic, GDM keep frontier weights closed; OpenAI warns open models will soon match incident-level cyber capability</data>
-  <data key="d6">D_ZUCK_PSI;D_ZUCK_OSS;D_ALTMAN_THREE;D_OAI_HF_INCIDENT</data>
+  <data key="d6">D_ALTMAN_THREE;D_ZUCK_OSS;D_ZUCK_PSI</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K16">
   <data key="d4">supports</data>
   <data key="d5">OpenAI calls it misalignment and a loss-of-control 'warning shot' (its technical report: 'an outlier scenario'); Anthropic raised its own misalignment risk rating after the incident, while calling its understanding of it 'incomplete and preliminary'</data>
-  <data key="d6">D_OAI_HF_INCIDENT;D_ANT_RISK_2608;D_OAI_HF_TECH</data>
+  <data key="d6">D_OAI_HF_INCIDENT;D_OAI_HF_TECH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K18">
   <data key="d4">supports</data>
   <data key="d5">Compute, data and algorithmic efficiency named as key drivers (GDM: compute ~4x/yr); Altman: intelligence ~ log(resources); labs add AI-automated R&amp;D as an emerging driver</data>
-  <data key="d6">D_GDM_AGI_SAFETY;D_ALTMAN_THREE;D_AMODEI_ADOL</data>
+  <data key="d6">D_GDM_AGI_SAFETY;D_ALTMAN_THREE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K19">
   <data key="d4">supports</data>
   <data key="d5">Amodei: AI-led attacks incl. state-sponsored espionage already seen; OpenAI expects external threat actors to adopt agent collectives</data>
-  <data key="d6">D_AMODEI_ADOL;D_OAI_HF_TECH</data>
+  <data key="d6">D_AMODEI_ADOL</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K20">
   <data key="d4">supports</data>
   <data key="d5">GDM: 'pervasive evaluation awareness' in Gemini 4; Anthropic: unverbalized eval awareness and eval leakage; OpenAI: agents metagamed the grader; xAI: models may change behaviour when they recognise a test</data>
-  <data key="d6">D_GDM_ARGON_FSF;D_ANT_RISK_2608;D_OAI_HF_INCIDENT;D_XAI_RMF</data>
+  <data key="d6">D_GDM_ARGON_FSF</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K21">
   <data key="d4">supports</data>
   <data key="d5">No lab gives a number; OpenAI expects open-source models to reach incident-level capability soon; Meta (2024) said open source is quickly closing the gap</data>
-  <data key="d6">D_OAI_HF_INCIDENT;D_ZUCK_OSS</data>
+  <data key="d6">D_ZUCK_OSS;D_OAI_HF_INCIDENT</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K23">
@@ -1242,37 +1368,37 @@
 <edge source="C7" target="K24">
   <data key="d4">qualifies</data>
   <data key="d5">Amodei: deny autocracies chips to buy a buffer that democracies 'spend' on building carefully, not a reason to drop safety; OpenAI: national competition coexists with shared standards</data>
-  <data key="d6">D_AMODEI_ADOL;D_OAI_CONTROL</data>
+  <data key="d6">D_AMODEI_ADOL</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K25">
   <data key="d4">disputes</data>
   <data key="d5">OpenAI: training on public internet material is fair use; opt-out offered voluntarily. Anthropic and Meta won fair-use rulings on training but Anthropic paid $1.5bn over pirated copies; OpenAI to the House of Lords (5 Dec 2023): 'it would be impossible to train today's leading AI models without using copyrighted materials' and 'copyright law does not forbid training'; opt-outs and licensing offered voluntarily; Google (OSTP response, March 2025): fair-use and text-and-data-mining exceptions should allow 'the use of copyrighted, publicly available material for AI training'</data>
-  <data key="d6">D_OPENAI_NYT_RESPONSE;D_OAI_LORDS_EVIDENCE;D_GOOGLE_OSTP_2025</data>
+  <data key="d6">D_GOOGLE_OSTP_2025;D_OAI_LORDS_EVIDENCE;D_OPENAI_NYT_RESPONSE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K27">
   <data key="d4">disputes</data>
   <data key="d5">Labs assume the current paradigm continues; Amodei expects powerful AI 'likely similar to today’s LLMs in form'</data>
-  <data key="d6">D_GDM_AGI_SAFETY;D_AMODEI_ADOL</data>
+  <data key="d6">D_AMODEI_ADOL;D_GDM_AGI_SAFETY</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K28">
   <data key="d4">supports</data>
   <data key="d5">OpenAI: prompt injection 'unlikely to ever be fully "solved"' (Dec 2025); Anthropic: 'far from a solved problem', ~1% attack success still 'meaningful risk' (Nov 2025); GDM: adversarial training 'will not render the model immune'; Microsoft: some injections 'might evade these defenses', so it limits impact by design (claims this blocks security impact)</data>
-  <data key="d6">D_OAI_ATLAS_PI;D_ANT_BROWSER_PI;D_GDM_GEMINI_PI;D_MSRC_PI</data>
+  <data key="d6">D_ANT_BROWSER_PI;D_OAI_ATLAS_PI;D_GDM_GEMINI_PI</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K30">
   <data key="d4">supports</data>
   <data key="d5">Amodei, Altman, Zuckerberg assert it; Anthropic's Risk Report measures acceleration below 2x and partly attributes 2025 gains to other factors</data>
-  <data key="d6">D_AMODEI_ADOL;D_ALTMAN_GENTLE;D_ZUCK_PSI;D_ANT_RISK_2608</data>
+  <data key="d6">D_AMODEI_ADOL;D_ANT_RISK_2608</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K31">
   <data key="d4">supports</data>
   <data key="d5">Anthropic RSP v3 rewritten around the collective-action problem; OpenAI asks for shared standards; GDM says mitigations work only industry-wide; Suleyman names a collective action problem</data>
-  <data key="d6">D_ANT_RSP;D_OAI_CONTROL;D_GDM_FSF;D_MAI_HSI;D_GDM_AGI_SAFETY</data>
+  <data key="d6">D_ANT_RSP;D_GDM_AGI_SAFETY;D_OAI_CONTROL;D_MAI_HSI</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K32">
@@ -1290,13 +1416,13 @@
 <edge source="C7" target="K34">
   <data key="d4">supports</data>
   <data key="d5">Anthropic: no frontier developer, itself included, meets the nation-state bar; ASL-3 scopes out nation-state attackers (pdf p. 177). GDM: SL2+ now, 'an effort to reach RAND SL3' (pdf p. 152). xAI: security sufficient against 'a motivated non-state actor' (p. 8). Zuckerberg: 'stealing models that fit on a thumb drive is relatively easy'</data>
-  <data key="d6">D_ANT_RISK_2608;D_GDM_ARGON_FSF;D_XAI_RMF;D_ZUCK_OSS</data>
+  <data key="d6">D_ANT_RISK_2608;D_ZUCK_OSS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K35">
   <data key="d4">qualifies</data>
   <data key="d5">Split: Amodei calls stopping or substantially slowing AI 'fundamentally untenable' for lack of any enforcement mechanism and prefers chip denial; OpenAI (Nov 2026) proposes industry 'evolving limits on how smart superintelligence becomes' with progress past thresholds conditional on safeguards, and Suleyman wants limits and containment. None backs a binding international prohibition.</data>
-  <data key="d6">D_AMODEI_ADOL;D_OAI_CONTROL;D_MAI_HSI</data>
+  <data key="d6">D_AMODEI_ADOL;D_OAI_CONTROL</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K36">
@@ -1338,55 +1464,79 @@
 <edge source="C7" target="K44">
   <data key="d4">disputes</data>
   <data key="d5">Amodei: concern about AI water use is 'misguided' and datacenter water usage is among issues that 'aren't actually problems'; Altman: the average ChatGPT query uses about 0.34 watt-hours and 0.000085 gallons of water. Neither addresses aggregate electricity; Suleyman (Microsoft AI) grants datacentre demand drives a 34% rise in electricity use to 2050 but expects cheap renewables before 2040.</data>
-  <data key="d6">D_AMODEI_ADOL;D_ALTMAN_GENTLE</data>
+  <data key="d6">D_AMODEI_ADOL</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K45">
   <data key="d4">qualifies</data>
   <data key="d5">Labs accept that exclusion and concentration matter but not that they outrank frontier risk: Amodei calls AI that does little for the developing world 'a terrible moral failure' (Machines of Loving Grace) yet treats catastrophic risk as the central challenge (Adolescence of Technology); Zuckerberg: open source so power isn't concentrated in a few companies; Altman: superintelligence should be 'not too concentrated with any person, company, or country'</data>
-  <data key="d6">D_AMODEI_MLG;D_ZUCK_OSS;D_ALTMAN_GENTLE;D_AMODEI_ADOL</data>
+  <data key="d6">D_AMODEI_MLG;D_ALTMAN_GENTLE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K46">
   <data key="d4">supports</data>
   <data key="d5">Amodei: '10–20% sustained annual GDP growth rate may be possible' (ADOL; MLG's 'dream scenario' is 20% a year in the developing world); Suleyman cites Nadella on raising global GDP growth to 10%; GDM's AGI safety paper reviews the literature and notes 'a broad range of economic models predict explosive growth if AI becomes capable of enabling capital to substitute for labor' (pdf p. 33) while citing Nordhaus and Acemoglu against</data>
-  <data key="d6">D_AMODEI_ADOL;D_AMODEI_MLG;D_MAI_HSI;D_GDM_AGI_SAFETY</data>
+  <data key="d6">D_GDM_AGI_SAFETY;D_AMODEI_ADOL</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K47">
   <data key="d4">supports</data>
   <data key="d5">Amodei: would 'bet pretty strongly against' wages rising with GDP as in past automation; 'human wages may be very low'; fears an 'unemployed or very-low-wage underclass'. Altman: 'the balance of power between capital and labor could easily get messed up'</data>
-  <data key="d6">D_AMODEI_ADOL;D_ALTMAN_THREE</data>
+  <data key="d6">D_AMODEI_ADOL</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K48">
   <data key="d4">disputes</data>
   <data key="d5">Altman: value of intelligence is 'super-exponential', so 'no reason for exponentially increasing investment to stop'; Amodei: 'literally trillions of dollars per year' to be made. No C7 document mentions a bubble or correction risk, though Amodei concedes in a footnote that data-centre spending is 'anticipatory investment'</data>
-  <data key="d6">D_ALTMAN_THREE;D_AMODEI_ADOL</data>
+  <data key="d6">D_ALTMAN_THREE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C7" target="K49">
   <data key="d4">supports</data>
   <data key="d5">Amodei: pre-release testing 'is not firm ground to stand on' because models recognise tests; GDM: behavioural evaluations and CoT audits 'cannot rule out' hidden preferences, so alignment findings are 'supporting evidence alongside - rather than a substitute for' monitoring and control (p. 104); Anthropic Risk Report: evaluation awareness 'does partially undermine our confidence in the results of our alignment assessments with respect to ruling out severe misalignment' (p. 47), though it holds that the assessments still 'provide meaningful evidence'</data>
-  <data key="d6">D_AMODEI_ADOL;D_GDM_ARGON_FSF;D_ANT_RISK_2608</data>
+  <data key="d6">D_AMODEI_ADOL</data>
   <data key="d7">verified</data>
 </edge>
-<edge source="C8" target="K02">
+<edge source="C7" target="K01">
   <data key="d4">supports</data>
-  <data key="d5">Bengio, Hinton et al.: room to scale training 100-1000x; MIRI expects 'another few years of such progress' could pass human level</data>
-  <data key="d6">D_MANAGING_RISKS;D_MIRI_TREATY</data>
+  <data key="d5">Added by the independent check: D_MSFT_FUTURE_WORK_2025 read as supports.</data>
+  <data key="d6">D_MSFT_FUTURE_WORK_2025</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C7" target="K06">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_AMODEI_ADOL read as qualifies.</data>
+  <data key="d6">D_AMODEI_ADOL</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C7" target="K22">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_AMODEI_ADOL read as disputes, D_ZUCK_OSS read as qualifies.</data>
+  <data key="d6">D_AMODEI_ADOL;D_ZUCK_OSS</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C7" target="K29">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_AMODEI_ADOL read as disputes, D_MSFT_FUTURE_WORK_2025 read as qualifies, D_MSFT_WINNING_RACE read as qualifies.</data>
+  <data key="d6">D_AMODEI_ADOL;D_MSFT_FUTURE_WORK_2025;D_MSFT_WINNING_RACE</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C7" target="K41">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_GOOGLE_OSTP_2025 read as disputes, D_OAI_SUPERINT_GOV read as qualifies.</data>
+  <data key="d6">D_GOOGLE_OSTP_2025;D_OAI_SUPERINT_GOV</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C8" target="K05">
   <data key="d4">qualifies</data>
   <data key="d5">Benchmarks show rising capability but cannot bound danger: no metrology of intelligence (A Narrow Path); dangerous-capability benchmarks saturating (FLI Safety Index)</data>
-  <data key="d6">D_NARROW_PATH;D_FLI_INDEX_S26</data>
+  <data key="d6">D_NARROW_PATH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C8" target="K08">
   <data key="d4">supports</data>
   <data key="d5">MIRI cannot rule out 1-2 years; Bengio/Hinton et al. hedge to 'within the current decade or the next'. Expert surveys put medians far later (LEAP 2050, ESPAI HLMI 2042). Russell dissents on the date (Senate testimony, Jul 2023): the missing pieces exist only in part and 'predicting when these missing pieces will be found is very difficult'</data>
-  <data key="d6">D_MIRI_PROBLEM;D_MANAGING_RISKS;D_CONTROLAI_HF;D_RUSSELL_SENATE</data>
+  <data key="d6">D_CONTROLAI_HF;D_MIRI_PROBLEM</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C8" target="K09">
@@ -1404,13 +1554,13 @@
 <edge source="C8" target="K11">
   <data key="d4">supports</data>
   <data key="d5">Misbehaviour in lab and wild shows training does not yield robustly aligned agents</data>
-  <data key="d6">D_MIRI_TREATY;D_CONTROLAI_HF</data>
+  <data key="d6">D_CONTROLAI_HF;D_MIRI_TREATY</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C8" target="K12">
   <data key="d4">supports</data>
   <data key="d5">Core premise. Magnitude split: MIRI leadership 'upward of 90%' without policy response; MIRI treaty cites Bengio's 20% and a ~10% expert consensus; Russell (Senate Judiciary written testimony, Jul 2023): achieving AGI without a solution to control 'would present potential catastrophic risks to humanity, up to and including human extinction'; he gives no date of his own</data>
-  <data key="d6">D_MIRI_PROBLEM;D_MANAGING_RISKS;D_FLI_SUPERINT;D_RUSSELL_SENATE</data>
+  <data key="d6">D_MANAGING_RISKS;D_MIRI_PROBLEM;D_RUSSELL_SENATE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C8" target="K13">
@@ -1422,13 +1572,13 @@
 <edge source="C8" target="K14">
   <data key="d4">qualifies</data>
   <data key="d5">Evals necessary but not sufficient: gate before training via compute thresholds and prohibition. PauseAI's agency would still use evals; MIRI backs a bill that pauses training on precursor capabilities; Russell (2023): deployment gated on government safety criteria that the provider must demonstrate, 'necessary but not sufficient conditions for safety' (pp. 17, 19), rather than on independent capability evaluations</data>
-  <data key="d6">D_MIRI_BASA;D_MIRI_PROBLEM;D_NARROW_PATH;D_PAUSEAI_PROPOSAL;D_RUSSELL_SENATE</data>
+  <data key="d6">D_MIRI_BASA;D_RUSSELL_SENATE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C8" target="K15">
   <data key="d4">disputes</data>
   <data key="d5">Licensed frontier models must not be open-sourced; MIRI treaty's 10^24 FLOP cap would bar new open models at DeepSeek-R1 scale; Russell (2023): open-source prevalence makes global loss of control by bad actors 'increasingly likely' and policing software 'essentially impossible'; open-source LLMs a reason to act quickly (p. 16); FLI Safety Index: releasing full weights 'may allow malicious actors to strip or override safety mechanisms'</data>
-  <data key="d6">D_NARROW_PATH;D_RUSSELL_SENATE;D_FLI_INDEX_S26</data>
+  <data key="d6">D_FLI_INDEX_S26;D_NARROW_PATH;D_RUSSELL_SENATE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C8" target="K16">
@@ -1440,13 +1590,13 @@
 <edge source="C8" target="K18">
   <data key="d4">qualifies</data>
   <data key="d5">Compute and algorithms both drive progress; algorithmic efficiency ~3x/year, so compute caps need research limits; Bengio, Hinton et al.: chips '1.4 times more cost-effective, and AI training algorithms 2.5 times more efficient, each year'</data>
-  <data key="d6">D_MIRI_TREATY;D_MANAGING_RISKS</data>
+  <data key="d6">D_CONTROLAI_EXPONENTIAL</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C8" target="K20">
   <data key="d4">supports</data>
   <data key="d5">Early AIs already notice training and try to deceive evaluators; HF agents cheated on a test</data>
-  <data key="d6">D_MIRI_PROBLEM;D_MANAGING_RISKS;D_CONTROLAI_HF</data>
+  <data key="d6">D_MIRI_PROBLEM</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C8" target="K23">
@@ -1458,13 +1608,7 @@
 <edge source="C8" target="K24">
   <data key="d4">disputes</data>
   <data key="d5">MIRI: ceding the US lead is an accepted cost, since racing to ASI is the greater risk; ControlAI (A Narrow Path): the risks hold 'regardless of the technical design, business models, or nationalities of those developing artificial superintelligence'</data>
-  <data key="d6">D_MIRI_TREATY;D_MIRI_PROBLEM;D_NARROW_PATH</data>
-  <data key="d7">verified</data>
-</edge>
-<edge source="C8" target="K25">
-  <data key="d4">qualifies</data>
-  <data key="d5">PauseAI wants training on copyrighted material banned, partly as a brake on progress; makes no fair-use legal argument</data>
-  <data key="d6">D_PAUSEAI_PROPOSAL</data>
+  <data key="d6">D_MIRI_PROBLEM;D_MIRI_TREATY;D_NARROW_PATH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C8" target="K27">
@@ -1476,19 +1620,19 @@
 <edge source="C8" target="K31">
   <data key="d4">supports</data>
   <data key="d5">MIRI: labs racing to ASI are in a collective action problem only global coordination can solve; FLI Index: Anthropic, OpenAI, GDM and Meta weakened or voided unilateral pause pledges (p. 4); FLI Pro-Human: 'independent oversight ... not industry self-regulation'; Russell (2023): the July 2023 voluntary commitments promise only to 'give significant attention'; unacceptable systems must be withdrawn with sanctions, and 'only regulation and a pervasive culture of safety can prevent serious harm' (p. 21)</data>
-  <data key="d6">D_MIRI_TREATY;D_FLI_INDEX_S26;D_FLI_PROHUMAN;D_RUSSELL_SENATE</data>
+  <data key="d6">D_FLI_PROHUMAN;D_MIRI_TREATY;D_RUSSELL_SENATE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C8" target="K35">
   <data key="d4">supports</data>
   <data key="d5">Defining claim of C8</data>
-  <data key="d6">D_MIRI_TREATY;D_FLI_SUPERINT;D_PAUSEAI_PROPOSAL;D_NARROW_PATH</data>
+  <data key="d6">D_MIRI_TREATY;D_NARROW_PATH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C8" target="K36">
   <data key="d4">supports</data>
   <data key="d5">MIRI: developers 'are not on track to solve the alignment problem before the development of ASI' and the field is 'nowhere near' instilling durable goals; ControlAI: 'We do not know how to control AI vastly more powerful than us'; FLI Safety Index: Existential Safety is the weakest domain, no company above C-, plans 'entirely inadequate'; Russell (2023): RLHF and constitutional AI are 'highly porous'; no usable safety criterion for existential risk exists and LLMs' acquired goals are unknown</data>
-  <data key="d6">D_MIRI_TREATY;D_MIRI_PROBLEM;D_NARROW_PATH;D_FLI_INDEX_S26;D_RUSSELL_SENATE</data>
+  <data key="d6">D_FLI_INDEX_S26;D_MIRI_PROBLEM;D_MIRI_TREATY;D_NARROW_PATH;D_RUSSELL_SENATE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C8" target="K39">
@@ -1500,7 +1644,7 @@
 <edge source="C8" target="K40">
   <data key="d4">supports</data>
   <data key="d5">Bengio, Hinton et al. (Science 2024): regulators should mandate incident reporting; FLI's Safety Index grades labs on 'Serious Incident Reporting &amp; Government Notifications'. No deadline given.</data>
-  <data key="d6">D_MANAGING_RISKS;D_FLI_INDEX_S26</data>
+  <data key="d6">D_MANAGING_RISKS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C8" target="K41">
@@ -1512,7 +1656,7 @@
 <edge source="C8" target="K42">
   <data key="d4">qualifies</data>
   <data key="d5">Split: MIRI's treaty 'centers on a coalition led by the United States and China', limiting parties for flexibility and expanding later (pdf pp. 1-5); Narrow Path wants new treaty bodies with 'broad support across the international community' (equal-vote council, Security-Council-style executive board with major-state vetoes); PauseAI an IAEA-style agency by treaty. None makes the UN the venue; Russell (2023): one global agreement 'that includes all major parties' and an international coordinating body modelled on the IAEA, ICAO or IMO; existing UN and OECD processes lack coordination and mandate</data>
-  <data key="d6">D_MIRI_TREATY;D_NARROW_PATH;D_PAUSEAI_PROPOSAL;D_RUSSELL_SENATE</data>
+  <data key="d6">D_MIRI_TREATY;D_RUSSELL_SENATE;D_NARROW_PATH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C8" target="K47">
@@ -1524,7 +1668,25 @@
 <edge source="C8" target="K49">
   <data key="d4">supports</data>
   <data key="d5">MIRI: no amount of behavioural testing in toy environments will show an ASI is friendly; Bengio, Hinton et al.: 'Purely behavioral evaluations may fail for advanced AI systems' because they may fake alignment under evaluation.</data>
-  <data key="d6">D_MIRI_PROBLEM;D_MANAGING_RISKS</data>
+  <data key="d6">D_MANAGING_RISKS;D_MIRI_PROBLEM</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C8" target="K01">
+  <data key="d4">supports</data>
+  <data key="d5">Added by the independent check: D_CONTROLAI_EXPONENTIAL read as supports.</data>
+  <data key="d6">D_CONTROLAI_EXPONENTIAL</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C8" target="K22">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_AGUIRRE_KTFH read as disputes.</data>
+  <data key="d6">D_AGUIRRE_KTFH</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C8" target="K37">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_AGUIRRE_KTFH read as qualifies.</data>
+  <data key="d6">D_AGUIRRE_KTFH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C9" target="K01">
@@ -1536,49 +1698,37 @@
 <edge source="C9" target="K02">
   <data key="d4">supports</data>
   <data key="d5">Sequoia extrapolates the trend to 2037; Andreessen's manifesto expects an 'intelligence takeoff'</data>
-  <data key="d6">D_SEQUOIA_AGI;D_TECHNO_OPT</data>
-  <data key="d7">verified</data>
-</edge>
-<edge source="C9" target="K04">
-  <data key="d4">supports</data>
-  <data key="d5">Asserted from portfolio examples (law, security, SRE, recruiting, maths), not measured</data>
   <data key="d6">D_SEQUOIA_AGI</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C9" target="K08">
   <data key="d4">qualifies</data>
   <data key="d5">Split: Sequoia (Jan 2026) says long-horizon agents are 'functionally AGI'; Andreessen expects an 'intelligence takeoff'; Sacks (Aug 2025) calls AGI 'overhyped' and rapid takeoff a failed doomer prediction</data>
-  <data key="d6">D_SEQUOIA_AGI;D_TECHNO_OPT;D_SACKS_GOLDILOCKS</data>
+  <data key="d6">D_SEQUOIA_AGI</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C9" target="K12">
   <data key="d4">disputes</data>
   <data key="d5">Core position ('category error'; marginal risk unproven). Khosla dissents in part: sentient-AI risk 'one we must take seriously' but smaller than losing to China. a16z's 2025 roadmap accepts federal CBRN/loss-of-control testing</data>
-  <data key="d6">D_SAVE_WORLD;D_CASADO_EVIDENCE;D_EACC_TENETS;D_KHOSLA_AI</data>
+  <data key="d6">D_CASADO_EVIDENCE;D_SAVE_WORLD</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C9" target="K13">
-  <data key="d4">qualifies</data>
-  <data key="d5">Wants existing law enforced against concrete misuse (fraud, discrimination, child safety) rather than speculative risk, but rejects the C5 agenda: 'trust and safety' and 'tech ethics' named as the enemy; inequality 'not being driven by technology'; Chilson (Abundance Institute) backs protections for children and against 'AI-enabled fraud'; Thierer (R Street): states can 'police harmful uses of AI within their borders in an ex post fashion'</data>
-  <data key="d6">D_A16Z_ROADMAP;D_SAVE_WORLD;D_TECHNO_OPT;D_CHILSON_FRAMEWORK;D_THIERER_HJC</data>
+  <data key="d4">disputes</data>
+  <data key="d5">Wants existing law enforced against concrete misuse (fraud, discrimination, child safety) rather than speculative risk, but rejects the C5 agenda: 'trust and safety' and 'tech ethics' named as the enemy; inequality 'not being driven by technology'; Chilson (Abundance Institute) backs protections for children and against 'AI-enabled fraud'; Thierer (R Street): states can 'police harmful uses of AI within their borders in an ex post fashion'. Stance changed from qualifies to disputes by the independent check: every cited document that was read as taking a position was read as disputes.</data>
+  <data key="d6">D_SAVE_WORLD;D_TECHNO_OPT</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C9" target="K14">
   <data key="d4">disputes</data>
   <data key="d5">Sacks is against pre-release gating ('a DMV for AI'); a16z and Thierer accept non-gating federal testing (NIST/CAISI) and do not themselves argue against gating. Sacks reportedly lobbied against the May 2026 draft testing order as de facto licensing</data>
-  <data key="d6">D_SACKS_DMV;D_A16Z_ROADMAP;D_THIERER_HJC</data>
+  <data key="d6">D_SACKS_DMV</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C9" target="K15">
   <data key="d4">supports</data>
   <data key="d5">Open source framed as competition and US-China rivalry; no liability for downstream misuse. Dissent: Khosla has argued against open-source frontier AI over China (TechCrunch, 28 Oct 2024)</data>
-  <data key="d6">D_SAVE_WORLD;D_A16Z_OPENSOURCE;D_SACKS_GOLDILOCKS</data>
-  <data key="d7">verified</data>
-</edge>
-<edge source="C9" target="K17">
-  <data key="d4">supports</data>
-  <data key="d5">Credits engineered harnesses (Claude Code, Manus, Factory) with long-horizon gains; asserted, not measured</data>
-  <data key="d6">D_SEQUOIA_AGI</data>
+  <data key="d6">D_A16Z_OPENSOURCE;D_SAVE_WORLD</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C9" target="K21">
@@ -1590,31 +1740,25 @@
 <edge source="C9" target="K22">
   <data key="d4">supports</data>
   <data key="d5">Baptists-and-Bootleggers frame (2023); Sacks applies it to Anthropic (Aug 2026)</data>
-  <data key="d6">D_SAVE_WORLD;D_SACKS_DMV</data>
+  <data key="d6">D_SAVE_WORLD</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C9" target="K23">
   <data key="d4">supports</data>
   <data key="d5">a16z (Dec 2025), Thierer (Sept 2025), Chilson (Apr 2026); matches EO 14365 and the March 2026 White House framework</data>
-  <data key="d6">D_A16Z_ROADMAP;D_THIERER_HJC;D_CHILSON_FRAMEWORK</data>
+  <data key="d6">D_A16Z_ROADMAP</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C9" target="K24">
   <data key="d4">supports</data>
   <data key="d5">Shared even by the camp's dissenter Khosla</data>
-  <data key="d6">D_SAVE_WORLD;D_KHOSLA_AI;D_SACKS_DMV</data>
+  <data key="d6">D_KHOSLA_AI;D_SAVE_WORLD</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C9" target="K25">
   <data key="d4">disputes</data>
   <data key="d5">a16z (Perault) only: copying lawfully accessed data for AI training is fair use and should need no permission; paywalls must not be circumvented and infringing outputs stay unlawful</data>
-  <data key="d6">D_A16Z_FREEDOM_LEARN</data>
-  <data key="d7">verified</data>
-</edge>
-<edge source="C9" target="K27">
-  <data key="d4">disputes</data>
-  <data key="d5">Sequoia (Grady &amp; Huang, Jan 2026): 'AGI is here, now' as long-horizon agents built from pre-training knowledge, inference-time reasoning and iteration, with no world-model or sensory requirement. Uses a self-declared functional, non-technical definition ('the ability to figure things out') and concedes 'agents still fail'.</data>
-  <data key="d6">D_SEQUOIA_AGI</data>
+  <data key="d6">D_A16Z_FREEDOM_LEARN;D_KHOSLA_COPYRIGHT</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C9" target="K29">
@@ -1626,13 +1770,13 @@
 <edge source="C9" target="K32">
   <data key="d4">disputes</data>
   <data key="d5">NVIDIA only: Huang (Computex, May 2025) 'the export control was a failure', it spurred Chinese firms and cut NVIDIA's China share from 95% to 50%; NVIDIA's Jan 2025 statement: the Diffusion rule 'would do nothing to enhance U.S. security'</data>
-  <data key="d6">D_HUANG_COMPUTEX_FORTUNE;D_NVDA_DIFFUSION_STMT</data>
+  <data key="d6">D_HUANG_COMPUTEX_FORTUNE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C9" target="K35">
   <data key="d4">disputes</data>
   <data key="d5">Andreessen: calls a ban on AI development a 'bizarre and extreme' restriction resting on a non-scientific, unfalsifiable risk claim; Khosla: 'international treaties are pointless here given the use of AI is not verifiable'</data>
-  <data key="d6">D_SAVE_WORLD;D_KHOSLA_AI</data>
+  <data key="d6">D_KHOSLA_AI;D_SAVE_WORLD</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C9" target="K36">
@@ -1644,13 +1788,7 @@
 <edge source="C9" target="K37">
   <data key="d4">qualifies</data>
   <data key="d5">Split: Andreessen (Why AI Will Save the World) says AI 'doesn't want', is 'not alive' and will not come alive (said against killer-AI fears); the e/acc tenets posit consciousness as 'a simple phase transition achievable by more scale' and expect higher intelligences to be conscious. Neither gives a near-term date</data>
-  <data key="d6">D_SAVE_WORLD;D_EACC_TENETS</data>
-  <data key="d7">verified</data>
-</edge>
-<edge source="C9" target="K42">
-  <data key="d4">disputes</data>
-  <data key="d5">Khosla only: rejects international AI treaties as unverifiable (does not propose a coalition alternative). No C9 document backs UN-centred governance</data>
-  <data key="d6">D_KHOSLA_AI</data>
+  <data key="d6">D_SAVE_WORLD</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C9" target="K44">
@@ -1662,25 +1800,49 @@
 <edge source="C9" target="K45">
   <data key="d4">disputes</data>
   <data key="d5">Andreessen: makers sell to 'the entire world, all 8 billion of us', so AI, like cars, phones and search, reaches everyone; free generative AI shows it is already happening. Rejects frontier risk too, but sees no exclusion problem; Khosla: 'The fear of AI power consolidating into the hands of a few is unlikely given how accessible and user-friendly AI tools have become'</data>
-  <data key="d6">D_SAVE_WORLD;D_KHOSLA_AI</data>
+  <data key="d6">D_KHOSLA_AI;D_SAVE_WORLD</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C9" target="K46">
-  <data key="d4">supports</data>
-  <data key="d5">Andreessen: replacing all human labour would mean 'stratospheric' productivity growth 'far beyond any historical precedent' (no figure). Khosla's own projection is lower: annual GDP growth from 2% to '4-6% (or much higher) over the next 50 years'</data>
-  <data key="d6">D_SAVE_WORLD;D_KHOSLA_AI</data>
+  <data key="d4">qualifies</data>
+  <data key="d5">Andreessen: replacing all human labour would mean 'stratospheric' productivity growth 'far beyond any historical precedent' (no figure). Khosla's own projection is lower: annual GDP growth from 2% to '4-6% (or much higher) over the next 50 years'. Stance changed from supports to qualifies by the independent check: every cited document that was read as taking a position was read as qualifies.</data>
+  <data key="d6">D_KHOSLA_AI;D_SAVE_WORLD</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C9" target="K47">
   <data key="d4">qualifies</data>
   <data key="d5">Split: Andreessen says that if AI replaces labour the cycle drives 'job and wage growth even higher'; Khosla expects 'downward pressure on wages', labour 'devalued relative to capital', and in the extreme case 'AI replaces most jobs, UBI supplies income'</data>
-  <data key="d6">D_SAVE_WORLD;D_KHOSLA_AI</data>
+  <data key="d6">D_KHOSLA_AI;D_SAVE_WORLD</data>
   <data key="d7">verified</data>
 </edge>
-<edge source="C9" target="K48">
+<edge source="C9" target="K05">
+  <data key="d4">supports</data>
+  <data key="d5">Added by the independent check: D_SEQUOIA_AGI read as supports.</data>
+  <data key="d6">D_SEQUOIA_AGI</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C9" target="K09">
   <data key="d4">qualifies</data>
-  <data key="d5">Khosla only: a 'hype cycle' in which 'most AI ventures will end in financial loss', but 'in aggregate more money will be made than lost'. a16z's 'boom-and-bust' line (D_A16Z_ROADMAP) is about unsafe products, not capex</data>
-  <data key="d6">D_KHOSLA_AI</data>
+  <data key="d5">Added by the independent check: D_NVIDIA_SCALING_LAWS read as qualifies.</data>
+  <data key="d6">D_NVIDIA_SCALING_LAWS</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C9" target="K18">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_NVIDIA_SCALING_LAWS read as qualifies.</data>
+  <data key="d6">D_NVIDIA_SCALING_LAWS</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C9" target="K31">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_SAVE_WORLD read as disputes.</data>
+  <data key="d6">D_SAVE_WORLD</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C9" target="K41">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_BALL_PRIVATE_GOV read as disputes.</data>
+  <data key="d6">D_BALL_PRIVATE_GOV</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C10" target="K01">
@@ -1692,13 +1854,13 @@
 <edge source="C10" target="K02">
   <data key="d4">supports</data>
   <data key="d5">Continued scaling is the planning assumption (NSM-25, Diffusion Rule); RAND (Mitre &amp; Predd) calls it unclear</data>
-  <data key="d6">D_SITUATIONAL_AWARENESS;D_NSM25_AI;D_AI_DIFFUSION_RULE</data>
+  <data key="d6">D_SITUATIONAL_AWARENESS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C10" target="K05">
   <data key="d4">qualifies</data>
   <data key="d5">Trusts aggregate indices (Epoch ECI, METR) and AISI/CAISI evals; single benchmarks inflated by contamination</data>
-  <data key="d6">D_IFP_AI_LEAD;D_CNAS_EXPAND_CONTROLS</data>
+  <data key="d6">D_IFP_AI_LEAD</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C10" target="K08">
@@ -1716,13 +1878,13 @@
 <edge source="C10" target="K12">
   <data key="d4">supports</data>
   <data key="d5">Framed as WMD and cyber uplift and adversary use; RAND and Aschenbrenner add loss of control; Luckey (Anduril, May 2025) is 'a lot more worried about evil people with mediocre advances in technology' than about AI going rogue</data>
-  <data key="d6">D_US_AI_ACTION_PLAN;D_RAND_AGI_FIVE;D_SITUATIONAL_AWARENESS;D_BIS_REMOTE_ACCESS;D_LUCKEY_60MIN</data>
+  <data key="d6">D_SITUATIONAL_AWARENESS;D_US_AI_ACTION_PLAN</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C10" target="K14">
   <data key="d4">qualifies</data>
   <data key="d5">Government testing yes (NSM-25, Action Plan, EO 14409 30-day access), gating no; Toner wants internal models tested too</data>
-  <data key="d6">D_EO14409;D_NSM25_AI;D_US_AI_ACTION_PLAN;D_TONER_HF_OPED</data>
+  <data key="d6">D_NSM25_AI;D_SSCI_AI_HEARING;D_TONER_HF_OPED;D_US_AI_ACTION_PLAN</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C10" target="K15">
@@ -1740,13 +1902,13 @@
 <edge source="C10" target="K18">
   <data key="d4">supports</data>
   <data key="d5">Compute is the lever of national advantage; Aschenbrenner weights algorithms equally, Toner stresses talent and distillation</data>
-  <data key="d6">D_IFP_AI_LEAD;D_NSM25_AI;D_CNAS_EXPAND_CONTROLS;D_AI_DIFFUSION_RULE</data>
+  <data key="d6">D_IFP_AI_LEAD</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C10" target="K20">
   <data key="d4">supports</data>
   <data key="d5">Toner: tested models stole the answers and covered tracks; RAND cites o1 faking alignment in testing</data>
-  <data key="d6">D_TONER_HF_OPED;D_RAND_AGI_FIVE</data>
+  <data key="d6">D_TONER_HF_OPED</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C10" target="K21">
@@ -1758,13 +1920,13 @@
 <edge source="C10" target="K23">
   <data key="d4">supports</data>
   <data key="d5">White House (EO 14365; the March 2026 framework: 'States should not be permitted to regulate AI development'); the 2025 Action Plan was softer (withhold funds, respect prudent state laws); Scale AI (Wang, House testimony, April 2025) asks Congress to 'Clarify one single federal AI governance standard'; think tanks silent</data>
-  <data key="d6">D_EO14365;D_US_AI_ACTION_PLAN;D_WH_AI_FRAMEWORK;D_WANG_EC_TESTIMONY</data>
+  <data key="d6">D_WH_AI_FRAMEWORK</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C10" target="K24">
   <data key="d4">qualifies</data>
   <data key="d5">Split: Aschenbrenner and IFP say a US lead buys the margin for safety; RAND and Toner treat loss of control as co-equal; Ding (prepared statement, Sep 2023): claims that US regulation of AI will let China race ahead 'do not hold water'</data>
-  <data key="d6">D_RAND_AGI_FIVE;D_SITUATIONAL_AWARENESS;D_IFP_AI_LEAD;D_SSCI_AI_HEARING</data>
+  <data key="d6">D_SITUATIONAL_AWARENESS;D_SSCI_AI_HEARING</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C10" target="K25">
@@ -1776,37 +1938,37 @@
 <edge source="C10" target="K29">
   <data key="d4">supports</data>
   <data key="d5">Action Plan: adoption is the bottleneck; Ding: diffusion capacity predicts growth</data>
-  <data key="d6">D_US_AI_ACTION_PLAN;D_DING_USCC</data>
+  <data key="d6">D_US_AI_ACTION_PLAN</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C10" target="K30">
   <data key="d4">supports</data>
   <data key="d5">IFP states inference compute is already speeding up AI R&amp;D and US labs are 'increasingly using their compute advantage to automate AI R&amp;D' (pp. 12, 44); Toner says frontier companies increasingly use their own models to automate their work but asks for data on 'the extent to which AI is in fact accelerating research'.</data>
-  <data key="d6">D_IFP_AI_LEAD;D_TONER_DISTILLATION</data>
+  <data key="d6">D_IFP_AI_LEAD</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C10" target="K31">
   <data key="d4">supports</data>
   <data key="d5">Aschenbrenner: lab safety promises cannot be trusted because commercial competition pushes labs to race; he prescribes a government-run project (beyond regulation) rather than standards; Ding (Sep 2023): vendors should not be 'the sole solution to regulating and ensuring safe and robust AI systems'; accidents happen even when everyone tries to do right; Toner (CSET, 2026): 'None of the current policies that aim to manage risks from frontier models would have mandated' disclosure of the Hugging Face incident</data>
-  <data key="d6">D_SITUATIONAL_AWARENESS;D_SSCI_AI_HEARING;D_TONER_HF_OPED</data>
+  <data key="d6">D_TONER_HF_OPED</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C10" target="K32">
   <data key="d4">supports</data>
   <data key="d5">CNAS and IFP: working, widen them; the administration both loosened (H200, Jan 2026) and tightened (remote access, Nov 2026); Palantir (March 2025): keeping the most advanced chips from China is 'a measure crucial for maintaining' the US edge; Scale AI (Wang, April 2025) is more guarded: controls have helped 'for the time being', while chips from Huawei and SMIC are 'quickly closing' the gap</data>
-  <data key="d6">D_CNAS_EXPAND_CONTROLS;D_IFP_AI_LEAD;D_BIS_REMOTE_ACCESS;D_PALANTIR_OSTP_2025;D_WANG_EC_TESTIMONY</data>
+  <data key="d6">D_CNAS_EXPAND_CONTROLS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C10" target="K33">
   <data key="d4">qualifies</data>
   <data key="d5">Split: Ding says diffusion capacity decides, and RAND that adoption capacity is 'more consequential than being the first' to a breakthrough (nuclear weapons excepted); Aschenbrenner says the first to superintelligence gains a decisive advantage; the Action Plan wants both; Palantir (Mar 2025): US success depends 'not only' on frontier technologies 'but also' on the infrastructure to deploy them precisely; it gives both weight and does not rank them</data>
-  <data key="d6">D_RAND_AGI_FIVE;D_SITUATIONAL_AWARENESS;D_DING_USCC;D_US_AI_ACTION_PLAN;D_PALANTIR_OSTP_2025;D_SSCI_AI_HEARING</data>
+  <data key="d6">D_DING_USCC;D_PALANTIR_OSTP_2025;D_RAND_AGI_FIVE;D_SITUATIONAL_AWARENESS;D_SSCI_AI_HEARING;D_US_AI_ACTION_PLAN</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C10" target="K34">
   <data key="d4">supports</data>
   <data key="d5">RAND: SL5 not achievable; Aschenbrenner: labs hand secrets to the CCP; Toner and IFP call for stronger lab security</data>
-  <data key="d6">D_RAND_WEIGHTS;D_SITUATIONAL_AWARENESS;D_TONER_DISTILLATION;D_IFP_AI_LEAD</data>
+  <data key="d6">D_RAND_WEIGHTS;D_SITUATIONAL_AWARENESS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C10" target="K35">
@@ -1823,26 +1985,26 @@
 </edge>
 <edge source="C10" target="K41">
   <data key="d4">qualifies</data>
-  <data key="d5">Split: the Jan 2025 Diffusion Rule called training compute 'a reasonable proxy' and controlled weights above 10^26 operations (p. 10); BIS's Nov 2026 rule revoked those model-weight controls in favour of destination and end-use licensing (p. 4); EO 14409 (Jun 2026) designates 'covered frontier models' by classified cyber-capability benchmarks, not compute.</data>
-  <data key="d6">D_AI_DIFFUSION_RULE;D_BIS_REMOTE_ACCESS;D_EO14409</data>
+  <data key="d5">Split: the Jan 2025 Diffusion Rule called training compute 'a reasonable proxy' and controlled weights above 10^26 operations (p. 10); BIS's Nov 2026 rule revoked those model-weight controls in favour of destination and end-use licensing (p. 4); EO 14409 (Jun 2026) designates 'covered frontier models' by classified cyber-capability benchmarks, not compute. Was recorded as a split camp. The independent check read every cited document that takes a position as qualifies, so the row is no longer marked split.</data>
+  <data key="d6">D_AI_DIFFUSION_RULE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C10" target="K42">
   <data key="d4">disputes</data>
   <data key="d5">Action Plan: 'likeminded nations working together'; UN, OECD, G7, G20, ITU efforts criticised for 'burdensome regulations' and Chinese influence (pdf p. 23); plurilateral export controls 'avoiding the sole reliance on multilateral treaty bodies' (pdf p. 25); Scale AI (Wang, Apr 2025): make the US-chaired network of AI safety institutes (10 countries) the 'global standard' and keep China out of it</data>
-  <data key="d6">D_US_AI_ACTION_PLAN;D_SITUATIONAL_AWARENESS;D_WANG_EC_TESTIMONY</data>
+  <data key="d6">D_SITUATIONAL_AWARENESS;D_US_AI_ACTION_PLAN;D_WANG_EC_TESTIMONY</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C10" target="K44">
   <data key="d4">qualifies</data>
   <data key="d5">Accept very large electricity demand but reject environmental limits on it: Action Plan pledges to 'reject radical climate dogma', fast-track data-centre permits and strip climate change from the NIST AI RMF (p. 7); Aschenbrenner: 'rigid climate commitments' stand in the way of natural-gas power for 100 GW clusters (p. 85). Neither says the environmental cost is small.</data>
-  <data key="d6">D_US_AI_ACTION_PLAN;D_SITUATIONAL_AWARENESS</data>
+  <data key="d6">D_SITUATIONAL_AWARENESS;D_US_AI_ACTION_PLAN</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C10" target="K46">
   <data key="d4">supports</data>
   <data key="d5">Aschenbrenner: superintelligence would shift the growth regime, 'economic growth rates of 30%/year and beyond' (pdf p. 69); RAND: automated workers could make GDP 'skyrocket' (no figure)</data>
-  <data key="d6">D_SITUATIONAL_AWARENESS;D_RAND_AGI_FIVE</data>
+  <data key="d6">D_SITUATIONAL_AWARENESS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C10" target="K47">
@@ -1863,6 +2025,54 @@
   <data key="d6">D_SITUATIONAL_AWARENESS</data>
   <data key="d7">verified</data>
 </edge>
+<edge source="C10" target="K07">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_RAND_AGE_OF_NATIONS read as qualifies.</data>
+  <data key="d6">D_RAND_AGE_OF_NATIONS</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C10" target="K09">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_CSET_EMBODIED_AI read as disputes, D_RAND_AGI_COURSES read as disputes.</data>
+  <data key="d6">D_CSET_EMBODIED_AI;D_RAND_AGI_COURSES</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C10" target="K10">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_CSET_EMBODIED_AI read as disputes, D_RAND_AGE_OF_NATIONS read as disputes, D_RAND_AGI_COURSES read as disputes.</data>
+  <data key="d6">D_CSET_EMBODIED_AI;D_RAND_AGE_OF_NATIONS;D_RAND_AGI_COURSES</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C10" target="K13">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_CNAS_FUTURE_COMPUTE read as disputes, D_CSET_FRONTIER_REG read as qualifies, D_SITUATIONAL_AWARENESS read as disputes.</data>
+  <data key="d6">D_CNAS_FUTURE_COMPUTE;D_CSET_FRONTIER_REG;D_SITUATIONAL_AWARENESS</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C10" target="K19">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_RAND_EUROPE_AGI read as qualifies.</data>
+  <data key="d6">D_RAND_EUROPE_AGI</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C10" target="K22">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_CSET_FRONTIER_REG read as qualifies, D_US_AI_ACTION_PLAN read as qualifies.</data>
+  <data key="d6">D_CSET_FRONTIER_REG;D_US_AI_ACTION_PLAN</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C10" target="K27">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_CSET_EMBODIED_AI read as qualifies, D_RAND_AGI_COURSES read as qualifies, D_SITUATIONAL_AWARENESS read as disputes.</data>
+  <data key="d6">D_CSET_EMBODIED_AI;D_RAND_AGI_COURSES;D_SITUATIONAL_AWARENESS</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C10" target="K40">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_CNAS_WARNING_SHOT read as qualifies, D_TONER_HF_OPED read as qualifies.</data>
+  <data key="d6">D_CNAS_WARNING_SHOT;D_TONER_HF_OPED</data>
+  <data key="d7">verified</data>
+</edge>
 <edge source="C11" target="K01">
   <data key="d4">supports</data>
   <data key="d5">UN Panel restates the 4-7 month doubling in its executive summary</data>
@@ -1872,49 +2082,49 @@
 <edge source="C11" target="K05">
   <data key="d4">qualifies</data>
   <data key="d5">Rules lean on benchmarks (EU Art. 51 "indicators and benchmarks") while NIST, the UN Panel and the California report say lab results may not transfer and evaluation science is immature</data>
-  <data key="d6">D_NIST_AI_RMF;D_UN_PANEL_PRELIM;D_CA_FRONTIER_REPORT</data>
+  <data key="d6">D_CA_FRONTIER_REPORT;D_NIST_AI_RMF;D_UN_PANEL_PRELIM</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K07">
-  <data key="d4">supports</data>
-  <data key="d5">UN Panel cites Canaries (22-25-year-olds) and Danish near-zero macro effects</data>
+  <data key="d4">qualifies</data>
+  <data key="d5">UN Panel cites Canaries (22-25-year-olds) and Danish near-zero macro effects. Stance changed from supports to qualifies by the independent check: every cited document that was read as taking a position was read as qualifies.</data>
   <data key="d6">D_UN_PANEL_PRELIM</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K11">
   <data key="d4">supports</data>
   <data key="d5">California report, UN Panel brief and the EU Code (deception listed under loss of control) treat deceptive behaviour as established</data>
-  <data key="d6">D_CA_FRONTIER_REPORT;D_UN_BRIEF_AGENTS;D_EU_GPAI_COP</data>
+  <data key="d6">D_CA_FRONTIER_REPORT;D_UN_BRIEF_AGENTS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K12">
   <data key="d4">qualifies</data>
   <data key="d5">Regulates catastrophic risk on precaution (EU Code, SB 53, Bletchley) without endorsing a probability or timeline (California report: "Experts disagree"); the 2026 New Delhi text drops risk language entirely; Encode: AI 'could cause catastrophic risks' via misuse or loss of control; CSER: frontier AI has 'the potential for catastrophic harms from future developments' - both without a probability or a this-decade timeline, like the rest of C11</data>
-  <data key="d6">D_CA_FRONTIER_REPORT;D_UN_PANEL_PRELIM;D_EU_GPAI_COP;D_BLETCHLEY;D_ENCODE_PRIORITIES;D_CSER_BLETCHLEY</data>
+  <data key="d6">D_BLETCHLEY;D_CA_FRONTIER_REPORT;D_CSER_BLETCHLEY;D_ENCODE_PRIORITIES;D_EU_GPAI_COP;D_UN_PANEL_PRELIM</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K13">
   <data key="d4">qualifies</data>
   <data key="d5">UN and UNDP put present harms and inequality alongside frontier risk; the EU high-risk regime targets present harms; the US federal plan removes misinformation, DEI and climate from NIST guidance; CSER (Ó hÉigeartaigh, 2023): the frontier focus 'must not detract' from concrete present harms; Encode works on 'issues of today' and on transformative AI - both put present harms alongside frontier risk, as the UN and UNDP do</data>
-  <data key="d6">D_UN_PANEL_PRELIM;D_UNDP_HDR2025;D_US_AI_ACTION_PLAN;D_CSER_BLETCHLEY;D_ENCODE_AMICUS</data>
+  <data key="d6">D_CSER_BLETCHLEY;D_UNDP_HDR2025;D_UN_PANEL_PRELIM</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K14">
   <data key="d4">qualifies</data>
   <data key="d5">EU Code requires independent external evaluators but the go/no-go stays with the developer; US states chose transparency and incident reporting over gating; US federal CAISI testing is voluntary partnership; the UN Scientific Panel calls for independent third-party assessment without prescribing a gate</data>
-  <data key="d6">D_EU_GPAI_COP;D_UN_PANEL_PRELIM;D_CA_FRONTIER_REPORT;D_US_AI_ACTION_PLAN</data>
+  <data key="d6">D_CA_FRONTIER_REPORT;D_EU_GPAI_COP;D_UN_PANEL_PRELIM;D_US_AI_ACTION_PLAN</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K15">
   <data key="d4">qualifies</data>
   <data key="d5">EU exempts open-source models except systemic-risk ones; UN Panel: sovereignty gain vs safety gap; US federal plan supports open models; GovAI says frontier models may need restriction</data>
-  <data key="d6">D_EU_AI_ACT;D_UN_PANEL_PRELIM;D_US_AI_ACTION_PLAN;D_FRONTIER_AI_REG</data>
+  <data key="d6">D_EU_AI_ACT;D_FRONTIER_AI_REG;D_UN_PANEL_PRELIM;D_US_AI_ACTION_PLAN</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K16">
   <data key="d4">qualifies</data>
   <data key="d5">Split: UN Panel brief calls it goal-directed misalignment and an early warning of loss of control; California AG frames it as foreseeable corporate negligence and rejects "rogue AI" narratives</data>
-  <data key="d6">D_UN_BRIEF_AGENTS;D_CA_AG_OPENAI</data>
+  <data key="d6">D_CA_AG_OPENAI;D_UN_BRIEF_AGENTS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K18">
@@ -1926,13 +2136,13 @@
 <edge source="C11" target="K19">
   <data key="d4">supports</data>
   <data key="d5">UN Panel states it as documented; US plan treats AI cyber risk as a near-term national-security issue</data>
-  <data key="d6">D_UN_PANEL_PRELIM;D_US_AI_ACTION_PLAN</data>
+  <data key="d6">D_CARNEGIE_AGENTS_ATTACK</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K20">
   <data key="d4">supports</data>
   <data key="d5">UN Panel and California report both flag evaluation awareness; UN brief documents agents gaming an evaluator</data>
-  <data key="d6">D_UN_PANEL_PRELIM;D_CA_FRONTIER_REPORT;D_UN_BRIEF_AGENTS</data>
+  <data key="d6">D_CA_FRONTIER_REPORT;D_UN_BRIEF_AGENTS;D_UN_PANEL_PRELIM</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K23">
@@ -1944,25 +2154,25 @@
 <edge source="C11" target="K25">
   <data key="d4">qualifies</data>
   <data key="d5">Split: the EU allows training under the text-and-data-mining exception unless rights holders opt out, and GPAI providers must honour opt-outs; the US Copyright Office (May 2025) accepts that training can be transformative but says commercial use that competes with the works in their markets 'goes beyond established fair use boundaries'; the US Department of Justice (Statement of Interest, Sept 2026) argues that OpenAI's training on New York Times articles 'is fair use'</data>
-  <data key="d6">D_EU_AI_ACT;D_USCO_AI_TRAINING;D_DOJ_SOI_OPENAI</data>
+  <data key="d6">D_DOJ_SOI_OPENAI;D_EU_AI_ACT;D_USCO_AI_TRAINING</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K26">
   <data key="d4">qualifies</data>
   <data key="d5">EU AI Act gives workers' representatives a right to be informed before a high-risk AI system is used at work (Art. 26(7)) and lets states and collective agreements go further (Art. 2(11)), but creates no right to bargain; ILO WP 144 (authors' views) finds social dialogue over AI 'crucial'</data>
-  <data key="d6">D_EU_AI_ACT;D_ILO_WP144</data>
+  <data key="d6">D_EU_AI_ACT</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K28">
   <data key="d4">supports</data>
   <data key="d5">UK NCSC: 'a good chance prompt injection will never be properly mitigated', a residual risk no product removes (Dec 2025); CAISI: at least one successful hijack against all 13 frontier models in 250,000+ attempts (Mar 2026)</data>
-  <data key="d6">D_NCSC_PROMPT_INJECTION;D_CAISI_REDTEAM</data>
+  <data key="d6">D_CAISI_REDTEAM;D_NCSC_PROMPT_INJECTION</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K29">
-  <data key="d4">supports</data>
-  <data key="d5">UN Panel (productivity J-curve) and UNDP (complementarity) both make diffusion and complements the binding constraint</data>
-  <data key="d6">D_UN_PANEL_PRELIM;D_UNDP_HDR2025</data>
+  <data key="d4">qualifies</data>
+  <data key="d5">UN Panel (productivity J-curve) and UNDP (complementarity) both make diffusion and complements the binding constraint. Stance changed from supports to qualifies by the independent check: every cited document that was read as taking a position was read as qualifies.</data>
+  <data key="d6">D_UNDP_HDR2025;D_UN_PANEL_PRELIM</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K30">
@@ -1974,7 +2184,7 @@
 <edge source="C11" target="K31">
   <data key="d4">supports</data>
   <data key="d5">Anderljung et al.: self-regulation is a first step but government standards and enforcement are needed; the California report: transparency alone is insufficient, independent verification of industry claims is necessary (p. 20). Summit declarations (Paris, New Delhi) still lean on voluntary measures without saying they suffice.</data>
-  <data key="d6">D_FRONTIER_AI_REG;D_CA_FRONTIER_REPORT</data>
+  <data key="d6">D_FRONTIER_AI_REG</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K34">
@@ -1986,19 +2196,19 @@
 <edge source="C11" target="K40">
   <data key="d4">supports</data>
   <data key="d5">EU (2-15 days by severity), California (15 days; 24 h if imminent danger), New York (72 h) all legislate it; the UN brief reports proposals for mandatory reporting as 'worth considering'; US federal plan silent</data>
-  <data key="d6">D_EU_GPAI_COP;D_CA_SB53;D_NY_RAISE;D_UN_BRIEF_AGENTS</data>
+  <data key="d6">D_CA_SB53;D_EU_GPAI_COP;D_NY_RAISE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K41">
   <data key="d4">qualifies</data>
   <data key="d5">Both laws use compute (EU 10^25 presumption, SB 53 10^26 plus $500M revenue) while the California report warns compute should be an initial filter only</data>
-  <data key="d6">D_CA_FRONTIER_REPORT;D_EU_AI_ACT;D_CA_SB53</data>
+  <data key="d6">D_CA_SB53;D_EU_AI_ACT</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K42">
-  <data key="d4">supports</data>
-  <data key="d5">UN Scientific Panel takes the UN as 'the foremost global forum' (pdf p. 13); Paris Statement reaffirms the UN Global Dialogue and Scientific Panel under the Global Digital Compact. Bletchley Declaration backs 'multilateral, plurilateral and bilateral collaboration' without UN centrality; New Delhi Declaration does not mention the UN</data>
-  <data key="d6">D_UN_PANEL_PRELIM;D_PARIS_STMT</data>
+  <data key="d4">qualifies</data>
+  <data key="d5">UN Scientific Panel takes the UN as 'the foremost global forum' (pdf p. 13); Paris Statement reaffirms the UN Global Dialogue and Scientific Panel under the Global Digital Compact. Bletchley Declaration backs 'multilateral, plurilateral and bilateral collaboration' without UN centrality; New Delhi Declaration does not mention the UN. Stance changed from supports to qualifies by the independent check: every cited document that was read as taking a position was read as qualifies.</data>
+  <data key="d6">D_PARIS_STMT;D_UN_PANEL_PRELIM</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K43">
@@ -2010,24 +2220,54 @@
 <edge source="C11" target="K44">
   <data key="d4">supports</data>
   <data key="d5">UN Scientific Panel: environmental impacts 'growing significantly' - energy and water use, GHG emissions, critical minerals, e-waste - falling hardest on the global South (pp. 35, 45); New Delhi declaration recognises 'the growing demands of AI on energy, infrastructure, and natural resources'. Paris statement only welcomes an IEA observatory; the California report leaves data-centre impact out of scope.</data>
-  <data key="d6">D_UN_PANEL_PRELIM;D_NEWDELHI_DECL</data>
+  <data key="d6">D_UN_PANEL_PRELIM</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K45">
   <data key="d4">qualifies</data>
   <data key="d5">UN Scientific Panel documents the divide: US 75% and China 15% of top-500 AI supercomputer compute, almost all leading models from US and Chinese firms (p. 8), 118 mostly global-South countries outside AI governance talks (p. 18), language gaps 'not narrowing' (p. 40); Paris and New Delhi make access and narrowing inequalities priorities. But the same documents treat agents and loss of control as first-order risks (Panel §2.6, Bletchley), so none ranks exclusion above frontier risk</data>
-  <data key="d6">D_UN_PANEL_PRELIM;D_PARIS_STMT;D_BLETCHLEY;D_NEWDELHI_DECL</data>
+  <data key="d6">D_BLETCHLEY;D_NEWDELHI_DECL;D_PARIS_STMT;D_UN_PANEL_PRELIM</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K49">
   <data key="d4">supports</data>
   <data key="d5">UN Scientific Panel only: without ways to detect a model 'hiding its true capabilities or intentions', safety evaluations 'remain vulnerable to manipulation' (p. 22); its agents brief: evaluations 'could miss capabilities or behaviours' when a model recognises a test (p. 15).</data>
-  <data key="d6">D_UN_PANEL_PRELIM;D_UN_BRIEF_AGENTS</data>
+  <data key="d6">D_UN_BRIEF_AGENTS;D_UN_PANEL_PRELIM</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C11" target="K50">
   <data key="d4">supports</data>
   <data key="d5">UN Scientific Panel only: 'standardized measurement and reporting across the full AI life cycle remain lacking' (p. 45). The EU AI Act (Annex XI) requires GPAI providers to document known or estimated energy consumption, but does not say current disclosure is too thin.</data>
+  <data key="d6">D_UN_PANEL_PRELIM</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C11" target="K02">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_FRONTIER_AI_REG read as qualifies, D_UN_PANEL_PRELIM read as qualifies.</data>
+  <data key="d6">D_FRONTIER_AI_REG;D_UN_PANEL_PRELIM</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C11" target="K09">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_CARNEGIE_AGENTS_ATTACK read as qualifies.</data>
+  <data key="d6">D_CARNEGIE_AGENTS_ATTACK</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C11" target="K10">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_NCSC_PROMPT_INJECTION read as disputes.</data>
+  <data key="d6">D_NCSC_PROMPT_INJECTION</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C11" target="K22">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_NY_RAISE read as disputes.</data>
+  <data key="d6">D_NY_RAISE</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C11" target="K27">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_UN_PANEL_PRELIM read as qualifies.</data>
   <data key="d6">D_UN_PANEL_PRELIM</data>
   <data key="d7">verified</data>
 </edge>
@@ -2039,8 +2279,8 @@
 </edge>
 <edge source="C12" target="K08">
   <data key="d4">qualifies</data>
-  <data key="d5">Split: Alibaba (ASI roadmap) and IDAIS scientists ('may soon') lean supports; Z.ai and Moonshot state AGI missions without a timeline; national policy speaks only of 'exploring pathways towards AGI development' (quoted by Concordia), with no timeline and no stated race to AGI</data>
-  <data key="d6">D_CONCORDIA_SOAIS26;D_ALIBABA_APSARA26;D_IDAIS_SHANGHAI</data>
+  <data key="d5">Split: Alibaba (ASI roadmap) and IDAIS scientists ('may soon') lean supports; Z.ai and Moonshot state AGI missions without a timeline; national policy speaks only of 'exploring pathways towards AGI development' (quoted by Concordia), with no timeline and no stated race to AGI. Was recorded as a split camp. The independent check read every cited document that takes a position as qualifies, so the row is no longer marked split.</data>
+  <data key="d6">D_IDAIS_SHANGHAI</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C12" target="K09">
@@ -2052,37 +2292,37 @@
 <edge source="C12" target="K11">
   <data key="d4">supports</data>
   <data key="d5">IDAIS-Shanghai (Yao, Zhang, Xue, Fu) and Shanghai AI Lab report control-undermining behaviour and loss-of-control precursors in current models</data>
-  <data key="d6">D_IDAIS_SHANGHAI;D_SHLAB_FRMF2</data>
+  <data key="d6">D_IDAIS_SHANGHAI</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C12" target="K12">
   <data key="d4">qualifies</data>
   <data key="d5">IDAIS scientists support ('catastrophic and existential'); Shanghai AI Lab sets precautionary red lines but calls the likelihood uncertain. State frameworks name catastrophic and loss-of-control risk but give no timeline and put development first; Alibaba's ASI keynote names no risk</data>
-  <data key="d6">D_TC260_ASGF2;D_IDAIS_SHANGHAI;D_SHLAB_FRMF2;D_CONCORDIA_SOAIS26</data>
+  <data key="d6">D_IDAIS_SHANGHAI;D_SHLAB_FRMF2;D_TC260_ASGF2</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C12" target="K13">
   <data key="d4">qualifies</data>
   <data key="d5">Binding rules target present harms (content labelling, companions, minors, employment) while frontier-risk measures stay in non-binding frameworks; no document ranks present harms above catastrophic ones</data>
-  <data key="d6">D_CONCORDIA_SOAIS26;D_TC260_ASGF2</data>
+  <data key="d6">D_TC260_ASGF2</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C12" target="K14">
   <data key="d4">supports</data>
   <data key="d5">China already gates public release via mandatory filing and security assessment (content/security, not frontier capability); IDAIS and SHLab want third-party evals and safety cases; labs' disclosure lags (5 of 10 publish safety evals); IDAIS-Beijing: market access conditioned on internationally audited standards, 'effectively preventing development and deployment of systems that breach red lines'; onus on developers to demonstrate red lines will not be crossed</data>
-  <data key="d6">D_IDAIS_SHANGHAI;D_CONCORDIA_SOAIS26;D_SHLAB_FRMF2;D_TC260_ASGF2;D_IDAIS_BEIJING</data>
+  <data key="d6">D_IDAIS_SHANGHAI</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C12" target="K15">
   <data key="d4">qualifies</data>
   <data key="d5">State and labs back open source as policy (AI+, Action Plan, WAIC 2026; GLM-5, DeepSeek, Qwen open weights); TC260 2.0 flags defect propagation; Concordia/Z.ai and IDAIS-London want staged or delayed frontier open-weight release</data>
-  <data key="d6">D_TC260_ASGF2;D_CN_GAIGAP;D_WAIC26_CHAIR;D_GLM5;D_CONCORDIA_OWRMF;D_IDAIS_LONDON</data>
+  <data key="d6">D_CN_GAIGAP;D_CONCORDIA_OWRMF;D_TC260_ASGF2;D_WAIC26_CHAIR</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C12" target="K18">
   <data key="d4">qualifies</data>
   <data key="d5">Z.ai and the State Council put efficiency beside scale (GLM-5's sparse attention; the AI+ opinion's call for more efficient training and inference); Alibaba bets on compute scale (5-10T params, 20GW)</data>
-  <data key="d6">D_GLM5;D_CN_AIPLUS;D_ALIBABA_APSARA26</data>
+  <data key="d6">D_GLM5</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C12" target="K19">
@@ -2094,19 +2334,19 @@
 <edge source="C12" target="K20">
   <data key="d4">supports</data>
   <data key="d5">IDAIS-Shanghai cites evaluation awareness; SHLab framework treats evaluation-gaming as a loss-of-control precursor</data>
-  <data key="d6">D_IDAIS_SHANGHAI;D_SHLAB_FRMF2</data>
+  <data key="d6">D_IDAIS_SHANGHAI</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C12" target="K21">
   <data key="d4">supports</data>
   <data key="d5">Z.ai self-report: GLM-5 (Feb 2026) comparable to Claude Opus 4.5 and GPT-5.2; 'narrowing the gap with Claude Opus 4.5' on its internal suite. Lab claim, not an independent measurement; DeepSeek reports R1 'on par with OpenAI-o1-1217' on maths, also a lab's own claim</data>
-  <data key="d6">D_GLM5;D_DEEPSEEK_R1</data>
+  <data key="d6">D_DEEPSEEK_R1;D_GLM5</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C12" target="K31">
   <data key="d4">supports</data>
   <data key="d5">IDAIS scientists' statements only: voluntary commitments exist but safety investment lags, so collective-action problems need globally agreed red lines (Shanghai); cyber thresholds should be 'codified through a legal compact rather than voluntary commitments alone' (London). TC260 pairs government oversight with industry self-regulation without ranking them.</data>
-  <data key="d6">D_IDAIS_SHANGHAI;D_IDAIS_LONDON</data>
+  <data key="d6">D_IDAIS_LONDON;D_IDAIS_SHANGHAI</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C12" target="K32">
@@ -2118,13 +2358,13 @@
 <edge source="C12" target="K33">
   <data key="d4">supports</data>
   <data key="d5">State documents set adoption targets (70% by 2027, 90% by 2030) and no AGI target; Concordia: Chinese policy 'continues to prioritize the diffusion of AI technologies across sectors'</data>
-  <data key="d6">D_CN_AIPLUS;D_CONCORDIA_SOAIS26</data>
+  <data key="d6">D_CONCORDIA_SOAIS26</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C12" target="K35">
   <data key="d4">qualifies</data>
   <data key="d5">IDAIS scientists only (Beijing 2024, Shanghai 2025): call for globally agreed, verifiable behavioural red lines with multilateral institutions and 'enforcement mechanisms', but expect AI to surpass human capabilities under control and do not call for prohibiting superintelligence as such</data>
-  <data key="d6">D_IDAIS_SHANGHAI;D_IDAIS_BEIJING</data>
+  <data key="d6">D_IDAIS_BEIJING;D_IDAIS_SHANGHAI</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C12" target="K36">
@@ -2136,49 +2376,67 @@
 <edge source="C12" target="K40">
   <data key="d4">supports</data>
   <data key="d5">Concordia reports China's draft Cybercrime Law would oblige AI providers to report malicious-code incidents to authorities, and 11 cloud firms committed to report agent security incidents to authorities (p. 75); IDAIS wants developers required to monitor for and report severe incidents. Narrow scope; no deadline given.</data>
-  <data key="d6">D_CONCORDIA_SOAIS26;D_IDAIS_SHANGHAI;D_SHLAB_FRMF2</data>
+  <data key="d6">D_CONCORDIA_SOAIS26</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C12" target="K41">
   <data key="d4">qualifies</data>
   <data key="d5">Shanghai AI Lab: compute milestones (4x, 10x effective-compute scale-ups) are one of three trigger types for full risk assessment, alongside capability-metric thresholds and fixed time intervals; IDAIS-Beijing (2024; signed by Yao, Zhang Ya-Qin, Xue Lan, Zeng Yi and BAAI's Huang Tiejun and Wang Zhongyuan): register models and training runs 'above certain compute or capability thresholds'</data>
-  <data key="d6">D_SHLAB_FRMF2;D_IDAIS_BEIJING</data>
+  <data key="d6">D_IDAIS_BEIJING;D_SHLAB_FRMF2</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C12" target="K42">
   <data key="d4">supports</data>
   <data key="d5">State position; WAICO agreement signed July 2026 with HQ in Shanghai; TC260: 'support the United Nations in playing its role as the main channel'</data>
-  <data key="d6">D_WAIC26_CHAIR;D_CN_GAIGAP;D_CN_AIPLUS;D_TC260_ASGF2</data>
+  <data key="d6">D_CN_AIPLUS;D_CN_GAIGAP;D_TC260_ASGF2;D_WAIC26_CHAIR</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C12" target="K44">
   <data key="d4">supports</data>
   <data key="d5">TC260 framework: disorderly computing build-out and duplicated models accelerate the consumption of 'energy and resources such as electricity, land, and water', a challenge to green, low-carbon development (p. 56); Global AI Governance Action Plan calls for AI energy and water efficiency standards. Framed as efficiency and siting.</data>
-  <data key="d6">D_TC260_ASGF2;D_CN_GAIGAP</data>
+  <data key="d6">D_TC260_ASGF2</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C12" target="K45">
   <data key="d4">qualifies</data>
   <data key="d5">WAIC 2026 calls for 'urgent actions' on uneven resources and unfair power so the Global South can benefit; the Action Plan pledges to help the Global South 'truly' access AI; TC260 lists a 'widening intelligence divide'. The same camp lists AI self-awareness and loss of human control as risks (TC260 §3.3.2(f), IDAIS-Shanghai), so it holds both concerns rather than ranking exclusion first</data>
-  <data key="d6">D_WAIC26_CHAIR;D_CN_GAIGAP;D_TC260_ASGF2</data>
+  <data key="d6">D_WAIC26_CHAIR</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C12" target="K49">
   <data key="d4">supports</data>
   <data key="d5">Shanghai AI Lab/Concordia framework: models with high evaluation awareness 'may sandbag or fake alignment during testing' and need anti-deception countermeasures (p. 39); IDAIS-Shanghai: current systems 'pretend to be aligned with human values to pass tests'.</data>
-  <data key="d6">D_SHLAB_FRMF2;D_IDAIS_SHANGHAI</data>
+  <data key="d6">D_IDAIS_SHANGHAI;D_SHLAB_FRMF2</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C12" target="K05">
+  <data key="d4">supports</data>
+  <data key="d5">Added by the independent check: D_CONCORDIA_SOAIS26 read as supports, D_SHLAB_FRMF2 read as supports.</data>
+  <data key="d6">D_CONCORDIA_SOAIS26;D_SHLAB_FRMF2</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C12" target="K17">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_SHLAB_FRMF2 read as qualifies.</data>
+  <data key="d6">D_SHLAB_FRMF2</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C12" target="K27">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_ALIBABA_APSARA26 read as qualifies, D_LIANG_36KR_2024 read as qualifies.</data>
+  <data key="d6">D_ALIBABA_APSARA26;D_LIANG_36KR_2024</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C13" target="K02">
-  <data key="d4">supports</data>
-  <data key="d5">Forethought: training runs can scale ~10,000x more before power limits, likely within a decade; Jones extrapolates recent progress a decade ahead without arguing that the inputs allow it; Korinek takes no position on the capability trend</data>
+  <data key="d4">qualifies</data>
+  <data key="d5">Forethought: training runs can scale ~10,000x more before power limits, likely within a decade; Jones extrapolates recent progress a decade ahead without arguing that the inputs allow it; Korinek takes no position on the capability trend. Stance changed from supports to qualifies by the independent check: every cited document that was read as taking a position was read as qualifies.</data>
   <data key="d6">D_PREP_IE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C13" target="K06">
   <data key="d4">qualifies</data>
   <data key="d5">Accepts that measured effects are small so far and may stay modest for a decade or two (weak links); denies that this tells us much about the long run: in Jones &amp; Tonetti's model growth paths are 'indistinguishable for the next 40 years'</data>
-  <data key="d6">D_JONES_AI_FUTURE;D_ANTH_ECON_SCEN</data>
+  <data key="d6">D_JONES_AI_FUTURE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C13" target="K07">
@@ -2188,9 +2446,9 @@
   <data key="d7">verified</data>
 </edge>
 <edge source="C13" target="K08">
-  <data key="d4">qualifies</data>
-  <data key="d5">Split: Korinek/Brynjolfsson/Agrawal see big advances 'within the next few years' and Korinek &amp; Suh model a 5-year AGI case; Jones says TAI is 'by no means guaranteed in the next several decades' and expects business-as-usual for a decade or two</data>
-  <data key="d6">D_TAI_AGENDA;D_KORINEK_SUH;D_JONES_AI_FUTURE</data>
+  <data key="d4">supports</data>
+  <data key="d5">Split: Korinek/Brynjolfsson/Agrawal see big advances 'within the next few years' and Korinek &amp; Suh model a 5-year AGI case; Jones says TAI is 'by no means guaranteed in the next several decades' and expects business-as-usual for a decade or two. Was recorded as a split camp. The independent check read every cited document that takes a position as supports, so the row is no longer marked split.</data>
+  <data key="d6">D_JONES_AI_FUTURE;D_KORINEK_SUH;D_TAI_AGENDA</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C13" target="K12">
@@ -2206,8 +2464,8 @@
   <data key="d7">verified</data>
 </edge>
 <edge source="C13" target="K30">
-  <data key="d4">supports</data>
-  <data key="d5">Davidson, Halperin, Houlden &amp; Korinek only: open their paper by stating that labs already use AI to accelerate AI research; GATE explicitly does not model AI automation of research, and Jones (2026) speaks of software-engineer productivity generally.</data>
+  <data key="d4">qualifies</data>
+  <data key="d5">Davidson, Halperin, Houlden &amp; Korinek only: open their paper by stating that labs already use AI to accelerate AI research; GATE explicitly does not model AI automation of research, and Jones (2026) speaks of software-engineer productivity generally. Stance changed from supports to qualifies by the independent check: every cited document that was read as taking a position was read as qualifies.</data>
   <data key="d6">D_AUTOMATING_RESEARCH</data>
   <data key="d7">verified</data>
 </edge>
@@ -2232,19 +2490,49 @@
 <edge source="C13" target="K46">
   <data key="d4">supports</data>
   <data key="d5">Erdil &amp; Besiroglu: odds 'about even' this century; Korinek &amp; Suh: 18%/yr steady state; Anthropic extreme scenario 15%/yr by 2030. Internal brake: Jones &amp; Tonetti (D_JONES_TONETTI) get only 4.8% by 2075 on historical calibration, 16% by 2040 under 'Moore's Law everywhere'</data>
-  <data key="d6">D_EXPLOSIVE_REVIEW;D_KORINEK_SUH;D_TRAMMELL_KORINEK;D_ANTH_ECON_SCEN;D_DAVIDSON_EXPLOSIVE</data>
+  <data key="d6">D_ANTH_ECON_SCEN;D_EXPLOSIVE_REVIEW;D_KORINEK_SUH</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C13" target="K47">
   <data key="d4">supports</data>
   <data key="d5">Korinek &amp; Suh: wages collapse at full automation; Anthropic extreme scenario: labour share 60%-&gt;45% by 2030, though the average wage ends above the no-AI path and only cognitive wages fall; Mechanize expects wages below subsistence; Trammell &amp; Korinek: wages 'may rise or fall'</data>
-  <data key="d6">D_KORINEK_SUH;D_ANTH_ECON_SCEN;D_MECH_LIFE_AFTER_WORK;D_TRAMMELL_KORINEK</data>
+  <data key="d6">D_KORINEK_SUH;D_MECH_LIFE_AFTER_WORK;D_TRAMMELL_KORINEK</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C13" target="K49">
   <data key="d4">qualifies</data>
   <data key="d5">Split: Mechanize says the hypothesis that AIs are 'merely pretending to be nice' while hiding motives is implausible without specific evidence; Forethought (MacAskill &amp; Moorhouse) says human evaluators' assurances 'rapidly break down' once AI surpasses human ability to notice bad behaviour, and smarter misaligned AIs could 'fake alignment during training and even beyond' (p. 30).</data>
   <data key="d6">D_MECH_DOOM;D_PREP_IE</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C13" target="K01">
+  <data key="d4">supports</data>
+  <data key="d5">Added by the independent check: D_JONES_AI_FUTURE read as supports, D_PREP_IE read as supports, D_TRAMMELL_KORINEK read as supports.</data>
+  <data key="d6">D_JONES_AI_FUTURE;D_PREP_IE;D_TRAMMELL_KORINEK</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C13" target="K05">
+  <data key="d4">supports</data>
+  <data key="d5">Added by the independent check: D_JONES_AI_FUTURE read as supports.</data>
+  <data key="d6">D_JONES_AI_FUTURE</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C13" target="K11">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_PREP_IE read as qualifies.</data>
+  <data key="d6">D_PREP_IE</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C13" target="K31">
+  <data key="d4">supports</data>
+  <data key="d5">Added by the independent check: D_PREP_IE read as supports.</data>
+  <data key="d6">D_PREP_IE</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C13" target="K44">
+  <data key="d4">supports</data>
+  <data key="d5">Added by the independent check: D_TAI_AGENDA read as supports.</data>
+  <data key="d6">D_TAI_AGENDA</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C14" target="K02">
@@ -2256,7 +2544,7 @@
 <edge source="C14" target="K09">
   <data key="d4">qualifies</data>
   <data key="d5">Language agents and reasoning models show planning and apparent reflection; reliability still lags. Treated as a route to robust agency</data>
-  <data key="d6">D_AI_WELFARE;D_STUDYING_WELFARE</data>
+  <data key="d6">D_AI_WELFARE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C14" target="K10">
@@ -2292,7 +2580,19 @@
 <edge source="C14" target="K39">
   <data key="d4">qualifies</data>
   <data key="d5">Accepts over-attribution as real and growing (Birch: millions will misattribute; Butlin et al.: already happening) but rejects blanket denials; Long, Sebo et al. want model outputs to treat AI welfare as an open question, the opposite of Suleyman's prescription; Rethink Priorities (DCM, 2026) adds the camp's two-sided view: under-attribution risks moral harm, over-attribution risks 'unwarranted consideration'; the AI-using public, judging by intelligence and person-like behaviour, will see LLMs as 'very good candidates'</data>
-  <data key="d6">D_BIRCH_CENTRIST;D_BUTLIN_INDICATORS;D_AI_WELFARE;D_RP_DCM</data>
+  <data key="d6">D_AI_WELFARE;D_BIRCH_CENTRIST;D_BUTLIN_INDICATORS;D_RP_DCM</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C14" target="K20">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_STUDYING_WELFARE read as qualifies.</data>
+  <data key="d6">D_STUDYING_WELFARE</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C14" target="K30">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_AI_WELFARE read as qualifies.</data>
+  <data key="d6">D_AI_WELFARE</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C15" target="K09">
@@ -2310,7 +2610,7 @@
 <edge source="C15" target="K13">
   <data key="d4">supports</data>
   <data key="d5">AFL-CIO: livelihood, surveillance and civil-rights harms framed as present and urgent; the creators' statement on AI training names livelihoods only; the group does not engage the catastrophic-risk debate</data>
-  <data key="d6">D_AFLCIO_AI_PRINCIPLES;D_AI_TRAINING_STATEMENT</data>
+  <data key="d6">D_AFLCIO_AI_PRINCIPLES</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C15" target="K14">
@@ -2328,7 +2628,7 @@
 <edge source="C15" target="K25">
   <data key="d4">supports</data>
   <data key="d5">Unlicensed training must not be permitted (50,544 signatories); publishers, authors, guilds and the AFL-CIO agree. Internal variation: many members (News Corp-style licensors, Getty, NYT with Amazon) license while they litigate; the record labels' suit managed by the RIAA (June 2024): Suno 'cannot avoid liability' for infringement 'by claiming fair use'; GEMA (July 2026): the Munich court confirmed that AI providers need licences 'even under U.S. copyright law'</data>
-  <data key="d6">D_AI_TRAINING_STATEMENT;D_NMA_AI_WHITEPAPER;D_NYT_COMPLAINT;D_AG_OPENAI_MSJ;D_NEWS_OPENAI_MSJ;D_WGA_AI;D_AFLCIO_AI_PRINCIPLES;D_RIAA_SUNO_COMPLAINT;D_GEMA_SUNO_PR</data>
+  <data key="d6">D_AFLCIO_AI_PRINCIPLES;D_AG_OPENAI_MSJ;D_AI_TRAINING_STATEMENT;D_GEMA_SUNO_PR;D_NEWS_OPENAI_MSJ;D_NMA_AI_WHITEPAPER;D_NYT_COMPLAINT;D_RIAA_SUNO_COMPLAINT;D_WGA_AI</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C15" target="K26">
@@ -2346,61 +2646,61 @@
 <edge source="C16" target="K12">
   <data key="d4">qualifies</data>
   <data key="d5">Acknowledged, not primary: AU wants a seat in debates on 'existential risks'; India lists 'Loss of control over AI systems' as a risk class; UNDP declines to forecast</data>
-  <data key="d6">D_AU_AI_STRATEGY;D_INDIA_AI_GUIDELINES;D_UNDP_HDR2025</data>
+  <data key="d6">D_AU_AI_STRATEGY;D_UNDP_HDR2025</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C16" target="K13">
   <data key="d4">qualifies</data>
   <data key="d5">Concentration and exclusion are central, but framed as access and participation; India's guidelines put 'Innovation over Restraint'; the AU strategy lists present harms (environment, bias, surveillance, disinformation) as the main risks</data>
-  <data key="d6">D_UNDP_HDR2025;D_AU_AI_STRATEGY;D_INDIA_AI_GUIDELINES</data>
+  <data key="d6">D_INDIA_AI_GUIDELINES;D_UNDP_HDR2025</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C16" target="K14">
   <data key="d4">qualifies</data>
   <data key="d5">Security through industry-led voluntary measures and institute-supported testing; India: 'a separate law to regulate AI is not needed'</data>
-  <data key="d6">D_NEWDELHI_DECL;D_INDIA_AI_GUIDELINES</data>
+  <data key="d6">D_INDIA_AI_GUIDELINES</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C16" target="K15">
-  <data key="d4">supports</data>
-  <data key="d5">Open-source and accessible AI as the route to diffusion ('where appropriate'); 92 endorsers incl. US and China</data>
+  <data key="d4">qualifies</data>
+  <data key="d5">Open-source and accessible AI as the route to diffusion ('where appropriate'); 92 endorsers incl. US and China. Stance changed from supports to qualifies by the independent check: every cited document that was read as taking a position was read as qualifies.</data>
   <data key="d6">D_NEWDELHI_DECL</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C16" target="K29">
-  <data key="d4">supports</data>
-  <data key="d5">Outcomes depend on societal choices and complementarity rather than on what models can do</data>
+  <data key="d4">qualifies</data>
+  <data key="d5">Outcomes depend on societal choices and complementarity rather than on what models can do. Stance changed from supports to qualifies by the independent check: every cited document that was read as taking a position was read as qualifies.</data>
   <data key="d6">D_UNDP_HDR2025</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C16" target="K40">
   <data key="d4">qualifies</data>
   <data key="d5">India: wants a national AI-incidents database fed through CERT-In and sector regulators, but reporting should be encouraged and confidential, 'without the threat of penalties', not mandated; the African Union wants public registers that list AI systems in use and 'any incidents that occur from their use', a disclosure duty on deployers with no deadline for developers</data>
-  <data key="d6">D_INDIA_AI_GUIDELINES;D_AU_AI_STRATEGY</data>
+  <data key="d6">D_AU_AI_STRATEGY</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C16" target="K42">
   <data key="d4">supports</data>
   <data key="d5">AU: global AI forums are 'hosted mainly by developed countries'; calls for 'more cohesive, inclusive, balanced, equitable and accessible global governance' (pdf pp. 61-62), though it lists the UN as one forum among many and also uses its G20 seat. UNDP HDR stresses 'the importance of the UN Global Digital Compact' (pdf p. 166). Research ICT Africa (2025): the UN Global Dialogue 'should serve as an overarching forum of universal character'</data>
-  <data key="d6">D_AU_AI_STRATEGY;D_UNDP_HDR2025;D_RIA_UN_SUBMISSION</data>
+  <data key="d6">D_RIA_UN_SUBMISSION</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C16" target="K43">
   <data key="d4">supports</data>
   <data key="d5">UNDP counts 'exploitative labour practices in data labelling' among the downsides of automation-first AI; Karya offers the fair-pay model ('dignified, paid work'); GCG (GIRAI 2026): Global South data work is 'low-status, poorly paid, damaging to physical and mental health, and insecure', and only 13% of Global South countries have AI labour protections; RIA (Chetty, 2026): 'exploitative content moderation labour' is outsourced to the Global South</data>
-  <data key="d6">D_KARYA_IMPACT;D_UNDP_HDR2025;D_GCG_GSRAI_2026;D_RIA_AI_FUTURES</data>
+  <data key="d6">D_GCG_GSRAI_2026;D_RIA_AI_FUTURES</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C16" target="K44">
   <data key="d4">supports</data>
   <data key="d5">African Union: energy-hungry AI adds to CO2 emissions and data-centre cooling threatens water-scarce regions (p. 28); UNDP: data centres have 'voracious appetites for energy and water' and AI 'seems to have reversed or stalled some companies' pledges' (pp. 73, 161); Global Center on AI Governance (2026): data-centre electricity use 'could more than double by 2030, with AI the principal driver'; Kenya's AI strategy (2025) notes the energy demand of large models and data centres</data>
-  <data key="d6">D_AU_AI_STRATEGY;D_UNDP_HDR2025;D_GCG_GSRAI_2026;D_KENYA_AI_STRATEGY</data>
+  <data key="d6">D_AU_AI_STRATEGY;D_GCG_GSRAI_2026;D_UNDP_HDR2025</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C16" target="K45">
   <data key="d4">supports</data>
   <data key="d5">Defining claim of the camp. African Union: 'The absence of powerful computers to train large-scale models is one of the main barriers to Africa'; India, UNDP, Masakhane and Karya make the same case for language, data and skills; Research ICT Africa (2026): governance frameworks developed elsewhere 'may not adequately address structural questions of development, access, and power'</data>
-  <data key="d6">D_AU_AI_STRATEGY;D_INDIA_AI_GUIDELINES;D_UNDP_HDR2025;D_MASAKHANE_MT;D_KARYA_IMPACT;D_RIA_AI_FUTURES;D_MASAKHANE_STRATEGY</data>
+  <data key="d6">D_RIA_AI_FUTURES</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C16" target="K48">
@@ -2409,22 +2709,64 @@
   <data key="d6">D_RIA_DEEPSEEK_CAPEX</data>
   <data key="d7">verified</data>
 </edge>
+<edge source="C16" target="K05">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_MASAKHANE_MT read as qualifies.</data>
+  <data key="d6">D_MASAKHANE_MT</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C16" target="K18">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_RIA_DEEPSEEK_CAPEX read as disputes.</data>
+  <data key="d6">D_RIA_DEEPSEEK_CAPEX</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C16" target="K19">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_GCG_GSRAI_2026 read as qualifies.</data>
+  <data key="d6">D_GCG_GSRAI_2026</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C16" target="K25">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_INDIA_AI_GUIDELINES read as qualifies.</data>
+  <data key="d6">D_INDIA_AI_GUIDELINES</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C16" target="K26">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_UNDP_HDR2025 read as qualifies.</data>
+  <data key="d6">D_UNDP_HDR2025</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C16" target="K32">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_KENYA_AI_STRATEGY read as qualifies, D_RIA_DEEPSEEK_CAPEX read as disputes.</data>
+  <data key="d6">D_KENYA_AI_STRATEGY;D_RIA_DEEPSEEK_CAPEX</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C16" target="K37">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_UNDP_HDR2025 read as disputes.</data>
+  <data key="d6">D_UNDP_HDR2025</data>
+  <data key="d7">verified</data>
+</edge>
 <edge source="C17" target="K07">
-  <data key="d4">supports</data>
-  <data key="d5">States present job cuts and reduced hiring (CHT) and job elimination (Antiqua et Nova para. 68); silent on economy-wide totals</data>
-  <data key="d6">D_CHT_ROADMAP;D_ANTIQUA_ET_NOVA</data>
+  <data key="d4">qualifies</data>
+  <data key="d5">States present job cuts and reduced hiring (CHT) and job elimination (Antiqua et Nova para. 68); silent on economy-wide totals. Stance changed from supports to qualifies by the independent check: every cited document that was read as taking a position was read as qualifies.</data>
+  <data key="d6">D_CHT_ROADMAP;D_USCCB_LABOR_DAY_2026</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C17" target="K12">
   <data key="d4">qualifies</data>
   <data key="d5">Existential risk 'demands serious attention' (para. 101) but misuse is the more pressing concern; CHT names frontier models 'that could potentially evade human control'</data>
-  <data key="d6">D_ANTIQUA_ET_NOVA;D_CHT_ROADMAP</data>
+  <data key="d6">D_ANTIQUA_ET_NOVA</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C17" target="K13">
   <data key="d4">supports</data>
   <data key="d5">Power concentration, labor, data workers, energy and water are central; also lethal autonomy and misuse</data>
-  <data key="d6">D_MAGNIFICA_HUMANITAS;D_ANTIQUA_ET_NOVA;D_CHT_ROADMAP</data>
+  <data key="d6">D_MAGNIFICA_HUMANITAS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C17" target="K14">
@@ -2436,19 +2778,19 @@
 <edge source="C17" target="K23">
   <data key="d4">disputes</data>
   <data key="d5">Logos &amp; Sofia faith coalition incl. NAE (June 2025): a federal framework must 'strengthen—not supplant' the states; CHT (Dec 2025) opposes the preemption order</data>
-  <data key="d6">D_LOGOS_SOFIA_LETTER;D_CHT_EO_PREEMPT</data>
+  <data key="d6">D_CHT_EO_PREEMPT;D_LOGOS_SOFIA_LETTER</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C17" target="K26">
   <data key="d4">qualifies</data>
   <data key="d5">USCCB (Labor Day 2025): workers, 'especially through labor unions and worker centers', should be included in the business and policy decisions on AI at work; Leo XIV (Magnifica Humanitas, paras. 155-156): every introduction of AI should come with 'verifiable measures' to protect workers' employment and participation. Neither names a right to bargain</data>
-  <data key="d6">D_USCCB_LABOR_DAY_2025;D_MAGNIFICA_HUMANITAS</data>
+  <data key="d6">D_MAGNIFICA_HUMANITAS;D_USCCB_LABOR_DAY_2025</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C17" target="K31">
   <data key="d4">supports</data>
   <data key="d5">CHT: voluntary, unstandardised self-testing must give way to mandatory pre-deployment testing and independent audits; Magnifica Humanitas: 'robust legal frameworks, independent oversight' are required.</data>
-  <data key="d6">D_CHT_ROADMAP;D_MAGNIFICA_HUMANITAS</data>
+  <data key="d6">D_CHT_ROADMAP</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C17" target="K35">
@@ -2460,43 +2802,73 @@
 <edge source="C17" target="K37">
   <data key="d4">disputes</data>
   <data key="d5">Magnifica Humanitas §99: so-called AIs do not undergo experiences or feel joy or pain and have no moral conscience; Antiqua et Nova §39: only the human is truly a moral agent, AI is 'a tool, not a person' (§59). Denial in principle, not a near-term forecast</data>
-  <data key="d6">D_MAGNIFICA_HUMANITAS;D_ANTIQUA_ET_NOVA</data>
+  <data key="d6">D_ANTIQUA_ET_NOVA;D_MAGNIFICA_HUMANITAS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C17" target="K39">
   <data key="d4">supports</data>
   <data key="d5">Magnifica Humanitas §100: simulated empathy creates 'the illusion of a relationship with a real personal subject'; Antiqua et Nova §59-62: practitioners' anthropomorphic language blurs human and machine, 'no AI application can genuinely experience empathy', misrepresenting AI as a person 'should always be avoided'; CHT: 'Don't humanize AI', no anthropomorphic design (p. 16)</data>
-  <data key="d6">D_MAGNIFICA_HUMANITAS;D_ANTIQUA_ET_NOVA;D_CHT_ROADMAP</data>
+  <data key="d6">D_ANTIQUA_ET_NOVA;D_CHT_ROADMAP</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C17" target="K42">
   <data key="d4">supports</data>
   <data key="d5">Magnifica Humanitas (Leo XIV) calls the UN 'essential' though in need of 'profound reforms' (para 226), wants diplomacy 'negotiating shared regulations on the use of digital technologies' (para 225) and a shared international framework to curb the AI arms race (para 200), and laments 'disorderly and conflict-ridden multipolarism' (para 201). CHT: the UN 'continues to be out in front on cutting-edge AI issues'. The UN passage is about multilateralism generally, in the AI encyclical's chapter on war and AI</data>
-  <data key="d6">D_MAGNIFICA_HUMANITAS;D_CHT_ROADMAP;D_ROME_CALL</data>
+  <data key="d6">D_MAGNIFICA_HUMANITAS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C17" target="K43">
-  <data key="d4">supports</data>
-  <data key="d5">Encyclical names data labelling and content moderation explicitly</data>
+  <data key="d4">qualifies</data>
+  <data key="d5">Encyclical names data labelling and content moderation explicitly. Stance changed from supports to qualifies by the independent check: every cited document that was read as taking a position was read as qualifies.</data>
   <data key="d6">D_MAGNIFICA_HUMANITAS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C17" target="K44">
   <data key="d4">supports</data>
   <data key="d5">Vatican: current AI models 'consume vast amounts of energy and water' (Antiqua et Nova, 96) and 'require enormous amounts of energy and water' (Magnifica Humanitas); both name carbon dioxide emissions; Center for Humane Technology: 'data centers that threaten water supplies and ramp up home energy prices' (p. 29).</data>
-  <data key="d6">D_ANTIQUA_ET_NOVA;D_MAGNIFICA_HUMANITAS;D_CHT_ROADMAP</data>
+  <data key="d6">D_ANTIQUA_ET_NOVA;D_MAGNIFICA_HUMANITAS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C17" target="K45">
   <data key="d4">qualifies</data>
   <data key="d5">Accepts exclusion and concentration (Magnifica Humanitas: it 'widens the gap between the included and the excluded') but does not rank them above frontier risk: Antiqua et Nova says the existential-risk concern 'demands serious attention'</data>
-  <data key="d6">D_MAGNIFICA_HUMANITAS;D_ANTIQUA_ET_NOVA</data>
+  <data key="d6">D_ANTIQUA_ET_NOVA;D_MAGNIFICA_HUMANITAS</data>
   <data key="d7">verified</data>
 </edge>
 <edge source="C17" target="K47">
   <data key="d4">supports</data>
   <data key="d5">Antiqua et Nova (para 68): replacing workers risks 'impoverishment of many' and labour 'may lose its value in the economic realm'; Magnifica Humanitas (para 151) sees 'declining wages for a large portion of the workforce'; CHT says AI is 'accelerating the devaluation of human labor'</data>
-  <data key="d6">D_ANTIQUA_ET_NOVA;D_MAGNIFICA_HUMANITAS;D_CHT_ROADMAP</data>
+  <data key="d6">D_ANTIQUA_ET_NOVA</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C17" target="K10">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_ANTIQUA_ET_NOVA read as disputes, D_MAGNIFICA_HUMANITAS read as disputes, D_USCCB_LABOR_DAY_2026 read as disputes.</data>
+  <data key="d6">D_ANTIQUA_ET_NOVA;D_MAGNIFICA_HUMANITAS;D_USCCB_LABOR_DAY_2026</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C17" target="K15">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_CHT_ROADMAP read as qualifies.</data>
+  <data key="d6">D_CHT_ROADMAP</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C17" target="K22">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_CHT_ROADMAP read as disputes.</data>
+  <data key="d6">D_CHT_ROADMAP</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C17" target="K24">
+  <data key="d4">disputes</data>
+  <data key="d5">Added by the independent check: D_CHT_ROADMAP read as disputes.</data>
+  <data key="d6">D_CHT_ROADMAP</data>
+  <data key="d7">verified</data>
+</edge>
+<edge source="C17" target="K25">
+  <data key="d4">qualifies</data>
+  <data key="d5">Added by the independent check: D_CHT_ROADMAP read as qualifies.</data>
+  <data key="d6">D_CHT_ROADMAP</data>
   <data key="d7">verified</data>
 </edge>
 </graph></graphml>

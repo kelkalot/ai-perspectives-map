@@ -1,0 +1,42 @@
+{
+  "_readme": [
+    "Two jurors from different model families, neither from Anthropic. Keys are read from the environment variables named in api_key_env; never put a key in this file.",
+    "With two jurors, the jury reading is the label both give. Where they differ the pair is no_majority; where one of them did not read the document it is incomplete.",
+    "price_in and price_out are per 1M tokens as listed when the check ran: gpt-6.2-sol standard 2 / 10; gemini-4-carbon on the Flex tier 2 / 10 (its standard tier is 4 / 20).",
+    "The Gemini juror asks for service_tier flex, which is half price and slower. If the provider answers on another tier the script prints a warning, because the cost it shows would then be too low.",
+    "temperature is null because GPT-6.2 rejects sampling parameters; it is left out for Gemini too so both run at their defaults.",
+    "reasoning_effort 'low' keeps billed reasoning tokens down. json_mode is off: the prompt asks for JSON only and the parser accepts fenced output.",
+    "max_chars 300000 is roughly 70,000 tokens per call, well inside both context windows, and both jurors read identical chunks."
+  ],
+  "jurors": [
+    {
+      "name": "gpt",
+      "base_url": "https://api.openai.com/v1",
+      "model": "gpt-6.2-sol",
+      "api_key_env": "OPENAI_API_KEY",
+      "max_chars": 300000,
+      "json_mode": false,
+      "temperature": null,
+      "extra_body": {
+        "reasoning_effort": "low"
+      },
+      "price_in": 2.0,
+      "price_out": 10.0
+    },
+    {
+      "name": "gemini",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "model": "gemini-4-carbon",
+      "api_key_env": "GEMINI_API_KEY",
+      "max_chars": 300000,
+      "json_mode": false,
+      "temperature": null,
+      "extra_body": {
+        "reasoning_effort": "low",
+        "service_tier": "flex"
+      },
+      "price_in": 2.0,
+      "price_out": 10.0
+    }
+  ]
+}

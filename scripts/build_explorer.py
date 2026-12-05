@@ -9,6 +9,8 @@ What the page shows:
             and scope marks as agreement_matrix.png; rows can be filtered by topic, status and text
   a cell    the note, the quote and its source, every document cited for the position with the verdict of
             its check, and the other documents that were read against the same claim for that camp
+  the independent check   in each cell, which readers (Claude, the outside models) read a cited document as the
+            cell's stance; cells the check changed or added are marked, and a changed cell shows what it was before
   a claim   its status and every camp's position on it
   a camp    its core claim, its organizations and its positions
   a document  its citation, its key findings with their quotes, and the positions that cite it
@@ -26,7 +28,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data"); OUT = os.path.join(ROOT, "graph")
 REPO_URL = "https://github.com/kelkalot/ai-perspectives-map"
 CONTACT = "michael@simula.no"       # for corrections and removal requests, as in the README
-SCOPE_GLOSS = {"camp": "documents from several members state it",
+SCOPE_GLOSS = {"camp": "documents from several members state it, or a statement many of them signed",
                "single": "all evidence comes from one organization or author team",
                "split": "members of the camp disagree; the note says who says what",
                "dissent": "the camp's main line, with a named member who dissents"}
@@ -53,12 +55,46 @@ def load(name):
         return list(csv.DictReader(f))
 
 
+def load_opt(name):
+    """a table that exists only once the independent check has been applied"""
+    return load(name) if os.path.exists(os.path.join(DATA, name)) else []
+
+
+CHECK_GLOSS = {
+    "three_readers": "Claude and both outside models read a cited document as this stance",
+    "outside_agree": "both outside models read a cited document as this stance; Claude read it differently or had no reading of it",
+    "two_of_three": "Claude and one outside model read a cited document as this stance; the other outside model did not",
+    "split_confirmed": "the readers find two different positions in the camp's documents, as the row says",
+    "unresolved": "the readers disagree and no rule settles it, or the quote they chose was not found; the row keeps the stance, scope and quote Claude coded",
+    "not_checked": "no outside model has read the documents of this row",
+}
+CHANGE_GLOSS = {
+    "relead": "the check replaced the lead quote",
+    "scope_changed": "the check recomputed the scope",
+    "stance_changed": "the check changed the stance",
+    "unsplit": "the check reduced a split row to one stance",
+    "added": "the check added this position",
+}
+
+
 def build():
     claims, positions, camps = load("claims.csv"), load("positions.csv"), load("camps.csv")
     papers, orgs, people, core = load("papers.csv"), load("orgs.csv"), load("people.csv"), load("core.csv")
     checks, findings = load("position_checks.csv"), load("key_findings.csv")
     camp_ids = [c["id"] for c in camps]
     pos = {(p["claim_id"], p["camp_id"]): p for p in positions}
+    ids = lambda v: [d for d in (v or "").split(";") if d]
+    before = {(p["claim_id"], p["camp_id"]): p for p in load_opt("history/positions_before_check.csv")}
+    jurors = []
+    if os.path.exists(os.path.join(ROOT, "jurors.json")):
+        with open(os.path.join(ROOT, "jurors.json"), encoding="utf-8") as f:
+            jurors = [{"name": j["name"], "model": j["model"]} for j in json.load(f)["jurors"]]
+
+    def was(p):           # what a row said before the check changed it
+        b = before.get((p["claim_id"], p["camp_id"]))
+        if not b or p.get("change", "none") in ("none", "added"):
+            return None
+        return {"s": b["stance"], "scope": b["scope"] or "camp", "q": b["quote"], "qd": b["quote_doc"], "docs": ids(b["evidence_doc_ids"])}
     org_name = {o["id"]: o["name"] for o in orgs}
 
     def rank(c):          # the order of agreement_matrix.png: settled claims first, then by how many camps answer
@@ -87,16 +123,23 @@ def build():
                  "n_docs_read": len(by_doc), "n_single": sum(p["scope"] == "single" for p in positions),
                  "n_people": len(people), "n_orgs": len(orgs)},
         "stance": {k: {"edge": v, "bg": tint(v, 0.26) if k != "qualifies" else "#ececec"} for k, v in STANCE_COLOR.items()},
-        "status_order": [s for s in STATUS_ORDER if any(c["status"] == s for c in claims)],
+        "status_order": [s for s in STATUS_ORDER if any(s in (c["status"], c.get("status_multi_source")) for c in claims)],
         "status_gloss": STATUS_GLOSS, "scope_mark": SCOPE_MARK, "scope_gloss": SCOPE_GLOSS, "verdict_gloss": VERDICT_GLOSS,
         "camps": [{"id": c["id"], "name": c["name"], "core": c["core_claim"], "origin": c["origin"], "sw": swatch(c["id"]),
                    "orgs": [{"n": o["name"], "t": o["type"]} for o in orgs if o["camp_id"] == c["id"]],
                    "n_people": sum(p["camp_id"] == c["id"] for p in people),
                    "n_docs": sum(p["camp_id"] == c["id"] for p in papers)} for c in camps],
-        "claims": [{"id": c["id"], "topic": c["topic"], "claim": c["claim"], "status": c["status"]} for c in sorted(claims, key=rank)],
+        "claims": [{"id": c["id"], "topic": c["topic"], "claim": c["claim"], "status": c["status"],
+                    "multi": c.get("status_multi_source") or c["status"]} for c in sorted(claims, key=rank)],
         "positions": [{"k": p["claim_id"], "c": p["camp_id"], "s": p["stance"], "scope": p["scope"] or "camp", "note": p["note"],
                        "q": p["quote"], "qd": p["quote_doc"], "loc": p["locator"], "conf": p["confidence"],
-                       "docs": [d for d in p["evidence_doc_ids"].split(";") if d]} for p in positions],
+                       "docs": ids(p["evidence_doc_ids"]), "chk": p.get("check") or "not_checked", "chg": p.get("change") or "none",
+                       "part": ids(p.get("partial_doc_ids")), "dis": ids(p.get("dissent_doc_ids")), "by": p.get("quote_chosen_by") or "claude",
+                       "q2": p.get("quote_2", ""), "qd2": p.get("quote_doc_2", ""), "by2": p.get("quote_2_chosen_by", ""), "was": was(p)}
+                      for p in positions],
+        "removed": [{"k": p["claim_id"], "c": p["camp_id"], "s": p["stance"], "scope": p["scope"] or "camp", "note": p["note"],
+                     "q": p["quote"], "qd": p["quote_doc"], "why": p["removed_because"]} for p in load_opt("history/positions_removed.csv")],
+        "jurors": jurors, "check_gloss": CHECK_GLOSS, "change_gloss": CHANGE_GLOSS,
         "checks": [{"d": x["doc_id"], "k": x["claim_id"], "c": x["camp_id"], "kind": x["kind"], "s": x["stance"], "v": x["verdict"],
                     "q": x["quote"], "loc": x["locator"], "com": x["comment"]} for x in checks],
         "docs": {p["id"]: {"t": p["title"], "y": p["year"], "a": p["authors"], "org": org_name.get(p["org_id"], ""), "camp": p["camp_id"],
@@ -158,6 +201,12 @@ td { padding: 2px 1px; border-bottom: 1px solid var(--line); height: 1px; }
 td .cell { display: flex; flex-direction: column; justify-content: center; box-sizing: border-box; width: 100%; min-width: 0; overflow: hidden; height: 100%; min-height: 38px; padding: 2px 1px 2px 3px;
            border: 0; border-left: 4px solid; border-radius: 3px; cursor: pointer; font-size: 10.5px; line-height: 1.15; text-align: left; color: var(--ink); }
 td .cell i { font-size: 9px; color: #444; }
+td .cell { position: relative; }
+td .cell .rd { font-size: 9px; color: #333; }
+td .cell .chg { position: absolute; top: 0; right: 2px; font-size: 10px; font-weight: 700; line-height: 1.1; }
+td .cell.split { background-image: repeating-linear-gradient(135deg, rgba(255,255,255,.75) 0 4px, transparent 4px 9px); }
+td .cell.unresolved { border-top: 1px dashed #555; border-right: 1px dashed #555; border-bottom: 1px dashed #555; }
+body.multi td .cell.single { opacity: .3; }
 td .cell:hover, td .cell:focus-visible { outline: 2px solid var(--ink); outline-offset: -1px; }
 td .cell.sel { outline: 3px solid var(--ink); outline-offset: -1px; }
 td.none > div { box-sizing: border-box; width: 100%; min-height: 38px; height: 100%; background: #fafafa; border: 1px solid #efefef; border-radius: 3px; }
@@ -189,7 +238,8 @@ body.compact .w { display: none; }
 body.compact .l { display: inline; }
 body.compact th.camp button b { display: flex; flex-direction: column; align-items: center; gap: 2px; }
 body.compact th.camp .sw { margin: 0; }
-body.compact td .cell { flex-direction: row; align-items: center; justify-content: center; min-height: 30px; padding: 2px 0; font-size: 12.5px; font-weight: 600; }
+body.compact td .cell { align-items: center; justify-content: center; min-height: 30px; padding: 2px 0; font-size: 12.5px; font-weight: 600; }
+body.compact td .cell .rd { font-size: 8px; font-weight: 400; line-height: 1; }
 body.compact td .cell .mk { font-size: 12.5px; font-weight: 400; margin-left: 1px; }
 body.compact td.none > div { min-height: 30px; }
 </style>
@@ -203,6 +253,7 @@ body.compact td.none > div { min-height: 30px; }
     <label>Status <select id="f-status"><option value="">any status</option></select></label>
     <label>Search <input id="f-q" type="search" placeholder="words in the claim"></label>
     <label>Group rows by <select id="f-group"><option value="status">status</option><option value="topic">topic</option></select></label>
+    <label>Status from <select id="f-multi"><option value="">all positions</option><option value="1">positions with more than one source</option></select></label>
     <span id="count" class="muted"></span>
     <span style="flex:1"></span>
     <button class="lnk" id="about">How to read this</button>
@@ -231,7 +282,15 @@ const BREAKS = ["Measure-ment", "eco-sys-tem", "tech-nol-ogy", "Econ-o-mists", "
 const SOFT = Object.fromEntries(BREAKS.map(b => [b.replaceAll("-", ""), b.replaceAll("-", "\u00ad")]));
 const soft = name => name.replace(/[A-Za-z]+/g, w => SOFT[w] || w);
 const checks = {}; for (const x of D.checks) (checks[x.k + "/" + x.c] = checks[x.k + "/" + x.c] || []).push(x);
-const state = { topic: "", status: "", q: "", group: "status", hide: true };   // "How to read this" opens the help
+const state = { topic: "", status: "", q: "", group: "status", multi: false, hide: true };   // "How to read this" opens the help
+// The independent check: who reads a cited document as the cell's stance. In words, and for the compact form in marks (C Claude, ● an outside model).
+const READERS = { three_readers: "3 readers", outside_agree: "2 outside", two_of_three: "Claude + 1", split_confirmed: "split seen", unresolved: "unresolved", not_checked: "" };
+const READERS_L = { three_readers: "C●●", outside_agree: "●●", two_of_three: "C●", split_confirmed: "÷●", unresolved: "?", not_checked: "" };
+const CHANGED = { stance_changed: "Δ", unsplit: "Δ", added: "+" };
+const CHECKED = D.positions.some(p => p.chk !== "not_checked");
+const st = c => state.multi ? c.multi : c.status;                    // the status in use: from all positions, or without one-source rows
+const ORDER = Object.fromEntries(D.status_order.map((s, i) => [s, i]));
+const juror = n => { const j = D.jurors.find(x => x.name === n); return n === "claude" || !n ? "Claude" : j ? `${j.model}, an outside model` : n; };
 const $ = id => document.getElementById(id);
 
 function h(tag, attrs, ...kids) {
@@ -262,7 +321,7 @@ function rich(text) {
   out.push((text || "").slice(last)); return out;
 }
 const richText = text => rich(text).map(x => typeof x === "string" ? x : x.textContent).join("");
-const tally = k => { const s = D.camps.map(c => pos[k + "/" + c.id]).filter(Boolean).map(p => p.s);
+const tally = k => { const s = D.camps.map(c => pos[k + "/" + c.id]).filter(p => p && !(state.multi && p.scope === "single")).map(p => p.s);
   return ["supports", "qualifies", "disputes"].map(w => [s.filter(x => x === w).length, w]).filter(x => x[0]).map(x => x[0] + " " + x[1]).join(", "); };
 const swatch = c => h("span", { class: "sw", style: `background:${c.sw.bg};border:${c.sw.fill === "solid" ? "1px solid " : c.sw.fill === "outlined" ? "3px solid " : "3px dotted "}${c.sw.hue}` });
 const stanceTag = s => h("span", { class: "stance", style: `border-color:${D.stance[s].edge};background:${D.stance[s].bg}` }, s);
@@ -271,9 +330,10 @@ const scopeText = p => p.scope === "camp" ? null : h("span", { class: "tag", tit
 /* ---------- the matrix ---------- */
 function rows() {
   const q = state.q.trim().toLowerCase();
-  let r = D.claims.filter(c => (!state.topic || c.topic === state.topic) && (!state.status || c.status === state.status)
+  let r = D.claims.filter(c => (!state.topic || c.topic === state.topic) && (!state.status || st(c) === state.status)
     && (!q || (c.id + " " + c.claim + " " + c.topic).toLowerCase().includes(q)));
   if (state.group === "topic") r = r.slice().sort((a, b) => a.topic.localeCompare(b.topic) || a.id.localeCompare(b.id));
+  else if (state.multi) r = r.slice().sort((a, b) => ORDER[a.multi] - ORDER[b.multi]);   // a stable sort: the built order holds within a status
   return r;
 }
 function drawMatrix() {
@@ -285,24 +345,30 @@ function drawMatrix() {
     h("button", { onclick: () => go(c.id), title: `${c.id} ${c.name}. ${c.core}`, "aria-label": `${c.id} ${c.name}` }, h("b", {}, swatch(c), c.id), h("span", { class: "w" }, soft(c.name)))));
   t.append(h("thead", {}, head));
   const body = h("tbody"); let prev = null; const list = rows();
+  const grp = c => state.group === "status" ? st(c) : c.topic;
+  document.body.classList.toggle("multi", state.multi);
   for (const c of list) {
-    const g = c[state.group];
+    const g = grp(c);
     if (g !== prev) {
-      const n = list.filter(x => x[state.group] === g).length;
+      const n = list.filter(x => grp(x) === g).length;
       body.append(h("tr", { class: "group" }, h("th", { colspan: D.camps.length + 1, scope: "colgroup" }, h("div", {},
         h("b", {}, g), state.group === "status" ? ": " + D.status_gloss[g] : "", ` (${n} claim${n === 1 ? "" : "s"})`))));
       prev = g;
     }
     const tr = h("tr", { "data-claim": c.id }, h("th", { class: "claim", scope: "row" }, h("button", { onclick: () => go(c.id) },
       h("span", { class: "id" }, c.id), c.claim,
-      h("span", { class: "meta" }, (state.group === "status" ? c.topic : c.status) + " · " + tally(c.id)))));
+      h("span", { class: "meta" }, (state.group === "status" ? c.topic : st(c)) + " · " + tally(c.id)))));
     for (const cp of D.camps) {
       const p = pos[c.id + "/" + cp.id];
       if (!p) { tr.append(h("td", { class: "none" }, h("div", { role: "img", "aria-label": cp.id + ": no stated position" }))); continue; }
-      const b = h("button", { class: "cell", "data-key": c.id + "/" + cp.id, style: `border-color:${D.stance[p.s].edge};background:${D.stance[p.s].bg}`,
-        "aria-label": `${c.id}, ${cp.id} ${cp.name}: ${p.s}${p.scope === "camp" ? "" : ", " + D.scope_mark[p.scope]}`,
+      const b = h("button", { class: "cell" + (p.scope === "split" ? " split" : "") + (p.scope === "single" ? " single" : "") + (p.chk === "unresolved" ? " unresolved" : ""),
+        "data-key": c.id + "/" + cp.id, style: `border-color:${D.stance[p.s].edge};background-color:${D.stance[p.s].bg}`,
+        "aria-label": `${c.id}, ${cp.id} ${cp.name}: ${p.s}${p.scope === "camp" ? "" : ", " + D.scope_mark[p.scope]}`
+          + (CHECKED ? ". Independent check: " + D.check_gloss[p.chk] + (D.change_gloss[p.chg] ? "; " + D.change_gloss[p.chg] : "") : ""),
         onclick: () => go(c.id + "/" + cp.id) }, h("span", { class: "w" }, p.s), p.scope === "camp" ? null : h("i", { class: "w" }, D.scope_mark[p.scope]),
-        h("span", { class: "l", "aria-hidden": "true" }, LETTER[p.s], p.scope === "camp" ? null : h("span", { class: "mk" }, SYMBOL[p.scope])));
+        h("span", { class: "l", "aria-hidden": "true" }, LETTER[p.s], p.scope === "camp" ? null : h("span", { class: "mk" }, SYMBOL[p.scope])),
+        READERS[p.chk] ? [h("span", { class: "w rd", "aria-hidden": "true" }, READERS[p.chk]), h("span", { class: "l rd", "aria-hidden": "true" }, READERS_L[p.chk])] : null,
+        CHANGED[p.chg] ? h("span", { class: "chg", "aria-hidden": "true" }, CHANGED[p.chg]) : null);
       b.addEventListener("mouseenter", () => tip(b, cp, p)); b.addEventListener("focus", () => tip(b, cp, p));
       b.addEventListener("mouseleave", untip); b.addEventListener("blur", untip);
       tr.append(h("td", {}, b));
@@ -324,7 +390,8 @@ function fit() {
 }
 function tip(el, cp, p) {
   const t = $("tip"); const full = richText(p.note); const note = full.length > 230 ? full.slice(0, 228) + "…" : full;
-  t.replaceChildren(h("b", {}, `${cp.id} ${cp.name}: ${p.s}` + (p.scope === "camp" ? "" : ` (${D.scope_mark[p.scope]})`)), note, h("span", {}, "  Click for the quote."));
+  const chk = !CHECKED ? "" : "  Check: " + D.check_gloss[p.chk] + (D.change_gloss[p.chg] ? "; " + D.change_gloss[p.chg] : "") + ".";
+  t.replaceChildren(h("b", {}, `${cp.id} ${cp.name}: ${p.s}` + (p.scope === "camp" ? "" : ` (${D.scope_mark[p.scope]})`)), note, h("span", {}, chk + "  Click for the quote."));
   t.hidden = false;
   const r = el.getBoundingClientRect(), w = t.offsetWidth, ht = t.offsetHeight;
   let x = r.left + r.width / 2 - w / 2, y = r.bottom + 6;
@@ -338,10 +405,18 @@ function docLine(id) {
   const d = D.docs[id]; if (!d) return id;
   return [link(d.t, id), ` (${d.y})`, d.org ? " · " + d.org : ""];
 }
-function quoteBlock(q, docId, loc) {
+function quoteBlock(q, docId, loc, by) {
   const d = D.docs[docId];
   return h("blockquote", {}, "“" + q + "”", h("footer", {}, d ? [link(d.t, docId), ` (${d.y})`] : docId, loc ? ", " + loc : "",
-    d && d.url ? [" · ", h("a", { href: d.url, target: "_blank", rel: "noopener noreferrer" }, "source")] : null));
+    d && d.url ? [" · ", h("a", { href: d.url, target: "_blank", rel: "noopener noreferrer" }, "source")] : null,
+    by && CHECKED ? " · quote chosen by " + juror(by) : null));
+}
+function docList(title, gloss, list, all, p) {
+  if (!list.length) return [];
+  return [h("h3", {}, `${title} (${list.length})`), gloss ? h("p", { class: "muted" }, gloss) : null,
+    list.map(d => { const mine = all.filter(x => x.d === d);
+      return h("div", { class: "item" }, h("div", {}, docLine(d), d === p.qd ? h("span", { class: "muted" }, "  · source of the quote above") : d === p.qd2 ? h("span", { class: "muted" }, "  · source of the second quote") : null),
+        mine.length ? mine.map(x => checkItem(x, false, d === p.qd ? p.q : null)) : (d === p.qd ? null : h("p", { class: "muted" }, D.docs[d] && !D.docs[d].archived ? "Not archived (a book or a page that could not be fetched), so no check." : "No separate check by Claude recorded."))); })];
 }
 function checkItem(x, withDoc, shown) {
   return h("div", { class: "item" }, withDoc ? h("div", {}, docLine(x.d)) : null,
@@ -354,17 +429,24 @@ function viewPosition(k, c) {
   out.push(h("h2", {}, link(cp.id + " " + cp.name, c)));
   out.push(h("p", {}, stanceTag(p.s), scopeText(p), p.scope === "camp" ? null : h("span", { class: "muted" }, D.scope_gloss[p.scope])));
   out.push(h("p", {}, h("b", {}, link(cl.id, k)), " ", cl.claim));
+  if (CHECKED) out.push(h("p", {}, h("span", { class: "tag" }, READERS[p.chk] || "not checked"),
+    D.change_gloss[p.chg] ? h("span", { class: "tag" }, (CHANGED[p.chg] ? CHANGED[p.chg] + " " : "") + p.chg.replaceAll("_", " ")) : null,
+    h("span", { class: "muted" }, "Independent check: " + D.check_gloss[p.chk] + (D.change_gloss[p.chg] ? "; " + D.change_gloss[p.chg] : "") + ".")));
   out.push(h("h3", {}, "The camp's position"), h("p", {}, rich(p.note)));
-  if (p.q) out.push(quoteBlock(p.q, p.qd, p.loc));
-  out.push(h("p", { class: "muted" }, p.conf === "verified" ? "The quote was found by a script in the archived text of its source. Whether it amounts to “" + p.s + "” is an AI agent's reading."
+  if (p.q) out.push(quoteBlock(p.q, p.qd, p.loc, p.by));
+  if (p.q2) out.push(quoteBlock(p.q2, p.qd2, "", p.by2));
+  out.push(h("p", { class: "muted" }, p.conf === "verified" ? "Each quote was found by a script in the archived text of its source. Whether it amounts to “" + p.s + "” is a reading by AI models, not by a person."
     : "This position has not been checked against the text of its source."));
-  const all = checks[k + "/" + c] || []; const cited = new Set(p.docs);
-  out.push(h("h3", {}, `Documents cited for this position (${p.docs.length})`));
-  for (const d of p.docs) {
-    const mine = all.filter(x => x.d === d);
-    out.push(h("div", { class: "item" }, h("div", {}, docLine(d), d === p.qd ? h("span", { class: "muted" }, "  · source of the quote above") : null),
-      mine.length ? mine.map(x => checkItem(x, false, d === p.qd ? p.q : null)) : (d === p.qd ? null : h("p", { class: "muted" }, D.docs[d] && !D.docs[d].archived ? "Not archived (a book or a page that could not be fetched), so no check." : "No separate check recorded."))));
+  if (p.was) {
+    const w = p.was;
+    out.push(h("h3", {}, "Before the independent check"),
+      h("p", {}, stanceTag(w.s), w.scope === "camp" ? null : h("span", { class: "tag" }, D.scope_mark[w.scope]), h("span", { class: "muted" }, "as Claude coded it, citing " + w.docs.length + (w.docs.length === 1 ? " document." : " documents."))),
+      w.q && (w.q !== p.q || w.qd !== p.qd) ? quoteBlock(w.q, w.qd, "", "claude") : null);
   }
+  const all = checks[k + "/" + c] || []; const cited = new Set([...p.docs, ...p.part, ...p.dis]);
+  out.push(docList("Documents cited for this position", "", p.docs, all, p));
+  out.push(docList("Documents that take another position short of the opposite", "They address the claim, but not with the row's stance, so they are kept apart from the evidence.", p.part, all, p));
+  out.push(docList("Documents read as the opposite stance", "", p.dis, all, p));
   const others = all.filter(x => !cited.has(x.d));
   if (others.length) {
     out.push(h("h3", {}, `Also read against this claim for ${c} (${others.length})`),
@@ -376,12 +458,19 @@ function viewPosition(k, c) {
 function viewClaim(k) {
   const cl = claim[k]; const out = [h("h2", {}, cl.id + "  " + cl.claim)];
   out.push(h("p", {}, h("span", { class: "tag" }, cl.topic), h("span", { class: "tag" }, cl.status), h("span", { class: "muted" }, D.status_gloss[cl.status])));
+  if (cl.multi !== cl.status) out.push(h("p", { class: "muted" }, "Counting only positions with more than one source, the status is ", h("span", { class: "tag" }, cl.multi), D.status_gloss[cl.multi] + "."));
   const ps = D.camps.map(c => pos[k + "/" + c.id]).filter(Boolean);
   out.push(h("p", { class: "muted" }, `${ps.length} of ${D.camps.length} camps have a stated position: ${tally(k)}. A camp that is not listed has no document that states one.`));
   for (const w of ["supports", "qualifies", "disputes"]) {
     const g = ps.filter(p => p.s === w); if (!g.length) continue;
     out.push(h("h3", {}, `${w} (${g.length})`));
     for (const p of g) out.push(h("div", { class: "item" }, h("div", {}, link(p.c + " " + camp[p.c].name, k + "/" + p.c), " ", scopeText(p)), h("p", {}, rich(p.note))));
+  }
+  const gone = D.removed.filter(p => p.k === k);
+  if (gone.length) {
+    out.push(h("h3", {}, `Removed by the independent check (${gone.length})`),
+      h("p", { class: "muted" }, "Positions the map had before the check. No cited document was read as taking a position on the claim, so the cell is now empty. The row is kept in data/history/positions_removed.csv."));
+    for (const p of gone) out.push(h("div", { class: "item" }, h("div", {}, link(p.c + " " + camp[p.c].name, p.c), " ", stanceTag(p.s)), h("p", {}, rich(p.note)), p.q ? quoteBlock(p.q, p.qd, "", "claude") : null));
   }
   return out;
 }
@@ -406,6 +495,10 @@ function viewDoc(id) {
   const cites = D.positions.filter(p => p.docs.includes(id));
   if (cites.length) out.push(h("h3", {}, `Positions that cite it (${cites.length})`),
     h("ul", {}, cites.map(p => h("li", {}, stanceTag(p.s), link(p.k + " · " + p.c, p.k + "/" + p.c), " ", claim[p.k].claim))));
+  const aside = D.positions.filter(p => p.part.includes(id) || p.dis.includes(id));
+  if (aside.length) out.push(h("h3", {}, `Positions it is kept apart from (${aside.length})`),
+    h("p", { class: "muted" }, "It addresses the claim, but not with the row's stance: in part, with another position, or with the opposite one."),
+    h("ul", {}, aside.map(p => h("li", {}, stanceTag(p.s), link(p.k + " · " + p.c, p.k + "/" + p.c), " ", claim[p.k].claim, h("span", { class: "muted" }, p.dis.includes(id) ? "  · read as the opposite" : "  · in part or another position")))));
   if (d.f.length) { out.push(h("h3", {}, `Key findings (${d.f.length})`));
     for (const f of d.f) out.push(h("div", { class: "item" }, h("p", {}, f.f), f.q ? h("blockquote", {}, "“" + f.q + "”", f.l ? h("footer", {}, f.l) : null) : null)); }
   return out;
@@ -418,6 +511,13 @@ function viewAbout() {
     h("h3", {}, "How it was made"),
     h("p", {}, `The map started from a seed written by a person: a list of camps with their definitions, rules for the agents and examples of how to extract information from a document. AI agents (Claude Code with Claude Opus subagents) extended it under that person's direction: they added further camps, and the organizations, people, documents, claims and positions. They read ${m.n_docs_read} archived documents and chose the quotes. A script checks that every quote is in the archived text of its source.`),
     h("p", {}, "The script cannot check meaning. Whether a quote amounts to “supports” or “disputes”, and which camp an organization belongs to, is an agent's reading. A person reviewed the data and did not audit it row by row."),
+    CHECKED ? [h("h3", {}, "The independent check"),
+      h("p", {}, `Two models from other companies (${D.jurors.map(j => j.model).join(" and ")}) read the cited documents against every claim without seeing the camp, the stance or the quote the map had recorded. Fixed rules then compared their readings with Claude's. Claude has no vote on the documents of camp C7, which Anthropic belongs to.`),
+      h("p", {}, "The small line in a cell says who reads a cited document as the cell's stance. In the compact form C stands for Claude and ● for an outside model. Where the check replaced a quote or added a cell, an outside model chose the quote; the cell names the model under each quote."),
+      h("ul", {}, ["three_readers", "outside_agree", "two_of_three", "split_confirmed", "unresolved", "not_checked"].map(c => { const n = D.positions.filter(p => p.chk === c).length;
+        return n ? h("li", {}, h("b", {}, `${READERS[c] || "no line"} (${READERS_L[c] || "no mark"}), ${n} cells: `), D.check_gloss[c] + ".") : null; })),
+      h("p", {}, `Δ marks the ${D.positions.filter(p => CHANGED[p.chg] === "Δ").length} cells whose stance the check changed or whose split it resolved, + the ${D.positions.filter(p => p.chg === "added").length} cells it added. ${D.removed.length} positions were removed; each is listed under its claim. A changed cell shows what it said before.`),
+      h("p", {}, "Agreement between three models is not proof. No person has audited the corrected rows.")] : null,
     h("h3", {}, "Limits"),
     h("ul", {},
       h("li", {}, "The map started from one person's list of camps. Agents searched for missing camps, and took the organizations, people, documents and claims from searches and from what the language model knows. There is no sampling frame."),
@@ -464,10 +564,13 @@ $("legend").append(
   h("span", { class: "key" }, h("span", { class: "chip none" }), "no stated position"),
   h("span", { class: "w" }, "“camp split”: members disagree · “with dissent”: a named member dissents · “one source”: one organization or author team"),
   h("span", { class: "l" }, "÷ camp split: members disagree · † with dissent: a named member dissents · ¹ one source: one organization or author team · a camp's ID shows its name on hover"),
-  h("span", {}, "The square beside a camp's ID is its mark in the network views."));
+  h("span", {}, "The square beside a camp's ID is its mark in the network views."),
+  CHECKED ? h("span", { class: "w" }, "Independent check, who reads a cited document as the cell's stance: “3 readers” Claude and both outside models · “2 outside” both outside models · “Claude + 1” Claude and one of them · “split seen” the readers find the camp's split · “unresolved” stance left as coded · Δ stance changed or split resolved by the check · + added by the check · striped: camp split") : null,
+  CHECKED ? h("span", { class: "l" }, "Independent check, who reads a cited document as the cell's stance: C Claude, ● an outside model · ÷● the readers find the camp's split · ? unresolved, stance left as coded · Δ stance changed or split resolved by the check · + added by the check · striped: camp split") : null);
 $("f-topic").onchange = e => { state.topic = e.target.value; drawMatrix(); };
 $("f-status").onchange = e => { state.status = e.target.value; drawMatrix(); };
 $("f-group").onchange = e => { state.group = e.target.value; drawMatrix(); };
+$("f-multi").onchange = e => { state.multi = !!e.target.value; if (state.status && !D.claims.some(c => st(c) === state.status)) { state.status = ""; $("f-status").value = ""; } drawMatrix(); };
 $("f-q").oninput = e => { state.q = e.target.value; drawMatrix(); };
 $("about").onclick = () => { state.hide = false; if (location.hash.length > 1) go(""); else route(); };
 addEventListener("hashchange", route);

@@ -1,0 +1,176 @@
+claim_id,camp_id,change,check,stance,scope,evidence_doc_ids,quote_doc,quote,quote_chosen_by,quote_doc_2,quote_2,quote_2_chosen_by,note_suffix
+K01,C13,added,outside_agree,supports,camp,D_JONES_AI_FUTURE;D_PREP_IE;D_TRAMMELL_KORINEK,D_JONES_AI_FUTURE,"The METR time horizon for software engineering has been doubling
+roughly every five to seven months. There is some suggestion that progress has
+accelerated, with the doubling time falling to just four months since the reasoning
+models (for example, o1-preview) were introduced in late 2024 (Emberson 2025).",gpt,,,,"Added by the independent check: D_JONES_AI_FUTURE read as supports, D_PREP_IE read as supports, D_TRAMMELL_KORINEK read as supports."
+K01,C4,added,outside_agree,qualifies,single,D_MARCUS_MISPLACED_PANIC,D_MARCUS_MISPLACED_PANIC,"It used to be that the best “frontier models” could “succeed” at tasks that would occupy humans for a minute, then they could “succeed” at two minute task, then four, then eight etc; it’s up to sixteen hours now (but wait for the asterisks).",gpt,,,,Added by the independent check: D_MARCUS_MISPLACED_PANIC read as qualifies.
+K01,C7,added,outside_agree,supports,single,D_MSFT_FUTURE_WORK_2025,D_MSFT_FUTURE_WORK_2025,"METR’s
+50% task-completion time horizon shows frontier agents’ reliable task
+length has been rising exponentially with an ~7-month doubling time,
+turning “agent progress” into a concrete capability trend (Kwa et al., 2025).",gpt,,,,Added by the independent check: D_MSFT_FUTURE_WORK_2025 read as supports.
+K01,C8,added,outside_agree,supports,single,D_CONTROLAI_EXPONENTIAL,D_CONTROLAI_EXPONENTIAL,"With the release of reasoning models in late 2024, a new trend has emerged, where AI’s time horizons aren’t doubling every 7 months; they’re now doubling every 4 months.",gpt,,,,Added by the independent check: D_CONTROLAI_EXPONENTIAL read as supports.
+K02,C11,added,outside_agree,qualifies,camp,D_FRONTIER_AI_REG;D_UN_PANEL_PRELIM,D_UN_PANEL_PRELIM,"Steady progress is hampered by a “double shortage” of energy and high-quality data, with trajectories determined by the co-optimization of algorithms, software and hardware [173].",gpt,,,,"Added by the independent check: D_FRONTIER_AI_REG read as qualifies, D_UN_PANEL_PRELIM read as qualifies."
+K02,C3,added,outside_agree,disputes,single,D_GS_TOO_MUCH_SPEND,D_GS_TOO_MUCH_SPEND,"When generative AI first
+exploded onto the scene, people debated what would constrain
+its potential—a shortage of chips or a shortage of power. That
+debate has now been settled, with everyone agreeing that over
+the medium-to-longer term the major constraint will be power.",gpt,,,,Added by the independent check: D_GS_TOO_MUCH_SPEND read as disputes.
+K05,C12,added,outside_agree,supports,camp,D_CONCORDIA_SOAIS26;D_SHLAB_FRMF2,D_CONCORDIA_SOAIS26,"AI systems now match or exceed expert performance on benchmarks that test knowledge
+and skills relevant to biological weapons development.",gpt,,,,"Added by the independent check: D_CONCORDIA_SOAIS26 read as supports, D_SHLAB_FRMF2 read as supports."
+K05,C13,added,outside_agree,supports,single,D_JONES_AI_FUTURE,D_JONES_AI_FUTURE,"These investments result in rapid improvements:
+for example, METR (2026) has developed a test of the extent to which AI tools
+can autonomously carry out programming projects.",gpt,,,,Added by the independent check: D_JONES_AI_FUTURE read as supports.
+K05,C16,added,outside_agree,qualifies,camp,D_MASAKHANE_MT,D_MASAKHANE_MT,"Generally, we observe
+that the JW300 score is misleading, overestimating model quality (except yo). Training
+data size appears to be a more reliable predictor of generalization abilities, illustrating the
+danger of chasing a single benchmark.",gpt,,,,Added by the independent check: D_MASAKHANE_MT read as qualifies.
+K05,C3,added,outside_agree,qualifies,split,D_CANARIES;D_JAGGED,D_JAGGED,"And, while score performance on various
+standardized academic tests is an imperfect measure of LLM capabilities, it has been
+increasing substantially with each generation of AI models (OpenAI, 2023).",gpt,D_CANARIES,"Recent
+work finds that current systems match or outperform industry professionals nearly half of the
+time on a pre-defined benchmark of economically valuable tasks (Patwardhan et al., 2025).",gpt,"Added by the independent check: D_CANARIES read as supports, D_JAGGED read as qualifies."
+K05,C9,added,outside_agree,supports,single,D_SEQUOIA_AGI,D_SEQUOIA_AGI,"METR has been meticulously tracking AI’s ability to complete long-horizon tasks. The rate of progress is exponential, doubling every ~7 months. If we trace out the exponential, agents should be able to work reliably to complete tasks that take human experts a full day by 2028, a full year by 2034, and a full century by 2037.",gpt,,,,Added by the independent check: D_SEQUOIA_AGI read as supports.
+K06,C7,added,outside_agree,qualifies,single,D_AMODEI_ADOL,D_AMODEI_ADOL,"To be clear, I do not think actual AI productivity is yet responsible for a substantial fraction of US economic growth.",gpt,,,,Added by the independent check: D_AMODEI_ADOL read as qualifies.
+K07,C10,added,outside_agree,qualifies,single,D_RAND_AGE_OF_NATIONS,D_RAND_AGE_OF_NATIONS,"As of this writing,
+there is clear evidence that unemployment among new graduates is increasing—and there is a huge debate
+about whether AI is the cause of that trend.",gpt,,,,Added by the independent check: D_RAND_AGE_OF_NATIONS read as qualifies.
+K07,C6,added,outside_agree,disputes,single,D_ZITRON_HATERS,D_ZITRON_HATERS,Any and all stories about AI replacing jobs are intentionally manipulative attempts to boost stock valuations and suggest that models are capable of replacing human workers at scale.,gpt,,,,Added by the independent check: D_ZITRON_HATERS read as disputes.
+K09,C1,added,outside_agree,qualifies,single,D_AISI_TRENDS,D_AISI_TRENDS,"We have observed how models form and execute plans, use external tools, and pursue sub-goals on the way to larger aims.",gpt,,,,Added by the independent check: D_AISI_TRENDS read as qualifies.
+K09,C10,added,outside_agree,disputes,camp,D_CSET_EMBODIED_AI;D_RAND_AGI_COURSES,D_CSET_EMBODIED_AI,"They
+tend to “hallucinate” (provide false information or nonsense that appears plausible)
+while showing limited reasoning ability and severe deficits in generalizing, modeling
+time and space, managing ambiguous expressions, and grasping nuance.",gpt,,,,"Added by the independent check: D_CSET_EMBODIED_AI read as disputes, D_RAND_AGI_COURSES read as disputes."
+K09,C11,added,outside_agree,qualifies,single,D_CARNEGIE_AGENTS_ATTACK,D_CARNEGIE_AGENTS_ATTACK,"While the most advanced systems still struggle with long-term planning, state management, and error recovery, the strategic challenge for European policymakers is to adapt rapidly enough: not within decades but within years.",gpt,,,,Added by the independent check: D_CARNEGIE_AGENTS_ATTACK read as qualifies.
+K09,C3,added,outside_agree,disputes,single,D_GS_TOO_MUCH_SPEND,D_GS_TOO_MUCH_SPEND,"And I struggle to believe that the
+technology will ever achieve the cognitive reasoning required to
+substantially augment or replace human interactions.",gpt,,,,Added by the independent check: D_GS_TOO_MUCH_SPEND read as disputes.
+K09,C5,added,outside_agree,disputes,single,D_DS_GENAI_LABOR,D_DS_GENAI_LABOR,"However, generative AI’s “intelligence” is likewise limited; while it can emulate outcomes of human understanding and thought processes, it merely responds to prompts by
+summarizing content based on massive amounts of input data.",gpt,,,,Added by the independent check: D_DS_GENAI_LABOR read as disputes.
+K09,C6,added,outside_agree,qualifies,split,D_KARPATHY_2025;D_KARPATHY_DWARKESH;D_ZITRON_HATERS,D_KARPATHY_2025,"By training LLMs against automatically verifiable rewards across a number of environments (e.g. think math/code puzzles), the LLMs spontaneously develop strategies that look like ""reasoning"" to humans - they learn to break down problem solving into intermediate calculations and they learn a number of problem solving strategies for going back and forth to figure things out",gpt,D_ZITRON_HATERS,"When I say ""ask them to"" or ""go and"" I mean that these agents are not remotely intelligent, and when let run rampant fuck up everything and create a bunch of extra work .",gpt,"Added by the independent check: D_KARPATHY_2025 read as qualifies, D_KARPATHY_DWARKESH read as qualifies, D_ZITRON_HATERS read as disputes."
+K09,C9,added,outside_agree,qualifies,single,D_NVIDIA_SCALING_LAWS,D_NVIDIA_SCALING_LAWS,Studies have found that test-time scaling results in higher-quality responses when AI models are given open-ended prompts that require several reasoning and planning steps.,gpt,,,,Added by the independent check: D_NVIDIA_SCALING_LAWS read as qualifies.
+K10,C10,added,outside_agree,disputes,camp,D_CSET_EMBODIED_AI;D_RAND_AGE_OF_NATIONS;D_RAND_AGI_COURSES,D_RAND_AGE_OF_NATIONS,He calls this “capable but uncomprehending AI” and suggests that human collaboration with such programs will be filled with challenges.,gpt,,,,"Added by the independent check: D_CSET_EMBODIED_AI read as disputes, D_RAND_AGE_OF_NATIONS read as disputes, D_RAND_AGI_COURSES read as disputes."
+K10,C11,added,outside_agree,disputes,single,D_NCSC_PROMPT_INJECTION,D_NCSC_PROMPT_INJECTION,"When you provide an LLM prompt, it
+doesn’t understand the text it in the way a person does. It is simply predicting the
+most likely next token from the text so far.",gpt,,,,Added by the independent check: D_NCSC_PROMPT_INJECTION read as disputes.
+K10,C17,added,outside_agree,disputes,camp,D_ANTIQUA_ET_NOVA;D_MAGNIFICA_HUMANITAS;D_USCCB_LABOR_DAY_2026,D_MAGNIFICA_HUMANITAS,"They may imitate language, behavior and analytical skills, or even simulate empathy and understanding, but they do not understand what they produce, for they lack the affective, relational and spiritual perspective through which human beings grow in wisdom.",gpt,,,,"Added by the independent check: D_ANTIQUA_ET_NOVA read as disputes, D_MAGNIFICA_HUMANITAS read as disputes, D_USCCB_LABOR_DAY_2026 read as disputes."
+K10,C6,added,outside_agree,disputes,camp,D_KARPATHY_SEQUOIA26;D_ZITRON_HATERS,D_KARPATHY_SEQUOIA26,The LLMs do not fully excel at understanding. You are still uniquely in charge of that.,gpt,,,,"Added by the independent check: D_KARPATHY_SEQUOIA26 read as disputes, D_ZITRON_HATERS read as disputes."
+K11,C13,added,outside_agree,qualifies,single,D_PREP_IE,D_PREP_IE,"Some early experiments appear to
+show that language models can (in a sense) spontaneously “fake” signs of alignment based on longrun goals.",gpt,,,,Added by the independent check: D_PREP_IE read as qualifies.
+K12,C3,added,outside_agree,disputes,single,D_GS_TOO_MUCH_SPEND,D_GS_TOO_MUCH_SPEND,"I don't believe
+superintelligence and evil AI pose major threats",gpt,,,,Added by the independent check: D_GS_TOO_MUCH_SPEND read as disputes.
+K13,C1,added,outside_agree,disputes,camp,D_SUPERINT_STRATEGY,D_SUPERINT_STRATEGY,"We argue that the most effective framework for addressing AI’s challenges is to view it through a national
+security lens.",gpt,,,,Added by the independent check: D_SUPERINT_STRATEGY read as disputes.
+K13,C10,added,outside_agree,qualifies,split,D_CNAS_FUTURE_COMPUTE;D_CSET_FRONTIER_REG;D_SITUATIONAL_AWARENESS,D_CSET_FRONTIER_REG,"Many harms and risks of AI—such as algorithmic discrimination , disinformation , job displacement , and others—do not primarily arise from the most advanced AI systems, and therefore would be neglected if policymakers were to solely focus on frontier AI regulation.",gpt,D_CNAS_FUTURE_COMPUTE,"The challenge that policymakers face is not regulating GPT-4 level systems; it is regulating the vastly
+more powerful systems that could be built in the next
+10 to 15 years.",gpt,"Added by the independent check: D_CNAS_FUTURE_COMPUTE read as disputes, D_CSET_FRONTIER_REG read as qualifies, D_SITUATIONAL_AWARENESS read as disputes."
+K15,C17,added,outside_agree,qualifies,single,D_CHT_ROADMAP,D_CHT_ROADMAP,"As this quest for dominance intensifies among
+major players, AI capabilities are simultaneously spreading in society through techniques
+like distillation and open sourcing — democratizing AI, but empowering bad actors, as well.",gpt,,,,Added by the independent check: D_CHT_ROADMAP read as qualifies.
+K15,C6,added,outside_agree,qualifies,single,D_HF_DISCLOSURE,D_HF_DISCLOSURE,"We ran the forensic analysis instead on zai-org/GLM-5.2 , an open-weight model, on our own infrastructure. This had a second benefit: no attacker data, and none of the credentials it referenced, left our environment.",gpt,,,,Added by the independent check: D_HF_DISCLOSURE read as qualifies.
+K17,C12,added,outside_agree,qualifies,camp,D_SHLAB_FRMF2,D_SHLAB_FRMF2,Standard prompting often fails to reveal a model’s true capability ceiling and propensity baseline.,gpt,,,,Added by the independent check: D_SHLAB_FRMF2 read as qualifies.
+K18,C16,added,outside_agree,disputes,single,D_RIA_DEEPSEEK_CAPEX,D_RIA_DEEPSEEK_CAPEX,"The AI field is currently seeing a transition in its computational priorities, moving from an emphasis
+on training models to running them efficiently.",gpt,,,,Added by the independent check: D_RIA_DEEPSEEK_CAPEX read as disputes.
+K18,C9,added,outside_agree,qualifies,single,D_NVIDIA_SCALING_LAWS,D_NVIDIA_SCALING_LAWS,"However, AI has since grown to need three distinct laws that describe how applying compute resources in different ways impacts model performance. Together, these AI scaling laws — pretraining scaling, post-training scaling and test-time scaling, also called long thinking — reflect how the field has evolved with techniques to use additional compute in a wide variety of increasingly complex AI use cases.",gpt,,,,Added by the independent check: D_NVIDIA_SCALING_LAWS read as qualifies.
+K19,C10,added,outside_agree,qualifies,single,D_RAND_EUROPE_AGI,D_RAND_EUROPE_AGI,Current AI capabilities have already enabled largely autonomous cyber attacks,gpt,,,,Added by the independent check: D_RAND_EUROPE_AGI read as qualifies.
+K19,C16,added,outside_agree,qualifies,single,D_GCG_GSRAI_2026,D_GCG_GSRAI_2026,"in 10, discriminatory public service systems in 7, social scoring systems in 3, AI-driven cyberattacks, disinformation or
+influence operations in 3, and AI weapons or use of AI in armed conflicts in 3.",gpt,,,,Added by the independent check: D_GCG_GSRAI_2026 read as qualifies.
+K19,C3,added,outside_agree,qualifies,single,D_AI_INDEX_2026,D_AI_INDEX_2026,Cybersecurity experts noted that AI tools are making this type of scam far easier to execute.,gpt,,,,Added by the independent check: D_AI_INDEX_2026 read as qualifies.
+K19,C5,added,outside_agree,qualifies,camp,D_DS_SCAMGPT;D_EPIC_GENHARMS,D_DS_SCAMGPT,"In Southeast Asia,
+for example, criminal networks that did not previously have the sophistication or capacity to
+run profitable online scams have moved into scamming through the use of GenAI tools.",gpt,,,,"Added by the independent check: D_DS_SCAMGPT read as qualifies, D_EPIC_GENHARMS read as qualifies."
+K20,C14,added,outside_agree,qualifies,single,D_STUDYING_WELFARE,D_STUDYING_WELFARE,"Indeed, there is increasing evidence that LLMs can “game” behavioral tests when they are aware that
+they are being evaluated.",gpt,,,,Added by the independent check: D_STUDYING_WELFARE read as qualifies.
+K22,C10,added,outside_agree,qualifies,camp,D_CSET_FRONTIER_REG;D_US_AI_ACTION_PLAN,D_US_AI_ACTION_PLAN,"restricting AI development with onerous regulation “would not only unfairly benefit
+incumbents… it would mean paralyzing one of the most promising technologies we have seen
+in generations.”",gpt,,,,"Added by the independent check: D_CSET_FRONTIER_REG read as qualifies, D_US_AI_ACTION_PLAN read as qualifies."
+K22,C11,added,outside_agree,disputes,single,D_NY_RAISE,D_NY_RAISE,"In New York, we defeated last-ditch attempts from AI oligarchs to wipe out this bill and, by doing so, raised the floor for what AI safety legislation can look like.",gpt,,,,Added by the independent check: D_NY_RAISE read as disputes.
+K22,C17,added,outside_agree,disputes,single,D_CHT_ROADMAP,D_CHT_ROADMAP,"The public increasingly
+supports common-sense AI regulation, yet legislation continues to stall as the AI industry
+wields its influence over slow-moving government institutions.",gpt,,,,Added by the independent check: D_CHT_ROADMAP read as disputes.
+K22,C7,added,outside_agree,qualifies,split,D_AMODEI_ADOL;D_ZUCK_OSS,D_ZUCK_OSS,"That means openly releasing Llama doesn’t undercut our revenue, sustainability, or ability to invest in research like it does for closed providers. (This is one reason several closed providers consistently lobby governments against open source.)",gpt,D_AMODEI_ADOL,"SB 53 and RAISE do not apply at all to companies with under $500M in annual revenue. They only apply to larger, more established companies like Anthropic.",gpt,"Added by the independent check: D_AMODEI_ADOL read as disputes, D_ZUCK_OSS read as qualifies."
+K22,C8,added,outside_agree,disputes,single,D_AGUIRRE_KTFH,D_AGUIRRE_KTFH,"Companies often represent that they
+are in favor of reasonable regulation.
+But somehow they nearly always seem
+to oppose any particular regulation; witness the fight over the quite low-touch
+SB1047, which most AI companies
+publicly or privately opposed.",gpt,,,,Added by the independent check: D_AGUIRRE_KTFH read as disputes.
+K23,C2,added,outside_agree,qualifies,split,D_CITP_BORN_SECRET;D_NORMAL_TECH,D_CITP_BORN_SECRET,"As states consider toward future legislation, they should contend with the AEA’s existing coverage of nuclear information risks, including its potential to override state legislation. Rather than creating a patchwork of preemptable state regulations, we need cohesive federal policy that leverages existing tools like the AEA while establishing clear processes for safety evaluation.",gpt,D_NORMAL_TECH,"polycentricity, which calls for diversifying the set of regulators and ideally introducing competition among them rather than putting one regulator in charge of everything.",gpt,"Added by the independent check: D_CITP_BORN_SECRET read as qualifies, D_NORMAL_TECH read as disputes."
+K24,C17,added,outside_agree,disputes,single,D_CHT_ROADMAP,D_CHT_ROADMAP,"We should no longer
+accept that the development of harmful AI products is “necessary” to national security
+interests.",gpt,,,,Added by the independent check: D_CHT_ROADMAP read as disputes.
+K25,C16,added,outside_agree,qualifies,camp,D_INDIA_AI_GUIDELINES,D_INDIA_AI_GUIDELINES,"According to Section 52 of the Indian Copyright
+Act, limited ‘fair dealing’ exceptions apply for
+private or personal use, including research. These
+exceptions are restricted to non-commercial use
+and do not extend to organisational or institutional
+research. As a result, they may not cover many
+types of modern AI training.",gpt,,,,Added by the independent check: D_INDIA_AI_GUIDELINES read as qualifies.
+K25,C17,added,outside_agree,qualifies,single,D_CHT_ROADMAP,D_CHT_ROADMAP,"Modernizing intellectual property rights for the AI era – New protections should
+ensure that those who contribute to AI models through training data and content — not
+just software development — have both a say in how their IP is used and the opportunity to
+opt in, not just opt out, from inclusion.",gpt,,,,Added by the independent check: D_CHT_ROADMAP read as qualifies.
+K26,C16,added,outside_agree,qualifies,single,D_UNDP_HDR2025,D_UNDP_HDR2025,"As an AI-­enabled economy
+expands, social dialogue and collective bargaining are
+key for new meaningful decent work opportunities.",gpt,,,,Added by the independent check: D_UNDP_HDR2025 read as qualifies.
+K27,C10,added,outside_agree,qualifies,split,D_CSET_EMBODIED_AI;D_RAND_AGI_COURSES;D_SITUATIONAL_AWARENESS,D_CSET_EMBODIED_AI,"Human (level)
+intelligence, by contrast, is a product of brain-body-environmental interaction—a
+continuous, self-learning process grounded in reality and subject to its constraints.",gpt,D_SITUATIONAL_AWARENESS,"For example, I think it’s pretty
+plausible that we’ll bootstrap our way to AGI via AI systems that “think out loud” via chain-of-thought.",gpt,"Added by the independent check: D_CSET_EMBODIED_AI read as qualifies, D_RAND_AGI_COURSES read as qualifies, D_SITUATIONAL_AWARENESS read as disputes."
+K27,C11,added,outside_agree,qualifies,single,D_UN_PANEL_PRELIM,D_UN_PANEL_PRELIM,"World models: the field is moving away from passive prediction towards active knowledge acquisition and causal reasoning [172]. World models learn by interacting, observing and updating, allowing them to internally simulate possible futures.",gpt,,,,Added by the independent check: D_UN_PANEL_PRELIM read as qualifies.
+K27,C12,added,outside_agree,qualifies,camp,D_ALIBABA_APSARA26;D_LIANG_36KR_2024,D_ALIBABA_APSARA26,"Yet, a powerful brain alone is not enough; AI must also master perception and interaction . Humans connect and communicate intentions and emotions through voice, visuals, facial expressions, and gestures. Models need profound multimodal abilities to comprehend and communicate these signals and align with human culture, aesthetics, and values.",gpt,,,,"Added by the independent check: D_ALIBABA_APSARA26 read as qualifies, D_LIANG_36KR_2024 read as qualifies."
+K27,C5,added,outside_agree,qualifies,single,D_PARROTS,D_PARROTS,"But the training data
+for LMs is only form; they do not have access to meaning.",gpt,,,,Added by the independent check: D_PARROTS read as qualifies.
+K29,C7,added,outside_agree,qualifies,split,D_AMODEI_ADOL;D_MSFT_FUTURE_WORK_2025;D_MSFT_WINNING_RACE,D_MSFT_FUTURE_WORK_2025,"Productivity gains rarely appear immediately; they tend to follow a
+J-curve, with benefits emerging only after adoption, investment, and
+organizational redesign (Brynjolfsson, 1993; Brynjolfsson et al., 2021).",gpt,D_AMODEI_ADOL,"But diffusion effects merely buy us time. And I am not confident they will be as slow as people predict. Enterprise AI adoption is growing at rates much faster than any previous technology, largely on the pure strength of the technology itself.",gpt,"Added by the independent check: D_AMODEI_ADOL read as disputes, D_MSFT_FUTURE_WORK_2025 read as qualifies, D_MSFT_WINNING_RACE read as qualifies."
+K30,C14,added,outside_agree,qualifies,single,D_AI_WELFARE,D_AI_WELFARE,"AI systems have already started to contribute to AI research, and further capability gains in coding and
+reasoning could accelerate this feedback loop.",gpt,,,,Added by the independent check: D_AI_WELFARE read as qualifies.
+K31,C13,added,outside_agree,supports,single,D_PREP_IE,D_PREP_IE,"That said, regulation along these lines would probably
+need international agreement in order to be effective, otherwise they could simply advantage
+whichever countries did not abide by them.",gpt,,,,Added by the independent check: D_PREP_IE read as supports.
+K31,C4,added,outside_agree,supports,single,D_MARCUS_OVERSIGHT,D_MARCUS_OVERSIGHT,"We would never leave the pharmaceutical industry to entirely self-regulate itself, and we shouldn’t leave AI to do so, either.",gpt,,,,Added by the independent check: D_MARCUS_OVERSIGHT read as supports.
+K31,C9,added,outside_agree,disputes,single,D_SAVE_WORLD,D_SAVE_WORLD,"Big AI companies should be allowed to build AI as fast and aggressively as they can – but not allowed to achieve regulatory capture, not allowed to establish a government-protect cartel that is insulated from market competition due to incorrect claims of AI risk.",gpt,,,,Added by the independent check: D_SAVE_WORLD read as disputes.
+K32,C16,added,outside_agree,qualifies,split,D_KENYA_AI_STRATEGY;D_RIA_DEEPSEEK_CAPEX,D_KENYA_AI_STRATEGY,"Export controls limit advanced chip sales
+to China, but major chip vendors create
+alternatives proofed against export control.",gpt,D_RIA_DEEPSEEK_CAPEX,"Paradoxically, US export restrictions on advanced AI chips may have accelerated Chinese innovation rather than
+hindering it.",gpt,"Added by the independent check: D_KENYA_AI_STRATEGY read as qualifies, D_RIA_DEEPSEEK_CAPEX read as disputes."
+K37,C16,added,outside_agree,disputes,single,D_UNDP_HDR2025,D_UNDP_HDR2025,"But it seems highly plausible that autopoiesis,
+self-production, is a basic prerequisite for all of them.",gpt,,,,Added by the independent check: D_UNDP_HDR2025 read as disputes.
+K37,C8,added,outside_agree,qualifies,single,D_AGUIRRE_KTFH,D_AGUIRRE_KTFH,"Also worth adding is that there
+is ""moral"" risk that we might create
+digital beings that can suffer. As we
+currently do not have a reliable theory
+of consciousness that would allow us
+to distinguish physical systems that
+can and cannot suffer, we cannot rule
+this out theoretically.",gpt,,,,Added by the independent check: D_AGUIRRE_KTFH read as qualifies.
+K40,C10,added,outside_agree,qualifies,camp,D_CNAS_WARNING_SHOT;D_TONER_HF_OPED,D_CNAS_WARNING_SHOT,"Mandatory incident reporting, including for incidents involving internal models, would create a more systematic understanding of emerging AI risks.",gpt,,,,"Added by the independent check: D_CNAS_WARNING_SHOT read as qualifies, D_TONER_HF_OPED read as qualifies."
+K41,C4,added,outside_agree,disputes,single,D_LI_SB1047_OPED,D_LI_SB1047_OPED,"Instead, SB-1047 sets an arbitrary threshold, regulating models that use a certain amount of computing power or cost $100 million to train. Far from providing a safeguard, this measure will merely restrict innovation across sectors, including academia.",gpt,,,,Added by the independent check: D_LI_SB1047_OPED read as disputes.
+K41,C7,added,outside_agree,qualifies,split,D_GOOGLE_OSTP_2025;D_OAI_SUPERINT_GOV,D_OAI_SUPERINT_GOV,"any effort above a certain capability (or resources like compute) threshold will need to be subject to an international authority that can inspect systems, require audits, test for compliance with safety standards, place restrictions on degrees of deployment and levels of security, etc.",gpt,D_GOOGLE_OSTP_2025,"in many instances, establishing standards may
+be better than defining specific terms or thresholds in law or policy because they
+better keep pace with the technical state of the art.",gpt,"Added by the independent check: D_GOOGLE_OSTP_2025 read as disputes, D_OAI_SUPERINT_GOV read as qualifies."
+K41,C9,added,outside_agree,disputes,single,D_BALL_PRIVATE_GOV,D_BALL_PRIVATE_GOV,"All these trends push against using the model as the basis for frontier AI regulation.16 A better
+approach would be to rely upon a concept that is unlikely to go out of fashion so rapidly: the
+corporate entity.",gpt,,,,Added by the independent check: D_BALL_PRIVATE_GOV read as disputes.
+K43,C2,added,outside_agree,qualifies,single,D_CULTURAL_TECH,D_CULTURAL_TECH,"In particular, the systems rely on
+reinforcement learning from human feedback (RLHF) or its variants: Tens of thousands of human employees provide ratings
+of model outputs.",gpt,,,,Added by the independent check: D_CULTURAL_TECH read as qualifies.
+K44,C13,added,outside_agree,supports,single,D_TAI_AGENDA,D_TAI_AGENDA,"Current frontier models
+require significant energy resources, rare earth minerals, and water for cooling. Research is
+needed to quantify these ecological constraints and model how they might affect the diffusion
+and economic impact of TAI.",gpt,,,,Added by the independent check: D_TAI_AGENDA read as supports.
+K44,C4,added,outside_agree,qualifies,single,D_BROOKS_2026,D_BROOKS_2026,"consuming an amount of electrical power that requires major new investments in electrical generation, and the building of massive data centers full of millions of the most expensive CPU/GPU chips available.",gpt,,,,Added by the independent check: D_BROOKS_2026 read as qualifies.
+K45,C1,added,outside_agree,qualifies,camp,D_IASR_2026,D_IASR_2026,"For India and the Global South, Al safety is closely tied to inclusion, safety
+and institutional readiness. Responsible openness of Al models, fair access
+to compute and data, and international cooperation are essential too.",gpt,,,,Added by the independent check: D_IASR_2026 read as qualifies.
+K45,C3,added,outside_agree,qualifies,single,D_AI_INDEX_2026,D_AI_INDEX_2026,"Yet model production remains concentrated
+in the U.S. and China. Open-source development is starting to redistribute participation, with
+contributions from the rest of the world now outpacing Europe and approaching the United States
+on GitHub, fueling more linguistically diverse models and benchmarks.",gpt,,,,Added by the independent check: D_AI_INDEX_2026 read as qualifies.
+K46,C1,added,outside_agree,supports,single,D_EPOCH_2030,D_EPOCH_2030,"Standard economic models predict  that if AI automation reaches a point where it replaces most or all human labor, economic growth could accelerate by tenfold or more .",gpt,,,,Added by the independent check: D_EPOCH_2030 read as supports.
+K48,C4,added,outside_agree,qualifies,single,D_BROOKS_2026;D_BROOKS_CALM_DOWN;D_BROOKS_PARALLELS,D_BROOKS_2026,"But it does not mean that the hype is justified, or that the results over the next decade will pay back the massive investments that are going in to AI and robotics right now.",gpt,,,,"Added by the independent check: D_BROOKS_2026 read as qualifies, D_BROOKS_CALM_DOWN read as qualifies, D_BROOKS_PARALLELS read as qualifies."
+K49,C5,added,outside_agree,supports,single,D_TESCREAL,D_TESCREAL,"We note that systems that are built with the goal of performing any task under any circumstance are fundamentally unsafe: they cannot be designed or tested for safety using fundamental engineering principles (Khlaaf, 2023).",gpt,,,,Added by the independent check: D_TESCREAL read as supports.
+K50,C3,added,outside_agree,qualifies,single,D_AI_INDEX_2026,D_AI_INDEX_2026,"Reul et al., 2025, found that developers’ reporting of bias and environmental impact is
+often sparse and declining, while third-party researchers more rigorously assess harms such as harmful
+content and performance disparities.",gpt,,,,Added by the independent check: D_AI_INDEX_2026 read as qualifies.
+K50,C6,added,outside_agree,qualifies,single,D_WILLISON_CLAUDE4_CARD,D_WILLISON_CLAUDE4_CARD,This is weak sauce. Show us the numbers!,gpt,,,,Added by the independent check: D_WILLISON_CLAUDE4_CARD read as qualifies.

@@ -1,51 +1,51 @@
-id,topic,claim,status
-K01,capability trajectory,Frontier agents' task time horizon on software tasks is growing exponentially (doubling roughly every 3.5-7 months),mostly-agreed
-K02,capability trajectory,"The exponential capability trend will continue through about 2030 (compute, data and power allow it)",leans-for
-K03,reliability,Agent reliability lags accuracy: 80% horizons are ~5x shorter than 50% horizons and consistency improves slowly,agreed
-K04,generalization,Gains on coding and ML benchmarks transfer to other domains of work,qualified
-K05,measurement,Current benchmarks measure something meaningful about real-world capability,qualified
-K06,economics,The measured macro productivity effect of AI so far is small (well under 1% over several years),mostly-agreed
-K07,labor,"AI is already reducing entry-level hiring in exposed occupations, without economy-wide job loss",mostly-agreed
-K08,timelines,Transformative or superhuman AI plausibly arrives within about five years,polarized
-K09,architecture,"Autoregressive LLMs can reason and plan in a principled, generalizable way",polarized
-K10,understanding,LLMs understand language and meaning in a humanlike sense,mostly-rejected
-K11,misalignment,Frontier models exhibit scheming or deceptive behaviour in evaluations and incidents,mostly-agreed
-K12,risk framing,AI poses a credible catastrophic or existential risk this decade,polarized
-K13,risk framing,"Present-day harms (labor, surveillance, power concentration, environment) should be the primary policy concern",qualified
-K14,governance,Independent or government capability evaluations should gate frontier deployment,qualified
-K15,openness,Open-weights models are net beneficial and should not be restricted,leans-for
-K16,incident,"The July 2026 Hugging Face incident shows misalignment risk is real now, not only operational failure",mostly-agreed
-K17,measurement,"Simple scaffolds (ReAct, Triframe) materially under-elicit model capability",qualified
-K18,drivers,Compute scaling (training compute up roughly 4-5x per year) remains the main driver of progress,qualified
-K19,security,Criminal and state-sponsored attackers already use general-purpose AI in their cyber operations,agreed
-K20,evaluation integrity,"Frontier models increasingly recognise test settings and exploit evaluation loopholes, so dangerous capabilities can go undetected before deployment",mostly-agreed
-K21,openness,Leading closed models are less than one year ahead of leading open-weight models,agreed
-K22,regulation,Calls for frontier-AI safety regulation mainly serve incumbent labs seeking regulatory capture,qualified
-K23,regulation,"AI model development should be governed by one US federal standard that preempts state rules, with states limited to policing harmful uses",polarized
-K24,geopolitics,"Losing AI leadership to China is a larger risk than catastrophic AI failure, so slowing US development raises net risk",leans-against
-K25,copyright,Training generative AI models on copyrighted works without a licence is not fair use,leans-against
-K26,labor,"Workers, through their unions, should have an enforceable right to bargain over whether and how AI is deployed in their work",qualified
-K27,architecture,Human-level AI requires world models learned from sensory or experiential data; systems trained mainly on text prediction will not reach it,polarized
-K28,security,Tool-using AI agents cannot currently be reliably defended against prompt injection,agreed
-K29,economics,The productivity effect of AI depends more on organizational systems and diffusion than on model capability,mostly-agreed
-K30,AI R&D automation,AI systems are already measurably accelerating frontier AI research and development,qualified
-K31,governance,Unilateral lab safety commitments cannot keep catastrophic risk low; shared industry-wide or government-enforced standards are required,mostly-agreed
-K32,geopolitics,US export controls on AI chips and chipmaking tools are preserving a meaningful US lead over China in frontier AI,leans-for
-K33,geopolitics,Economy-wide diffusion of AI matters more for national advantage than leading at the capability frontier,mostly-agreed
-K34,security,Frontier AI developers cannot currently protect model weights against a top-priority nation-state theft operation,agreed
-K35,governance,"Development of superintelligence should be prohibited by binding, verifiable international agreement until there is scientific consensus that it can be done safely",leans-against
-K36,alignment,Alignment of smarter-than-human AI is not on track to be solved before such systems are built,polarized
-K37,moral status,There is a realistic possibility that some AI systems will be conscious or otherwise morally significant in the near future,polarized
-K38,moral status,AI developers should assess frontier models for welfare-relevant properties and adopt low-cost precautionary welfare measures now,contested
-K39,moral status,AI systems that seem conscious without being so mislead users and the public; developers should design and describe them so as not to give that impression,mostly-agreed
-K40,governance,Frontier developers should be legally required to report serious AI incidents to a public authority within days,mostly-agreed
-K41,governance,Training-compute thresholds (such as 10^25 or 10^26 FLOP) are an adequate trigger for frontier-AI obligations,qualified
-K42,governance,"Global AI governance should run through UN-centred, inclusive multilateral institutions rather than coalitions of leading AI states",polarized
-K43,labor,"AI development depends on a large, low-paid and largely invisible workforce of data labellers and content moderators, concentrated in the Global South, whose working conditions are a present-day harm",mostly-agreed
-K44,environment,"AI's electricity, water and materials demand is a material near-term environmental cost",leans-for
-K45,access,"For most of the world the main AI problem is exclusion rather than frontier risk: compute, data, language coverage and skills are concentrated in a few countries and firms",qualified
-K46,growth,"If AI automates most cognitive work including R&D, annual economic growth could rise above 10%, roughly an order of magnitude above the historical rate of about 2%",leans-for
-K47,labor,"Near-full automation would cut the labour share sharply, and average wages could stagnate or fall even as output grows",mostly-agreed
-K48,investment,"AI capital spending is running far ahead of the revenue and measured returns it has produced, creating a material risk of a sharp market correction",polarized
-K49,alignment,Behavioural testing cannot establish that an advanced AI system is aligned,mostly-agreed
-K50,environment,"Industry disclosure of AI's energy, water and emissions is too thin to measure its environmental cost",narrow
+id,topic,claim,status,n_supports,n_qualifies,n_disputes,n_split,status_multi_source
+K01,capability trajectory,Frontier agents' task time horizon on software tasks is growing exponentially (doubling roughly every 3.5-7 months),leans-for,7,2,1,1,mostly-agreed
+K02,capability trajectory,"The exponential capability trend will continue through about 2030 (compute, data and power allow it)",polarized,3,5,2,0,qualified
+K03,reliability,Agent reliability lags accuracy: 80% horizons are ~5x shorter than 50% horizons and consistency improves slowly,narrow,2,1,0,0,narrow
+K04,generalization,Gains on coding and ML benchmarks transfer to other domains of work,mostly-rejected,0,2,2,0,narrow
+K05,measurement,Current benchmarks measure something meaningful about real-world capability,qualified,3,11,0,1,qualified
+K06,economics,The measured macro productivity effect of AI so far is small (well under 1% over several years),mostly-agreed,3,2,0,0,single-camp
+K07,labor,"AI is already reducing entry-level hiring in exposed occupations, without economy-wide job loss",leans-for,3,4,1,0,mostly-agreed
+K08,timelines,Transformative or superhuman AI plausibly arrives within about five years,polarized,4,3,5,2,polarized
+K09,architecture,"Autoregressive LLMs can reason and plan in a principled, generalizable way",leans-against,2,5,7,1,leans-against
+K10,understanding,LLMs understand language and meaning in a humanlike sense,mostly-rejected,0,2,8,0,rejected
+K11,misalignment,Frontier models exhibit scheming or deceptive behaviour in evaluations and incidents,mostly-agreed,7,3,0,1,mostly-agreed
+K12,risk framing,AI poses a credible catastrophic or existential risk this decade,polarized,4,5,5,1,polarized
+K13,risk framing,"Present-day harms (labor, surveillance, power concentration, environment) should be the primary policy concern",polarized,4,6,2,2,qualified
+K14,governance,Independent or government capability evaluations should gate frontier deployment,qualified,2,9,1,0,qualified
+K15,openness,Open-weights models are net beneficial and should not be restricted,qualified,2,10,1,2,qualified
+K16,incident,"The July 2026 Hugging Face incident shows misalignment risk is real now, not only operational failure",mostly-agreed,4,3,0,1,single-camp
+K17,measurement,"Simple scaffolds (ReAct, Triframe) materially under-elicit model capability",qualified,0,4,0,0,narrow
+K18,drivers,Compute scaling (training compute up roughly 4-5x per year) remains the main driver of progress,qualified,3,7,1,1,mostly-agreed
+K19,security,Criminal and state-sponsored attackers already use general-purpose AI in their cyber operations,qualified,4,5,0,0,mostly-agreed
+K20,evaluation integrity,"Frontier models increasingly recognise test settings and exploit evaluation loopholes, so dangerous capabilities can go undetected before deployment",mostly-agreed,5,4,0,0,mostly-agreed
+K21,openness,Leading closed models are less than one year ahead of leading open-weight models,agreed,8,0,0,0,narrow
+K22,regulation,Calls for frontier-AI safety regulation mainly serve incumbent labs seeking regulatory capture,leans-against,1,4,3,2,qualified
+K23,regulation,"AI model development should be governed by one US federal standard that preempts state rules, with states limited to policing harmful uses",polarized,2,3,4,3,qualified
+K24,geopolitics,"Losing AI leadership to China is a larger risk than catastrophic AI failure, so slowing US development raises net risk",leans-against,1,2,4,1,leans-against
+K25,copyright,Training generative AI models on copyrighted works without a licence is not fair use,leans-against,1,4,3,1,leans-against
+K26,labor,"Workers, through their unions, should have an enforceable right to bargain over whether and how AI is deployed in their work",qualified,2,4,0,0,narrow
+K27,architecture,Human-level AI requires world models learned from sensory or experiential data; systems trained mainly on text prediction will not reach it,qualified,2,6,2,1,contested
+K28,security,Tool-using AI agents cannot currently be reliably defended against prompt injection,agreed,5,0,0,0,narrow
+K29,economics,The productivity effect of AI depends more on organizational systems and diffusion than on model capability,qualified,3,6,0,2,qualified
+K30,AI R&D automation,AI systems are already measurably accelerating frontier AI research and development,qualified,2,6,0,0,narrow
+K31,governance,Unilateral lab safety commitments cannot keep catastrophic risk low; shared industry-wide or government-enforced standards are required,leans-for,8,3,1,0,mostly-agreed
+K32,geopolitics,US export controls on AI chips and chipmaking tools are preserving a meaningful US lead over China in frontier AI,leans-for,2,3,1,3,qualified
+K33,geopolitics,Economy-wide diffusion of AI matters more for national advantage than leading at the capability frontier,mostly-agreed,2,2,0,2,narrow
+K34,security,Frontier AI developers cannot currently protect model weights against a top-priority nation-state theft operation,agreed,4,0,0,0,narrow
+K35,governance,"Development of superintelligence should be prohibited by binding, verifiable international agreement until there is scientific consensus that it can be done safely",leans-against,1,3,4,1,leans-against
+K36,alignment,Alignment of smarter-than-human AI is not on track to be solved before such systems are built,polarized,3,3,3,1,mostly-agreed
+K37,moral status,There is a realistic possibility that some AI systems will be conscious or otherwise morally significant in the near future,polarized,2,3,3,2,narrow
+K38,moral status,AI developers should assess frontier models for welfare-relevant properties and adopt low-cost precautionary welfare measures now,contested,1,2,1,1,contested
+K39,moral status,AI systems that seem conscious without being so mislead users and the public; developers should design and describe them so as not to give that impression,mostly-agreed,4,3,0,0,narrow
+K40,governance,Frontier developers should be legally required to report serious AI incidents to a public authority within days,mostly-agreed,3,3,0,0,mostly-agreed
+K41,governance,Training-compute thresholds (such as 10^25 or 10^26 FLOP) are an adequate trigger for frontier-AI obligations,qualified,0,6,3,1,qualified
+K42,governance,"Global AI governance should run through UN-centred, inclusive multilateral institutions rather than coalitions of leading AI states",polarized,3,2,2,1,leans-for
+K43,labor,"AI development depends on a large, low-paid and largely invisible workforce of data labellers and content moderators, concentrated in the Global South, whose working conditions are a present-day harm",mostly-agreed,4,3,0,0,single-camp
+K44,environment,"AI's electricity, water and materials demand is a material near-term environmental cost",leans-for,6,3,2,0,narrow
+K45,access,"For most of the world the main AI problem is exclusion rather than frontier risk: compute, data, language coverage and skills are concentrated in a few countries and firms",qualified,2,7,1,0,leans-for
+K46,growth,"If AI automates most cognitive work including R&D, annual economic growth could rise above 10%, roughly an order of magnitude above the historical rate of about 2%",leans-for,4,3,1,0,narrow
+K47,labor,"Near-full automation would cut the labour share sharply, and average wages could stagnate or fall even as output grows",mostly-agreed,5,2,0,1,mostly-agreed
+K48,investment,"AI capital spending is running far ahead of the revenue and measured returns it has produced, creating a material risk of a sharp market correction",polarized,3,2,2,1,contested
+K49,alignment,Behavioural testing cannot establish that an advanced AI system is aligned,mostly-agreed,8,1,0,1,mostly-agreed
+K50,environment,"Industry disclosure of AI's energy, water and emissions is too thin to measure its environmental cost",mostly-agreed,2,2,0,0,single-camp

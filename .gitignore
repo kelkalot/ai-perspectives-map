@@ -2,6 +2,9 @@
 # and scripts/fetch_papers.py rebuilds the folder.
 library/
 
+# Raw answers of the two models in the independent check; scripts/jury_recode.py writes them when it runs.
+data/jury/cache/
+
 .DS_Store
 __pycache__/
 *.pyc

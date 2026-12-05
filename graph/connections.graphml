@@ -6656,6 +6656,454 @@
   <data key="d4">https://www.govinfo.gov/content/pkg/CHRG-118shrg53570/pdf/CHRG-118shrg53570.pdf</data>
   <data key="d5">verified</data>
 </node>
+<node id="D_EPOCH_BENCH_HARD">
+  <data key="d0">Why benchmarking is hard</data>
+  <data key="d1">document</data>
+  <data key="d2">C1</data>
+  <data key="d3">Measurement and safety ecosystem</data>
+  <data key="d4">https://epoch.ai/gradient-updates/why-benchmarking-is-hard</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_APOLLO_FORECAST_AGENTS">
+  <data key="d0">Forecasting Frontier Language Model Agent Capabilities</data>
+  <data key="d1">document</data>
+  <data key="d2">C1</data>
+  <data key="d3">Measurement and safety ecosystem</data>
+  <data key="d4">https://arxiv.org/pdf/2502.15850</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_RAND_COPYRIGHT">
+  <data key="d0">Artificial Intelligence Impacts on Copyright Law</data>
+  <data key="d1">document</data>
+  <data key="d2">C10</data>
+  <data key="d3">National-security and geopolitical strategists</data>
+  <data key="d4">https://www.rand.org/pubs/perspectives/PEA3243-1.html</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_UNESCO_AI_ENV">
+  <data key="d0">AI, Environment and Ecosystems</data>
+  <data key="d1">document</data>
+  <data key="d2">C11</data>
+  <data key="d3">Governance, regulators and standards bodies</data>
+  <data key="d4">https://www.unesco.org/ethics-ai/en/node/337</data>
+  <data key="d5">memory</data>
+</node>
+<node id="D_LELAPA_COMPUTE">
+  <data key="d0">Locked Out by Design: The Compute Crisis Undermining African Innovation</data>
+  <data key="d1">document</data>
+  <data key="d2">C16</data>
+  <data key="d3">Global majority and AI for development</data>
+  <data key="d4">https://lelapa.ai/blog/locked-out-by-design</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_DS_SCAMGPT">
+  <data key="d0">ScamGPT: GenAI and the Automation of Fraud: A Primer</data>
+  <data key="d1">document</data>
+  <data key="d2">C5</data>
+  <data key="d3">Critical and sociotechnical</data>
+  <data key="d4">https://datasociety.net/wp-content/uploads/2025/05/ScamGPT-GenAI-and-the-Automation-of-Fraud_final.pdf</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_CONTROLAI_PREEMPTION">
+  <data key="d0">Preemption Prevented: AI Regulation Ban Struck Out</data>
+  <data key="d1">document</data>
+  <data key="d2">C8</data>
+  <data key="d3">Existential-risk and pause advocates</data>
+  <data key="d4">https://blog.controlai.org/p/preemption-prevented-ai-regulation</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_REDWOOD_PROGRESS_TRENDS">
+  <data key="d0">What's going on with AI progress and trends? (As of 5/2025)</data>
+  <data key="d1">document</data>
+  <data key="d2">C1</data>
+  <data key="d3">Measurement and safety ecosystem</data>
+  <data key="d4">https://blog.redwoodresearch.org/p/whats-going-on-with-ai-progress-and</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_AI2027_COMPUTE">
+  <data key="d0">Compute Forecast (AI 2027 research supplement)</data>
+  <data key="d1">document</data>
+  <data key="d2">C1</data>
+  <data key="d3">Measurement and safety ecosystem</data>
+  <data key="d4">https://ai-2027.com/research/compute-forecast</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_RAND_AGI_COURSES">
+  <data key="d0">Charting Multiple Courses to Artificial General Intelligence</data>
+  <data key="d1">document</data>
+  <data key="d2">C10</data>
+  <data key="d3">National-security and geopolitical strategists</data>
+  <data key="d4">https://www.rand.org/content/dam/rand/pubs/perspectives/PEA3600/PEA3691-1/RAND_PEA3691-1.pdf</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_CSET_EMBODIED_AI">
+  <data key="d0">China's Embodied AI: A Path to AGI</data>
+  <data key="d1">document</data>
+  <data key="d2">C10</data>
+  <data key="d3">National-security and geopolitical strategists</data>
+  <data key="d4">https://cset.georgetown.edu/wp-content/uploads/CSET-Chinas-Embodied-AI.pdf</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_WINDFALL_KOREA">
+  <data key="d0">Korea's AI Windfall: Avoiding the K-Shaped Economy</data>
+  <data key="d1">document</data>
+  <data key="d2">C13</data>
+  <data key="d3">Transformative-growth economists</data>
+  <data key="d4">https://windfalltrust.org/scenarios/korea-s-ai-windfall-avoiding-the-k-shaped-economy</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_RIA_AI_SECURITY">
+  <data key="d0">AI security risk in Africa: The interplay of digital infrastructure and economic participation</data>
+  <data key="d1">document</data>
+  <data key="d2">C16</data>
+  <data key="d3">Global majority and AI for development</data>
+  <data key="d4">https://researchictafrica.net/research/ai-security-risk-in-africa-the-interplay-of-digital-infrastructure-and-economic-participation/</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_AI_INDEX_2026">
+  <data key="d0">The 2026 AI Index Report</data>
+  <data key="d1">document</data>
+  <data key="d2">C3</data>
+  <data key="d3">Economists</data>
+  <data key="d4">https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_WILLISON_CLAUDE4_CARD">
+  <data key="d0">System Card: Claude Opus 4 &amp; Claude Sonnet 4</data>
+  <data key="d1">document</data>
+  <data key="d2">C6</data>
+  <data key="d3">Practitioners and independent observers</data>
+  <data key="d4">https://simonwillison.net/2025/May/25/claude-4-system-card/</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_WILLISON_O3_CARD">
+  <data key="d0">OpenAI o3 and o4-mini System Card</data>
+  <data key="d1">document</data>
+  <data key="d2">C6</data>
+  <data key="d3">Practitioners and independent observers</data>
+  <data key="d4">https://simonwillison.net/2025/Apr/21/openai-o3-and-o4-mini-system-card/</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_NVIDIA_SCALING_LAWS">
+  <data key="d0">How Scaling Laws Drive Smarter, More Powerful AI</data>
+  <data key="d1">document</data>
+  <data key="d2">C9</data>
+  <data key="d3">Accelerationists and techno-optimists</data>
+  <data key="d4">https://blogs.nvidia.com/blog/ai-scaling-laws/</data>
+  <data key="d5">memory</data>
+</node>
+<node id="D_A16Z_MODELBUSTERS">
+  <data key="d0">AI Will Supercharge Modelbusters</data>
+  <data key="d1">document</data>
+  <data key="d2">C9</data>
+  <data key="d3">Accelerationists and techno-optimists</data>
+  <data key="d4">https://a16z.com/ai-will-supercharge-modelbusters/</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_EPOCH_CHINA_COMPUTE">
+  <data key="d0">Why China isn’t about to leap ahead of the West on compute</data>
+  <data key="d1">document</data>
+  <data key="d2">C1</data>
+  <data key="d3">Measurement and safety ecosystem</data>
+  <data key="d4">https://epoch.ai/gradient-updates/why-china-isnt-about-to-leap-ahead-of-the-west-on-compute</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_CAIS_NEWSLETTER_55">
+  <data key="d0">AI Safety Newsletter #55: Trump Administration Rescinds AI Diffusion Rule, Allows Chip Sales to Gulf States</data>
+  <data key="d1">document</data>
+  <data key="d2">C1</data>
+  <data key="d3">Measurement and safety ecosystem</data>
+  <data key="d4">https://newsletter.safe.ai/p/ai-safety-newsletter-55-trump-administration</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_RAND_HEIM_CHINA_GAP">
+  <data key="d0">China's AI Models Are Closing the Gap—but America's Real Advantage Lies Elsewhere</data>
+  <data key="d1">document</data>
+  <data key="d2">C10</data>
+  <data key="d3">National-security and geopolitical strategists</data>
+  <data key="d4">https://www.rand.org/pubs/commentary/2025/05/chinas-ai-models-are-closing-the-gap-but-americas-real.html</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_CSET_HUAWEI_CHIP">
+  <data key="d0">Pushing the Limits: Huawei's AI Chip Tests U.S. Export Controls</data>
+  <data key="d1">document</data>
+  <data key="d2">C10</data>
+  <data key="d3">National-security and geopolitical strategists</data>
+  <data key="d4">https://cset.georgetown.edu/publication/pushing-the-limits-huaweis-ai-chip-tests-u-s-export-controls/</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_USCCB_LABOR_DAY_2026">
+  <data key="d0">Labor Day Statement 2026</data>
+  <data key="d1">document</data>
+  <data key="d2">C17</data>
+  <data key="d3">Faith and humanist institutions</data>
+  <data key="d4">https://www.usccb.org/resources/labor-day-statement-2026</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_LEO_BUENOS_AIRES">
+  <data key="d0">Apostolic Journey to Argentina: Meeting with the world of work at the Argentine Catholic University (Buenos Aires, 9 November 2026)</data>
+  <data key="d1">document</data>
+  <data key="d2">C17</data>
+  <data key="d3">Faith and humanist institutions</data>
+  <data key="d4">https://www.vatican.va/content/leo-xiv/en/speeches/2026/november/documents/20261109-argentina-mondo-dellavoro.html</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_CHOLLET_DWARKESH">
+  <data key="d0">Francois Chollet — Why the biggest AI models can't solve simple puzzles</data>
+  <data key="d1">document</data>
+  <data key="d2">C4</data>
+  <data key="d3">Technical dissenters on the paradigm</data>
+  <data key="d4">https://www.dwarkesh.com/p/francois-chollet</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_ARC_2026_RESULTS">
+  <data key="d0">ARC Prize 2026 Results &amp; Analysis</data>
+  <data key="d1">document</data>
+  <data key="d2">C4</data>
+  <data key="d3">Technical dissenters on the paradigm</data>
+  <data key="d4">https://arcprize.org/blog/arc-prize-2026-results-analysis</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_KHOSLA_COPYRIGHT">
+  <data key="d0">Where AI Meets Copyright Law, Present and Future</data>
+  <data key="d1">document</data>
+  <data key="d2">C9</data>
+  <data key="d3">Accelerationists and techno-optimists</data>
+  <data key="d4">https://www.khoslaventures.com/posts/where-ai-meets-copyright-law-present-and-future</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_CNAS_FUTURE_COMPUTE">
+  <data key="d0">Future-Proofing Frontier AI Regulation: Projecting Future Compute for Frontier AI Models</data>
+  <data key="d1">document</data>
+  <data key="d2">C10</data>
+  <data key="d3">National-security and geopolitical strategists</data>
+  <data key="d4">https://s3.us-east-1.amazonaws.com/files.cnas.org/documents/CNAS-Report_AI-Trends_FinalC.pdf</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_RAND_AI_POWER">
+  <data key="d0">AI's Power Requirements Under Exponential Growth: Extrapolating AI Data Center Power Demand and Assessing Its Potential Impact on U.S. Competitiveness</data>
+  <data key="d1">document</data>
+  <data key="d2">C10</data>
+  <data key="d3">National-security and geopolitical strategists</data>
+  <data key="d4">https://www.rand.org/content/dam/rand/pubs/research_reports/RRA3500/RRA3572-1/RAND_RRA3572-1.pdf</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_RAND_EUROPE_AGI">
+  <data key="d0">Europe and the geopolitics of AGI: The need for a preparedness plan</data>
+  <data key="d1">document</data>
+  <data key="d2">C10</data>
+  <data key="d3">National-security and geopolitical strategists</data>
+  <data key="d4">https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4600/RRA4636-1/RAND_RRA4636-1.pdf</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_RAND_AGE_OF_NATIONS">
+  <data key="d0">A New Age of Nations: Power and Advantage in the AI Era</data>
+  <data key="d1">document</data>
+  <data key="d2">C10</data>
+  <data key="d3">National-security and geopolitical strategists</data>
+  <data key="d4">https://www.rand.org/content/dam/rand/pubs/perspectives/PEA3600/PEA3691-14/RAND_PEA3691-14.pdf</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_NT_OPEN_WORLD_EVALS">
+  <data key="d0">Open-world evaluations for measuring frontier AI capabilities</data>
+  <data key="d1">document</data>
+  <data key="d2">C2</data>
+  <data key="d3">AI as normal technology</data>
+  <data key="d4">https://www.normaltech.ai/p/open-world-evaluations-for-measuring</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_BROOKS_CALM_DOWN">
+  <data key="d0">Just Calm Down About GPT-4 Already (interview with Rodney Brooks by Glenn Zorpette, IEEE Spectrum)</data>
+  <data key="d1">document</data>
+  <data key="d2">C4</data>
+  <data key="d3">Technical dissenters on the paradigm</data>
+  <data key="d4">https://spectrum.ieee.org/gpt-4-calm-down</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_BROOKS_PARALLELS">
+  <data key="d0">Parallels between Generative AI and Humanoid Robots</data>
+  <data key="d1">document</data>
+  <data key="d2">C4</data>
+  <data key="d3">Technical dissenters on the paradigm</data>
+  <data key="d4">https://rodneybrooks.com/parallels-between-generative-ai-and-humanoid-robots</data>
+  <data key="d5">memory</data>
+</node>
+<node id="D_MSFT_FUTURE_WORK_2025">
+  <data key="d0">Microsoft New Future of Work Report 2025</data>
+  <data key="d1">document</data>
+  <data key="d2">C7</data>
+  <data key="d3">Frontier labs and builders</data>
+  <data key="d4">https://www.microsoft.com/en-us/research/wp-content/uploads/2025/12/New-Future-Of-Work-Report-2025.pdf</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_OAI_JOBS_TRANSITION">
+  <data key="d0">Modeling an AI jobs transition</data>
+  <data key="d1">document</data>
+  <data key="d2">C7</data>
+  <data key="d3">Frontier labs and builders</data>
+  <data key="d4">https://openai.com/index/modeling-ai-jobs-transition/</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_BALL_PRIVATE_GOV">
+  <data key="d0">A Framework for the Private Governance of Frontier Artificial Intelligence</data>
+  <data key="d1">document</data>
+  <data key="d2">C9</data>
+  <data key="d3">Accelerationists and techno-optimists</data>
+  <data key="d4">https://arxiv.org/pdf/2504.11501</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_THIERER_NTIA">
+  <data key="d0">Comments of the R Street Institute to the National Telecommunications and Information Administration (NTIA) on AI Accountability Policy</data>
+  <data key="d1">document</data>
+  <data key="d2">C9</data>
+  <data key="d3">Accelerationists and techno-optimists</data>
+  <data key="d4">https://www.rstreet.org/outreach/comments-of-the-r-street-institute-to-the-national-telecommunications-and-information-administration-ntia-on-ai-accountability-policy/</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_CNAS_WARNING_SHOT">
+  <data key="d0">Washington Can't Afford to Ignore AI's Warning Shot</data>
+  <data key="d1">document</data>
+  <data key="d2">C10</data>
+  <data key="d3">National-security and geopolitical strategists</data>
+  <data key="d4">https://www.cnas.org/publications/cnas-insights/washington-cant-afford-to-ignore-ais-warning-shot</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_RAND_LOSS_CONTROL_PLAN">
+  <data key="d0">The Case for AI Loss of Control Response Planning and an Outline to Get Started</data>
+  <data key="d1">document</data>
+  <data key="d2">C10</data>
+  <data key="d3">National-security and geopolitical strategists</data>
+  <data key="d4">https://www.rand.org/content/dam/rand/pubs/perspectives/PEA4200/PEA4232-1/RAND_PEA4232-1.pdf</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_NCSC_AI_CYBER_2027">
+  <data key="d0">Impact of AI on cyber threat from now to 2027</data>
+  <data key="d1">document</data>
+  <data key="d2">C11</data>
+  <data key="d3">Governance, regulators and standards bodies</data>
+  <data key="d4">https://www.ncsc.gov.uk/pdfs/report/impact-ai-cyber-threat-now-2027.pdf</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_CARNEGIE_AGENTS_ATTACK">
+  <data key="d0">When AI Agents Attack: Autonomous Cyber Operations and Europe's Governance Gap</data>
+  <data key="d1">document</data>
+  <data key="d2">C11</data>
+  <data key="d3">Governance, regulators and standards bodies</data>
+  <data key="d4">https://carnegieendowment.org/research/2026/07/when-ai-agents-attack-autonomous-cyber-operations-and-europes-governance-gap</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_BUTLIN_CONCEPTS">
+  <data key="d0">Sharing Our Concepts with Machines</data>
+  <data key="d1">document</data>
+  <data key="d2">C14</data>
+  <data key="d3">AI welfare and moral status</data>
+  <data key="d4">https://link.springer.com/article/10.1007/s10670-021-00491-w</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_CITP_BORN_SECRET">
+  <data key="d0">AI "Born Secret"? The Atomic Energy Act, AI, and Federalism</data>
+  <data key="d1">document</data>
+  <data key="d2">C2</data>
+  <data key="d3">AI as normal technology</data>
+  <data key="d4">https://blog.citp.princeton.edu/2025/10/02/ai-born-secret-the-atomic-energy-act-ai-and-federalism/</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_MSFT_GLOBAL_GOV">
+  <data key="d0">Global governance: goals and lessons for AI</data>
+  <data key="d1">document</data>
+  <data key="d2">C7</data>
+  <data key="d3">Frontier labs and builders</data>
+  <data key="d4">https://blogs.microsoft.com/on-the-issues/2024/09/23/global-governance-goals-and-lessons-for-ai/</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_OAI_SUPERINT_GOV">
+  <data key="d0">Governance of superintelligence</data>
+  <data key="d1">document</data>
+  <data key="d2">C7</data>
+  <data key="d3">Frontier labs and builders</data>
+  <data key="d4">https://openai.com/index/governance-of-superintelligence/</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_BALL_EXPORT_TESTIMONY">
+  <data key="d0">Export Control Loopholes: Chipmaking Tools and Their Subcomponents (written testimony, House Committee on Foreign Affairs subcommittee, 20 Nov 2025)</data>
+  <data key="d1">document</data>
+  <data key="d2">C9</data>
+  <data key="d3">Accelerationists and techno-optimists</data>
+  <data key="d4">https://docs.house.gov/meetings/FA/FA19/20251120/118680/HHRG-119-FA19-Wstate-BallD-20251120.pdf</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_RAND_INDUSTRY_INFLUENCE">
+  <data key="d0">Managing Industry Influence in U.S. AI Policy</data>
+  <data key="d1">document</data>
+  <data key="d2">C10</data>
+  <data key="d3">National-security and geopolitical strategists</data>
+  <data key="d4">https://www.rand.org/content/dam/rand/pubs/research_briefs/RBA3600/RBA3679-1/RAND_RBA3679-1.pdf</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_CSET_FRONTIER_REG">
+  <data key="d0">Regulating the AI Frontier: Design Choices and Constraints</data>
+  <data key="d1">document</data>
+  <data key="d2">C10</data>
+  <data key="d3">National-security and geopolitical strategists</data>
+  <data key="d4">https://cset.georgetown.edu/article/regulating-the-ai-frontier-design-choices-and-constraints/</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_AIGI_COP_PRACTICES">
+  <data key="d0">Mapping Industry Practices to the EU AI Act's GPAI Code of Practice Safety and Security Measures</data>
+  <data key="d1">document</data>
+  <data key="d2">C11</data>
+  <data key="d3">Governance, regulators and standards bodies</data>
+  <data key="d4">https://aigi.ox.ac.uk/wp-content/uploads/2025/07/Comparing-EU-AI-Act-Code-of-Practice-Safety-and-Security-Requirements-with-Industry-Precedent-15-July-2025.pdf</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_MITCHELL_UNDERSTANDING">
+  <data key="d0">AI's challenge of understanding the world</data>
+  <data key="d1">document</data>
+  <data key="d2">C2</data>
+  <data key="d3">AI as normal technology</data>
+  <data key="d4">https://par.nsf.gov/servlets/purl/10514675</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_MITCHELL_WORLD_MODELS">
+  <data key="d0">LLMs and World Models, Part 1</data>
+  <data key="d1">document</data>
+  <data key="d2">C2</data>
+  <data key="d3">AI as normal technology</data>
+  <data key="d4">https://aiguide.substack.com/p/llms-and-world-models-part-1</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_MARCUS_OVERSIGHT">
+  <data key="d0">Two models of AI oversight - and how things could go deeply wrong</data>
+  <data key="d1">document</data>
+  <data key="d2">C4</data>
+  <data key="d3">Technical dissenters on the paradigm</data>
+  <data key="d4">https://garymarcus.substack.com/p/two-models-of-ai-oversight-and-how</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_LI_SB1047_OPED">
+  <data key="d0">'The Godmother of AI' says California's well-intended AI bill will harm the U.S. ecosystem</data>
+  <data key="d1">document</data>
+  <data key="d2">C4</data>
+  <data key="d3">Technical dissenters on the paradigm</data>
+  <data key="d4">https://fortune.com/2024/08/06/godmother-of-ai-says-californias-ai-bill-will-harm-us-ecosystem-tech-politics/</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_CONTROLAI_EXPONENTIAL">
+  <data key="d0">The Exponential</data>
+  <data key="d1">document</data>
+  <data key="d2">C8</data>
+  <data key="d3">Existential-risk and pause advocates</data>
+  <data key="d4">https://controlai.org/blog/the-exponential</data>
+  <data key="d5">verified</data>
+</node>
+<node id="D_AGUIRRE_KTFH">
+  <data key="d0">Keep the Future Human: Why and How We Should Close the Gates to AGI and Superintelligence, and What We Should Build Instead</data>
+  <data key="d1">document</data>
+  <data key="d2">C8</data>
+  <data key="d3">Existential-risk and pause advocates</data>
+  <data key="d4">https://keepthefuturehuman.ai/wp-content/uploads/2025/03/Keep_the_Future_Human__AnthonyAguirre__5March2025.pdf</data>
+  <data key="d5">verified</data>
+</node>
 <edge source="O_METR" target="O_EPOCH">
   <data key="d6">supplies_data</data>
   <data key="d7">Epoch republishes METR time horizons</data>
@@ -6776,6 +7224,16 @@
   <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
+<edge source="O_EPOCH" target="D_EPOCH_BENCH_HARD">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_EPOCH" target="D_EPOCH_CHINA_COMPUTE">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
 <edge source="O_AISI" target="O_METR">
   <data key="d6">co_authored</data>
   <data key="d7">Scheming safety cases (authors from Apollo, UK AISI, METR, Redwood, UC Berkeley)</data>
@@ -6851,6 +7309,11 @@
   <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
+<edge source="O_APOLLO" target="D_APOLLO_FORECAST_AGENTS">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
 <edge source="O_REDWOOD" target="O_METR">
   <data key="d6">investigated_with</data>
   <data key="d7">Hugging Face incident investigation</data>
@@ -6861,7 +7324,17 @@
   <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
+<edge source="O_REDWOOD" target="D_REDWOOD_PROGRESS_TRENDS">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
 <edge source="O_AIFP" target="D_AI2027">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_AIFP" target="D_AI2027_COMPUTE">
   <data key="d6">published</data>
   <data key="d7"></data>
   <data key="d8">verified</data>
@@ -6991,6 +7464,11 @@
   <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
+<edge source="O_CAIS" target="D_CAIS_NEWSLETTER_55">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
 <edge source="O_AIIMPACTS" target="D_AIIMPACTS_2023">
   <data key="d6">published</data>
   <data key="d7"></data>
@@ -7020,6 +7498,11 @@
   <data key="d6">published</data>
   <data key="d7"></data>
   <data key="d8">memory</data>
+</edge>
+<edge source="O_PRINCETON_CITP" target="D_CITP_BORN_SECRET">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
 </edge>
 <edge source="O_SFI" target="D_MITCHELL_PNAS">
   <data key="d6">published</data>
@@ -7102,6 +7585,11 @@
   <data key="d8">verified</data>
 </edge>
 <edge source="O_HAI" target="D_AIINDEX_2026_OPINION">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_HAI" target="D_AI_INDEX_2026">
   <data key="d6">published</data>
   <data key="d7"></data>
   <data key="d8">verified</data>
@@ -7221,6 +7709,11 @@
   <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
+<edge source="O_ARCPRIZE" target="D_ARC_2026_RESULTS">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
 <edge source="O_NDEA" target="O_ARCPRIZE">
   <data key="d6">funds</data>
   <data key="d7">Listed sponsor: $2,000,000</data>
@@ -7302,6 +7795,11 @@
   <data key="d8">verified</data>
 </edge>
 <edge source="O_DATASOCIETY" target="D_DS_GENAI_LABOR">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_DATASOCIETY" target="D_DS_SCAMGPT">
   <data key="d6">published</data>
   <data key="d7"></data>
   <data key="d8">verified</data>
@@ -7522,6 +8020,16 @@
   <data key="d8">verified</data>
 </edge>
 <edge source="O_OPENAI" target="D_OAI_LORDS_EVIDENCE">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_OPENAI" target="D_OAI_JOBS_TRANSITION">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_OPENAI" target="D_OAI_SUPERINT_GOV">
   <data key="d6">published</data>
   <data key="d7"></data>
   <data key="d8">verified</data>
@@ -7751,6 +8259,16 @@
   <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
+<edge source="O_MICROSOFT" target="D_MSFT_FUTURE_WORK_2025">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_MICROSOFT" target="D_MSFT_GLOBAL_GOV">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
 <edge source="O_MIRI" target="O_AIIMPACTS">
   <data key="d6">hosts</data>
   <data key="d7">'AI Impacts is based at the Machine Intelligence Research Institute'</data>
@@ -7831,6 +8349,16 @@
   <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
+<edge source="O_CONTROLAI" target="D_CONTROLAI_PREEMPTION">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_CONTROLAI" target="D_CONTROLAI_EXPONENTIAL">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
 <edge source="O_SEQUOIA" target="O_OPENAI">
   <data key="d6">funds</data>
   <data key="d7">Portfolio company; Sequoia's page gives 'Partnered 2021'</data>
@@ -7886,6 +8414,11 @@
   <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
+<edge source="O_A16Z" target="D_A16Z_MODELBUSTERS">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
 <edge source="O_ABUNDANCE" target="D_CHILSON_FRAMEWORK">
   <data key="d6">published</data>
   <data key="d7"></data>
@@ -7906,12 +8439,57 @@
   <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
+<edge source="O_NVIDIA" target="D_NVIDIA_SCALING_LAWS">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">memory</data>
+</edge>
 <edge source="O_RAND" target="D_RAND_WEIGHTS">
   <data key="d6">published</data>
   <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
 <edge source="O_RAND" target="D_RAND_AGI_FIVE">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_RAND" target="D_RAND_COPYRIGHT">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_RAND" target="D_RAND_AGI_COURSES">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_RAND" target="D_RAND_HEIM_CHINA_GAP">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_RAND" target="D_RAND_AI_POWER">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_RAND" target="D_RAND_EUROPE_AGI">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_RAND" target="D_RAND_AGE_OF_NATIONS">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_RAND" target="D_RAND_LOSS_CONTROL_PLAN">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_RAND" target="D_RAND_INDUSTRY_INFLUENCE">
   <data key="d6">published</data>
   <data key="d7"></data>
   <data key="d8">verified</data>
@@ -7926,7 +8504,32 @@
   <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
+<edge source="O_CSET" target="D_CSET_EMBODIED_AI">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_CSET" target="D_CSET_HUAWEI_CHIP">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_CSET" target="D_CSET_FRONTIER_REG">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
 <edge source="O_CNAS" target="D_CNAS_EXPAND_CONTROLS">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_CNAS" target="D_CNAS_FUTURE_COMPUTE">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_CNAS" target="D_CNAS_WARNING_SHOT">
   <data key="d6">published</data>
   <data key="d7"></data>
   <data key="d8">verified</data>
@@ -8141,6 +8744,16 @@
   <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
+<edge source="O_CARNEGIE" target="D_CARNEGIE_AGENTS_ATTACK">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_OXFORD_AIGI" target="D_AIGI_COP_PRACTICES">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
 <edge source="O_CLTR" target="D_FRONTIER_AI_REG">
   <data key="d6">co_authored</data>
   <data key="d7">Jess Whittlestone (CLTR)</data>
@@ -8191,6 +8804,11 @@
   <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
+<edge source="O_NCSC" target="D_NCSC_AI_CYBER_2027">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
 <edge source="O_UNESCO" target="O_GCAIG">
   <data key="d6">funds</data>
   <data key="d7">UNESCO logo under 'Our Funders'</data>
@@ -8210,6 +8828,11 @@
   <data key="d6">published</data>
   <data key="d7"></data>
   <data key="d8">verified</data>
+</edge>
+<edge source="O_UNESCO" target="D_UNESCO_AI_ENV">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">memory</data>
 </edge>
 <edge source="O_ENCODE" target="D_CA_SB53">
   <data key="d6">amplifies</data>
@@ -8492,6 +9115,11 @@
   <data key="d8">verified</data>
 </edge>
 <edge source="O_MECHANIZE" target="D_MECH_DOOM">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_WINDFALL_TRUST" target="D_WINDFALL_KOREA">
   <data key="d6">published</data>
   <data key="d7"></data>
   <data key="d8">verified</data>
@@ -8836,7 +9464,17 @@
   <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
+<edge source="O_RIA" target="D_RIA_AI_SECURITY">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
 <edge source="O_LELAPA" target="D_INKUBALM">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_LELAPA" target="D_LELAPA_COMPUTE">
   <data key="d6">published</data>
   <data key="d7"></data>
   <data key="d8">verified</data>
@@ -8876,6 +9514,11 @@
   <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
+<edge source="O_VATICAN" target="D_LEO_BUENOS_AIRES">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
 <edge source="O_RENAISSANCE" target="O_VATICAN">
   <data key="d6">part_of</data>
   <data key="d7">Established by Pope Francis (12 Apr 2021); 'an instrumental entity' of the Pontifical Academy for Life, located in Vatican City State</data>
@@ -8907,6 +9550,11 @@
   <data key="d8">verified</data>
 </edge>
 <edge source="O_USCCB" target="D_USCCB_LABOR_DAY_2025">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_USCCB" target="D_USCCB_LABOR_DAY_2026">
   <data key="d6">published</data>
   <data key="d7"></data>
   <data key="d8">verified</data>
@@ -9006,12 +9654,22 @@
   <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
+<edge source="O_RSTREET" target="D_THIERER_NTIA">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
 <edge source="O_KHOSLA" target="O_OPENAI">
   <data key="d6">funds</data>
   <data key="d7">First venture investor in OpenAI (2019); a $405M vehicle for OpenAI's round in Oct 2024 (TechCrunch, 11 Oct 2024)</data>
   <data key="d8">verified</data>
 </edge>
 <edge source="O_KHOSLA" target="D_KHOSLA_AI">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="O_KHOSLA" target="D_KHOSLA_COPYRIGHT">
   <data key="d6">published</data>
   <data key="d7"></data>
   <data key="d8">verified</data>
@@ -9936,6 +10594,11 @@
   <data key="d7">Individual academic signer (Princeton)</data>
   <data key="d8">verified</data>
 </edge>
+<edge source="P_KAPOOR" target="D_NT_OPEN_WORLD_EVALS">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
 <edge source="P_KAPOOR" target="O_PRINCETON_CITP">
   <data key="d6">formerly_at</data>
   <data key="d7">PhD student (computer science) (–2026-07)</data>
@@ -9944,6 +10607,16 @@
 <edge source="P_KAPOOR" target="O_STABL">
   <data key="d6">works_at</data>
   <data key="d7">Founder (incoming Assistant Professor, UC Berkeley School of Information, from 2027-07) (2026–)</data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="P_MMITCHELL" target="D_MITCHELL_UNDERSTANDING">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="P_MMITCHELL" target="D_MITCHELL_WORLD_MODELS">
+  <data key="d6">published</data>
+  <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
 <edge source="P_MMITCHELL" target="O_SFI">
@@ -10091,6 +10764,11 @@
   <data key="d7">CEO (2026–)</data>
   <data key="d8">verified</data>
 </edge>
+<edge source="P_CHOLLET" target="D_CHOLLET_DWARKESH">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
 <edge source="P_CHOLLET" target="O_GOOGLE">
   <data key="d6">formerly_at</data>
   <data key="d7">Software engineer; created Keras (2015–2024-11)</data>
@@ -10131,6 +10809,11 @@
   <data key="d7">Sole-author Substack essay</data>
   <data key="d8">verified</data>
 </edge>
+<edge source="P_MARCUS" target="D_MARCUS_OVERSIGHT">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
 <edge source="P_MARCUS" target="O_NYU">
   <data key="d6">formerly_at</data>
   <data key="d7">Professor of Psychology and Neural Science (now Emeritus)</data>
@@ -10166,6 +10849,16 @@
   <data key="d7">Professor of Computing Science</data>
   <data key="d8">verified</data>
 </edge>
+<edge source="P_BROOKS" target="D_BROOKS_CALM_DOWN">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="P_BROOKS" target="D_BROOKS_PARALLELS">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">memory</data>
+</edge>
 <edge source="P_BROOKS" target="O_MIT">
   <data key="d6">formerly_at</data>
   <data key="d7">Robotics research group (from 1992) (1992–)</data>
@@ -10184,6 +10877,11 @@
 <edge source="P_LI_FF" target="D_CA_FRONTIER_REPORT">
   <data key="d6">co_authored</data>
   <data key="d7">Co-lead / lead writer / writing group</data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="P_LI_FF" target="D_LI_SB1047_OPED">
+  <data key="d6">published</data>
+  <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
 <edge source="P_LI_FF" target="O_WORLDLABS">
@@ -10526,6 +11224,16 @@
   <data key="d7">CEO / co-founder (2016–)</data>
   <data key="d8">verified</data>
 </edge>
+<edge source="P_WILLISON" target="D_WILLISON_CLAUDE4_CARD">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="P_WILLISON" target="D_WILLISON_O3_CARD">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
 <edge source="P_MOLLICK" target="O_WHARTON">
   <data key="d6">works_at</data>
   <data key="d7">Associate Professor of Management; Co-Director, Generative AI Labs</data>
@@ -10766,6 +11474,11 @@
   <data key="d7">Founder and Chair (2014–)</data>
   <data key="d8">verified</data>
 </edge>
+<edge source="P_AGUIRRE" target="D_AGUIRRE_KTFH">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
 <edge source="P_AGUIRRE" target="O_FLI">
   <data key="d6">works_at</data>
   <data key="d7">Co-founder (board); Executive Director; now President and CEO (2014–)</data>
@@ -10984,6 +11697,16 @@
 <edge source="P_CHILSON" target="O_ABUNDANCE">
   <data key="d6">works_at</data>
   <data key="d7">Head of AI policy</data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="P_BALL" target="D_BALL_PRIVATE_GOV">
+  <data key="d6">published</data>
+  <data key="d7"></data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="P_BALL" target="D_BALL_EXPORT_TESTIMONY">
+  <data key="d6">published</data>
+  <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
 <edge source="P_BALL" target="O_WHITEHOUSE">
@@ -11804,6 +12527,11 @@
 <edge source="P_SEBO" target="O_NYU_CMEP">
   <data key="d6">works_at</data>
   <data key="d7">Director (also Associate Professor of Environmental Studies, NYU) (2022–)</data>
+  <data key="d8">verified</data>
+</edge>
+<edge source="P_BUTLIN" target="D_BUTLIN_CONCEPTS">
+  <data key="d6">published</data>
+  <data key="d7"></data>
   <data key="d8">verified</data>
 </edge>
 <edge source="P_BUTLIN" target="O_ELEOS">

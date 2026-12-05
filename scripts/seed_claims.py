@@ -37,6 +37,38 @@ Confidence of a position:
   verified  its quote is found verbatim in the archived text of quote_doc (library/<ID>.txt)
   memory    no quote, or the document is not archived: the reading has not been checked against the text
 
+The independent check (data/jury/, written by jury_recode.py): two models from other companies read every
+document against every claim without seeing the map's reading, and fixed rules turn the three readings into
+corrections. If data/jury/corrections.csv exists, this script applies it and data/jury/new_positions.csv on
+top of the `positions` list below, which is never edited for that purpose:
+  a row marked `dropped` is left out and written to data/history/positions_removed.csv
+  any other row takes stance, evidence documents, quote document, quote and scope from the file
+  one row is appended for each new position
+Every quote, whoever chose it, goes through the same check against library/<quote_doc>.txt. If a quote that
+came from the corrections is not found, the row keeps what the list says and is marked unresolved; a new
+position whose quote is not found is left out. data/history/not_applied.csv lists both.
+`python scripts/seed_claims.py --as-coded` writes the tables without the corrections; so does a run after
+the two files have been deleted. Run jury_recode.py only on tables written that way: it compares the jurors
+with the map's own reading, and must not be given its own corrections as that reading.
+A correction belongs to the row as it was when the jurors read. If the row in the list is edited later (stance,
+scope or quote document), the list is used as it stands and the row counts as not_checked until the check is
+run again. A document the list cites that the jurors did not read against the row (a book has no archived
+text) stays in evidence_doc_ids as the list has it.
+
+Columns the check adds to positions.csv:
+  check             three_readers (both jurors and Claude read a document as the row's stance), outside_agree
+                    (both jurors do; Claude read it differently or has no reading of it), two_of_three (one
+                    juror and Claude), split_confirmed (the documents of a split row are read in two ways),
+                    unresolved (no rule settles the row: it stays as coded) or not_checked
+  change            none, relead (another lead quote), scope_changed, stance_changed, unsplit or added
+  partial_doc_ids   documents that take a position on the claim, but not the row's or its opposite
+  dissent_doc_ids   documents read as the opposite stance; evidence_doc_ids holds only documents that state the row's stance
+  quote_chosen_by   claude, or the name of the juror whose quote it is
+  quote_doc_2, quote_2, quote_2_chosen_by   a second quote, from another organization or the other side of a split
+  quote_year        year of quote_doc
+and to claims.csv: n_supports, n_qualifies, n_disputes, n_split (rows with scope split, also counted as
+qualifies) and status_multi_source, the status computed without the rows whose scope is `single`.
+
 Safe to re-run: existing claim rows and stance edges are replaced, nothing else is touched.
 Run after seed_data.py and before seed_careers.py.
 """
@@ -614,6 +646,80 @@ if len(set(claim_ids)) != len(claim_ids):
 last_check = {(r["claim_id"], r["camp_id"], r["quote_doc"], r["quote"]): (r["confidence"], r["locator"])
               for r in (load("positions.csv") if os.path.exists(os.path.join(DATA, "positions.csv")) else [])}
 texts, rows, seen, carried = {}, [], set(), 0
+
+
+def quote_ok(k, camp, qdoc, quote):
+    """the quote is in the archived text of its document, by the same matcher the loop below uses; without the
+    archive, the result of the last check of the same quote"""
+    t = texts.setdefault(qdoc, Text(qdoc))
+    if t.ok:
+        return t.find(quote)[0]
+    return last_check.get((k, camp, qdoc, quote), ("",))[0] == "verified"
+
+
+# The independent check: corrections applied on top of the list above (see the docstring).
+JURY, HIST = os.path.join(DATA, "jury"), os.path.join(DATA, "history")
+CHECKS = ("three_readers", "outside_agree", "two_of_three", "split_confirmed", "unresolved", "not_checked")
+CHANGES = ("none", "relead", "scope_changed", "stance_changed", "unsplit", "added")
+meta, removed, not_applied, unread = {}, [], [], {}
+use_check = os.path.exists(os.path.join(JURY, "corrections.csv")) and "--as-coded" not in sys.argv
+if use_check:
+    def jury(name):
+        path = os.path.join(JURY, name)
+        if not os.path.exists(path): return []
+        with open(path, newline="", encoding="utf-8") as f: return list(csv.DictReader(f))
+    corr = {(r["claim_id"], r["camp_id"]): r for r in jury("corrections.csv")}
+    final = []
+    for p in positions:
+        k, camp, stance, docs, note = p[:5]
+        qdoc, quote = (p[5], p[6]) if len(p) >= 7 else ("", "")
+        scope = (p[7] if len(p) >= 8 else "") or "camp"
+        c = corr.get((k, camp))
+        if c is None:
+            final.append(p); continue
+        # A correction holds for the row the jurors' readings were compared with. If the row in the list has been
+        # edited since (another stance, scope or quote document), the list wins.
+        if (c["old_stance"], c["old_scope"], c["old_quote_doc"]) != (stance, scope, qdoc):
+            not_applied.append([k, camp, "correction", c["change"], c["quote_doc"], c["quote"], "the row in the list was edited after the check; it is used as it stands and counts as not checked"])
+            meta[(k, camp)] = dict(check="not_checked", change="none")
+            final.append(p); continue
+        if c["change"] == "dropped":
+            removed.append((p, c)); continue
+        if (c["quote_doc"], c["quote"]) != (qdoc, quote) and not quote_ok(k, camp, c["quote_doc"], c["quote"]):
+            not_applied.append([k, camp, "correction", c["change"], c["quote_doc"], c["quote"], "its quote is not in the archived text by the repository's matcher; the row stays as coded"])
+            meta[(k, camp)] = dict(check="unresolved", change="none")
+            final.append(p); continue
+        m = dict(check=c["check"] or "not_checked", change=c["change"], partial=c["partial_doc_ids"], dissent=c["dissent_doc_ids"],
+                 by=c["quote_chosen_by"], qdoc2=c["quote_doc_2"], quote2=c["quote_2"], by2=c["quote_2_chosen_by"])
+        if c["note_suffix"]:
+            note = note.rstrip() + ("" if note.rstrip().endswith((".", "!", "?")) else ".") + " " + c["note_suffix"]
+        meta[(k, camp)] = m
+        # A document the list cites and the correction does not mention was not read against this row: a book, which
+        # has no archived text, or a document added to the list later. It stays in the evidence, where the list has it.
+        told = {d for f in ("evidence_doc_ids", "partial_doc_ids", "dissent_doc_ids", "removed_doc_ids") for d in c[f].split(";")}
+        kept = [d for d in docs.split(";") if d and d not in told]
+        if kept: unread[(k, camp)] = kept
+        final.append((k, camp, c["stance"], ";".join([d for d in c["evidence_doc_ids"].split(";") if d] + kept), note, c["quote_doc"], c["quote"], c["scope"]))
+    in_list = {(p[0], p[1]) for p in positions}
+    for c in jury("new_positions.csv"):
+        k, camp = c["claim_id"], c["camp_id"]
+        if (k, camp) in in_list:
+            not_applied.append([k, camp, "new position", "added", c["quote_doc"], c["quote"], "the list has a row for this claim and camp now; it is used as it stands"])
+            continue
+        if not c["quote"] or not quote_ok(k, camp, c["quote_doc"], c["quote"]):
+            not_applied.append([k, camp, "new position", "added", c["quote_doc"], c["quote"], "its quote is not in the archived text by the repository's matcher; the position is left out"])
+            continue
+        meta[(k, camp)] = dict(check=c["check"], change=c["change"], partial="", dissent="", by=c["quote_chosen_by"],
+                               qdoc2=c["quote_doc_2"], quote2=c["quote_2"], by2=c["quote_2_chosen_by"])
+        final.append((k, camp, c["stance"], c["evidence_doc_ids"], c["note_suffix"], c["quote_doc"], c["quote"], c["scope"]))
+    for (k, camp), m in meta.items():              # a second quote is kept only if it is found as well
+        if m.get("quote2") and not quote_ok(k, camp, m["qdoc2"], m["quote2"]):
+            not_applied.append([k, camp, "second quote", m["change"], m["qdoc2"], m["quote2"], "not in the archived text by the repository's matcher; the row has one quote"])
+            m.update(qdoc2="", quote2="", by2="")
+        if m["check"] not in CHECKS or m["change"] not in CHANGES:
+            problems.append(f"{k} x {camp}: the corrections give check {m['check']!r} and change {m['change']!r}")
+    positions = final
+
 for p in positions:
     k, camp, stance, docs, note = p[:5]
     qdoc, quote = (p[5], p[6]) if len(p) >= 7 else ("", "")
@@ -640,7 +746,11 @@ for p in positions:
             print(f"NOTE {k} x {camp}: quote not found in library/{qdoc}.txt, position stays 'memory'")
         elif (k, camp, qdoc, quote) in last_check:
             conf, loc = last_check[(k, camp, qdoc, quote)]; carried += 1
-    rows.append([k, camp, stance, docs, note, conf, qdoc, quote, loc, scope])
+    m = meta.get((k, camp), {})
+    rows.append([k, camp, stance, docs, note, conf, qdoc, quote, loc, scope,
+                 m.get("check", "not_checked"), m.get("change", "none"), m.get("partial", ""), m.get("dissent", ""),
+                 (m.get("by") or "claude") if quote else "", m.get("qdoc2", ""), m.get("quote2", ""), m.get("by2", ""),
+                 papers[qdoc]["year"] if qdoc in papers else ""])
 if problems:
     for x in problems: print("PROBLEM", x)
     sys.exit(1)
@@ -649,8 +759,38 @@ if carried:
           f"positions.csv; run fetch_papers.py to rebuild the archive and check them again.")
 
 status = {k: computed_status([r[2] for r in rows if r[0] == k]) for k in claim_ids}
-w("claims.csv", ["id", "topic", "claim", "status"], [(cid, topic, text, status[cid]) for cid, topic, text in claims])
-w("positions.csv", ["claim_id", "camp_id", "stance", "evidence_doc_ids", "note", "confidence", "quote_doc", "quote", "locator", "scope"], rows)
+multi = {k: computed_status([r[2] for r in rows if r[0] == k and r[9] != "single"]) for k in claim_ids}
+count = lambda k, test: sum(test(r) for r in rows if r[0] == k)
+w("claims.csv", ["id", "topic", "claim", "status", "n_supports", "n_qualifies", "n_disputes", "n_split", "status_multi_source"],
+  [(cid, topic, text, status[cid], count(cid, lambda r: r[2] == "supports"), count(cid, lambda r: r[2] == "qualifies"),
+    count(cid, lambda r: r[2] == "disputes"), count(cid, lambda r: r[9] == "split"), multi[cid]) for cid, topic, text in claims])
+POS_HEADER = ["claim_id", "camp_id", "stance", "evidence_doc_ids", "note", "confidence", "quote_doc", "quote", "locator", "scope"]
+w("positions.csv", POS_HEADER + ["check", "change", "partial_doc_ids", "dissent_doc_ids", "quote_chosen_by", "quote_doc_2", "quote_2",
+                                 "quote_2_chosen_by", "quote_year"], rows)
+if use_check:
+    os.makedirs(HIST, exist_ok=True)
+    gone = []
+    for p, c in removed:                               # the row as it was, with the result of its own quote check
+        k, camp, stance, docs, note = p[:5]
+        qdoc, quote = (p[5], p[6]) if len(p) >= 7 else ("", "")
+        t = texts.setdefault(qdoc, Text(qdoc)) if quote else None
+        found, page = t.find(quote) if (t and t.ok) else (False, None)
+        conf, loc = ("verified", f"pdf p. {page}" if page and t.has_pages else "") if found else last_check.get((k, camp, qdoc, quote), ("memory", ""))
+        gone.append([k, camp, stance, docs, note, conf, qdoc, quote, loc, (p[7] if len(p) >= 8 else "") or "camp", c["check"], c["note_suffix"]])
+    with open(os.path.join(HIST, "positions_removed.csv"), "w", newline="", encoding="utf-8") as f:
+        cw = csv.writer(f); cw.writerow(POS_HEADER + ["check", "removed_because"]); cw.writerows(gone)
+    with open(os.path.join(HIST, "not_applied.csv"), "w", newline="", encoding="utf-8") as f:
+        cw = csv.writer(f); cw.writerow(["claim_id", "camp_id", "what", "change", "quote_doc", "quote", "why"]); cw.writerows(not_applied)
+    n_change = {c: sum(r[11] == c for r in rows) for c in CHANGES}
+    print("independent check applied: " + ", ".join(f"{c} {n}" for c, n in n_change.items()) + f", removed {len(gone)}; not applied: "
+          + ", ".join(f"{x} {sum(r[2] == x for r in not_applied)}" for x in ("correction", "new position", "second quote")))
+    print("how the rows were checked: " + ", ".join(f"{c} {sum(r[10] == c for r in rows)}" for c in CHECKS))
+    if unread:
+        print(f"documents not read by the jurors and kept in the evidence as the list has them: {sum(map(len, unread.values()))} in {len(unread)} rows ("
+              + ", ".join(f"{k}/{c} {' '.join(v)}" for (k, c), v in unread.items()) + ")")
+    lost = [(p[0], p[1], [d for d in p[3].split(";") if d and d not in {x for f in ("evidence_doc_ids", "partial_doc_ids", "dissent_doc_ids", "removed_doc_ids") for x in c[f].split(";")}]) for p, c in removed]
+    if any(v for _, _, v in lost):
+        print("removed rows that also cite a document the jurors did not read: " + ", ".join(f"{k}/{c} {' '.join(v)}" for k, c, v in lost if v))
 
 # merge into core.csv (a claim is as well grounded as its positions: verified only if all of them are)
 core_path = os.path.join(DATA, "core.csv")
@@ -675,11 +815,15 @@ if os.path.exists(os.path.join(DATA, "position_checks.csv")):
                if r["quote_found"] == "yes" and r["verdict"] in ("stated", "partly")}
 edges = [r for r in load("edges.csv") if r["relation"] not in ("supports", "disputes", "qualifies", "evidences")]
 efields = ["source_id", "target_id", "relation", "note", "confidence", "evidence_url"]
-for k, camp, stance, docs, note, conf, qdoc, quote, loc, scope in rows:
+for r in rows:
+    k, camp, stance, docs, note, conf, qdoc, quote, loc, scope = r[:10]
+    qdoc2 = r[15] if r[16] else ""                       # the second quote was found in its document, or it was emptied above
     edges.append({"source_id": camp, "target_id": k, "relation": stance, "note": note, "confidence": conf, "evidence_url": papers[qdoc]["url"] if qdoc else ""})
-    for d in docs.split(";"):
-        if d:
-            edges.append({"source_id": d, "target_id": k, "relation": "evidences", "note": f"{camp} {stance}", "confidence": conf if d == qdoc else ("verified" if (d, k, camp) in checked else "memory"), "evidence_url": papers[d]["url"]})
+    # A document keeps its link to the claim when the check has moved it out of the evidence: the note says what it is there for.
+    for role, ds in (("", docs), (" (the document states it in part or takes another position)", r[12]), (" (the document says the opposite)", r[13])):
+        for d in ds.split(";"):
+            if d:
+                edges.append({"source_id": d, "target_id": k, "relation": "evidences", "note": f"{camp} {stance}{role}", "confidence": conf if d == qdoc else ("verified" if d == qdoc2 or (d, k, camp) in checked else "memory"), "evidence_url": papers[d]["url"]})
 with open(os.path.join(DATA, "edges.csv"), "w", newline="", encoding="utf-8") as f:
     cw = csv.DictWriter(f, fieldnames=efields); cw.writeheader(); cw.writerows(edges)
 nv = sum(r[5] == "verified" for r in rows)

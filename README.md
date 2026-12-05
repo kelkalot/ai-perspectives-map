@@ -8,6 +8,8 @@ documents support, qualify or dispute the claim, with a verbatim quote from the 
 The map started from a seed written by a person: a list of camps with their definitions, rules for the agents and
 examples of how to extract information from a document. AI agents extended and structured it. Scripts check every
 quote against an archived copy of its document. A human reviewed the result, and nobody has audited it row by row.
+In a later step two models from other companies read the cited documents again, and fixed rules corrected the
+positions from the three readings.
 [How the map was made](#how-the-map-was-made) says what was checked by whom, and
 [Limitations](#limitations) says what that leaves open.
 
@@ -16,15 +18,18 @@ quote against an archived copy of its document. A human reviewed the result, and
 The picture links to the [explorer](https://huggingface.co/spaces/kelkalot/ai-perspectives-map), where the labels
 can be read and every cell opens its quote.
 
-The snapshot is from 2026-12-04. It is tagged `snapshot-2026-12-04` in this repository and in the dataset on
-Hugging Face, so that this version stays retrievable when the tables change. `python scripts/validate.py`
-prints the counts:
+The snapshot is from 2026-12-05. It is tagged `snapshot-2026-12-05` in this repository and in the dataset on
+Hugging Face, so that this version stays retrievable when the tables change. The first release, from before the
+independent check, is tagged `snapshot-2026-12-04`. `python scripts/validate.py` prints the counts:
 
 ```
-905 entities: 17 camps, 228 orgs, 271 people, 339 documents, 50 claims; 2541 edges, 418 career stints, 354 positions
-verified: orgs 219/228, people 265/271, careers 405/418, edges 2507/2541, positions 354/354
-0 errors, 0 warnings
+961 entities: 17 camps, 228 orgs, 271 people, 395 documents, 50 claims; 2738 edges, 418 career stints, 416 positions
+verified: orgs 219/228, people 265/271, careers 405/418, edges 2642/2738, positions 416/416
+0 errors, 61 warnings
 ```
+
+The warnings are 56 documents that have no extract, because only the outside models of the independent check
+read them, and the five counts of `data/consistency.csv`.
 
 ## Where to start
 
@@ -50,23 +55,23 @@ map cites.
 
 | ID | camp | orgs | people | documents | positions | of which one source |
 |---|---|---|---|---|---|---|
-| C1 | Measurement and safety ecosystem | 14 | 51 | 22 | 29 | 4 |
-| C2 | AI as normal technology | 5 | 10 | 13 | 31 | 16 |
-| C3 | Economists | 11 | 14 | 27 | 8 | 1 |
-| C4 | Technical dissenters on the paradigm | 4 | 13 | 21 | 19 | 9 |
-| C5 | Critical and sociotechnical | 13 | 23 | 22 | 20 | 0 |
-| C6 | Practitioners and independent observers | 4 | 6 | 15 | 21 | 11 |
-| C7 | Frontier labs and builders | 10 | 13 | 33 | 38 | 4 |
-| C8 | Existential-risk and pause advocates | 6 | 11 | 15 | 26 | 8 |
-| C9 | Accelerationists and techno-optimists | 6 | 13 | 12 | 26 | 12 |
-| C10 | National-security and geopolitical strategists | 12 | 16 | 23 | 30 | 8 |
-| C11 | Governance, regulators and standards bodies | 19 | 21 | 26 | 28 | 4 |
-| C12 | Chinese AI ecosystem | 15 | 15 | 17 | 23 | 5 |
-| C13 | Transformative-growth economists | 5 | 10 | 16 | 13 | 6 |
-| C14 | AI welfare and moral status | 6 | 8 | 6 | 8 | 2 |
-| C15 | Creators, rights-holders and organized labor | 16 | 10 | 13 | 8 | 4 |
-| C16 | Global majority and AI for development | 10 | 18 | 13 | 11 | 2 |
-| C17 | Faith and humanist institutions | 6 | 10 | 9 | 15 | 4 |
+| C1 | Measurement and safety ecosystem | 14 | 51 | 28 | 33 | 6 |
+| C2 | AI as normal technology | 5 | 10 | 17 | 30 | 14 |
+| C3 | Economists | 11 | 14 | 28 | 15 | 11 |
+| C4 | Technical dissenters on the paradigm | 4 | 13 | 27 | 23 | 16 |
+| C5 | Critical and sociotechnical | 13 | 23 | 23 | 24 | 6 |
+| C6 | Practitioners and independent observers | 4 | 6 | 17 | 24 | 15 |
+| C7 | Frontier labs and builders | 10 | 13 | 37 | 43 | 15 |
+| C8 | Existential-risk and pause advocates | 6 | 11 | 18 | 27 | 13 |
+| C9 | Accelerationists and techno-optimists | 6 | 13 | 18 | 26 | 14 |
+| C10 | National-security and geopolitical strategists | 12 | 16 | 36 | 38 | 18 |
+| C11 | Governance, regulators and standards bodies | 19 | 21 | 30 | 33 | 11 |
+| C12 | Chinese AI ecosystem | 15 | 15 | 17 | 26 | 6 |
+| C13 | Transformative-growth economists | 5 | 10 | 17 | 18 | 11 |
+| C14 | AI welfare and moral status | 6 | 8 | 7 | 10 | 5 |
+| C15 | Creators, rights-holders and organized labor | 16 | 10 | 13 | 8 | 6 |
+| C16 | Global majority and AI for development | 10 | 18 | 15 | 18 | 7 |
+| C17 | Faith and humanist institutions | 6 | 10 | 11 | 20 | 12 |
 
 Another 66 organizations, 9 people and 36 documents have no camp: funders, universities, courts, journalists,
 former employers, surveys. Public opinion is not a camp, so survey documents carry none.
@@ -83,7 +88,13 @@ means the camp's documents accept part of the claim or accept it with a conditio
 - `locator`: the PDF page of the quote, computed from the archived text,
 - `note`: who says what, in a sentence or two, with page numbers,
 - `scope`: how much of the camp the row speaks for,
-- `confidence`: `verified` if the quote was found in the archived text of `quote_doc`.
+- `confidence`: `verified` if the quote was found in the archived text of `quote_doc`,
+- `check` and `change`: how [the independent check](#the-independent-check) read the row and what it changed,
+- `partial_doc_ids` and `dissent_doc_ids`: documents of the camp that state the stance in part or take another
+  position, and documents that say the opposite. They are kept apart from the evidence,
+- `quote_doc_2` and `quote_2`: a second quote from another source, where the check found one.
+  `quote_chosen_by` and `quote_2_chosen_by` name the reader that picked each quote, and `quote_year` is the
+  year of `quote_doc`.
 
 A camp with no row for a claim has no stated position that the map found. That is different from having no
 opinion.
@@ -95,10 +106,15 @@ prints it under the stance.
 
 | scope | meaning | in the matrix | rows |
 |---|---|---|---|
-| `camp` | documents from more than one member, or a statement many of them signed | no mark | 216 |
-| `split` | members state different stances; the stance is `qualifies` and the note says who says what | *camp split* | 33 |
-| `dissent` | the stance is the camp's main line and the note names a member who dissents | *with dissent* | 5 |
-| `single` | all evidence comes from one organization or one author team; the rest of the camp is silent | *one source* | 100 |
+| `camp` | documents from more than one member, or a statement many of them signed | no mark | 185 |
+| `split` | members state different stances; the stance is `qualifies` and the note says who says what | *camp split* | 38 |
+| `dissent` | the stance is the camp's main line and the note names a member who dissents | *with dissent* | 7 |
+| `single` | all evidence comes from one organization or one author team; the rest of the camp is silent | *one source* | 186 |
+
+Since the independent check, `scope` counts only the documents that the check confirmed for the row's stance.
+A row whose second source was read as a partial statement is therefore `single`. So is a row whose second
+source the check could not settle or could not read: nine `single` rows still list such a document in
+`evidence_doc_ids`, one of them a book. A row the check left `unresolved` keeps the scope it was coded with.
 
 ### Claim status
 
@@ -107,24 +123,26 @@ the number of camps that support, qualify and dispute, and *n* their sum:
 
 | status | rule | claims |
 |---|---|---|
-| `agreed` | every camp with a position supports, and at least four camps have one | 5 |
-| `mostly-agreed` | nobody disputes; supporters are at least as many as qualifiers | 14 |
-| `qualified` | qualifiers are the largest group and nobody takes the opposite side, or both sides exist and qualifiers are more than half of the camps | 11 |
-| `mostly-rejected` | nobody supports; disputers are at least as many as qualifiers | 1 |
+| `agreed` | every camp with a position supports, and at least four camps have one | 3 |
+| `mostly-agreed` | nobody disputes; supporters are at least as many as qualifiers | 11 |
+| `qualified` | qualifiers are the largest group and nobody takes the opposite side, or both sides exist and qualifiers are more than half of the camps | 12 |
+| `mostly-rejected` | nobody supports; disputers are at least as many as qualifiers | 2 |
 | `rejected` | every camp with a position disputes | 0 |
-| `leans-for` | supports and disputes both occur; the disputers are one camp or fewer than half the supporters | 5 |
-| `leans-against` | the mirror image | 3 |
+| `leans-for` | supports and disputes both occur; the disputers are one camp or fewer than half the supporters | 6 |
+| `leans-against` | the mirror image | 5 |
 | `contested` | one camp supports and one disputes | 1 |
 | `polarized` | supports and disputes both occur, at least two camps each, neither side more than double the other | 9 |
 | `narrow` | two or three camps have a position and none opposes another: too few to call agreement | 1 |
 | `single-camp` | fewer than two camps have a position | 0 |
 
-The five `agreed` claims: agent reliability lags accuracy (K03), attackers already use general-purpose AI in
-cyber operations (K19), closed models lead open-weight models by less than a year (K21), agents cannot be
+The three `agreed` claims: closed models lead open-weight models by less than a year (K21), agents cannot be
 reliably defended against prompt injection (K28), and developers cannot protect model weights against a
-top-priority state actor (K34). The nine `polarized` claims include arrival of transformative AI within about
-five years (K08), catastrophic or existential risk this decade (K12), federal preemption of state AI law in
-the US (K23), and whether alignment is on track (K36).
+top-priority state actor (K34). The nine `polarized` claims include continuation of the exponential
+capability trend through about 2030 (K02), arrival of transformative AI within about five years (K08),
+catastrophic or existential risk this decade (K12), and whether alignment is on track (K36).
+
+`status_multi_source` in `data/claims.csv` is the status computed without the one-source rows. It differs
+from `status` for 32 of the 50 claims.
 
 Read the status together with the row. The count is per camp, and a *camp split* cell counts as one
 qualifier, so it can hide a member that rejects the claim: K23 has Anthropic, California and New York on
@@ -153,6 +171,7 @@ script that applies the rules below, and decided the cases the rules do not sett
 | Reading each document, recording its key findings with verbatim quotes | subagents, one extract per document (`data/extracts/`) | script: every quote must be in the archived text |
 | Coding a camp's stance on a claim, choosing the quote | subagents propose, lead agent decides | script: the quote must be in the archived text, otherwise the row is not `verified` |
 | Checking each further cited document against its row | a second subagent pass (`data/position_checks.csv`) | script for the quote; the verdict is the agent's |
+| The independent check: every cited document read again, against every claim | two models from other companies (`jurors.json`), which see neither the camp nor the stance and quote on record; fixed rules in `jury_recode.py` combine their readings with the agent's | script: a new quote must be in the archived text; a row no rule settles keeps the stance, scope and quote it was coded with and is marked `unresolved` |
 | Roles, employers, funders, links between organizations | subagents, from organization pages, papers and press | `verified` only if the agent opened the page in `evidence_url` and it states the fact |
 | Search for missing groups, second sources for one-source rows | subagents | as above |
 | Merging, camp assignment, claim wording, splits and dissents | lead agent | human review |
@@ -162,12 +181,12 @@ script that applies the rules below, and decided the cases the rules do not sett
 
 - **IDs and references.** Every entity has one row in `data/core.csv`; every table and edge refers to an
   existing ID (`validate.py`).
-- **Quotes.** The quote of each of the 354 positions and of each of the 2,004 key findings is found in the
+- **Quotes.** The quote of each of the 416 positions and of each of the 2,004 key findings is found in the
   archived text of its document (`seed_claims.py`, `build_findings.py`). The search forgives layout only:
   whitespace, typographic quotes, line-break hyphens, margin line numbers in court filings, numbered citation
   marks, ligatures a PDF font drops, and one page header or footnote in the middle of a quote.
 - **Quotations inside notes.** Every phrase in quotation marks in a position note is found in a document the
-  row cites, or in a document of the same camp that the note uses as context (`check_note_quotes.py`: 449
+  row cites, or in a document of the same camp that the note uses as context (`check_note_quotes.py`: 432
   phrases, 0 not found). Notes that quote a Chinese source in English say that the quotation is translated,
   and those are not checked.
 - **Status and confidence are computed.** Nobody types a claim's status or a position's confidence.
@@ -181,14 +200,55 @@ not guaranteed by any script:
 
 - which camps exist, and which camp an organization, a person or a document belongs to;
 - how a claim is worded, and when a claim is split in two;
-- whether a quoted passage amounts to `supports`, `qualifies` or `disputes`;
+- whether a quoted passage amounts to `supports`, `qualifies` or `disputes`. This is the one decision the
+  independent check below tests;
 - whether each further cited document states the same stance. `data/position_checks.csv` holds 675 such
   readings of a document against a claim: 410 `stated`, 222 `partly`, 41 `not_stated`, 2 `contradicted`.
-  Documents judged `not_stated` were taken out of the row's evidence; the two `contradicted` ones are kept
-  and named in the note as dissent inside the camp. Five citations are to books, which are recorded but not
+  Documents judged `not_stated` were taken out of the row's evidence. Of the two `contradicted` ones, one is
+  kept and named in the note as dissent inside the camp; the row of the other (K03/C6) was removed by the
+  independent check. Five citations are to books, which are recorded but not
   archived, so nothing checks them;
 - whether a web page states a role, a funder or a link (`confidence = verified` records that an agent opened
   the page and read the fact there).
+
+### The independent check
+
+Two models from other companies, `gpt-6.2-sol` (OpenAI) and `gemini-4-carbon` (Google), read 321 archived
+documents against all 50 claims: every document that a position cited or that had been checked against one,
+and the 56 documents of the search described below. The 64 archived documents that no position cites were not
+read. The models saw the text and the claims. They did not see the camp, the stance or the quote the map had
+recorded. Fixed rules in `scripts/jury_recode.py` then set their two readings of a document
+next to Claude's. A reading stands when both outside models give it, or when one of them and Claude give it.
+On documents of camp C7, which Anthropic belongs to, Claude has no vote. No agent decides what the rules leave
+open: such a row keeps the stance, scope and quote it was coded with and is marked `unresolved`.
+
+Of the 354 positions coded before the check, 313 kept their stance, 24 changed it, 4 split rows became a
+single stance, and 13 were removed because the readings found no stance on the claim in the cited documents.
+75 positions were added where both models found the same stance in a document of a camp that had no row.
+Nine of them are split rows, because the camp's documents were read as different stances.
+`scope` now counts only confirmed documents, which moved 57 rows from `camp` to `single`.
+
+For the 41 one-source rows that decide a claim's status on their own, agents then searched for a second
+document from another member of the camp. The two models read the 56 documents that were found and could be
+archived. No agent read them for stance, so they have no extract, and they enter a row only through the rules
+above.
+
+| `check` | who reads a cited document as the row's stance | rows |
+|---|---|---|
+| `three_readers` | Claude and both outside models | 167 |
+| `outside_agree` | both outside models; Claude read it differently or had no reading of it | 112 |
+| `two_of_three` | Claude and one outside model | 76 |
+| `split_confirmed` | a split row: the readers find two positions in the camp's documents | 13 |
+| `unresolved` | the readers disagree and no rule settles it, or (one row) the quote they chose was not found; stance, scope and quote are as Claude coded them | 48 |
+
+`change` says what the check did to a row: `none`, `relead` (a new lead quote), `scope_changed`,
+`stance_changed`, `unsplit` or `added`.
+
+The tables as they were before the check are in `data/history/` (`positions_before_check.csv`,
+`claims_before_check.csv`). The removed rows are in `positions_removed.csv`, and the one correction that was
+not applied is in `not_applied.csv`.
+`python scripts/seed_claims.py --as-coded` writes the tables without the corrections. Every reading by the
+two models, with its quote, is in `data/jury/jury_readings.csv`.
 
 ### Human review
 
@@ -211,19 +271,27 @@ The review was a reading of the data. It was not an audit: no person has compare
   and on what the model knows. Groups that publish
   little in English, or little at all, are thin or absent.
 - **The agent's maker is in the map.** Claude is built by Anthropic, which is one of the organizations in
-  camp C7. The classification rules are the same for every organization, and nobody outside the project has
-  checked whether they were applied evenly.
-- **Coverage is uneven.** C1 has 51 people and C14 has 8. C3, C14 and C15 have eight positions each.
+  camp C7. The classification rules are the same for every organization. In the independent check two models
+  from other companies read the cited documents again, and on documents of camp C7 Claude has no vote. Which camp
+  an organization belongs to and how a claim is worded were not part of that check.
+- **Three models agreeing is not proof.** The independent check compares the readings of three language
+  models, and they can share a mistake. No person has audited the corrected rows. The 48 rows the rules
+  did not settle keep the stance Claude coded (`check = unresolved`).
+- **Coverage is uneven.** C1 has 51 people and C14 has 8. C15 has 8 positions and C14 has 10.
   Most sources are from the US and the UK. Four Chinese-language documents are quoted in Chinese, and a
   note that gives such a passage in English says that it is a translation.
-- **More than a quarter of the positions have one source.** 100 of 354 positions (28%) rest on one
-  organization or author team and are marked *one source*. For C2 it is 16 of 31, because Narayanan and
-  Kapoor write most of that camp's documents.
+- **Almost half of the positions have one source.** 186 of 416 positions (45%) rest on one organization or
+  author team and are marked *one source*. Before the independent check it was 100 of 354. The check counts
+  only the documents it confirmed for a row's stance, and 50 of the 75 positions it added rest on one source.
+  For C2 it is 14 of 30, because Narayanan and Kapoor write most of that camp's documents.
 - **The matrix counts camps.** It does not measure how many people hold a view, and a camp with four
   organizations counts as much as a camp with nineteen.
-- **Some rows are unverified.** 9 organizations, 6 people, 13 career stints and 34 edges are `memory`:
+- **Some rows are unverified.** 9 organizations, 6 people, 13 career stints and 36 edges are `memory`:
   written from the model's knowledge, or resting on a page that refuses automated clients. Funding links are
   verified only where an organization's own page, a public filing or a paper's acknowledgements state them.
+  Another 60 `evidences` edges are `memory` because the row holds no quote from the document: the independent
+  check put 39 of these documents into their row, and for the other 21 it replaced the row's quote, which had
+  come from that document. The models' quotes are in `data/jury/jury_readings.csv`.
 - **It is a snapshot.** Roles and web pages change. Dynamic pages are archived as they were when fetched;
   the signature counts of open letters are those of the fetch date in `data/library_manifest.csv`.
 - **Eleven documents were checked against a hand-downloaded copy,** which for two of them is a different
@@ -240,14 +308,17 @@ data/
   people.csv            people: current organization, role, earlier affiliations, camp
   careers.csv           one row per person and organization: role, dates, current / concurrent / former
   papers.csv            documents: title, year, authors, organization, camp, URL
-  claims.csv            claims, with topic and computed status
-  positions.csv         camp × claim: stance, evidence documents, quote, scope
+  claims.csv            claims, with topic and computed status; status_multi_source is the status without one-source rows
+  positions.csv         camp × claim: stance, evidence documents, quote, scope, and how the independent check read the row
   edges.csv             every relationship between two IDs (funds, co_authored, formerly_at, supports, ...)
   extracts/<ID>.json    one file per document that was read: key findings with verbatim quotes
   key_findings.csv      all findings from extracts/
   position_checks.csv   what each cited document says about each claim (stated / partly / not_stated / contradicted)
   library_manifest.csv  each archived document: URL, fetch date, SHA-256 of the file and of its text
   fetch_log.csv         log of fetch_papers.py
+  consistency.csv       where a document's check and its row disagree; a list, nothing is resolved there
+  history/              positions and claims as they were before the independent check, the rows it removed and the correction it did not apply
+  jury/                 the independent check: each model's reading of each document and claim, and the corrections
 graph/
   index.html            the explorer: claims × camps as one page; click a cell for its quote, its sources and their checks
   agreement_matrix.png  claims × camps, rows grouped by status
@@ -266,9 +337,12 @@ scripts/
   build_manifest.py     writes library_manifest.csv
   validate.py           checks IDs, references, relations, careers, evidence and quotes
   check_note_quotes.py  checks the quotations inside position notes
+  consistency.py        writes consistency.csv
+  jury_recode.py        the independent check: sends the documents to the models in jurors.json and applies the rules
   build_graph.py, build_claims_graph.py, camp_style.py   the charts
   build_explorer.py     writes graph/index.html
 CLAUDE.md               the conventions the agents work under
+jurors.json             the two outside models of the independent check and their settings
 CITATION.cff            how to cite the map
 .github/                the issue form for corrections
 ```
@@ -322,7 +396,7 @@ To change a fact, edit the list and re-run, in this order:
 
 ```bash
 python scripts/seed_data.py && python scripts/seed_claims.py && python scripts/seed_careers.py
-python scripts/validate.py && python scripts/check_note_quotes.py
+python scripts/validate.py && python scripts/check_note_quotes.py && python scripts/consistency.py
 python scripts/build_graph.py && python scripts/build_claims_graph.py && python scripts/build_explorer.py
 ```
 
@@ -338,6 +412,11 @@ python scripts/build_graph.py && python scripts/build_claims_graph.py && python 
   `dissent` or `single`. Claim IDs are permanent: append.
 - **A relationship**: an `edge(...)` call in `seed_data.py`, with an `evidence_url`, and `verified` only if
   you opened it.
+
+`seed_claims.py` applies the corrections of the independent check (`data/jury/corrections.csv` and
+`new_positions.csv`) when it writes the tables. A position you edit in the list is used as you wrote it and
+counts as `not_checked` until the check has run again. `python scripts/seed_claims.py --as-coded` writes the
+tables without the corrections; `jury_recode.py` must only be run on tables written that way.
 
 ### Rebuilding the archive
 
@@ -393,7 +472,7 @@ there is one. Corrections with a source are applied to the seed lists, and the t
 
 If you use the data, cite the dataset:
 
-> Riegler, M. A. (2026). AI Perspectives Map: A Database of Who Argues What About the Development of AI. Snapshot of 2026-12-04. Hugging Face. https://doi.org/10.57967/hf/12146
+> Riegler, M. A. (2026). AI Perspectives Map: A Database of Who Argues What About the Development of AI. Snapshot of 2026-12-05. Hugging Face. https://doi.org/10.57967/hf/12146
 
 ```bibtex
 @misc{riegler2026aiperspectivesmap,
@@ -403,7 +482,7 @@ If you use the data, cite the dataset:
   publisher = {Hugging Face},
   url       = {https://huggingface.co/datasets/kelkalot/ai-perspectives-map},
   doi       = {10.57967/hf/12146},
-  note      = {Snapshot of 2026-12-04}
+  note      = {Snapshot of 2026-12-05}
 }
 ```
 

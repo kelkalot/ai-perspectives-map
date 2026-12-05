@@ -5,8 +5,8 @@ title: "AI Perspectives Map: A Database of Who Argues What About the Development
 authors:
   - family-names: "Riegler"
     given-names: "Michael A."
-date-released: 2026-12-04
-version: "2026-12-04"
+date-released: 2026-12-05
+version: "2026-12-05"
 url: "https://huggingface.co/datasets/kelkalot/ai-perspectives-map"
 repository-code: "https://github.com/kelkalot/ai-perspectives-map"
 doi: "10.57967/hf/12146"
@@ -25,3 +25,5 @@ abstract: >-
   whether the camp's own documents support, qualify or dispute the claim, with a verbatim quote. The map
   started from a seed written by a person. AI agents extended and structured it, scripts check every quote
   against an archived copy of its document, and a human reviewed the result without auditing it row by row.
+  In a later step two models from other companies read the cited documents again, and fixed rules corrected the
+  positions from the three readings.

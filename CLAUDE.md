@@ -11,8 +11,8 @@ claims. Read `README.md` first. The rules below keep the data consistent.
   `scripts/validate.py` checks all tables. Run it after every data change; it must report 0 errors.
 - `edges.csv` relations are listed in README ("Relations in `edges.csv`") and in `RELATIONS` in
   `scripts/validate.py`. Add a new relation name only if none fits, and then in both places.
-- `key_findings.csv`, `position_checks.csv`, `library_manifest.csv` and everything in `graph/` are written by
-  scripts. Do not edit them.
+- `key_findings.csv`, `position_checks.csv`, `consistency.csv`, `library_manifest.csv` and everything in `graph/`,
+  `data/jury/` and `data/history/` are written by scripts. Do not edit them.
 
 ## Source of truth
 - The `scripts/seed_*.py` files generate the tables. **Edit the Python lists, then re-run** —
@@ -20,8 +20,8 @@ claims. Read `README.md` first. The rules below keep the data consistent.
   (`papers.csv` fetch columns `local_path/fetch_status/fetched_at` are carried over when `seed_data.py` re-runs,
   so re-seeding does not force a re-download.)
 - All organizations and people live in `seed_data.py`, including ones that only matter as a former employer.
-- After any data change run `scripts/validate.py`, `scripts/check_note_quotes.py`, `scripts/build_graph.py`,
-  `scripts/build_claims_graph.py` and `scripts/build_explorer.py`.
+- After any data change run `scripts/validate.py`, `scripts/check_note_quotes.py`, `scripts/consistency.py`,
+  `scripts/build_graph.py`, `scripts/build_claims_graph.py` and `scripts/build_explorer.py`.
 
 ## Evidence and confidence
 - `confidence = verified` only when you opened the page in `evidence_url` and it states the fact.
@@ -60,6 +60,33 @@ claims. Read `README.md` first. The rules below keep the data consistent.
 - Do not get around a site that refuses automated clients. Leave the row `memory`, or ask for a manual download:
   the user saves the file in `library/from_human/`, it is copied to `library/<ID>.pdf`, and
   `fetch_papers.py --retry` adopts it. Quotes are then taken from that copy, whatever version it is.
+
+## The independent check
+- `scripts/jury_recode.py` has two models from other companies (`jurors.json`) read every archived document against
+  every claim, without the camp, the stance or the quote the map records, and writes `data/jury/`. Fixed rules
+  (`decide` in that script) turn the three readings, Claude's and the two jurors', into `corrections.csv` and
+  `new_positions.csv`. Claude has no vote on documents of camp C7. Do not edit those files, the prompt or the rules;
+  a changed prompt or juror setting bills every document again.
+- You do not judge here. A change of stance, evidence, scope or quote that comes out of the check comes from those
+  two files and from nowhere else. Where no rule settles a row, it stays as coded and is `unresolved`.
+- `seed_claims.py` applies the two files when it writes the tables. The `positions` list stays as Claude coded it,
+  and it is still where a row is edited: an edited row is used as it stands and counts as `not_checked` until the
+  check has run again. `seed_claims.py --as-coded` writes the tables without the corrections.
+- Run `jury_recode.py` only on tables written with `--as-coded`, then rebuild. Given the corrected tables it would
+  take its own corrections for Claude's reading.
+- In a checked row `evidence_doc_ids` holds only documents that state the row's stance. Documents that state it in
+  part or take another position are in `partial_doc_ids`, documents that say the opposite in `dissent_doc_ids`.
+- `data/jury/cache/` is not in git. It holds the jurors' raw answers and is the count of what has been spent
+  against a juror's `budget`, where `jurors.json` sets one: never delete it, and never change a budget, a price
+  or a model there. API keys come from the environment and are never printed or written to a file.
+- `data/history/` holds the two tables as they were before the check (`*_before_check.csv`, never changed again),
+  the rows the check removed and the corrections that were not applied.
+- `scripts/consistency.py` lists where a document check and its row disagree. It resolves nothing.
+- A document located as a second source for a one-source row (`why_it_matters` begins "Candidate second source")
+  was read by the jurors only. It has no extract, `validate.py` warns about each one, and it enters a row through
+  the check's two files and in no other way: a row Claude coded through `corrections.csv`, a row the check added
+  through `new_positions.csv`, where it counts like any other document Claude has not read. Do not code a
+  position from such a document by hand.
 
 ## People
 - Public professional information only: role, employer, prior employers, publications, public talks,

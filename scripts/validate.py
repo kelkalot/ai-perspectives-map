@@ -18,6 +18,7 @@ Warnings (worth a look):
   - evidence_url on a domain that is not a primary source (aggregators, mirrors)
   - documents fetched but not yet extracted; documents that could not be fetched
   - camps with no positions; claims with fewer than two positions
+  - the number of places where a document check and its row disagree, by type (consistency.py lists them)
 
 Usage:  python scripts/validate.py
 """
@@ -25,6 +26,7 @@ import csv, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_findings import Text, archive_present
+import consistency
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -146,6 +148,11 @@ def main():
         if st == "ok" and not os.path.exists(os.path.join(ext, d["id"] + ".json")): warn.append(f"papers: {d['id']} fetched but not extracted")
         if st == "failed": warn.append(f"papers: {d['id']} could not be fetched ({d['url']})")
         if st == "": warn.append(f"papers: {d['id']} not fetched yet")
+
+    # where the map disagrees with itself: counted here, listed in data/consistency.csv, resolved by neither script
+    if os.path.exists(os.path.join(DATA, "position_checks.csv")):
+        for t, n in consistency.counts(consistency.find(positions)).items():
+            if n: warn.append(f"consistency: {n} {t} (see data/consistency.csv)")
 
     for w in warn: print("warning:", w)
     for e in err: print("ERROR:", e)

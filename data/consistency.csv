@@ -1,0 +1,111 @@
+type,doc_id,claim_id,camp_id,detail
+row_changed,D_NORMAL_TECH,K01,C2,"check says qualifies (existing, partly); the row is disputes"
+row_changed,D_RELIABILITY,K01,C2,"check says qualifies (existing, partly); the row is disputes"
+row_changed,D_AI2027,K02,C1,"check says supports (existing, partly); the row is qualifies"
+row_changed,D_EPOCH_2030,K02,C1,"check says supports (existing, partly); the row is qualifies"
+row_changed,D_EPOCH_TRENDS,K02,C1,"check says supports (existing, partly); the row is qualifies"
+row_changed,D_MITTR_GRAPH,K02,C1,"check says supports (additional, stated); the row is qualifies"
+row_changed,D_EVERYTHING_BENCH,K05,C5,"check says disputes (existing, partly); the row is qualifies"
+row_changed,D_CURSOR_DID,K06,C6,"check says qualifies (existing, partly); the row is supports"
+row_changed,D_EVANS_TOOLS,K06,C6,"check says qualifies (existing, partly); the row is supports"
+row_changed,D_MOLLICK_SHAPE,K06,C6,"check says qualifies (existing, not_stated); the row is supports"
+row_changed,D_SO_SURVEY_2025,K06,C6,"check says qualifies (existing, partly); the row is supports"
+row_changed,D_METR_Q4,K07,C1,"check says qualifies (existing, not_stated); the row is supports"
+row_changed,D_ANTIQUA_ET_NOVA,K07,C17,"check says supports (existing, partly); the row is qualifies"
+row_changed,D_IASR_2026,K08,C1,"check says qualifies (additional, stated); the row is supports"
+row_changed,D_METR_LIMITS,K08,C1,"check says qualifies (additional, stated); the row is supports"
+row_changed,D_METR_TH,K08,C1,"check says qualifies (additional, stated); the row is supports"
+row_changed,D_JONES_AI_FUTURE,K08,C13,"check says qualifies (existing, stated); the row is supports"
+row_changed,D_JONES_AI_FUTURE,K08,C13,"check says qualifies (existing, stated); the row is supports"
+row_changed,D_KORINEK_SUH,K08,C13,"check says qualifies (existing, partly); the row is supports"
+row_changed,D_KARPATHY_DWARKESH,K08,C6,"check says qualifies (existing, stated); the row is disputes"
+row_changed,D_RUSSELL_SENATE,K08,C8,"check says qualifies (additional, stated); the row is supports"
+row_changed,D_ARC_2025,K09,C4,"check says qualifies (additional, stated); the row is disputes"
+row_changed,D_ARC_AGI3,K09,C4,"check says qualifies (additional, stated); the row is disputes"
+row_changed,D_DEEPSEEK_R1,K09,C6,"check says supports (additional, stated); the row is qualifies"
+row_changed,D_MITCHELL_PNAS,K10,C2,"check says qualifies (existing, stated); the row is disputes"
+row_changed,D_AISI_TRENDS,K11,C1,"check says qualifies (additional, stated); the row is supports"
+row_changed,D_AISI_TRENDS,K12,C1,"check says qualifies (additional, stated); the row is supports"
+row_changed,D_IASR_2026,K13,C1,"check says qualifies (existing, partly); the row is disputes"
+row_changed,D_CHILSON_FRAMEWORK,K13,C9,"check says qualifies (existing, stated); the row is disputes"
+row_changed,D_SAVE_WORLD,K13,C9,"check says qualifies (existing, stated); the row is disputes"
+row_changed,D_TECHNO_OPT,K13,C9,"check says qualifies (existing, partly); the row is disputes"
+row_changed,D_THIERER_HJC,K13,C9,"check says qualifies (existing, stated); the row is disputes"
+row_changed,D_AISI_TRENDS,K14,C1,"check says supports (existing, partly); the row is qualifies"
+row_changed,D_APOLLO_CASES,K14,C1,"check says supports (existing, partly); the row is qualifies"
+row_changed,D_IASR_2026,K14,C1,"check says supports (existing, partly); the row is qualifies"
+row_changed,D_NORMAL_TECH,K14,C2,"check says disputes (additional, stated); the row is qualifies"
+row_changed,D_NORMAL_TECH,K15,C2,"check says supports (additional, stated); the row is qualifies"
+row_changed,D_CSO_OPENNESS_LETTER,K15,C5,"check says supports (existing, stated); the row is qualifies"
+row_changed,D_DEEPSEEK_R1,K15,C6,"check says supports (existing, partly); the row is qualifies"
+row_changed,D_HF_TIMELINE,K15,C6,"check says supports (existing, partly); the row is qualifies"
+row_changed,D_HF_TIMELINE,K16,C6,"check says disputes (existing, partly); the row is qualifies"
+row_changed,D_AISI_TRENDS,K17,C1,"check says supports (additional, stated); the row is qualifies"
+row_changed,D_METR_SCAFFOLD,K17,C1,"check says disputes (existing, stated); the row is qualifies"
+row_changed,D_ARC_2025,K17,C4,"check says supports (additional, stated); the row is qualifies"
+row_changed,D_AISI_TRENDS,K18,C1,"check says qualifies (additional, stated); the row is supports"
+row_changed,D_IASR_2026,K18,C1,"check says qualifies (additional, stated); the row is supports"
+row_changed,D_CHOLLET_MEASURE,K18,C4,"check says disputes (existing, partly); the row is qualifies"
+row_changed,D_UNDP_HDR2025,K29,C11,"check says supports (existing, stated); the row is qualifies"
+row_changed,D_SSCI_AI_HEARING,K33,C10,"check says supports (additional, stated); the row is qualifies"
+row_changed,D_RUSSELL_SENATE,K35,C8,"check says qualifies (additional, stated); the row is supports"
+row_changed,D_BENDER_KOLLER,K39,C4,"check says supports (existing, not_stated); the row is qualifies"
+row_changed,D_NORMAL_TECH,K40,C2,"check says supports (existing, partly); the row is qualifies"
+row_changed,D_PARIS_STMT,K42,C11,"check says supports (existing, partly); the row is qualifies"
+row_changed,D_KHOSLA_AI,K46,C9,"check says supports (existing, partly); the row is qualifies"
+row_missing,D_FED_EXEC,K01,C3,"existing check, qualifies, not_stated"
+row_missing,D_EVERYTHING_BENCH,K01,C5,"existing check, disputes, not_stated"
+row_missing,D_NORMAL_TECH,K02,C2,"existing check, qualifies, stated"
+row_missing,D_DEEPSEEK_R1,K02,C6,"existing check, qualifies, not_stated"
+row_missing,D_MIRI_TREATY,K02,C8,"existing check, supports, partly"
+row_missing,D_FED_EXEC,K03,C3,"existing check, supports, not_stated"
+row_missing,D_JAGGED,K03,C3,"existing check, supports, partly"
+row_missing,D_DORA_2025,K03,C6,"existing check, supports, partly"
+row_missing,D_KARPATHY_DWARKESH,K03,C6,"existing check, supports, partly"
+row_missing,D_KARPATHY_SEQUOIA26,K03,C6,"existing check, supports, contradicted"
+row_missing,D_EVERYTHING_BENCH,K04,C5,"existing check, disputes, partly"
+row_missing,D_METR_RCT,K06,C1,"existing check, qualifies, partly"
+row_missing,D_AINOW_2025,K06,C5,"existing check, supports, partly"
+row_missing,D_NORMAL_TECH,K07,C2,"existing check, qualifies, partly"
+row_missing,D_AINOW_2025,K07,C5,"existing check, supports, partly"
+row_missing,D_KHOSLA_AI,K07,C9,"existing check, qualifies, not_stated"
+row_missing,D_SAVE_WORLD,K07,C9,"existing check, qualifies, not_stated"
+row_missing,D_AINOW_2025,K11,C5,"existing check, qualifies, not_stated"
+row_missing,D_ACEMOGLU,K13,C3,"existing check, qualifies, partly"
+row_missing,D_CANARIES,K13,C3,"existing check, qualifies, not_stated"
+row_missing,D_HF_TIMELINE,K13,C6,"existing check, qualifies, not_stated"
+row_missing,D_HF_TIMELINE,K14,C6,"existing check, qualifies, not_stated"
+row_missing,D_NO_AUTONOMOUS,K16,C5,"existing check, qualifies, not_stated"
+row_missing,D_KARPATHY_DWARKESH,K17,C6,"existing check, supports, not_stated"
+row_missing,D_HF_DISCLOSURE,K19,C6,"additional check, supports, stated"
+row_missing,D_COMMON_GROUND,K22,C2,"existing check, qualifies, not_stated"
+row_missing,D_NT_LOSS_CONTROL,K22,C2,"existing check, qualifies, not_stated"
+doc_stance_differs,D_MITTR_GRAPH,K02,C1,document read as supports; the row is qualifies; still listed as evidence
+doc_stance_differs,D_IASR_2026,K08,C1,document read as qualifies; the row is supports; still listed as evidence
+doc_stance_differs,D_METR_LIMITS,K08,C1,document read as qualifies; the row is supports; not listed as evidence
+doc_stance_differs,D_METR_TH,K08,C1,document read as qualifies; the row is supports; not listed as evidence
+doc_stance_differs,D_RUSSELL_SENATE,K08,C8,document read as qualifies; the row is supports; not listed as evidence
+doc_stance_differs,D_ARC_2025,K09,C4,document read as qualifies; the row is disputes; not listed as evidence
+doc_stance_differs,D_ARC_AGI3,K09,C4,document read as qualifies; the row is disputes; not listed as evidence
+doc_stance_differs,D_DEEPSEEK_R1,K09,C6,document read as supports; the row is qualifies; not listed as evidence
+doc_stance_differs,D_AISI_TRENDS,K11,C1,document read as qualifies; the row is supports; not listed as evidence
+doc_stance_differs,D_AISI_TRENDS,K12,C1,document read as qualifies; the row is supports; not listed as evidence
+doc_stance_differs,D_NORMAL_TECH,K14,C2,document read as disputes; the row is qualifies; not listed as evidence
+doc_stance_differs,D_NORMAL_TECH,K15,C2,document read as supports; the row is qualifies; still listed as evidence
+doc_stance_differs,D_AISI_TRENDS,K17,C1,document read as supports; the row is qualifies; not listed as evidence
+doc_stance_differs,D_ARC_2025,K17,C4,document read as supports; the row is qualifies; still listed as evidence
+doc_stance_differs,D_AISI_TRENDS,K18,C1,document read as qualifies; the row is supports; not listed as evidence
+doc_stance_differs,D_IASR_2026,K18,C1,document read as qualifies; the row is supports; not listed as evidence
+doc_stance_differs,D_SSCI_AI_HEARING,K33,C10,document read as supports; the row is qualifies; still listed as evidence
+doc_stance_differs,D_RUSSELL_SENATE,K35,C8,document read as qualifies; the row is supports; not listed as evidence
+lead_quote_partly,D_MARCUS_WALL,K02,C4,the row's quote document states its stance (disputes) only partly
+lead_quote_partly,D_CULTURAL_TECH,K08,C2,the row's quote document states its stance (disputes) only partly
+lead_quote_partly,D_TESCREAL,K08,C5,the row's quote document states its stance (disputes) only partly
+lead_quote_partly,D_HF_TIMELINE,K11,C6,the row's quote document states its stance (qualifies) only partly
+lead_quote_partly,D_OAI_HF_INCIDENT,K11,C7,the row's quote document states its stance (supports) only partly
+lead_quote_partly,D_LECUN_AMI_MITTR,K15,C4,the row's quote document states its stance (supports) only partly
+lead_quote_partly,D_METR_HF,K16,C1,the row's quote document states its stance (supports) only partly
+lead_quote_partly,D_HF_TIMELINE,K16,C6,the row's quote document states its stance (qualifies) only partly
+only_doc_partly,D_MARCUS_WALL,K02,C4,and it is the row's only evidence document
+only_doc_partly,D_METR_HF,K16,C1,and it is the row's only evidence document
+only_doc_partly,D_HF_TIMELINE,K16,C6,and it is the row's only evidence document
