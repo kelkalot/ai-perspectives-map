@@ -472,7 +472,7 @@ there is one. Corrections with a source are applied to the seed lists, and the t
 
 If you use the data, cite the dataset:
 
-> Riegler, M. A. (2026). AI Perspectives Map: A Database of Who Argues What About the Development of AI. Snapshot of 2026-12-05. Hugging Face. https://doi.org/10.57967/hf/12146
+> Riegler, M. A. (2026). AI Perspectives Map: A Database of Who Argues What About the Development of AI. Snapshot of 2026-12-05. Hugging Face. https://doi.org/10.57967/hf/12170
 
 ```bibtex
 @misc{riegler2026aiperspectivesmap,
@@ -481,7 +481,7 @@ If you use the data, cite the dataset:
   year      = {2026},
   publisher = {Hugging Face},
   url       = {https://huggingface.co/datasets/kelkalot/ai-perspectives-map},
-  doi       = {10.57967/hf/12146},
+  doi       = {10.57967/hf/12170},
   note      = {Snapshot of 2026-12-05}
 }
 ```
