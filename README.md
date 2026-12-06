@@ -1,7 +1,7 @@
 # AI Perspectives Map
 
 A database of who argues what about the development of AI. It records 17 camps (groups of organizations and
-people who argue from a shared position), the organizations and people in them, the documents they have
+people who share a perspective), the organizations and people in them, the documents they have
 published, and 50 claims that the debate turns on. For each camp and claim it records whether the camp's own
 documents support, qualify or dispute the claim, with a verbatim quote from the document that says so.
 
@@ -48,10 +48,10 @@ read them, and the five counts of `data/consistency.csv`.
 
 ## The camps
 
-A camp is this map's grouping: organizations and people who argue from a shared position and cite each
-other. Nobody in the data has signed up to a camp, and members of a camp disagree with each other on
-particular claims. The camp of an organization or person is a classification made from the documents the
-map cites.
+A camp is a group of organizations and people who share a perspective; the word does not imply opposing
+sides. It is this map's grouping: the members argue from a shared position and cite each other. Nobody in
+the data has signed up to a camp, and members of a camp disagree with each other on particular claims. The
+camp of an organization or person is a classification made from the documents the map cites.
 
 | ID | camp | orgs | people | documents | positions | of which one source |
 |---|---|---|---|---|---|---|

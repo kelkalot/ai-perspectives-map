@@ -506,7 +506,7 @@ function viewDoc(id) {
 function viewAbout() {
   const m = D.meta;
   return [h("h2", {}, "How to read this"),
-    h("p", {}, "Each row is a claim about AI. Each column is a camp: organizations and people who argue from similar premises. A coloured cell says that documents published by the camp's members support, qualify or dispute the claim. An empty cell means no document states a position. It does not mean the camp has no view."),
+    h("p", {}, "Each row is a claim about AI. Each column is a camp. A camp is a group of organizations and people who share a perspective; the word does not imply opposing sides. A coloured cell says that documents published by the camp's members support, qualify or dispute the claim. An empty cell means no document states a position. It does not mean the camp has no view."),
     h("p", {}, "Click a cell for the note, the quote and its source. Click a claim or a camp for its overview."),
     h("h3", {}, "How it was made"),
     h("p", {}, `The map started from a seed written by a person: a list of camps with their definitions, rules for the agents and examples of how to extract information from a document. AI agents (Claude Code with Claude Opus subagents) extended it under that person's direction: they added further camps, and the organizations, people, documents, claims and positions. They read ${m.n_docs_read} archived documents and chose the quotes. A script checks that every quote is in the archived text of its source.`),
@@ -564,7 +564,7 @@ $("legend").append(
   h("span", { class: "key" }, h("span", { class: "chip none" }), "no stated position"),
   h("span", { class: "w" }, "“camp split”: members disagree · “with dissent”: a named member dissents · “one source”: one organization or author team"),
   h("span", { class: "l" }, "÷ camp split: members disagree · † with dissent: a named member dissents · ¹ one source: one organization or author team · a camp's ID shows its name on hover"),
-  h("span", {}, "The square beside a camp's ID is its mark in the network views."),
+  h("span", {}, "A camp is a group of organizations and people who share a perspective; the word does not imply opposing sides. The square beside a camp's ID is its mark in the network views."),
   CHECKED ? h("span", { class: "w" }, "Independent check, who reads a cited document as the cell's stance: “3 readers” Claude and both outside models · “2 outside” both outside models · “Claude + 1” Claude and one of them · “split seen” the readers find the camp's split · “unresolved” stance left as coded · Δ stance changed or split resolved by the check · + added by the check · striped: camp split") : null,
   CHECKED ? h("span", { class: "l" }, "Independent check, who reads a cited document as the cell's stance: C Claude, ● an outside model · ÷● the readers find the camp's split · ? unresolved, stance left as coded · Δ stance changed or split resolved by the check · + added by the check · striped: camp split") : null);
 $("f-topic").onchange = e => { state.topic = e.target.value; drawMatrix(); };
