@@ -20,6 +20,7 @@ h1 { font-size: 17px; margin: 0 0 2px; }
 .bar label { color: var(--soft); }
 .bar select, .bar input { font: inherit; padding: 3px 6px; border: 1px solid #c9c9c9; border-radius: 4px; background: var(--surface); color: var(--ink); }
 .bar input { width: 190px; }
+.found { margin-top: 6px; font-size: 12.5px; color: var(--soft); }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 8px; font-size: 12px; color: var(--soft); align-items: center; }
 .key { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
 .chip { display: inline-block; width: 26px; height: 14px; border-left: 4px solid; border-radius: 2px; }
@@ -52,6 +53,7 @@ td .cell.unresolved { border-top: 1px dashed #555; border-right: 1px dashed #555
 body.multi td .cell.single { opacity: .3; }
 td .cell:hover, td .cell:focus-visible { outline: 2px solid var(--ink); outline-offset: -1px; }
 td .cell.sel { outline: 3px solid var(--ink); outline-offset: -1px; }
+td .cell.hit { box-shadow: inset 0 0 0 2px var(--ink); }
 td.none > div { box-sizing: border-box; width: 100%; min-height: 38px; height: 100%; background: #fafafa; border: 1px solid #efefef; border-radius: 3px; }
 tr.selrow th.claim, th.selcol { background: #fff8e1 !important; }
 aside { width: 440px; flex: none; overflow: auto; border-left: 1px solid #bbb; padding: 12px 16px 28px; background: var(--surface); }
@@ -69,6 +71,9 @@ blockquote footer { color: var(--soft); font-size: 12px; margin-top: 4px; }
 .lnk:focus-visible { outline: 2px solid var(--ink); }
 .muted { color: var(--soft); font-size: 12.5px; }
 .item { border-top: 1px solid var(--line); padding: 8px 0; }
+ul.docs { list-style: none; padding: 0; margin: 6px 0; }
+ul.docs li { border-top: 1px solid var(--line); padding: 5px 0; }
+ul.docs .lnk { display: block; }
 #tip { position: fixed; z-index: 20; max-width: 340px; background: var(--ink); color: #fff; font-size: 12px; line-height: 1.35; padding: 7px 9px; border-radius: 5px; pointer-events: none; }
 #tip b { display: block; }
 #tip span { color: #d6d6d6; }
@@ -94,7 +99,7 @@ body.compact td.none > div { min-height: 30px; }
   <div class="bar">
     <label>Topic <select id="f-topic"><option value="">all topics</option></select></label>
     <label>Status <select id="f-status"><option value="">any status</option></select></label>
-    <label>Search <input id="f-q" type="search" placeholder="words in the claim"></label>
+    <label>Search <input id="f-q" type="search" placeholder="claim, document or author"></label>
     <label>Group rows by <select id="f-group"><option value="status">status</option><option value="topic">topic</option></select></label>
     <label>Status from <select id="f-multi"><option value="">all positions</option><option value="1">positions with more than one source</option></select></label>
     <span id="count" class="muted"></span>
@@ -104,6 +109,7 @@ body.compact td.none > div { min-height: 30px; }
     <a href="claims_graph.html">Claims graph</a>
     <a id="repo" href="#" target="_blank" rel="noopener noreferrer">Data and methods</a>
   </div>
+  <div class="found" id="found" role="status" hidden></div>
   <div class="legend" id="legend"></div>
 </header>
 <main>
@@ -171,10 +177,24 @@ const stanceTag = s => h("span", { class: "stance", style: `border-color:${D.sta
 const scopeText = p => p.scope === "camp" ? null : h("span", { class: "tag", title: D.scope_gloss[p.scope] }, D.scope_mark[p.scope]);
 
 /* ---------- the matrix ---------- */
+/* The search box finds a claim by its words and a document by its title, authors, publishing organization or ID.
+   A claim is listed when its words match or when one of its positions cites a document that matches.
+   Case and accents are ignored, so "scholkopf" finds Schölkopf. */
+const fold = s => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const cites = {};   // document -> the positions that cite it as evidence
+for (const p of D.positions) for (const d of p.docs) (cites[d] = cites[d] || []).push(p);
+const hay = {};     // document -> the text the search looks in
+for (const id in D.docs) { const d = D.docs[id]; hay[id] = fold(id + " " + d.t + " " + d.a + " " + d.org); }
+let found = [], hits = new Set();   // the documents the search found, and the cells that cite one
+function search(q) {
+  found = !q ? [] : Object.keys(D.docs).filter(id => hay[id].includes(q))
+    .sort((a, b) => (cites[b] || []).length - (cites[a] || []).length || D.docs[a].t.localeCompare(D.docs[b].t));
+  hits = new Set(); for (const d of found) for (const p of cites[d] || []) hits.add(p.k + "/" + p.c);
+}
 function rows() {
-  const q = state.q.trim().toLowerCase();
+  const q = fold(state.q.trim()); search(q);
   let r = D.claims.filter(c => (!state.topic || c.topic === state.topic) && (!state.status || st(c) === state.status)
-    && (!q || (c.id + " " + c.claim + " " + c.topic).toLowerCase().includes(q)));
+    && (!q || fold(c.id + " " + c.claim + " " + c.topic).includes(q) || D.camps.some(cp => hits.has(c.id + "/" + cp.id))));
   if (state.group === "topic") r = r.slice().sort((a, b) => a.topic.localeCompare(b.topic) || a.id.localeCompare(b.id));
   else if (state.multi) r = r.slice().sort((a, b) => ORDER[a.multi] - ORDER[b.multi]);   // a stable sort: the built order holds within a status
   return r;
@@ -204,10 +224,11 @@ function drawMatrix() {
     for (const cp of D.camps) {
       const p = pos[c.id + "/" + cp.id];
       if (!p) { tr.append(h("td", { class: "none" }, h("div", { role: "img", "aria-label": cp.id + ": no stated position" }))); continue; }
-      const b = h("button", { class: "cell" + (p.scope === "split" ? " split" : "") + (p.scope === "single" ? " single" : "") + (p.chk === "unresolved" ? " unresolved" : ""),
+      const b = h("button", { class: "cell" + (p.scope === "split" ? " split" : "") + (p.scope === "single" ? " single" : "") + (p.chk === "unresolved" ? " unresolved" : "") + (hits.has(c.id + "/" + cp.id) ? " hit" : ""),
         "data-key": c.id + "/" + cp.id, style: `border-color:${D.stance[p.s].edge};background-color:${D.stance[p.s].bg}`,
         "aria-label": `${c.id}, ${cp.id} ${cp.name}: ${p.s}${p.scope === "camp" ? "" : ", " + D.scope_mark[p.scope]}`
-          + (CHECKED ? ". Independent check: " + D.check_gloss[p.chk] + (D.change_gloss[p.chg] ? "; " + D.change_gloss[p.chg] : "") : ""),
+          + (CHECKED ? ". Independent check: " + D.check_gloss[p.chk] + (D.change_gloss[p.chg] ? "; " + D.change_gloss[p.chg] : "") : "")
+          + (hits.has(c.id + "/" + cp.id) ? ". Cites a document the search found" : ""),
         onclick: () => go(c.id + "/" + cp.id) }, h("span", { class: "w" }, p.s), p.scope === "camp" ? null : h("i", { class: "w" }, D.scope_mark[p.scope]),
         h("span", { class: "l", "aria-hidden": "true" }, LETTER[p.s], p.scope === "camp" ? null : h("span", { class: "mk" }, SYMBOL[p.scope])),
         READERS[p.chk] ? [h("span", { class: "w rd", "aria-hidden": "true" }, READERS[p.chk]), h("span", { class: "l rd", "aria-hidden": "true" }, READERS_L[p.chk])] : null,
@@ -221,7 +242,21 @@ function drawMatrix() {
   if (!list.length) body.append(h("tr", {}, h("th", { class: "claim", colspan: D.camps.length + 1 }, h("button", {}, "No claim matches these filters."))));
   t.append(body);
   $("count").textContent = `${list.length} of ${D.claims.length} claims`;
+  drawFound(list);
   fit(); mark();
+}
+/* Under the filters: the documents the search found, each a link to its page, and how many cells cite one. */
+function drawFound(list) {
+  const f = $("found"); f.replaceChildren(); f.hidden = !found.length; if (!found.length) return;
+  const SHOW = 6, one = found.length === 1, short = t => t.length > 70 ? t.slice(0, 67).trimEnd() + "…" : t;
+  const shown = list.reduce((n, c) => n + D.camps.filter(cp => hits.has(c.id + "/" + cp.id)).length, 0), hidden = hits.size - shown;
+  f.append(h("span", {}, one ? "1 document matches: " : `${found.length} documents match: `,
+    found.slice(0, SHOW).map((id, i) => { const d = D.docs[id], t = short(d.t); return [i ? " · " : "", link(t, id), t.includes(d.y) ? "" : ` (${d.y})`]; }),
+    found.length > SHOW ? ` · and ${found.length - SHOW} more (type more to narrow the list)` : "",
+    !hits.size ? `. No position cites ${one ? "it" : "any of them"}.`
+      : !shown ? `. The ${hidden === 1 ? "cell that cites" : hidden + " cells that cite"} ${one ? "it" : "one of them"} ${hidden === 1 ? "is" : "are"} in claims that the other filters hide.`
+      : `. Outlined: the ${shown === 1 ? "cell that cites" : shown + " cells that cite"} ${one ? "it" : "one of them"}.`
+        + (hidden ? ` ${hidden} more ${hidden === 1 ? "is" : "are"} in claims that the other filters hide.` : "")));
 }
 /* Every camp stays on screen: the claim column takes about a quarter of the width and the camps share the rest.
    When a camp's column gets too narrow for words, the page switches to the compact form. */
@@ -325,6 +360,12 @@ function viewCamp(c) {
   out.push(h("h3", {}, `Positions (${ps.length})`));
   out.push(h("ul", {}, ps.map(p => h("li", {}, stanceTag(p.s), link(p.k, p.k + "/" + c), " ", claim[p.k].claim, " ", scopeText(p)))));
   out.push(h("h3", {}, `Organizations (${cp.orgs.length})`), h("ul", {}, cp.orgs.map(o => h("li", {}, o.n, h("span", { class: "muted" }, "  " + o.t)))));
+  const ds = Object.keys(D.docs).filter(id => D.docs[id].camp === c)
+    .sort((a, b) => String(D.docs[b].y).localeCompare(String(D.docs[a].y)) || D.docs[a].t.localeCompare(D.docs[b].t));
+  out.push(h("h3", {}, `Documents (${ds.length})`),
+    h("p", { class: "muted" }, "Newest first. A document without a count is filed under the camp and cited in no position."),
+    h("ul", { class: "docs" }, ds.map(id => { const d = D.docs[id], n = (cites[id] || []).length;
+      return h("li", {}, link(d.t, id), h("div", { class: "muted" }, [d.a, d.y, n ? `cited in ${n} position${n === 1 ? "" : "s"}` : ""].filter(Boolean).join(" · "))); })));
   out.push(h("p", {}, "People and career links are in the ", h("a", { href: "connections.html" }, "network view"), "."));
   return out;
 }
@@ -350,7 +391,8 @@ function viewAbout() {
   const m = D.meta;
   return [h("h2", {}, "How to read this"),
     h("p", {}, "Each row is a claim about AI. Each column is a camp. A camp is a group of organizations and people who share a perspective; the word does not imply opposing sides. A coloured cell says that documents published by the camp's members support, qualify or dispute the claim. An empty cell means no document states a position. It does not mean the camp has no view."),
-    h("p", {}, "Click a cell for the note, the quote and its source. Click a claim or a camp for its overview."),
+    h("p", {}, "Click a cell for the note, the quote and its source. Click a claim or a camp for its overview; a camp's overview lists its documents."),
+    h("p", {}, "The search box finds a claim by its words, and a document by its title, its authors or the organization that published it. The documents it finds are named under the filters, and the cells that cite one are outlined."),
     h("h3", {}, "How it was made"),
     h("p", {}, `The map started from a seed written by a person: a list of camps with their definitions, rules for the agents and examples of how to extract information from a document. AI agents (Claude Code with Claude Opus subagents) extended it under that person's direction: they added further camps, and the organizations, people, documents, claims and positions. They read ${m.n_docs_read} archived documents and chose the quotes. A script checks that every quote is in the archived text of its source.`),
     h("p", {}, "The script cannot check meaning. Whether a quote amounts to “supports” or “disputes”, and which camp an organization belongs to, is an agent's reading. A person reviewed the data and did not audit it row by row."),
