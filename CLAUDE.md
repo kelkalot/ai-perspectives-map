@@ -62,20 +62,22 @@ claims. Read `README.md` first. The rules below keep the data consistent.
   `fetch_papers.py --retry` adopts it. Quotes are then taken from that copy, whatever version it is.
 
 ## The independent check
-- `scripts/jury_recode.py` has two models from other companies (`jurors.json`) read every archived document against
-  every claim, without the camp, the stance or the quote the map records, and writes `data/jury/`. Fixed rules
-  (`decide` in that script) turn the three readings, Claude's and the two jurors', into `corrections.csv` and
-  `new_positions.csv`. Claude has no vote on documents of camp C7. Do not edit those files, the prompt or the rules;
-  a changed prompt or juror setting bills every document again.
+- `scripts/jury_recode.py` has two models from other companies (`jurors.json`) read every archived document that
+  a row cites or a document check covers against every claim, without the camp, the stance or the quote the map
+  records, and writes `data/jury/`. Fixed rules (`decide` in that script) turn the three readings, Claude's and
+  the two jurors', into `corrections.csv` and `new_positions.csv`. Claude has no vote on documents of camp C7. Do
+  not edit those files, the prompt or the rules; a changed prompt or juror setting bills every document again.
 - You do not judge here. A change of stance, evidence, scope or quote that comes out of the check comes from those
-  two files and from nowhere else. Where no rule settles a row, it stays as coded and is `unresolved`.
+  two files and from nowhere else. Where no rule settles a row, it keeps its coded stance, scope and quote and is
+  `unresolved`.
 - `seed_claims.py` applies the two files when it writes the tables. The `positions` list stays as Claude coded it,
   and it is still where a row is edited: an edited row is used as it stands and counts as `not_checked` until the
   check has run again. `seed_claims.py --as-coded` writes the tables without the corrections.
 - Run `jury_recode.py` only on tables written with `--as-coded`, then rebuild. Given the corrected tables it would
   take its own corrections for Claude's reading.
-- In a checked row `evidence_doc_ids` holds only documents that state the row's stance. Documents that state it in
-  part or take another position are in `partial_doc_ids`, documents that say the opposite in `dissent_doc_ids`.
+- In a checked row `evidence_doc_ids` holds the documents that state the row's stance, and any cited document the
+  check could not settle or could not read. Documents that state it in part or take another position are in
+  `partial_doc_ids`, documents that say the opposite in `dissent_doc_ids`.
 - `data/jury/cache/` is not in git. It holds the jurors' raw answers and is the count of what has been spent
   against a juror's `budget`, where `jurors.json` sets one: never delete it, and never change a budget, a price
   or a model there. API keys come from the environment and are never printed or written to a file.
